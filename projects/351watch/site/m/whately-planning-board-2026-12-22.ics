@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-whately-planning-board-2026-12-22@agendaahead
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=America/New_York:20261222T173000
+DTEND;TZID=America/New_York:20261222T193000
+SUMMARY:Whately Planning Board: Discusses site plans for a dual-use solar a
+ rray (no vote listed).
+LOCATION:Whately Town Offices\, or join online\, Whately\, MA
+DESCRIPTION:• Discusses site plans for a dual-use solar array (no vote li
+ sted).\n\nAgenda: https://www.whately.org/Documents/Boards And Committees/
+ Planning Board/Agenda And Minutes/2026/Agenda/Planning Board Agenda 12.22.
+ 2026 Public Hearing.pdf\nPage: https://agendaahead.vercel.app/m/whately-pl
+ anning-board-2026-12-22\nConfirm the time and place with the town\; agenda
+ s can change.
+URL:https://agendaahead.vercel.app/m/whately-planning-board-2026-12-22
+END:VEVENT
+END:VCALENDAR

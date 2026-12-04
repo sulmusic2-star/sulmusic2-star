@@ -1,18 +1,63 @@
 {
- "generated": "2026-11-30T12:00:23+00:00",
+ "generated": "2026-12-04T12:00:00+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-11-30"
+  "end": "2026-12-04"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5279,
- "hits_count": 105,
+ "filings_total": 5357,
+ "hits_count": 106,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
+  {
+   "id": "99dd1e10d82a",
+   "state": "MA",
+   "town": "Swansea",
+   "county": "Bristol",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-12-01",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "Buffer-zone NOI, New England Power Company: Expand existing substation - remove trees, install new generator & transformer, relocate station svc 2, SW imp, driveway updates. 677 Grand Army Of The Republic Highway.",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214226",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent (buffer zone only), Swansea",
+   "text_source": "api",
+   "first_seen": "2026-12-04T12:00:00+00:00",
+   "days_before_meeting": -3.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214226",
+    "dep_file_number": null,
+    "filing_type": "Notice of Intent (buffer zone only)",
+    "project_type": "Utilities",
+    "received_date": "2026-12-01",
+    "issued_date": null,
+    "status": "received",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "NEW ENGLAND POWER COMPANY",
+    "payor": null,
+    "parent": "National Grid (New England Power / Mass. Electric)",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "677 GRAND ARMY OF THE REPUBLIC HIGHWAY",
+    "description": "EXPAND EXISTING SUBSTATION - REMOVE TREES, INSTALL NEW GENERATOR & TRANSFORMER, RELOCATE STATION SVC 2, SW IMP, DRIVEWAY UPDATES",
+    "category": "transmission_substation",
+    "confidence": "high",
+    "signals": [
+     "desc:SUBSTATION"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214226"
+   }
+  },
   {
    "id": "37b0995a043d",
    "state": "MA",
@@ -150,9 +195,9 @@
    }
   },
   {
-   "id": "c26d66187d5d",
+   "id": "b11260ee43a6",
    "state": "MA",
-   "town": "Gardner",
+   "town": "North Brookfield",
    "county": "Worcester",
    "board": "Conservation Commission (wetlands filing)",
    "board_key": "conservation_commission",
@@ -160,10 +205,10 @@
    "topics": [
     "wetlands_filing"
    ],
-   "snippet": "NOI, Nep: no description. E5/f6 Transmission Line Right-of-way (ROW).",
+   "snippet": "NOI, Nep: Utility ROW improvement including reconductoring, structure removals/replacements, access roadway improvements, work pad creation and vegetation management. E5/f6 Transmission Line Right-of-way (ROW).",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
-   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Gardner",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, North Brookfield",
    "text_source": "api",
    "first_seen": "2026-11-13T12:00:33+00:00",
    "days_before_meeting": -1.5,
@@ -172,7 +217,7 @@
     "noi_id": "213928",
     "dep_file_number": null,
     "filing_type": "Notice of Intent",
-    "project_type": "Utilities",
+    "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-11-12",
     "issued_date": null,
     "status": "received",
@@ -185,11 +230,11 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "E5/F6 TRANSMISSION LINE RIGHT-OF-WAY (ROW)",
-    "description": null,
+    "description": "UTILITY ROW IMPROVEMENT INCLUDING RECONDUCTORING, STRUCTURE REMOVALS/REPLACEMENTS, ACCESS ROADWAY IMPROVEMENTS, WORK PAD CREATION AND VEGETATION MANAGEMENT.",
     "category": "transmission_substation",
-    "confidence": "low",
+    "confidence": "medium",
     "signals": [
-     "name:New England Power (transmission owner)"
+     "desc:RECONDUCTORING"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/213928"
    }
@@ -240,7 +285,7 @@
    }
   },
   {
-   "id": "3845e38b7e41",
+   "id": "a4686c93444d",
    "state": "MA",
    "town": "Marlborough",
    "county": "Middlesex",
@@ -250,7 +295,7 @@
    "topics": [
     "wetlands_filing"
    ],
-   "snippet": "NOI, New England Power Company: no description. 365 South Street.",
+   "snippet": "NOI, New England Power Company: Maintenance work and upgrades to an existing substation. impacts to riverfront area proposed. 365 South Street.",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214011",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
    "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Marlborough",
@@ -262,7 +307,7 @@
     "noi_id": "214011",
     "dep_file_number": null,
     "filing_type": "Notice of Intent",
-    "project_type": "Utilities",
+    "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-11-05",
     "issued_date": null,
     "status": "received",
@@ -275,11 +320,11 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "365 SOUTH STREET",
-    "description": null,
+    "description": "MAINTENANCE WORK AND UPGRADES TO AN EXISTING SUBSTATION. IMPACTS TO RIVERFRONT AREA PROPOSED.",
     "category": "transmission_substation",
-    "confidence": "low",
+    "confidence": "high",
     "signals": [
-     "name:New England Power (transmission owner)"
+     "desc:SUBSTATION"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214011"
    }

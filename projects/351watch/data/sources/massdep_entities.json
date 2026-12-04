@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:00:23+00:00",
+ "generated": "2026-12-04T12:00:00+00:00",
  "source": "massdep_wetlands",
  "scope": "energy and data-center related wetlands filings (same set as massdep_hits.json); top_third_party_payors_all_filings covers every filing",
  "link_types": {
@@ -17,7 +17,7 @@
   {
    "parent": "National Grid (New England Power / Mass. Electric)",
    "kind": "utility",
-   "filings": 39,
+   "filings": 40,
    "project_applicants": [
     "MASSACHUSETTS ELECTRIC COMPANY",
     "NEP",
@@ -39,7 +39,6 @@
     "Charlton: CARPENTER HILL RD",
     "Chelmsford: K137E L138E 337 TRANSMISSION LINE ROW",
     "Clinton: EXISTING UTILITY RIGHT OF WAY",
-    "Gardner: E5 F6 TRANSMISSION LINE RIGHT OF WAY",
     "Georgetown: 394 AND B154 C155 TAP TRANSMISSION LINE ROW",
     "Groveland: 209 KING ST",
     "Hanover: 191 WATER ST",
@@ -49,6 +48,7 @@
     "Millbury: 33 PROVIDENCE ST",
     "Millbury: E5 F6 TRANSMISSION LINES RIGHT OF WAY",
     "North Brookfield: 39 EAST BROOKFIELD RD",
+    "North Brookfield: E5 F6 TRANSMISSION LINE RIGHT OF WAY",
     "Northborough: LINE W23",
     "Palmer: EXISTING TRANSMISSION LINE RIGHT OF WAY",
     "Royalston: 95 SOUTH ROYALSTON RD",
@@ -56,6 +56,7 @@
     "Shutesbury: E5 F6 TRANSMISSION LINE RIGHT OF WAY",
     "Southbridge: SNOW ST",
     "Spencer: 7 5 MEADOW RD 9 MEADOW RD",
+    "Swansea: 677 GRAND ARMY OF THE REPUBLIC HWY",
     "Ware: 33 GILBERTVILLE RD O15N TRANSMISSION LINE",
     "Wendell: 431 WENDELL DEPOT RD",
     "Wendell: A127 WENDELL DEPOT TAP TRANSMISSION LINE ROW",
@@ -74,7 +75,6 @@
     "Charlton",
     "Chelmsford",
     "Clinton",
-    "Gardner",
     "Georgetown",
     "Groveland",
     "Hanover",
@@ -90,6 +90,7 @@
     "Shutesbury",
     "Southbridge",
     "Spencer",
+    "Swansea",
     "Ware",
     "Wendell",
     "West Brookfield",
@@ -98,10 +99,10 @@
     "Winchendon"
    ],
    "categories": {
-    "transmission_substation": 39
+    "transmission_substation": 40
    },
    "links": {
-    "applicant_name": 38,
+    "applicant_name": 39,
     "description_mention": 1
    },
    "consultants": [],
@@ -404,7 +405,7 @@
     },
     {
      "dep_file_number": null,
-     "town": "Gardner",
+     "town": "North Brookfield",
      "applicant": "NEP",
      "received_date": "2026-11-12",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928",
@@ -417,10 +418,18 @@
      "received_date": "2026-11-24",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214155",
      "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Swansea",
+     "applicant": "NEW ENGLAND POWER COMPANY",
+     "received_date": "2026-12-01",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214226",
+     "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
     }
    ],
    "distinct_applicants": 7,
-   "distinct_sites": 35,
+   "distinct_sites": 36,
    "in_target_list": true,
    "target_segment": "transmission/utility"
   },
@@ -1272,7 +1281,7 @@
    "parent_kind": "utility",
    "link": "applicant_name",
    "confidence": "high",
-   "filings": 21,
+   "filings": 22,
    "towns": [
     "Attleboro",
     "Ayer",
@@ -1288,13 +1297,14 @@
     "North Brookfield",
     "Palmer",
     "Southbridge",
+    "Swansea",
     "Ware",
     "West Brookfield"
    ],
    "payors": [],
    "consultants": [],
    "categories": {
-    "transmission_substation": 21
+    "transmission_substation": 22
    },
    "evidence": [
     {
@@ -1506,6 +1516,16 @@
      "link": "applicant_name",
      "how": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214155"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Swansea",
+     "received_date": "2026-12-01",
+     "filing_type": "Notice of Intent (buffer zone only)",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214226"
     }
    ],
    "shares_contact_with": [
@@ -2077,7 +2097,7 @@
    "confidence": "high",
    "filings": 2,
    "towns": [
-    "Gardner",
+    "North Brookfield",
     "Shutesbury"
    ],
    "payors": [],
@@ -2098,7 +2118,7 @@
     },
     {
      "dep_file_number": null,
-     "town": "Gardner",
+     "town": "North Brookfield",
      "received_date": "2026-11-12",
      "filing_type": "Notice of Intent",
      "payor": null,
@@ -3421,8 +3441,14 @@
  "top_third_party_payors_all_filings": [
   {
    "payor": "ZENITH ENG",
-   "filings": 48,
+   "filings": 50,
    "towns": 19,
+   "kind": "consultant"
+  },
+  {
+   "payor": "SULLIVAN ENG",
+   "filings": 37,
+   "towns": 1,
    "kind": "consultant"
   },
   {
@@ -3438,12 +3464,6 @@
    "kind": "consultant"
   },
   {
-   "payor": "SULLIVAN ENG",
-   "filings": 35,
-   "towns": 1,
-   "kind": "consultant"
-  },
-  {
    "payor": "GRADY CONSULT",
    "filings": 30,
    "towns": 15,
@@ -3451,13 +3471,13 @@
   },
   {
    "payor": "Farland Corp",
-   "filings": 28,
+   "filings": 29,
    "towns": 15,
    "kind": "consultant"
   },
   {
    "payor": "JM O'REILLY & ASSOC",
-   "filings": 28,
+   "filings": 29,
    "towns": 10,
    "kind": "consultant"
   },
@@ -3474,33 +3494,39 @@
    "kind": "consultant"
   },
   {
+   "payor": "CLARK ENG",
+   "filings": 23,
+   "towns": 3,
+   "kind": "consultant"
+  },
+  {
+   "payor": "GRADY CONSULTING",
+   "filings": 23,
+   "towns": 13,
+   "kind": "consultant"
+  },
+  {
    "payor": "FALMOUTH ENG",
    "filings": 22,
    "towns": 4,
    "kind": "consultant"
   },
   {
-   "payor": "GRADY CONSULTING",
-   "filings": 22,
-   "towns": 13,
-   "kind": "consultant"
-  },
-  {
-   "payor": "CLARK ENG",
-   "filings": 21,
-   "towns": 3,
-   "kind": "consultant"
-  },
-  {
    "payor": "PMP CONSULTING",
-   "filings": 17,
+   "filings": 18,
    "towns": 10,
    "kind": "consultant"
   },
   {
    "payor": "COLLINS CIVIL ENG",
-   "filings": 16,
+   "filings": 17,
    "towns": 9,
+   "kind": "consultant"
+  },
+  {
+   "payor": "FORESIGHT ENG",
+   "filings": 17,
+   "towns": 8,
    "kind": "consultant"
   },
   {
@@ -3510,14 +3536,8 @@
    "kind": "consultant"
   },
   {
-   "payor": "FORESIGHT ENG",
-   "filings": 15,
-   "towns": 8,
-   "kind": "consultant"
-  },
-  {
    "payor": "JC ENG",
-   "filings": 14,
+   "filings": 15,
    "towns": 5,
    "kind": "consultant"
   },
@@ -3654,6 +3674,12 @@
    "kind": "consultant"
   },
   {
+   "payor": "J WEBBY CONSULTING",
+   "filings": 5,
+   "towns": 4,
+   "kind": "consultant"
+  },
+  {
    "payor": "ECOSYSTEM SOLUTIONS",
    "filings": 5,
    "towns": 5,
@@ -3663,12 +3689,6 @@
    "payor": "Beals and Thomas, Inc.",
    "filings": 4,
    "towns": 2,
-   "kind": "consultant"
-  },
-  {
-   "payor": "J WEBBY CONSULTING",
-   "filings": 4,
-   "towns": 3,
    "kind": "consultant"
   },
   {
