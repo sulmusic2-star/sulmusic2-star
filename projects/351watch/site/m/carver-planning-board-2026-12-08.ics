@@ -3,19 +3,38 @@ VERSION:2.0
 PRODID:-//Agenda Ahead//Meeting//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:m-carver-planning-board-2026-12-08@agendaahead
-DTSTAMP:20261204T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Carver Planning Board: Federal Pond Solar’s hearing at 104 Tremon
- t Street moves to Tue Dec 8 (the applicant asked).
-LOCATION:Carver\, MA
-DESCRIPTION:• Postponed: Federal Pond Solar’s hearing at 104 Tremont St
- reet moves to Tue Dec 8 (the applicant asked).\n\nAgenda: https://www.carv
- erma.gov/AgendaCenter/ViewFile/Agenda/_11102026-654\nPage: https://agendaa
- head.vercel.app/m/carver-planning-board-2026-12-08\nConfirm the time and p
- lace with the town\; agendas can change.
+DTSTAMP:20261205T120000Z
+DTSTART;TZID=America/New_York:20261208T183000
+DTEND;TZID=America/New_York:20261208T203000
+SUMMARY:Carver Planning Board: Holds a hearing on a special permit and site
+  plans for Parallel Products Solar Energy at 235 Main Street.
+LOCATION:Carver Police Station\, Carver\, MA
+DESCRIPTION:• Holds a hearing on a special permit and site plans for Para
+ llel Products Solar Energy at 235 Main Street.\n• Postponed: Federal Pon
+ d Solar’s hearing at 104 Tremont Street moves to Tue Jan 12 (the applica
+ nt asked).\n\nAgenda: https://www.carverma.gov/AgendaCenter/ViewFile/Agend
+ a/_12082026-705\nPage: https://agendaahead.vercel.app/m/carver-planning-bo
+ ard-2026-12-08\nConfirm the time and place with the town\; agendas can cha
+ nge.
 URL:https://agendaahead.vercel.app/m/carver-planning-board-2026-12-08
 END:VEVENT
 END:VCALENDAR

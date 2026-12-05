@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T19:31:44+00:00",
+ "generated": "2026-12-05T12:19:59+00:00",
  "states": {
   "CT": {
-   "data_center": 5,
-   "moratorium": 2,
+   "data_center": 6,
+   "moratorium": 3,
    "solar": 2,
    "wind": 1
   },
@@ -15,8 +15,8 @@
    "wind": 3
   },
   "NH": {
-   "data_center": 4,
-   "moratorium": 2
+   "data_center": 5,
+   "moratorium": 3
   },
   "NY": {
    "battery_storage": 3,
@@ -24,7 +24,7 @@
    "moratorium": 4
   },
   "RI": {
-   "battery_storage": 1,
+   "battery_storage": 2,
    "data_center": 3,
    "moratorium": 2,
    "solar": 2,
@@ -33,6 +33,16 @@
  },
  "towns": {
   "CT:Cromwell": [
+   {
+    "link": "https://ctmirror.org/2026/12/04/cromwell-enacts-six-month-moratorium-on-data-centers/",
+    "published": "2026-12-04T19:41:54+00:00",
+    "source": "CT Mirror",
+    "title": "Cromwell enacts six month moratorium on data centers",
+    "topics": [
+     "data_center",
+     "moratorium"
+    ]
+   },
    {
     "link": "https://ctmirror.org/2026/12/02/cromwell-to-vote-on-moratorium-to-block-data-center-developer/",
     "published": "2026-12-02T18:10:30+00:00",
@@ -206,6 +216,15 @@
    }
   ],
   "MA:Sutton": [
+   {
+    "link": "https://www.bostonglobe.com/2026/12/05/business/sutton-data-center-water/",
+    "published": "2026-12-05T11:00:09+00:00",
+    "source": "Boston Globe",
+    "title": "Data centers can use huge amounts of water. In Sutton, treated sewage could fit the bill. - The Boston Globe",
+    "topics": [
+     "data_center"
+    ]
+   },
    {
     "link": "https://www.wbur.org/cognoscenti/2026/12/01/robert-kraft-ai-data-center-environment-water-nvidia-frederick-hewett",
     "published": "2026-12-01T10:01:27+00:00",
@@ -424,6 +443,17 @@
     "title": "Newport Council Approves Next Step in School Solar Proposal",
     "topics": [
      "solar"
+    ]
+   }
+  ],
+  "RI:North Kingstown": [
+   {
+    "link": "https://rhodeislandcurrent.com/2026/12/04/north-kingstowns-charged-relationship-with-quonset-has-a-new-focus-battery-storage/",
+    "published": "2026-12-04T20:48:43+00:00",
+    "source": "Rhode Island Current",
+    "title": "North Kingstown’s charged relationship with Quonset has a new focus: battery storage",
+    "topics": [
+     "battery_storage"
     ]
    }
   ]
