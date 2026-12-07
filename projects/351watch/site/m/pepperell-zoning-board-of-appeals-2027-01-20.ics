@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-pepperell-zoning-board-of-appeals-2027-01-20@agendaahead
+DTSTAMP:20261207T120000Z
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T210000
+SUMMARY:Pepperell Zoning Board of Appeals: Holds a hearing on an affordable
+  housing permit (40B) for a housing project by Woodland Ridge.
+LOCATION:Pepperell\, MA
+DESCRIPTION:• Holds a hearing on an affordable housing permit (40B) for a
+  housing project by Woodland Ridge.\n• Discusses an affordable housing p
+ ermit (40B) for a housing project (no vote listed).\n\nAgenda: https://www
+ .town.pepperell.ma.us/AgendaCenter/ViewFile/Agenda/_01202027-4895\nPage: h
+ ttps://agendaahead.vercel.app/m/pepperell-zoning-board-of-appeals-2027-01-
+ 20\nConfirm the time and place with the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/pepperell-zoning-board-of-appeals-2027
+ -01-20
+END:VEVENT
+END:VCALENDAR
