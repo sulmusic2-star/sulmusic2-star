@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:21:41+00:00",
+ "generated": "2026-12-08T19:35:17+00:00",
  "window": {
   "start": "2026-12-08",
   "end": "2027-04-07"
@@ -341,49 +341,59 @@
    ]
   },
   {
-   "id": "32467151100b",
-   "score": 27.0,
-   "headline": "Greig Select Board holds hearing on a data-center moratorium",
-   "dek": "The Select Board meets Wednesday, Dec 9. The agenda lists a public hearing on a moratorium on data centers.",
-   "quote": "Town Of Greig Public Hearing Extend Moratorium on Large Data Centers and Siting Energy Storage Systems December 09, 2026",
+   "id": "bd1ea5c10e10",
+   "score": 28.35,
+   "headline": "Hudson planners hold hearing on a data-center moratorium",
+   "dek": "The Planning Board meets Tuesday, Dec 15. The agenda lists a public hearing on a moratorium on data centers.",
+   "quote": "Update: data center moratorium, next steps",
    "reasons": [
     "Moratorium hearing",
-    "Hearing Dec 9"
+    "2 town boards",
+    "Hearing Dec 15",
+    "In the news (1 story)"
    ],
-   "why": [],
-   "stakes": 18.0,
-   "buzz": 0.0,
+   "why": [
+    "In the news (1 story)"
+   ],
+   "stakes": 17.0,
+   "buzz": 4.0,
    "topics": [
-    "battery_storage",
     "data_center",
     "moratorium"
    ],
-   "state": "NY",
-   "town": "Greig",
-   "county": "Lewis",
+   "state": "MA",
+   "town": "Hudson",
+   "county": "Middlesex",
    "towns": [
-    "NY:Greig"
+    "MA:Hudson"
    ],
-   "board": "Select Board / Council",
-   "board_key": "select_board",
-   "meeting_date": "2026-12-09",
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2026-12-15",
    "meeting_date_source": "agenda",
-   "days_until": 1,
-   "first_seen": "2026-12-07T12:05:43+00:00",
-   "is_new": true,
-   "source_url": "https://townofgreig.gov/application/files/7417/9658/6443/2026-12_Dec_Meeting_Agenda.pdf",
-   "town_path": "/ny/greig",
+   "days_until": 7,
+   "first_seen": "2026-12-04T12:08:34+00:00",
+   "is_new": false,
+   "source_url": "https://www.townofhudson.org/AgendaCenter/ViewFile/Agenda/_12152026-4556",
+   "town_path": "/ma/hudson",
    "action": "moratorium",
    "boards": [
     {
-     "town": "Greig",
+     "town": "Hudson",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-15"
+    },
+    {
+     "town": "Hudson",
      "board": "Select Board",
      "board_key": "select_board",
-     "meeting_date": "2026-12-09"
+     "meeting_date": "2026-12-07"
     }
    ],
    "hit_ids": [
-    "50f298643cc6"
+    "73a880639f63",
+    "a4556cc919c6"
    ]
   },
   {
@@ -492,6 +502,81 @@
     "0b18fe158620",
     "b87c820566b4",
     "c2fa136ac54e"
+   ]
+  },
+  {
+   "id": "1a54bf9dc2dc",
+   "score": 23.36,
+   "headline": "Whately planners hear Hyperion Systems permit request",
+   "dek": "The Planning Board meets Tuesday, Dec 15. The agenda lists a public hearing on a site plan review for Hyperion Systems.",
+   "quote": "…at the Town Offices, 4 Sandy Lane, South Deerfield, and via Zoom, on the application of Jake Marley, Hyperion Systems, LLC, for site plan review of a proposed dual-use, large-scale ground-mounted…",
+   "reasons": [
+    "Public hearing",
+    "3 town boards",
+    "State wetlands filing Sep 29",
+    "Hearing Dec 15",
+    "In the news (1 story)",
+    "Also next door in Conway, Deerfield and Williamsburg"
+   ],
+   "why": [
+    "In the news (1 story)",
+    "Also next door in Conway, Deerfield and Williamsburg"
+   ],
+   "stakes": 7.8,
+   "buzz": 9.5,
+   "topics": [
+    "solar",
+    "wetlands_filing"
+   ],
+   "state": "MA",
+   "town": "Whately",
+   "county": "Franklin",
+   "towns": [
+    "MA:Whately"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2026-12-15",
+   "meeting_date_source": "agenda",
+   "days_until": 7,
+   "first_seen": "2026-10-10T23:46:13+00:00",
+   "is_new": false,
+   "source_url": "https://www.whately.org/Documents/Boards And Committees/Planning Board/Applications/299 River Road/299 River Road Legal Notice FINAL 12.15.2026.pdf",
+   "town_path": "/ma/whately",
+   "action": "project_hearing",
+   "boards": [
+    {
+     "town": "Whately",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-15"
+    },
+    {
+     "town": "Whately",
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "meeting_date": "2026-12-03"
+    },
+    {
+     "town": "Whately",
+     "board": "Conservation Commission",
+     "board_key": "conservation_commission",
+     "meeting_date": "2026-10-21"
+    }
+   ],
+   "hit_ids": [
+    "048a9751175f",
+    "0a9d8c64e559",
+    "0f33b3e2faf0",
+    "1d3d3163a2f4",
+    "1f85f052176a",
+    "34d5c3883aeb",
+    "4235fc6160b6",
+    "4cf5be11062f",
+    "61a1b9a8dc5f",
+    "8390dd56b666",
+    "9d1b8fc5739f",
+    "b7d678036feb"
    ]
   },
   {
@@ -755,6 +840,51 @@
    ]
   },
   {
+   "id": "e54aaa4ccd72",
+   "score": 21.9,
+   "headline": "Greig Select Board holds hearing on a battery storage moratorium",
+   "dek": "The Select Board meets Wednesday, Dec 9. The agenda lists a public hearing on a moratorium on battery storage.",
+   "quote": "Town Of Greig Public Hearing Extend Moratorium on Renewable Energy Storage Systems December 09, 2026",
+   "reasons": [
+    "Moratorium hearing",
+    "Hearing Dec 9"
+   ],
+   "why": [],
+   "stakes": 14.6,
+   "buzz": 0.0,
+   "topics": [
+    "battery_storage",
+    "moratorium"
+   ],
+   "state": "NY",
+   "town": "Greig",
+   "county": "Lewis",
+   "towns": [
+    "NY:Greig"
+   ],
+   "board": "Select Board / Council",
+   "board_key": "select_board",
+   "meeting_date": "2026-12-09",
+   "meeting_date_source": "agenda",
+   "days_until": 1,
+   "first_seen": "2026-12-08T19:32:08+00:00",
+   "is_new": true,
+   "source_url": "https://townofgreig.gov/application/files/8517/9674/8077/2026-12_Dec_Meeting_Agenda.pdf",
+   "town_path": "/ny/greig",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "Greig",
+     "board": "Select Board",
+     "board_key": "select_board",
+     "meeting_date": "2026-12-09"
+    }
+   ],
+   "hit_ids": [
+    "143abf40d7a7"
+   ]
+  },
+  {
    "id": "cb4af212d9aa",
    "score": 21.87,
    "headline": "Peru planners hold hearing on battery storage rules",
@@ -846,79 +976,6 @@
    ],
    "hit_ids": [
     "51205413a64a"
-   ]
-  },
-  {
-   "id": "1a54bf9dc2dc",
-   "score": 21.33,
-   "headline": "Whately planners hear Hyperion Systems permit request",
-   "dek": "The Planning Board meets Tuesday, Dec 15. The agenda lists a public hearing on a site plan review for Hyperion Systems.",
-   "quote": "…at the Town Offices, 4 Sandy Lane, South Deerfield, and via Zoom, on the application of Jake Marley, Hyperion Systems, LLC, for site plan review of a proposed dual-use, large-scale ground-mounted…",
-   "reasons": [
-    "Public hearing",
-    "3 town boards",
-    "State wetlands filing Sep 29",
-    "Hearing Dec 15",
-    "Also next door in Conway, Deerfield and Williamsburg"
-   ],
-   "why": [
-    "Also next door in Conway, Deerfield and Williamsburg"
-   ],
-   "stakes": 7.8,
-   "buzz": 8.0,
-   "topics": [
-    "solar",
-    "wetlands_filing"
-   ],
-   "state": "MA",
-   "town": "Whately",
-   "county": "Franklin",
-   "towns": [
-    "MA:Whately"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2026-12-15",
-   "meeting_date_source": "agenda",
-   "days_until": 7,
-   "first_seen": "2026-10-10T23:46:13+00:00",
-   "is_new": false,
-   "source_url": "https://www.whately.org/Documents/Boards And Committees/Planning Board/Applications/299 River Road/299 River Road Legal Notice FINAL 12.15.2026.pdf",
-   "town_path": "/ma/whately",
-   "action": "project_hearing",
-   "boards": [
-    {
-     "town": "Whately",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2026-12-15"
-    },
-    {
-     "town": "Whately",
-     "board": "Zoning Board of Appeals",
-     "board_key": "zoning_board_of_appeals",
-     "meeting_date": "2026-12-03"
-    },
-    {
-     "town": "Whately",
-     "board": "Conservation Commission",
-     "board_key": "conservation_commission",
-     "meeting_date": "2026-10-21"
-    }
-   ],
-   "hit_ids": [
-    "048a9751175f",
-    "0a9d8c64e559",
-    "0f33b3e2faf0",
-    "1d3d3163a2f4",
-    "1f85f052176a",
-    "34d5c3883aeb",
-    "4235fc6160b6",
-    "4cf5be11062f",
-    "61a1b9a8dc5f",
-    "8390dd56b666",
-    "9d1b8fc5739f",
-    "b7d678036feb"
    ]
   },
   {
@@ -2435,6 +2492,55 @@
    ]
   },
   {
+   "id": "ca858e31dbb9",
+   "score": 12.6,
+   "headline": "Whately planners review permit request for a dual-use solar array",
+   "dek": "The Planning Board meets Tuesday, Dec 22. The agenda lists a site plan review for a dual-use solar array.",
+   "quote": "Application submitted for a site plan review of a proposed dual-use, large-scale ground-mounted solar array on agricultural land PLANNING BOARD MEETING ITEMS",
+   "reasons": [
+    "Permit application",
+    "Meeting Dec 22",
+    "In the news (1 story)",
+    "Also next door in Conway, Deerfield and Williamsburg"
+   ],
+   "why": [
+    "In the news (1 story)",
+    "Also next door in Conway, Deerfield and Williamsburg"
+   ],
+   "stakes": 6.0,
+   "buzz": 4.5,
+   "topics": [
+    "solar"
+   ],
+   "state": "MA",
+   "town": "Whately",
+   "county": "Franklin",
+   "towns": [
+    "MA:Whately"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2026-12-22",
+   "meeting_date_source": "agenda",
+   "days_until": 14,
+   "first_seen": "2026-12-04T12:12:43+00:00",
+   "is_new": false,
+   "source_url": "https://www.whately.org/Documents/Boards And Committees/Planning Board/Agenda And Minutes/2026/Agenda/Planning Board Agenda 12.22.2026 Public Hearing.pdf",
+   "town_path": "/ma/whately",
+   "action": "project",
+   "boards": [
+    {
+     "town": "Whately",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-22"
+    }
+   ],
+   "hit_ids": [
+    "5d5ba890807b"
+   ]
+  },
+  {
    "id": "86e4e31c5d88",
    "score": 12.56,
    "headline": "Isle of Wight County Board of Supervisors hears a rezoning request",
@@ -3008,53 +3114,6 @@
     "dcf10cc1ab59",
     "e4d7a87ef2a0",
     "ecd8c7704dc1"
-   ]
-  },
-  {
-   "id": "ca858e31dbb9",
-   "score": 10.8,
-   "headline": "Whately planners review permit request for a dual-use solar array",
-   "dek": "The Planning Board meets Tuesday, Dec 22. The agenda lists a site plan review for a dual-use solar array.",
-   "quote": "Application submitted for a site plan review of a proposed dual-use, large-scale ground-mounted solar array on agricultural land PLANNING BOARD MEETING ITEMS",
-   "reasons": [
-    "Permit application",
-    "Meeting Dec 22",
-    "Also next door in Conway, Deerfield and Williamsburg"
-   ],
-   "why": [
-    "Also next door in Conway, Deerfield and Williamsburg"
-   ],
-   "stakes": 6.0,
-   "buzz": 3.0,
-   "topics": [
-    "solar"
-   ],
-   "state": "MA",
-   "town": "Whately",
-   "county": "Franklin",
-   "towns": [
-    "MA:Whately"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2026-12-22",
-   "meeting_date_source": "agenda",
-   "days_until": 14,
-   "first_seen": "2026-12-04T12:12:43+00:00",
-   "is_new": false,
-   "source_url": "https://www.whately.org/Documents/Boards And Committees/Planning Board/Agenda And Minutes/2026/Agenda/Planning Board Agenda 12.22.2026 Public Hearing.pdf",
-   "town_path": "/ma/whately",
-   "action": "project",
-   "boards": [
-    {
-     "town": "Whately",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2026-12-22"
-    }
-   ],
-   "hit_ids": [
-    "5d5ba890807b"
    ]
   },
   {
@@ -3635,7 +3694,9 @@
     }
    ],
    "hit_ids": [
-    "265798a3bc70"
+    "1380472f1075",
+    "265798a3bc70",
+    "3f52fe9b6bac"
    ]
   },
   {
@@ -4254,6 +4315,7 @@
    "topics": [
     "battery_storage",
     "data_center",
+    "moratorium",
     "solar",
     "wireless_telecom"
    ],
@@ -4282,6 +4344,9 @@
     }
    ],
    "hit_ids": [
+    "59ba43a73c9a",
+    "a12f6ed349e7",
+    "a446e054311d",
     "e904947a4c65"
    ]
   },
@@ -4926,6 +4991,53 @@
    ]
   },
   {
+   "id": "ebc3e41ed49f",
+   "score": 7.43,
+   "headline": "Gloucester planners discuss 40B rules",
+   "dek": "The Planning Board meets Thursday, Dec 10. The agenda lists an item on 40B rules.",
+   "quote": "Space Residential Development Ordinance/Cottage Cluster 4, Introduction of Potential 40R Smart Growth Zoning District 5. Approval of Minutes of November 5, 2026 6. Matters not reasonably anticipated…",
+   "reasons": [
+    "Draft rules",
+    "Meeting Dec 10",
+    "Put off from an earlier meeting"
+   ],
+   "why": [
+    "Put off from an earlier meeting"
+   ],
+   "stakes": 4.5,
+   "buzz": 1.0,
+   "topics": [
+    "40b_comprehensive_permit"
+   ],
+   "state": "MA",
+   "town": "Gloucester",
+   "county": "Essex",
+   "towns": [
+    "MA:Gloucester"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2026-12-10",
+   "meeting_date_source": "agenda",
+   "days_until": 2,
+   "first_seen": "2026-12-08T19:30:44+00:00",
+   "is_new": true,
+   "source_url": "https://gloucester-ma.gov/Archive.aspx?ADID=20353",
+   "town_path": "/ma/gloucester",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Gloucester",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-10"
+    }
+   ],
+   "hit_ids": [
+    "1f9cc328b89c"
+   ]
+  },
+  {
    "id": "a633777b67ff",
    "score": 7.2,
    "headline": "Carver Select Board agenda lists Fuller Street Carver Solar tax talks",
@@ -5013,101 +5125,6 @@
    ],
    "hit_ids": [
     "8c8cdd0c7dc7"
-   ]
-  },
-  {
-   "id": "e1d5309e0962",
-   "score": 7.2,
-   "headline": "Pittsfield Charter Township Board of Trustees takes up a rezoning request",
-   "dek": "The Board of Trustees meets Wednesday, Dec 9. The agenda lists a rezoning request for 5630 Carpenter Road.",
-   "quote": "…230) 9.18 Approve at First Reading, ZOA #26-239, an Ordinance to rezone 5630 Carpenter Road, (L-12-23-400-030) from R-1A, Single-Family Suburban Residential district to C-2, Regional Commercial (Pg.…",
-   "reasons": [
-    "Rezoning request",
-    "Meeting Dec 9"
-   ],
-   "why": [],
-   "stakes": 4.8,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MI",
-   "town": "Pittsfield Charter Township",
-   "county": "Washtenaw",
-   "towns": [
-    "MI:Pittsfield Charter Township"
-   ],
-   "board": "Board of Trustees",
-   "board_key": "select_board",
-   "meeting_date": "2026-12-09",
-   "meeting_date_source": "agenda",
-   "days_until": 1,
-   "first_seen": "2026-12-05T12:04:20+00:00",
-   "is_new": false,
-   "source_url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1036",
-   "town_path": "/mi/pittsfield-charter-township",
-   "action": "rezoning",
-   "boards": [
-    {
-     "town": "Pittsfield Charter Township",
-     "board": "Board of Trustees",
-     "board_key": "select_board",
-     "meeting_date": "2026-12-09"
-    }
-   ],
-   "hit_ids": [
-    "38a88a22ad44",
-    "971adad0ded0",
-    "ae79ebf7e93a",
-    "ba1d26e90fe2",
-    "d4caf34170e3"
-   ]
-  },
-  {
-   "id": "7cda324f3497",
-   "score": 6.75,
-   "headline": "Shrewsbury Select Board reviews Farm Chapter 40B request",
-   "dek": "The Select Board meets Tuesday, Dec 8. The agenda lists an application for 40B housing by Farm Chapter at 409 South Street.",
-   "quote": "Review and act on the Local Initiative Program Regulatory and Use Agreement for the Residences at Friar's Farm Chapter 40B housing development located at 409 South Street.",
-   "reasons": [
-    "Permit application",
-    "First time this has come up in Shrewsbury",
-    "Meeting Dec 8"
-   ],
-   "why": [
-    "First time this has come up in Shrewsbury"
-   ],
-   "stakes": 4.5,
-   "buzz": 0.0,
-   "topics": [
-    "40b_comprehensive_permit"
-   ],
-   "state": "MA",
-   "town": "Shrewsbury",
-   "county": "Worcester",
-   "towns": [
-    "MA:Shrewsbury"
-   ],
-   "board": "Select Board",
-   "board_key": "select_board",
-   "meeting_date": "2026-12-08",
-   "meeting_date_source": "agenda",
-   "days_until": 0,
-   "first_seen": "2026-12-05T12:02:59+00:00",
-   "is_new": false,
-   "source_url": "https://shrewsburyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5670",
-   "town_path": "/ma/shrewsbury",
-   "action": "project",
-   "boards": [
-    {
-     "town": "Shrewsbury",
-     "board": "Select Board",
-     "board_key": "select_board",
-     "meeting_date": "2026-12-08"
-    }
-   ],
-   "hit_ids": [
-    "51b960cc6dc5"
    ]
   }
  ]
