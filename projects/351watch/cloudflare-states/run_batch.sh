@@ -38,6 +38,10 @@ for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
     STS="$STATES"
   else
     W="python3 experiments/state_wave.py"
+    if [ "$b" = 5 ]; then   # cities and townships for batch 1 states: skip what batch 1 already listed
+      mkdir -p ../data/test/batch1
+      for st in OH MI PA GA NC IN; do l=$(lower "$st"); fetch "batch1/towns_$l.json" "../data/test/batch1/towns_$l.json" || true; done
+    fi
     if [ -f "$SUB" ]; then $W targets --batch "$b" --sub-est "$SUB" >> /tmp/run.log 2>&1
     else $W targets --batch "$b" >> /tmp/run.log 2>&1; fi
     STS=$(python3 -c "import sys; sys.path.insert(0, 'experiments'); import state_wave as s; print(','.join(s.BATCHES[$b]))")

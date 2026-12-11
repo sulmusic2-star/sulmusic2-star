@@ -61,7 +61,13 @@ BATCHES = {
     3: ("MA", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC"),
     4: ("CT", "KS", "LA", "AR", "MO", "OK", "TN", "MS", "NE", "RI", "DE", "ME", "VT", "AL", "NH", "WV", "DC",
         "ID", "MT", "ND", "WY", "SD", "HI", "AK"),
+    5: ("OH", "MI", "PA", "GA", "NC", "IN"),   # batch 1 states again: cities and townships only
 }
+# Batches that add cities and townships only, at this population floor, to states whose counties an earlier
+# batch read. Rows already in the daily towns file or the earlier batch's towns file are left out.
+PLACES_ONLY = {5: int(os.environ.get("PLACES_FLOOR", "10000"))}
+PLACES_ONLY_AFTER = {5: 1}         # the batch whose towns files are checked for rows already listed
+DAILY_FILES = {"OH": "towns_oh.json", "MI": "towns_mi.json"}
 EXISTING = {"VA": "towns_va.json", "MD": "towns_md.json", "NY": "towns_ny.json", "CT": "towns_ct.json",
             "VT": "towns_vt.json", "MA": "towns_ma_all.json", "RI": "towns_ri.json"}
 COMPLETE = {"MA", "RI"}            # every city and town listed and read already; counted, not rediscovered
@@ -176,10 +182,39 @@ def county_row(st: str, c: dict, census_row: dict | None) -> dict:
     return row
 
 
-def place_row(st: str, p: dict) -> dict:
+def place_row(st: str, p: dict, batch: int | None = None, floor: int | None = None) -> dict:
+    batch = batch or batch_of(st)
+    floor = sp.PROFILES[st].city_min if floor is None else floor
     return {"town": p["name"], "state": st, "kind": p["kind"], "fips": p["fips"], "pop_2024_est": p["pop"],
             "website": None, "selection_group": "city", "selection_source": "Census Vintage 2024 sub-county estimates",
-            "selection_reason": f"batch {batch_of(st)}: population at or above {sp.PROFILES[st].city_min:,}"}
+            "selection_reason": f"batch {batch}: population at or above {floor:,}"}
+
+
+def build_places_only(st: str, listed: list[dict], places: list[dict] | None, batch: int, floor: int
+                      ) -> tuple[list[dict], list[str]]:
+    """Cities and townships not already listed for the state. Listed rows (counties and places an earlier
+    batch or the daily file holds) are only used to skip duplicates; they are not copied or rediscovered."""
+    seen = {norm(r["town"]) for r in listed or []}
+    rows, todo = [], []
+    for p in places or []:
+        k = norm(p["name"])
+        if k in seen:
+            continue
+        rows.append(place_row(st, p, batch, floor))
+        todo.append(p["name"])
+        seen.add(k)
+    return rows, todo
+
+
+def listed_rows(st: str, batch: int) -> list[dict]:
+    out = []
+    for path in (DATA / DAILY_FILES[st] if st in DAILY_FILES else None,
+                 test_dir(PLACES_ONLY_AFTER[batch]) / f"towns_{st.lower()}.json",
+                 test_dir(PLACES_ONLY_AFTER[batch]) / f"targets_{st.lower()}.json"):
+        if path and path.exists():
+            d = b1.load(path) or {}
+            out.extend(d.get("towns") or d.get("rows") or [])
+    return out
 
 
 def norm(name: str) -> str:
@@ -238,6 +273,14 @@ def cmd_targets(args) -> None:
         print(f"no sub-est2024.csv (pass --sub-est or set SUB_EST_CSV; source {SUB_EST_URL}): counties only")
     for st in states_of(args):
         prof = sp.PROFILES[st]
+        if args.batch in PLACES_ONLY:
+            floor = PLACES_ONLY[args.batch]
+            places = sub_est_places(st, sub, floor, False) if sub else None
+            rows, todo = build_places_only(st, listed_rows(st, args.batch), places, args.batch, floor)
+            b1.save(test_dir(args.batch) / f"targets_{st.lower()}.json",
+                    {"state": st, "generated": b1.now_iso(), "to_discover": todo, "rows": rows})
+            print(f"{st}: {len(rows)} new cities and townships at or above {floor:,}")
+            continue
         existing = None
         if st in EXISTING and (DATA / EXISTING[st]).exists():
             existing = (b1.load(DATA / EXISTING[st]) or {}).get("towns")

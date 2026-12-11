@@ -30,10 +30,25 @@ def matches(st, key, label):
 class Coverage(unittest.TestCase):
     def test_every_state_in_a_batch(self):
         ranked = set(sp.PROFILES) - {"OH", "MI", "PA", "GA", "NC", "IN"}
-        in_batches = {s for sts in W.BATCHES.values() for s in sts}
+        main = {b: sts for b, sts in W.BATCHES.items() if b not in W.PLACES_ONLY}
+        in_batches = {s for sts in main.values() for s in sts}
         self.assertEqual(ranked, in_batches)
         self.assertEqual(len(sp.PROFILES), 51)          # 50 states and DC
-        self.assertEqual(sum(len(v) for v in W.BATCHES.values()), 45)
+        self.assertEqual(sum(len(v) for v in main.values()), 45)
+
+    def test_places_only_batch_covers_batch1_states(self):
+        self.assertEqual(set(W.BATCHES[5]), {"OH", "MI", "PA", "GA", "NC", "IN"})
+        self.assertEqual(W.PLACES_ONLY[5], 10000)
+
+    def test_places_only_skips_listed_rows(self):
+        listed = [{"town": "Allegheny County"}, {"town": "City of Pittsburgh"}, {"town": "Cranberry Township"}]
+        places = [{"name": "Pittsburgh", "kind": "city", "pop": 303000, "fips": "4261000"},
+                  {"name": "Cranberry", "kind": "township", "pop": 33000, "fips": "4201916976"},
+                  {"name": "Lower Merion", "kind": "township", "pop": 63000, "fips": "4209144976"}]
+        rows, todo = W.build_places_only("PA", listed, places, 5, 10000)
+        self.assertEqual(todo, ["Lower Merion"])
+        self.assertEqual(rows[0]["selection_reason"], "batch 5: population at or above 10,000")
+        self.assertEqual(rows[0]["kind"], "township")
 
     def test_patterns_compile(self):
         for st in sp.ALL_STATES:
