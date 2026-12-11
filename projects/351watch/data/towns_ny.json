@@ -6425,10 +6425,10 @@
    "selection_group": "bess_moratorium",
    "selection_reason": "BESS moratorium ACTIVE to 2026-03-31; large city",
    "selection_source": "https://carina.energy/bess-moratoriums/",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); no agenda page found on the city's own site",
+   "automated": false,
    "listings": [
     {
      "board": "City Council of Yonkers Stated Meeting",
@@ -6459,9 +6459,16 @@
    ],
    "board_evidence": {},
    "board_stale": {},
-   "vendors": {},
+   "vendors": {
+    "legistar": {
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
+    }
+   },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
+   ],
    "pages_fetched": 0,
    "discovered_at": "2026-10-12T23:47:34+00:00",
    "client": "yonkersny",

@@ -1199,10 +1199,10 @@
    "legistar_client": "princegeorgescountymd",
    "client": "princegeorgescountymd",
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); the Planning Board site links to M-NCPPC apps with no plain agenda page found",
+   "automated": false,
    "listings": [
     {
      "board": "County Council",
@@ -1255,12 +1255,14 @@
      ],
      "client": "princegeorgescountymd",
      "found_by": "target row",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
    "notes": [
-    "homepage: HTTP 403 from Akamai to AgendaAheadBot; not bypassed"
+    "homepage: HTTP 403 from Akamai to AgendaAheadBot; not bypassed",
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
    ],
    "pages_fetched": 1,
    "discovered_at": "2026-11-02T19:10:52+00:00",
@@ -1950,12 +1952,10 @@
    "cms": [
     "drupal"
    ],
-   "client": "baltimore",
    "platforms": [
-    "legistar",
     "agenda_page"
    ],
-   "platform": "legistar",
+   "platform": "agenda_page",
    "status": "automated",
    "reason_code": null,
    "reason": null,
@@ -1967,13 +1967,6 @@
      "url": "https://www.baltimorecity.gov/pc",
      "platform": "agenda_page",
      "board_exclude": "county\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC\\b|city\\s+council|town\\s+council|mayor\\s+(?:and|&)\\s+council|board\\s+of\\s+alder(?:men|s)|district\\s+council|board\\s+of\\s+(?:zoning\\s+|municipal\\s+and\\s+zoning\\s+)?appeals|\\bBZA\\b|\\bBMZA\\b|zoning\\s+appeals|board\\s+of\\s+adjustment|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
-    },
-    {
-     "board": "Baltimore City Council",
-     "board_key": "select_board",
-     "url": "https://baltimore.legistar.com/Calendar.aspx",
-     "client": "baltimore",
-     "platform": "legistar"
     }
    ],
    "boards_tracked": [
@@ -2036,11 +2029,14 @@
      ],
      "client": "baltimore",
      "found_by": "target row",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Kept the Planning Commission on baltimorecity.gov/pc; the City Council agendas are only on Legistar."
+   ],
    "pages_fetched": 14,
    "discovered_at": "2026-11-02T19:24:17+00:00"
   },
@@ -2175,10 +2171,10 @@
     "legistar"
    ],
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); rockvillemd.gov event pages link to Legistar for the agenda",
+   "automated": false,
    "listings": [
     {
      "board": "Mayor and Council",
@@ -2244,13 +2240,15 @@
      ],
      "client": "rockvillemd",
      "found_by": "linked from site",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
    "notes": [
     "DOCS HTTP 410 https://rockvillemd.legistar.com/View.ashx?M=A&ID=1365497&GUID=9E3B4443-83C3-4800-B151-DB6AD6F30109",
-    "DOCS HTTP 410 https://rockvillemd.legistar.com/View.ashx?M=A&ID=1443041&GUID=E1041C1D-8961-43C2-8136-20B27196F3D0"
+    "DOCS HTTP 410 https://rockvillemd.legistar.com/View.ashx?M=A&ID=1443041&GUID=E1041C1D-8961-43C2-8136-20B27196F3D0",
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
    ],
    "pages_fetched": 11,
    "discovered_at": "2026-11-02T19:12:12+00:00"

@@ -7812,10 +7812,10 @@
     "legistar"
    ],
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); the city's docket page is on alexandria.granicus.com, whose robots.txt disallows AgendaAheadBot",
+   "automated": false,
    "listings": [
     {
      "board": "Board of Zoning Appeals Public Hearing",
@@ -7904,11 +7904,14 @@
      ],
      "client": "alexandria",
      "found_by": "target row",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
+   ],
    "pages_fetched": 10,
    "discovered_at": "2026-11-02T19:22:07+00:00"
   },
@@ -8965,10 +8968,10 @@
    "legistar_client": "hampton",
    "client": "hampton",
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); no plain agenda page found on the city's own site",
+   "automated": false,
    "listings": [
     {
      "board": "City Council Work Session",
@@ -9048,12 +9051,14 @@
      ],
      "client": "hampton",
      "found_by": "target row",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
    "notes": [
-    "homepage: Cloudflare-style bot challenge (HTTP 403) on https://www.hampton.gov; not bypassed"
+    "homepage: Cloudflare-style bot challenge (HTTP 403) on https://www.hampton.gov; not bypassed",
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
    ],
    "pages_fetched": 1,
    "discovered_at": "2026-11-02T19:22:07+00:00"
@@ -9072,11 +9077,10 @@
    "cms": [
     "drupal"
    ],
-   "client": "harrisonburg-va",
    "platforms": [
-    "legistar"
+    "agenda_page"
    ],
-   "platform": "legistar",
+   "platform": "agenda_page",
    "status": "automated",
    "reason_code": null,
    "reason": null,
@@ -9085,16 +9089,20 @@
     {
      "board": "Planning Commission",
      "board_key": "planning_board",
-     "url": "https://harrisonburg-va.legistar.com/Calendar.aspx",
-     "client": "harrisonburg-va",
-     "platform": "legistar"
+     "platform": "agenda_page",
+     "url": "https://harrisonburgva.gov/agendas",
+     "board_pattern": "planning commission",
+     "unlabeled": true,
+     "follow": false
     },
     {
      "board": "City Council",
      "board_key": "select_board",
-     "url": "https://harrisonburg-va.legistar.com/Calendar.aspx",
-     "client": "harrisonburg-va",
-     "platform": "legistar"
+     "platform": "agenda_page",
+     "url": "https://harrisonburgva.gov/agendas",
+     "board_pattern": "city council|council",
+     "unlabeled": true,
+     "follow": false
     }
    ],
    "boards_tracked": [
@@ -9139,7 +9147,8 @@
      ],
      "client": "harrisonburg-va",
      "found_by": "linked from site",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     },
     "granicus": {
      "urls": [
@@ -9153,7 +9162,9 @@
    "robots_blocked": [
     "https://harrisonburg-va.granicus.com/boards/w/b723dd19e2ae2497/boards"
    ],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Switched to own site: harrisonburgva.gov/agendas posts the current Planning Commission and Council packets."
+   ],
    "pages_fetched": 18,
    "discovered_at": "2026-11-02T19:01:48+00:00"
   },
@@ -10141,10 +10152,10 @@
     "legistar"
    ],
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); rva.gov pages link back to Legistar for agendas",
+   "automated": false,
    "listings": [
     {
      "board": "City Council",
@@ -10221,11 +10232,14 @@
      ],
      "client": "richmondva",
      "found_by": "linked from site",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
+   ],
    "pages_fetched": 13,
    "discovered_at": "2026-11-02T19:04:00+00:00"
   },
@@ -11343,10 +11357,10 @@
     "legistar"
    ],
    "platform": "legistar",
-   "status": "automated",
-   "reason_code": null,
-   "reason": null,
-   "automated": true,
+   "status": "not_automated",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); the town site sends its agenda page to Legistar and its calendar loads by script",
+   "automated": false,
    "listings": [
     {
      "board": "Town Council Work Session",
@@ -11428,12 +11442,14 @@
      ],
      "client": "vienna-va",
      "found_by": "linked from site",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
    "notes": [
-    "bot challenge on https://www.viennava.gov/Town-Government/Town-Clerk/Archive"
+    "bot challenge on https://www.viennava.gov/Town-Government/Town-Clerk/Archive",
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
    ],
    "pages_fetched": 25,
    "discovered_at": "2026-11-02T19:05:18+00:00"
