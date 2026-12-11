@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 219,
- "automated": 33,
+ "automated": 37,
  "towns": [
   {
    "town": "Adams Township",
@@ -9387,20 +9387,37 @@
     "civicplus"
    ],
    "tenant": "lucascooh",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://lucascooh.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://lucascooh.portal.civicclerk.com",
+     "n_recent": 21,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {
     "civicclerk": {
@@ -9414,10 +9431,11 @@
    },
    "robots_blocked": [],
    "notes": [
-    "fetch error https://www.co.lucas.oh.us/9/Government: https://www.co.lucas.oh.us/9/Government: HTTPSConnectionPool(host='www.co.lucas.oh.us', port=443): Read timed out. (read"
+    "fetch error https://www.co.lucas.oh.us/9/Government: https://www.co.lucas.oh.us/9/Government: HTTPSConnectionPool(host='www.co.lucas.oh.us', port=443): Read timed out. (read",
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
    ],
-   "pages_fetched": 7,
-   "discovered_at": "2026-11-02T19:21:00+00:00",
+   "pages_fetched": 0,
+   "discovered_at": "2026-12-11T19:20:04+00:00",
    "attribute_townships": true,
    "attribute_known_only": true
   },
@@ -9502,20 +9520,38 @@
    "cms": [
     "civicplus"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_recent_agendas",
-   "reason": "board pages found (e.g. https://www.mahoningcountyoh.gov/529/Planning-Commission) but no agenda dated within the last 120 or next 120 days could be read from them",
-   "automated": false,
-   "listings": [],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.mahoningcountyoh.gov/AgendaCenter/Board-of-County-Commissioners-2"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.mahoningcountyoh.gov/AgendaCenter/Board-of-County-Commissioners-2",
+     "n_recent": 20,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {
     "planning_board": {
      "board": "Planning Commission",
@@ -9529,12 +9565,16 @@
    "vendors": {},
    "robots_blocked": [],
    "notes": [
-    "AgendaCenter: 3 categories, 0 tracked"
+    "AgendaCenter: 3 categories, 0 tracked",
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
    ],
-   "pages_fetched": 9,
-   "discovered_at": "2026-11-02T19:20:19+00:00",
+   "pages_fetched": 11,
+   "discovered_at": "2026-12-11T19:20:33+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "civicplus"
+   ]
   },
   {
    "town": "Marion County",
@@ -10002,30 +10042,52 @@
    "cms": [
     "civicplus"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.co.ottawa.oh.us/AgendaCenter/Commissioners-2"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Commissioners",
+     "source": "civicplus",
+     "url": "https://www.co.ottawa.oh.us/AgendaCenter/Commissioners-2",
+     "n_recent": 29,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
    "notes": [
-    "AgendaCenter: 2 categories, 0 tracked"
+    "AgendaCenter: 2 categories, 0 tracked",
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
    ],
-   "pages_fetched": 6,
-   "discovered_at": "2026-11-02T19:20:22+00:00",
+   "pages_fetched": 10,
+   "discovered_at": "2026-12-11T19:20:52+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "civicplus"
+   ]
   },
   {
    "town": "Paulding County",
@@ -10073,28 +10135,63 @@
    "cms": [
     "wordpress"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://perrycountyohio.gov/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+trustees|\\btrustees\\b|township\\s+board|\\bBOT\\b|city\\s+council|village\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|\\bcommissioners\\b|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+board|\\bboard\\s+agenda",
+     "board_exclude": "park\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+health|school\\s+board|board\\s+of\\s+education|fire\\s+board|records\\s+commission|committee|\\bJEDD\\b|\\bCIC\\b|land\\s+bank|planning\\s+commission|regional\\s+planning|zoning\\s+commission|\\bRZC\\b|\\bRPC\\b|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://perrycountyohio.gov/",
+     "n_recent": 1,
+     "latest": "2026-12-09",
+     "kinds": [
+      "agenda"
+     ],
+     "examples": [
+      {
+       "date": "2026-12-09",
+       "url": "https://perrycountyohio.gov/wp-content/uploads/2026/12/Agenda-for-December-9-2026.pdf",
+       "title": "View This Week’s Agenda"
+      }
+     ]
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 7,
-   "discovered_at": "2026-11-02T19:19:47+00:00",
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "pages_fetched": 23,
+   "discovered_at": "2026-12-11T19:20:15+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "agenda_page"
+   ]
   },
   {
    "town": "Pickaway County",
