@@ -14,8 +14,8 @@
   "Zoning Board of Appeals": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 308,
- "automated": 102,
+ "count": 318,
+ "automated": 119,
  "towns": [
   {
    "town": "Bedford Township",
@@ -9085,20 +9085,37 @@
     "civicplus"
    ],
    "tenant": "monroecomi",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://monroecomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://monroecomi.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
    "board_stale": {},
    "vendors": {
     "civicclerk": {
@@ -9112,10 +9129,11 @@
    },
    "robots_blocked": [],
    "notes": [
-    "AgendaCenter: 16 categories, 0 tracked"
+    "AgendaCenter: 16 categories, 0 tracked",
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
    ],
    "pages_fetched": 8,
-   "discovered_at": "2026-10-12T15:05:55+00:00",
+   "discovered_at": "2026-12-11T19:22:55+00:00",
    "attribute_townships": true,
    "attribute_known_only": true
   },
@@ -9460,20 +9478,42 @@
     "civicplus"
    ],
    "tenant": "washtenawcomi",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "js_only",
-   "reason": "homepage renders client-side (no server HTML to read)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://washtenawcomi.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners Working Session",
+     "board_key": "select_board",
+     "url": "https://washtenawcomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://washtenawcomi.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-02"
+    }
+   },
    "board_stale": {},
    "vendors": {
     "civicclerk": {
@@ -9487,11 +9527,16 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 2,
-   "discovered_at": "2026-10-12T20:54:23+00:00",
+   "discovered_at": "2026-12-11T19:29:46+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "civicclerk"
+   ]
   },
   {
    "town": "Livingston County",
@@ -9605,20 +9650,37 @@
     "civicplus"
    ],
    "tenant": "eatoncomi",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_recent_agendas",
-   "reason": "board pages found (e.g. https://www.eatoncounty.org/AgendaCenter/Planning-Commission-8) but no agenda dated within the last 120 or next 120 days could be read from them",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://eatoncomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://eatoncomi.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-11-18"
+    }
+   },
    "board_stale": {
     "planning_board": {
      "board": "- Planning Commission",
@@ -9640,10 +9702,11 @@
    },
    "robots_blocked": [],
    "notes": [
-    "AgendaCenter: 20 categories, 1 tracked"
+    "AgendaCenter: 20 categories, 1 tracked",
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
    ],
    "pages_fetched": 8,
-   "discovered_at": "2026-10-12T15:07:13+00:00",
+   "discovered_at": "2026-12-11T19:22:53+00:00",
    "attribute_townships": true
   },
   {
@@ -9784,27 +9847,51 @@
    "cms": [
     "wordpress"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 3,
-   "discovered_at": "2026-10-12T15:07:00+00:00",
-   "attribute_townships": true
+   "discovered_at": "2026-12-11T19:22:18+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
   },
   {
    "town": "Gratiot County",
@@ -9963,20 +10050,39 @@
    "selection_source": "research_notes/Meeting monitor national expansion/energy_siting_hotspots.md",
    "final_url": "https://www.tuscolacounty.org/",
    "cms": [],
-   "platform": "icompass_civicweb",
-   "status": "not_automated",
-   "reason_code": "vendor_blocked",
-   "reason": "agendas on icompass_civicweb: robots.txt on tuscolacounty.civicweb.net disallows 351WatchBot",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.tuscolacounty.org/boc/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.tuscolacounty.org/boc/",
+     "n_recent": 11,
+     "latest": "2026-11-23"
+    }
+   },
    "board_stale": {
     "planning_board": {
      "board": "Planning Commission",
@@ -9997,10 +10103,15 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 10,
-   "discovered_at": "2026-10-12T15:07:28+00:00",
-   "attribute_townships": true
+   "discovered_at": "2026-12-11T19:22:40+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
   },
   {
    "town": "Sanilac County",
@@ -21452,20 +21563,37 @@
     "wordpress"
    ],
    "tenant": "oaklandcomi",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://oaklandcomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://oaklandcomi.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {},
    "vendors": {
     "civicclerk": {
@@ -21479,11 +21607,16 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 9,
-   "discovered_at": "2026-11-02T19:21:43+00:00",
+   "discovered_at": "2026-12-11T19:22:35+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "civicclerk"
+   ]
   },
   {
    "town": "Macomb County",
@@ -21496,19 +21629,36 @@
    "selection_reason": "County planning commission: reviews every township zoning ordinance and amendment under MCL 125.3307 (30 days, after the township planning commission's hearing, before the township board votes), so its agenda names township items; a township with no site still gets its zoning amendments this way",
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
    "tenant": "macombcomi",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners - Full Board",
+     "board_key": "select_board",
+     "url": "https://macombcomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners - Full Board",
+     "source": "civicclerk",
+     "url": "https://macombcomi.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {
     "civicclerk": {
@@ -21521,11 +21671,14 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:22:47+00:00",
+   "discovered_at": "2026-12-11T19:23:58+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platform": "civicclerk"
   },
   {
    "town": "Genesee County",
@@ -21625,20 +21778,37 @@
    "final_url": "https://www.stclaircounty.org/",
    "cms": [],
    "tenant": "stclaircomi",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_recent_agendas",
-   "reason": "board pages found (e.g. https://www.stclaircounty.org/SubHome/Index/645) but no agenda dated within the last 120 or next 120 days could be read from them",
-   "automated": false,
-   "listings": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://stclaircomi.portal.civicclerk.com"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board"
+   "boards_found": [
+    "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://stclaircomi.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {
     "planning_board": {
      "board": "Metro Planning Commission",
@@ -21660,11 +21830,608 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
    "pages_fetched": 11,
-   "discovered_at": "2026-11-02T19:22:00+00:00",
+   "discovered_at": "2026-12-11T19:22:52+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "civicclerk"
+   ]
+  },
+  {
+   "town": "Cass County",
+   "state": "MI",
+   "county": "Cass",
+   "kind": "county",
+   "website": "https://www.casscountymi.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://casscomi.portal.civicclerk.com"
+    },
+    {
+     "board": "Cass County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://casscomi.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Cass County Planning Commission",
+     "source": "civicclerk",
+     "url": "https://casscomi.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://casscomi.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-03"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:03+00:00",
+   "attribute_townships": true,
+   "tenant": "casscomi"
+  },
+  {
+   "town": "Cheboygan County",
+   "state": "MI",
+   "county": "Cheboygan",
+   "kind": "county",
+   "website": "https://www.cheboygancounty.net/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners (BoC)",
+     "board_key": "select_board",
+     "url": "https://www.cheboygancounty.net/government/board-agenda-packets/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.cheboygancounty.net/departments-services/planning-zoning/planning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+board|board\\s+of\\s+trustees|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.cheboygancounty.net/departments-services/planning-zoning/zoning-board-of-appeals/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+board|board\\s+of\\s+trustees|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|planning\\s+commission|planning\\s+board|\\bPC\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.cheboygancounty.net/departments-services/planning-zoning/planning-commission/",
+     "n_recent": 12,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Board of Commissioners (BoC)",
+     "source": "agenda_page",
+     "url": "https://www.cheboygancounty.net/government/board-agenda-packets/",
+     "n_recent": 13,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.cheboygancounty.net/departments-services/planning-zoning/zoning-board-of-appeals/",
+     "n_recent": 4,
+     "latest": "2026-11-24"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:35+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Kalamazoo County",
+   "state": "MI",
+   "county": "Kalamazoo",
+   "kind": "county",
+   "website": "https://www.kalcounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://kalamazoocomi.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://kalamazoocomi.portal.civicclerk.com",
+     "n_recent": 21,
+     "latest": "2026-12-11"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:21+00:00",
+   "attribute_townships": true,
+   "tenant": "kalamazoocomi"
+  },
+  {
+   "town": "Keweenaw County",
+   "state": "MI",
+   "county": "Keweenaw",
+   "kind": "county",
+   "website": "https://www.keweenawcountyonline.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission Minutes",
+     "board_key": "planning_board",
+     "url": "https://www.keweenawcountyonline.org/commissions-planning.php",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+board|board\\s+of\\s+trustees|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission Minutes",
+     "source": "agenda_page",
+     "url": "https://www.keweenawcountyonline.org/commissions-planning.php",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:24+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Menominee County",
+   "state": "MI",
+   "county": "Menominee",
+   "kind": "county",
+   "website": "https://www.menomineecountymi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.menomineecountymi.gov/government/committees/?committees=4f56f88d4cf0",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+board|board\\s+of\\s+trustees|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.menomineecountymi.gov/government/committees/?committees=4f56f88d4cf0",
+     "n_recent": 3,
+     "latest": "2026-10-26"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:46+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Newaygo County",
+   "state": "MI",
+   "county": "Newaygo",
+   "kind": "county",
+   "website": "https://www.newaygocountymi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+     "platform": "agenda_page",
+     "board_pattern": "township\\s+board|board\\s+of\\s+trustees|\\btrustees\\b|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+board|\\bboard\\s+agenda|^\\s*TB\\b",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|board\\s+of\\s+review|school\\s+board|committee|planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+     "n_recent": 5,
+     "latest": "2026-10-21"
+    }
+   },
+   "discovered_at": "2026-12-11T19:24:58+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Oscoda County",
+   "state": "MI",
+   "county": "Oscoda",
+   "kind": "county",
+   "website": "https://www.oscodacountymi.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners Minutes",
+     "board_key": "select_board",
+     "url": "https://www.oscodacountymi.com/board-of-commissioners/board-of-commissioners-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners Minutes",
+     "source": "agenda_page",
+     "url": "https://www.oscodacountymi.com/board-of-commissioners/board-of-commissioners-minutes/",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "discovered_at": "2026-12-11T19:25:18+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Otsego County",
+   "state": "MI",
+   "county": "Otsego",
+   "kind": "county",
+   "website": "https://www.otsegocountymi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Board-of-Commissioners-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "11",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Planning-Commission-11"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "12",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Zoning-Board-of-Appeals-12"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Planning-Commission-11",
+     "n_recent": 3,
+     "latest": "2026-11-16"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Board-of-Commissioners-5",
+     "n_recent": 9,
+     "latest": "2026-12-04"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.otsegocountymi.gov/AgendaCenter/Zoning-Board-of-Appeals-12",
+     "n_recent": 2,
+     "latest": "2026-11-24"
+    }
+   },
+   "discovered_at": "2026-12-11T19:26:13+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "St. Joseph County",
+   "state": "MI",
+   "county": "St. Joseph",
+   "kind": "county",
+   "website": "https://stjosephcountymi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://stjosephcountymi.gov/government/county-commissioners/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://stjosephcountymi.gov/government/county-commissioners/agendas/",
+     "n_recent": 15,
+     "latest": "2026-12-08"
+    }
+   },
+   "discovered_at": "2026-12-11T19:25:56+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Van Buren County",
+   "state": "MI",
+   "county": "Van Buren",
+   "kind": "county",
+   "website": "http://www.vbco.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Michigan, batch 1)",
+   "boards_tracked": [
+    "planning_board"
+   ],
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://vanburencomi.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://vanburencomi.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "discovered_at": "2026-12-11T19:27:12+00:00",
+   "attribute_townships": true,
+   "tenant": "vanburencomi"
   }
  ]
 }
