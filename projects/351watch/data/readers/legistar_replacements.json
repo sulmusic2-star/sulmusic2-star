@@ -1,0 +1,182 @@
+{
+ "_about": "Own-site readers for places Legistar's API stopped serving (HTTP 403 since Dec 7). Built on the states branch and not in the daily crawl yet; to go live, replace the same rows in towns_md.json and towns_ny.json on the daily branch.",
+ "generated": "2026-12-11",
+ "not_readable": {
+  "City of Hampton": "hampton.gov answers bots with a Cloudflare-style challenge (HTTP 403); not bypassed.",
+  "City of Alexandria": "alexandriava.gov/Dockets redirects to alexandria.granicus.com; Granicus pages are a closed vendor (robots.txt disallows our reader elsewhere); not read.",
+  "City of Rockville": "own calendar lists meeting dates only; agendas only on Legistar.",
+  "Town of Vienna": "own pages list meetings; agendas only on Legistar.",
+  "City of Richmond": "no agendas found outside Legistar.",
+  "Baltimore City Council": "council agendas only on Legistar (the Planning Commission is already read from the city site)."
+ },
+ "towns": [
+  {
+   "town": "Prince George's County",
+   "state": "MD",
+   "county": "Prince George's",
+   "kind": "county",
+   "website": "https://www.pgplanningboard.org/",
+   "selection_group": "dc_suburbs",
+   "selection_reason": "two-year data-center moratorium Jul 6, 2026 (8-3); council on Legistar; Planning Board is M-NCPPC",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "website_source": "October county census (Wikidata), checked by hand 2026-11",
+   "legistar_client": "princegeorgescountymd",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "platform": "agenda_page",
+     "url": "https://www.pgplanningboard.org/meetings/long-range-agenda/",
+     "doc_href_extra": "/wp-content/uploads/20\\d\\d/\\d\\d/[^/]+\\.(?:pdf|docx)$",
+     "unlabeled": true,
+     "follow": false,
+     "range_start": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "legistar",
+     "url": "https://princegeorgescountymd.legistar.com/Calendar.aspx",
+     "n_recent": 16,
+     "latest": "2026-10-27",
+     "kinds": [
+      "agenda"
+     ],
+     "status": "vendor_blocked"
+    }
+   },
+   "board_stale": {
+    "zoning_board_of_appeals": {
+     "board": "Board of Appeals",
+     "source": "legistar",
+     "url": "https://princegeorgescountymd.legistar.com/Calendar.aspx",
+     "n_recent": 0,
+     "latest": null,
+     "kinds": [
+      "agenda"
+     ]
+    }
+   },
+   "vendors": {
+    "legistar": {
+     "urls": [
+      "https://princegeorgescountymd.legistar.com/Calendar.aspx"
+     ],
+     "client": "princegeorgescountymd",
+     "found_by": "target row",
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
+    }
+   },
+   "robots_blocked": [],
+   "notes": [
+    "homepage: HTTP 403 from Akamai to AgendaAheadBot; not bypassed",
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable.",
+    "2026-12-11: own-site reader: Planning Board long-range agenda on pgplanningboard.org (robots.txt allows all; WordPress PDFs, each covers three weeks of meetings, dated by its first week). Meeting-day agendas are on Granicus (closed vendor), not read. County Council stays on Legistar, not readable.",
+    "2026-12-11: not yet in the daily crawl (Timothy: build on the branch, not live)."
+   ],
+   "pages_fetched": 1,
+   "discovered_at": "2026-11-02T19:10:52+00:00",
+   "curation_note": "County Council (and District Council zoning sessions) on Legistar; the M-NCPPC Planning Board's agendas load by script on pgplanningboard.org, not found as documents; county homepage behind Akamai",
+   "curated": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Yonkers",
+   "state": "NY",
+   "county": "Westchester",
+   "kind": "city",
+   "website": "https://www.yonkersny.gov/",
+   "website_source": "web search 2026-10-12",
+   "selection_group": "bess_moratorium",
+   "selection_reason": "BESS moratorium ACTIVE to 2026-03-31; large city",
+   "selection_source": "https://carina.energy/bess-moratoriums/",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://www.yonkersny.gov/AgendaCenter/Planning-Board-6"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.yonkersny.gov/AgendaCenter/Zoning-Board-of-Appeals-2"
+    },
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.yonkersny.gov/AgendaCenter/City-Council-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {},
+   "board_stale": {},
+   "vendors": {
+    "legistar": {
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
+    }
+   },
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable.",
+    "2026-12-11: own-site reader: yonkersny.gov moved to CivicPlus; its Agenda Center lists Planning Board (latest Dec 9, 2026), Zoning Board of Appeals (Dec 2, 2026) and City Council (Oct 13, 2026). robots.txt allows /AgendaCenter (crawl-delay 10).",
+    "2026-12-11: not yet in the daily crawl (Timothy: build on the branch, not live)."
+   ],
+   "pages_fetched": 0,
+   "discovered_at": "2026-10-12T23:47:34+00:00",
+   "curation_note": "City Council via Legistar (Web API + MeetingDetail pages); the city website itself is behind a Cloudflare challenge; the Planning Board is not on Legistar",
+   "platforms": [
+    "civicplus"
+   ],
+   "platform": "civicplus",
+   "curated": true,
+   "selection_source_url": "https://carina.energy/bess-moratoriums/",
+   "agenda_platform": "Legistar",
+   "legislative_body": "City Council of Yonkers Stated Meeting",
+   "has_town_meeting": false,
+   "pop_2020": null,
+   "coverage": "direct",
+   "promoted_from": "wave1",
+   "promoted_at": "2026-11-02"
+  }
+ ]
+}
