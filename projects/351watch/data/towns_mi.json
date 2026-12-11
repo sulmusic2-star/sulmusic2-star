@@ -15456,8 +15456,8 @@
    "state": "MI",
    "county": "Ingham",
    "kind": "township",
-   "website": "http://www.purelansing.com/",
-   "website_source": "regional / county agency member-links page (tricounty), 2026-11-02",
+   "website": "https://lansingtwpmi.gov/",
+   "website_source": "corrected by hand 2026-12-11 (purelansing.com is the regional economic partnership)",
    "no_website_note": null,
    "pop_2020": 8143,
    "selection_group": "se_michigan",
@@ -15470,8 +15470,8 @@
    ],
    "platform": null,
    "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
+   "reason_code": "no_adapter",
+   "reason": "Planning Commission agendas are posted as text on the township's own calendar event pages (WordPress My Calendar), which no reader handles yet; agenda documents are on documents-on-demand.com, whose robots.txt disallows all crawlers (checked 2026-12-11)",
    "automated": false,
    "listings": [],
    "boards_tracked": [
@@ -15489,7 +15489,9 @@
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: checked by hand for the coverage push: Planning Commission agendas are posted as text on the township's own calendar event pages (WordPress My Calendar), which no reader handles yet; agenda documents are on documents-on-demand.com, whose robots.txt disallows all crawlers (checked 2026-12-11)"
+   ],
    "pages_fetched": 9,
    "discovered_at": "2026-11-02T19:18:26+00:00",
    "coverage": "none",
