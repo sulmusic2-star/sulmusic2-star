@@ -6425,24 +6425,28 @@
    "selection_group": "bess_moratorium",
    "selection_reason": "BESS moratorium ACTIVE to 2026-03-31; large city",
    "selection_source": "https://carina.energy/bess-moratoriums/",
-   "status": "not_automated",
-   "reason_code": "vendor_blocked",
-   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); no agenda page found on the city's own site",
-   "automated": false,
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
    "listings": [
     {
-     "board": "City Council of Yonkers Stated Meeting",
-     "board_key": "select_board",
-     "platform": "legistar",
-     "client": "yonkersny",
-     "url": "https://yonkersny.legistar.com/Calendar.aspx"
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://www.yonkersny.gov/AgendaCenter/Planning-Board-6"
     },
     {
-     "board": "Public Hearing Notice",
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.yonkersny.gov/AgendaCenter/Zoning-Board-of-Appeals-2"
+    },
+    {
+     "board": "City Council",
      "board_key": "select_board",
-     "platform": "legistar",
-     "client": "yonkersny",
-     "url": "https://yonkersny.legistar.com/Calendar.aspx"
+     "category_id": "4",
+     "url": "https://www.yonkersny.gov/AgendaCenter/City-Council-4"
     }
    ],
    "boards_tracked": [
@@ -6467,16 +6471,18 @@
    },
    "robots_blocked": [],
    "notes": [
-    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable.",
+    "2026-12-11: own-site reader: yonkersny.gov moved to CivicPlus; its Agenda Center lists Planning Board (latest Dec 9, 2026), Zoning Board of Appeals (Dec 2, 2026) and City Council (Oct 13, 2026). robots.txt allows /AgendaCenter (crawl-delay 10).",
+    "2026-12-11: added to the daily crawl (Timothy said yes)."
    ],
    "pages_fetched": 0,
    "discovered_at": "2026-10-12T23:47:34+00:00",
-   "client": "yonkersny",
+   "client": null,
    "curation_note": "City Council via Legistar (Web API + MeetingDetail pages); the city website itself is behind a Cloudflare challenge; the Planning Board is not on Legistar",
    "platforms": [
-    "legistar"
+    "civicplus"
    ],
-   "platform": "legistar",
+   "platform": "civicplus",
    "curated": true,
    "selection_source_url": "https://carina.energy/bess-moratoriums/",
    "agenda_platform": "Legistar",

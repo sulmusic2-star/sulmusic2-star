@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 40,
- "automated": 30,
+ "automated": 29,
  "towns": [
   {
    "town": "Allegany County",
@@ -1191,25 +1191,28 @@
    "state": "MD",
    "county": "Prince George's",
    "kind": "county",
-   "website": "https://www.princegeorgescountymd.gov/",
+   "website": "https://www.pgplanningboard.org/",
    "selection_group": "dc_suburbs",
    "selection_reason": "two-year data-center moratorium Jul 6, 2026 (8-3); council on Legistar; Planning Board is M-NCPPC",
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
    "website_source": "October county census (Wikidata), checked by hand 2026-11",
    "legistar_client": "princegeorgescountymd",
-   "client": "princegeorgescountymd",
-   "platform": "legistar",
-   "status": "not_automated",
-   "reason_code": "vendor_blocked",
-   "reason": "agendas are on Legistar (HTTP 403 since Dec 7); the Planning Board site links to M-NCPPC apps with no plain agenda page found",
-   "automated": false,
+   "client": null,
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
    "listings": [
     {
-     "board": "County Council",
-     "board_key": "select_board",
-     "url": "https://princegeorgescountymd.legistar.com/Calendar.aspx",
-     "client": "princegeorgescountymd",
-     "platform": "legistar"
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "platform": "agenda_page",
+     "url": "https://www.pgplanningboard.org/meetings/long-range-agenda/",
+     "doc_href_extra": "/wp-content/uploads/20\\d\\d/\\d\\d/[^/]+\\.(?:pdf|docx)$",
+     "unlabeled": true,
+     "follow": false,
+     "range_start": true
     }
    ],
    "boards_tracked": [
@@ -1233,7 +1236,8 @@
      "latest": "2026-10-27",
      "kinds": [
       "agenda"
-     ]
+     ],
+     "status": "vendor_blocked"
     }
    },
    "board_stale": {
@@ -1262,12 +1266,17 @@
    "robots_blocked": [],
    "notes": [
     "homepage: HTTP 403 from Akamai to AgendaAheadBot; not bypassed",
-    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable."
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Marked not readable.",
+    "2026-12-11: own-site reader: Planning Board long-range agenda on pgplanningboard.org (robots.txt allows all; WordPress PDFs, each covers three weeks of meetings, dated by its first week). Meeting-day agendas are on Granicus (closed vendor), not read. County Council stays on Legistar, not readable.",
+    "2026-12-11: added to the daily crawl (Timothy said yes)."
    ],
    "pages_fetched": 1,
    "discovered_at": "2026-11-02T19:10:52+00:00",
    "curation_note": "County Council (and District Council zoning sessions) on Legistar; the M-NCPPC Planning Board's agendas load by script on pgplanningboard.org, not found as documents; county homepage behind Akamai",
-   "curated": true
+   "curated": true,
+   "platforms": [
+    "agenda_page"
+   ]
   },
   {
    "town": "Queen Anne's County",
