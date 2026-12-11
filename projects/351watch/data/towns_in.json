@@ -1,0 +1,1433 @@
+{
+ "_about": "Agenda Ahead Indiana rows: county boards read cleanly by the all-states reader (run allstates-2026-12, batch 1, counties only). Same row shape as towns_mi.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-11T20:28:28+00:00",
+ "state": "IN",
+ "promotion_note": "Added 2026-12-11 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / City Council": "select_board",
+  "Planning Commission / Planning and Zoning": "planning_board",
+  "Board of Zoning Appeals / Board of Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "count": 21,
+ "automated": 21,
+ "towns": [
+  {
+   "town": "Cass County",
+   "state": "IN",
+   "county": "Cass",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/cass/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://casscoin.portal.civicclerk.com"
+    },
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://casscoin.portal.civicclerk.com"
+    },
+    {
+     "board": "Cass County Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://casscoin.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://casscoin.portal.civicclerk.com",
+     "n_recent": 30,
+     "latest": "2026-12-21"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Cass County Board of Zoning Appeals",
+     "source": "civicclerk",
+     "url": "https://casscoin.portal.civicclerk.com",
+     "n_recent": 1,
+     "latest": "2026-09-28"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: planning_board listing left out: the plan commission found is the Town of Walton's, not the county's."
+   ],
+   "discovered_at": "2026-12-11T21:28:08+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "casscoin"
+  },
+  {
+   "town": "Daviess County",
+   "state": "IN",
+   "county": "Daviess",
+   "kind": "county",
+   "website": "https://www.daviess.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners Meetings",
+     "board_key": "select_board",
+     "category_id": "6",
+     "url": "https://www.daviess.org/AgendaCenter/County-Commissioners-Meetings-6"
+    },
+    {
+     "board": "County Council Meetings",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.daviess.org/AgendaCenter/County-Council-Meetings-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners Meetings",
+     "source": "civicplus",
+     "url": "https://www.daviess.org/AgendaCenter/County-Commissioners-Meetings-6",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:30:02+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Decatur County",
+   "state": "IN",
+   "county": "Decatur",
+   "kind": "county",
+   "website": "https://www.decaturcounty.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://decaturcounty.in.gov/county-council/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Area Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://decaturcounty.in.gov/area-plan/area-plan-commission/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://decaturcounty.in.gov/area-plan/board-of-zoning-appeals/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Area Plan Commission",
+     "source": "agenda_page",
+     "url": "https://decaturcounty.in.gov/area-plan/area-plan-commission/agendas/",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "agenda_page",
+     "url": "https://decaturcounty.in.gov/county-council/agendas/",
+     "n_recent": 4,
+     "latest": "2026-11-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://decaturcounty.in.gov/area-plan/board-of-zoning-appeals/agendas/",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:29:19+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Delaware County",
+   "state": "IN",
+   "county": "Delaware",
+   "kind": "county",
+   "website": "https://delawarecounty.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://delawarecounty.in.gov/topics/public-meetings/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|county\\s+council|town\\s+council|city\\s+council|common\\s+council|\\bBOC\\b",
+     "board_exclude": "board\\s+of\\s+(?:health|elections?|finance)|school\\s+board|drainage\\s+board|redevelopment\\s+commission|park\\s+board|parks?\\s+(?:and|&)\\s+rec|library\\s+board|committee|solid\\s+waste|convention|tourism|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "BZA meetings",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://delawarecounty.in.gov/board-of-zoning-appeals-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://delawarecounty.in.gov/topics/public-meetings/",
+     "n_recent": 1,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "BZA meetings",
+     "source": "agenda_page",
+     "url": "https://delawarecounty.in.gov/board-of-zoning-appeals-meetings/",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: planning_board listing left out: the listing is a single meeting post, not a page that keeps updating."
+   ],
+   "discovered_at": "2026-12-11T21:28:23+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Floyd County",
+   "state": "IN",
+   "county": "Floyd",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/floyd/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.in.gov/counties/floyd/department/county-council/agendas",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://www.in.gov/counties/floyd/department/plan-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/floyd/department/plan-commission/",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/floyd/department/county-council/agendas",
+     "n_recent": 6,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:28:57+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Fountain County",
+   "state": "IN",
+   "county": "Fountain",
+   "kind": "county",
+   "website": "https://www.fountaincounty.net/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.fountaincounty.net/AgendaCenter/County-Council-2"
+    },
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://www.fountaincounty.net/AgendaCenter/Plan-Commission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "civicplus",
+     "url": "https://www.fountaincounty.net/AgendaCenter/Plan-Commission-6",
+     "n_recent": 1,
+     "latest": "2026-08-20"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "civicplus",
+     "url": "https://www.fountaincounty.net/AgendaCenter/County-Council-2",
+     "n_recent": 4,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:30:23+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Fulton County",
+   "state": "IN",
+   "county": "Fulton",
+   "kind": "county",
+   "website": "https://www.co.fulton.in.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Area Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://fultoncoin.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://fultoncoin.portal.civicclerk.com"
+    },
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "url": "https://fultoncoin.portal.civicclerk.com"
+    },
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://fultoncoin.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Area Plan Commission",
+     "source": "civicclerk",
+     "url": "https://fultoncoin.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-11-23"
+    },
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicclerk",
+     "url": "https://fultoncoin.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicclerk",
+     "url": "https://fultoncoin.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:29:25+00:00",
+   "attribute_townships": true,
+   "tenant": "fultoncoin"
+  },
+  {
+   "town": "Hamilton County",
+   "state": "IN",
+   "county": "Hamilton",
+   "kind": "county",
+   "website": "http://www.hamiltoncounty.in.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://hamiltoncoin.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://hamiltoncoin.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "civicclerk",
+     "url": "https://hamiltoncoin.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:30:35+00:00",
+   "attribute_townships": true,
+   "tenant": "hamiltoncoin"
+  },
+  {
+   "town": "Harrison County",
+   "state": "IN",
+   "county": "Harrison",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/harrison/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.in.gov/counties/harrison/meeting-minutes",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|county\\s+council|town\\s+council|city\\s+council|common\\s+council|\\bBOC\\b",
+     "board_exclude": "board\\s+of\\s+(?:health|elections?|finance)|school\\s+board|drainage\\s+board|redevelopment\\s+commission|park\\s+board|parks?\\s+(?:and|&)\\s+rec|library\\s+board|committee|solid\\s+waste|convention|tourism|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/harrison/meeting-minutes",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:29:17+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Huntington County",
+   "state": "IN",
+   "county": "Huntington",
+   "kind": "county",
+   "website": "https://www.huntington.in.us/county/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.huntington.in.us/county/government/county_commissioners/index.php",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Huntington County Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://www.huntington.in.us/county/departments/community_development_office/huntington_county_plan_commission.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Huntington County Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.huntington.in.us/county/departments/community_development_office/huntington_county_board_of_zoning_appeals.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Huntington County Plan Commission",
+     "source": "agenda_page",
+     "url": "https://www.huntington.in.us/county/departments/community_development_office/huntington_county_plan_commission.php",
+     "n_recent": 5,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.huntington.in.us/county/government/county_commissioners/index.php",
+     "n_recent": 13,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Huntington County Board of Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://www.huntington.in.us/county/departments/community_development_office/huntington_county_board_of_zoning_appeals.php",
+     "n_recent": 3,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:29:29+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "LaPorte County",
+   "state": "IN",
+   "county": "LaPorte",
+   "kind": "county",
+   "website": "https://laporteco.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://laporteco.in.gov/boards-commissions/county-council/resources/",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://laporteco.in.gov/boards-commissions/planning-commission/board-of-zoning-appeals/resources/2024/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "agenda_page",
+     "url": "https://laporteco.in.gov/boards-commissions/county-council/resources/",
+     "n_recent": 17,
+     "latest": "2026-11-23"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://laporteco.in.gov/boards-commissions/planning-commission/board-of-zoning-appeals/resources/2024/",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:30:27+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Lake County",
+   "state": "IN",
+   "county": "Lake",
+   "kind": "county",
+   "website": "https://lakecountyin.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://lakecountyin.gov/departments/council/agendas-c/",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://lakecountyin.gov/departments/planning-commission/agendas-c/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "agenda_page",
+     "url": "https://lakecountyin.gov/departments/planning-commission/agendas-c/",
+     "n_recent": 6,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "agenda_page",
+     "url": "https://lakecountyin.gov/departments/council/agendas-c/",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:30:45+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Morgan County",
+   "state": "IN",
+   "county": "Morgan",
+   "kind": "county",
+   "website": "https://morgancounty.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.morgancounty.in.gov/AgendaCenter/County-Commissioners-2"
+    },
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.morgancounty.in.gov/AgendaCenter/County-Council-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.morgancounty.in.gov/AgendaCenter/County-Commissioners-2",
+     "n_recent": 3,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:32:38+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Parke County",
+   "state": "IN",
+   "county": "Parke",
+   "kind": "county",
+   "website": "https://parkecounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://parkecoin.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://parkecoin.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "civicclerk",
+     "url": "https://parkecoin.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:31:03+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "parkecoin"
+  },
+  {
+   "town": "Pike County",
+   "state": "IN",
+   "county": "Pike",
+   "kind": "county",
+   "website": "https://www.pikecounty.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Copy agenda link for 12/08/2026 County Council Meeting Agenda",
+     "board_key": "select_board",
+     "url": "https://www.pikecounty.in.gov/government/county_council/agenda_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Copy agenda link for 12/08/2026 County Council Meeting Agenda",
+     "source": "agenda_page",
+     "url": "https://www.pikecounty.in.gov/government/county_council/agenda_minutes.php",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T21:31:21+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Putnam County",
+   "state": "IN",
+   "county": "Putnam",
+   "kind": "county",
+   "website": "https://co.putnam.in.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://co.putnam.in.us/city-council/council-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://co.putnam.in.us/city-council/council-agendas",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:31:27+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Randolph County",
+   "state": "IN",
+   "county": "Randolph",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/randolph/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://www.in.gov/counties/randolph/departments/county-council",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Area Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.in.gov/counties/randolph/departments/area-planning-board",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.in.gov/counties/randolph/departments/board-zoning-appeals",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Area Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/randolph/departments/area-planning-board",
+     "n_recent": 2,
+     "latest": "2026-09-23"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/randolph/departments/county-council",
+     "n_recent": 3,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/randolph/departments/board-zoning-appeals",
+     "n_recent": 2,
+     "latest": "2026-09-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:31:24+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Rush County",
+   "state": "IN",
+   "county": "Rush",
+   "kind": "county",
+   "website": "https://rushcounty.in.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning",
+     "board_key": "planning_board",
+     "url": "https://rushcounty.in.gov/planning-and-zoning/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://rushcounty.in.gov/planning-and-zoning/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|property\\s+tax|assessment|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning",
+     "source": "agenda_page",
+     "url": "https://rushcounty.in.gov/planning-and-zoning/",
+     "n_recent": 1,
+     "latest": "2026-12-02"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://rushcounty.in.gov/planning-and-zoning/",
+     "n_recent": 1,
+     "latest": "2026-11-04"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T21:31:31+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Shelby County",
+   "state": "IN",
+   "county": "Shelby",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/shelby/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Plan Commission Meeting Materials",
+     "board_key": "planning_board",
+     "url": "https://www.in.gov/counties/shelby/plan-commission/plan-commission-meeting-materials",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "BZA Meeting Materials",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.in.gov/counties/shelby/plan-commission/bza-meeting-materials",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission Meeting Materials",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/shelby/plan-commission/plan-commission-meeting-materials",
+     "n_recent": 4,
+     "latest": "2026-11-24"
+    },
+    "zoning_board_of_appeals": {
+     "board": "BZA Meeting Materials",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/shelby/plan-commission/bza-meeting-materials",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:31:53+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Spencer County",
+   "state": "IN",
+   "county": "Spencer",
+   "kind": "county",
+   "website": "https://www.in.gov/counties/spencer/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.in.gov/counties/spencer/government/agendas-and-minutes/county-commissioners",
+     "platform": "agenda_page",
+     "board_exclude": "(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.in.gov/counties/spencer/government/agendas-and-minutes/county-commissioners",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:31:49+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wayne County",
+   "state": "IN",
+   "county": "Wayne",
+   "kind": "county",
+   "website": "http://co.wayne.in.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Indiana, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://waynecounty.in.gov/notices/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|county\\s+council|town\\s+council|city\\s+council|common\\s+council|\\bBOC\\b",
+     "board_exclude": "board\\s+of\\s+(?:health|elections?|finance)|school\\s+board|drainage\\s+board|redevelopment\\s+commission|park\\s+board|parks?\\s+(?:and|&)\\s+rec|library\\s+board|committee|solid\\s+waste|convention|tourism|(?:area\\s+)?plan\\s+commission|\\bAPC\\b|planning\\s+commission|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://waynecounty.in.gov/notices/",
+     "n_recent": 20,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:32:21+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}
