@@ -989,8 +989,8 @@ NAV = [  # the menu under the header
     ("/upcoming", "Coming up"),
     ("/towns", "Places"),
     ("/search", "Search"),
-    ("/watch", "Follow"),
     ("/teams", "For teams"),
+    ("/pricing", "Prices"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
 STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH"]
@@ -1019,8 +1019,6 @@ def nav_section(path):
         return "/towns"
     if path in ("/watch", "/w", "/alerts-for-groups"):
         return "/watch"
-    if path == "/pricing":
-        return "/teams"
     return path
 
 
@@ -1112,9 +1110,9 @@ def page(ctx, title, description, body, path, scripts=(), noindex=False, head=""
 {head}</head>
 <body class="page-{page_kind(path)}">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="header"><div class="width"><a class="header-name" href="/">{MARK_SVG}<span>{e(SITE_NAME)}</span></a>
+<header class="header"><div class="width header-row"><a class="header-name" href="/">{MARK_SVG}<span>{e(SITE_NAME)}</span></a>
+<nav class="menu" aria-label="Menu"><ul>{nav}</ul></nav>
 <div class="header-cta"><a class="text-link" href="/watch">Free alerts</a><a class="btn" href="/teams#trial">Team trial</a></div></div></header>
-<nav class="menu" aria-label="Menu"><div class="width"><ul>{nav}</ul></div></nav>
 <main id="main" class="width">
 {body}
 </main>
@@ -3390,48 +3388,83 @@ def facts_line(ctx):
             f"still ahead. Boards posted them a median of {plural(lead_days, 'day')} before the meeting.")
 
 
-def build_index(ctx):
-    """The home page: what the site is and the town box on the left, one real item on the right, the coverage in
-    one counted sentence, and a short note for companies."""
-    meetings = ahead_rows(ctx)
-    counts = week_topic_counts(ctx, meetings)
-    chips = "".join(f'<li><a href="/topics/{TOPIC_PAGE_BY_KEY[k]["slug"]}">{e(word[:1].upper() + word[1:])} <span class="n">{counts[k]}</span></a></li>'
+def home_feed(ctx, n=6):
+    """The product itself, not a picture of it: the next week's items on the siting topics as the site lists them,
+    in a framed panel with the subject filters on top and the morning's read underneath."""
+    end = seven_days_end(ctx)
+    picks, per_state = [], Counter()
+    for m in ahead_rows(ctx):
+        if m.get("virtual") or m.get("cancelled") or not m.get("date") or m["date"] > end:
+            continue
+        if per_state[m["state"]] >= 3:
+            continue
+        text, entry = main_line(ctx, m)
+        subjects = [t for t in TEAM_TOPICS if t in (entry.get("topics") or [])]
+        if not subjects:
+            continue
+        head, own = row_headline(ctx, m, text, entry)
+        if (not own or not 28 <= len(head) <= 140 or head.endswith("…")
+                or not re.search(r"solar|batter|bess|storage|data cent|moratori", head, re.I)
+                or re.search(r"\bminutes\b", meeting_board(m), re.I) or re.search(r"(?:^|\s)[a-z]\.\s", head)
+                or re.search(r"\b(?:approved|signed off|voted|adopted|was|were)\b", head, re.I)
+                or re.search(r"https?:|\.pdf|\bpage \d", head, re.I)):
+            continue
+        picks.append((m, head, subjects))
+        per_state[m["state"]] += 1
+        if len(picks) == n:
+            break
+    if not picks:
+        return ""
+    rows = []
+    for m, head, subjects in picks:
+        d = datetime.strptime(m["date"], "%Y-%m-%d")
+        tags = "".join(f'<span class="tag">{e(TOPIC_LABELS.get(t, t))}</span>' for t in subjects[:2])
+        rows.append(f'<li class="feed-row"><time class="feed-date" datetime="{m["date"]}"><span>{d.strftime("%a")}</span>{d.strftime("%b %-d")}</time>'
+                    f'<div class="feed-main"><p class="feed-where">{e(m["town"])}, {e(STATE_NAMES.get(m["state"], m["state"]))} <span>{e(meeting_board(m))}</span></p>'
+                    f'<p class="feed-title"><a href="/m/{m["id"][2:]}" data-slop-ignore>{e(head)}</a></p></div>'
+                    f'<p class="feed-tags">{tags}</p></li>')
+    counts = week_topic_counts(ctx, ahead_rows(ctx))
+    pills = "".join(f'<li><a href="/topics/{TOPIC_PAGE_BY_KEY[k]["slug"]}">{e(word[:1].upper() + word[1:])} <span class="n">{counts[k]}</span></a></li>'
                     for k, word in HOME_TOPICS if counts.get(k) and k in TOPIC_PAGE_BY_KEY)
-    week = f'<p class="small week-label">Meetings in the next seven days, by subject:</p><ul class="query-chips">{chips}</ul>' if chips else ""
+    places, ahead, _ = team_numbers(ctx)
+    return f"""<figure class="window" aria-labelledby="feed-title">
+  <div class="window-bar"><p class="window-title" id="feed-title">Coming up in the next seven days</p><ul class="query-chips">{pills}</ul></div>
+  <ol class="feed">{"".join(rows)}</ol>
+  <figcaption class="window-foot"><span>Read this morning: {places:,} places in {len(ctx.states)} states, {len(ahead):,} items ahead.</span> <a href="/upcoming">See everything coming up</a></figcaption>
+</figure>"""
+
+
+def build_index(ctx):
+    """The home page: what the site is and the town box, then the product itself (the next week's items, framed),
+    then how an item reaches a team, with the price, and one closing ask."""
     states = states_in_order(ctx)
     state_links = ", ".join(f'<a href="/{s.lower()}">{e(STATE_NAMES.get(s, s))}</a>' for s in states)
-    sample = team_examples(ctx, n=1)
-    card = alert_card_html(ctx, sample[0], channel="email", level=2) if sample else ""
-    places, _, _ = team_numbers(ctx)
+    channel = channel_html(ctx, team_examples(ctx, n=2))
+    places, _, lead_days = team_numbers(ctx)
     body = f"""
 <div class="home">
 <section class="hero" aria-labelledby="home-title">
-<div>
-  <h1 id="home-title">{e(HOME_H1)}</h1>
+  <h1 id="home-title" class="display">{e(HOME_H1)}</h1>
   <p class="lead">{e(SITE_NAME)} reads the agendas that {places:,} towns, cities and counties post online, every morning, and lists what is up for a hearing or a vote. Each item keeps the agenda's own words and a link to the source.</p>
   {town_box(ctx, label="Find your town or county" if ctx.has_counties else "Find your town", button="Search", examples=False)}
-  {week}
-  <p class="small states-line">Browse by state: {state_links}.</p>
-</div>
-<div>{card}</div>
+  <p class="small states-line">Or browse by state: {state_links}.</p>
 </section>
-<section class="section facts" aria-label="Coverage">
-<p>{e(facts_line(ctx))} <a href="/how-it-works#coverage">Which boards we read, and the places we can't read yet</a>.</p>
-</section>
+{home_feed(ctx)}
 <section class="section" aria-labelledby="home-teams">
   <div class="split">
     <div>
       <h2 id="home-teams" class="flush">For companies that watch many towns</h2>
-      <p>Developers, site selectors and land-use lawyers can get every new item for their towns and topics in Slack, Microsoft Teams or email.</p>
-      <p>The Team plan is ${TEAM_PRICE_YEAR} a month, billed yearly, after a two-week free trial with no card. Following one town is free.</p>
+      <p>Developers, site selectors and land-use lawyers get every new item for their towns and topics in Slack, Microsoft Teams or email. Boards post agendas a median of {plural(lead_days, 'day')} before the meeting, and we read them the morning they go up.</p>
+      <p>The Team plan is ${TEAM_PRICE_YEAR} a month, billed yearly, after a two-week free trial with no card.</p>
       <p class="actions"><a class="btn" href="/teams">How it works for teams</a> <a class="btn quiet" href="/pricing">Prices</a></p>
     </div>
-    <ul class="checks">
-      <li>The agenda's own words, the board, the date and the source link on every item</li>
-      <li>The day we first saw the item, so you can show when the town posted it</li>
-      <li>Calendar, RSS and JSON feeds for your own tools</li>
-    </ul>
+    <div>{channel}</div>
   </div>
+</section>
+<section class="closing" aria-labelledby="home-close">
+  <h2 id="home-close">Follow one town for free</h2>
+  <p>Pick a town and the subjects to watch for. We email you when one of them comes up on an agenda. No account, only an email address.</p>
+  <p class="actions"><a class="btn" href="/watch">Get free alerts</a> <a class="btn quiet" href="/how-it-works">How we read agendas</a></p>
 </section>
 </div>
 """
@@ -7030,6 +7063,33 @@ def alert_card_html(ctx, h, channel="slack", level=3):
 </article>"""
 
 
+def alert_message_html(ctx, h):
+    """One real item as a message from AgendaPing in a team channel: the mark, the name, then the item."""
+    topic = next((t for t in TEAM_TOPICS if t in (h.get("topics") or ())), (h.get("topics") or ["zoning_amendment"])[0])
+    days = int(h.get("days_before_meeting") or 0)
+    state = STATE_NAMES.get(h["state"], h["state"])
+    meets = datetime.strptime(h["meeting_date"][:10], "%Y-%m-%d").strftime("%A, %B %-d")
+    seen = f"First seen {plural(days, 'day')} before." if days > 0 else "First seen the day of the meeting."
+    return f"""<li class="msg"><span class="msg-mark">{MARK_SVG}</span><div class="msg-body">
+  <p class="msg-head"><b>{e(SITE_NAME)}</b></p>
+  <p class="tags"><span class="tag status">Before the vote</span><span class="tag">{e(TOPIC_LABELS.get(topic, topic))}</span></p>
+  <p class="msg-title" data-slop-ignore><a href="{town_path(h["state"], h["town"])}">{e(h["town"])}, {e(state)}: {e(board_label(h))}</a></p>
+  <p class="alert-meta">Meets {e(meets)}. {seen}</p>
+  <blockquote class="excerpt"><p>{e(clean_excerpt(h.get("snippet")))}</p></blockquote>
+  <p class="alert-foot"><a href="{e(h["source_url"])}" rel="nofollow noopener">Open the agenda</a><a href="{town_path(h["state"], h["town"])}">All items in {e(h["town"])}</a></p>
+</div></li>"""
+
+
+def channel_html(ctx, items, label="A team channel, with real items from this week's agendas"):
+    """Real items as they land in a team's channel, in the same framed panel as the home page's list."""
+    if not items:
+        return ""
+    return f"""<figure class="window channel-window">
+  <div class="window-bar"><p class="window-title">{e(label)}</p></div>
+  <ul class="msgs">{"".join(alert_message_html(ctx, h) for h in items)}</ul>
+</figure>"""
+
+
 def team_example_html(h):  # older markup, kept for any caller
     return f'<li>{alert_card_html(None, h)}</li>'
 
@@ -7084,33 +7144,21 @@ def cta_band(title, text, primary=("/contact#contact-form", "Start a free trial"
 def build_teams(ctx):
     places, ahead, lead_days = team_numbers(ctx)
     states = join_and(STATE_NAMES.get(x, x) for x in states_in_order(ctx))
-    picks = team_examples(ctx, n=4)
-    more = picks[1:]
-    cards = "".join(f"<li>{alert_card_html(ctx, h, channel='email' if i % 2 == 0 else 'slack')}</li>" for i, h in enumerate(more))
+    picks = team_examples(ctx, n=3)
     steps = ["Every morning we read the agendas, warrants and meeting packets that each town, city and county posts.",
              "We match each item to the towns and topics you choose: moratoriums, data centers, battery storage, solar or zoning.",
              "Your team gets each new item in Slack, Microsoft Teams or a webhook, or all of the day's items in one email."]
     who = [("Energy and data-center developers", "Learn about a moratorium or a bylaw change in a town on your map while it is still on the agenda."),
            ("Site selectors and land brokers", "Screen towns by what their boards are taking up now, with a dated source for each item."),
            ("Land-use lawyers and consultants", "Follow hearings for clients across many boards, with the date we first saw each item.")]
-    examples = (f"""<section class="section" id="examples" aria-labelledby="ex-title">
-  <h2 id="ex-title" class="flush">More items from this week's agendas</h2>
-  <p class="section-note">Real items for meetings still ahead, shown the way your team would get them.</p>
-  <ul class="examples">{cards}</ul>
-</section>""" if more else "")
     body = f"""
 <section class="hero" aria-labelledby="teams-title">
-<div>
-  <h1 id="teams-title">Agenda alerts for siting and land-use teams</h1>
+  <h1 id="teams-title" class="display">Agenda alerts for siting and land-use teams</h1>
   <p class="lead">{e(SITE_NAME)} reads the agendas of {places:,} towns, cities and counties in {e(states)} every morning. When a moratorium, a zoning change or a project hearing comes up in a town you watch, your team gets the item in Slack, Microsoft Teams or email.</p>
-  <p class="actions" id="trial"><a class="btn big" href="/contact#contact-form">Start a free trial</a>{' <a class="btn quiet big" href="#examples">See more real items</a>' if more else ""}</p>
-  <p class="plan-fine">Two weeks free. No card needed.</p>
-  <p class="reassure">Two weeks free, no card. We set up your towns and topics with you.</p>
-</div>
-<div>{alert_card_html(ctx, picks[0], level=2) if picks else ""}</div>
+  <p class="actions" id="trial"><a class="btn big" href="/contact#contact-form">Start a free trial</a> <a class="btn quiet big" href="/pricing">See prices</a></p>
+  <p class="plan-fine">Two weeks free, no card. We set up your towns and topics with you.</p>
 </section>
-
-{examples}
+{channel_html(ctx, picks)}
 
 <section class="section" aria-labelledby="how-title">
   <div class="split">
@@ -7467,14 +7515,18 @@ def build_meeting_page(ctx, m):
               f'<p class="actions"><a class="btn" href="{alerts_url(m["state"] + ":" + m["town"])}">Get free alerts</a> '
               f'<a class="btn quiet" href="/teams">For teams</a></p></section>')
     body = f"""
-<div class="wrap">
+<div class="wrap item">
+<div class="item-main">
 {back}
 {tags}
 <h1{" data-slop-ignore" if own else ""}>{e(head)}</h1>
-{summary}
+</div>
+<aside class="item-facts" aria-label="The meeting">{summary}</aside>
+<div class="item-main">
 {quote_html}
 {also}
 {follow}
+</div>
 </div>
 """
     desc = f"{board}, {when}. {head}"
