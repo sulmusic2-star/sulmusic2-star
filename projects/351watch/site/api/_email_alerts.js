@@ -278,8 +278,7 @@ const STYLE = {
   soon: 'background:#fdf0e3;color:#9a4a06',
   item: 'border-top:1px solid #e2e6ec;padding:16px 0',
   title: 'margin:0;font-size:17px;font-weight:600;color:#0e1726',
-  label: 'margin:10px 0 4px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7686',
-  quote: `margin:0 0 10px;padding:8px 12px;border-left:3px solid ${BRAND};background:#f6f8fa;color:#1f2a37`,
+  quote: 'margin:10px 0;padding:2px 0 2px 14px;border-left:3px solid #c9d0d9;font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.5;color:#0e1726',
   button: `display:inline-block;padding:10px 16px;border-radius:6px;background:${BRAND};color:#ffffff;font-weight:600;text-decoration:none`,
   foot: 'padding:16px 24px 20px;border-top:1px solid #e2e6ec;background:#fbfcfd;border-radius:0 0 8px 8px',
 };
@@ -349,7 +348,7 @@ export function digestMessage(wl, items, more, base, now = Date.now()) {
   const towns = new Set(items.map((h) => `${h.state}:${h.town}`)).size;
   const upcoming = items.map((h) => h.meeting_date).filter((d) => d && daysUntil(d, now) >= 0).sort();
   const next = upcoming[0] || null;
-  const subject = `${SITE_NAME}: ${plural(total, 'new item')} for ${label}${next ? ` · next meeting ${shortDate(next)}` : ''}`;
+  const subject = `${SITE_NAME}: ${plural(total, 'new item')} for ${label}${next ? `, next meeting ${shortDate(next)}` : ''}`;
   const since = wl.email.last_email?.ok ? 'since the last email' : 'since you signed up';
   const lead = `${plural(total, 'new item')} on town agendas for ${label} ${since}.`;
   const summary = [
@@ -396,8 +395,7 @@ export function digestMessage(wl, items, more, base, now = Date.now()) {
     return `<div style="${STYLE.item}">
 <div>${soon}${tags}</div>
 <p style="${STYLE.title}">${esc(h.town)}, ${esc(h.state)}: ${esc(h.board)}</p>
-<p style="${STYLE.meta}">Meeting ${esc(fmtDate(h.meeting_date))}</p>
-<p style="${STYLE.label}">From the agenda, word for word</p>
+<p style="${STYLE.meta}">Meets ${esc(fmtDate(h.meeting_date))}</p>
 <blockquote style="${STYLE.quote}">${esc(oneLine(h.snippet, 280))}</blockquote>
 <p style="margin:0;font-size:15px"><a href="${esc(h.source_url)}" style="${STYLE.link};font-weight:600">Open the agenda</a></p>
 </div>`;
@@ -410,7 +408,8 @@ export function digestMessage(wl, items, more, base, now = Date.now()) {
     '</div>',
     `<div style="${STYLE.foot}">`,
     `<p style="${STYLE.small}">The quotes are the agenda’s own words. Check the agenda before you act.</p>`,
-    `<p style="${STYLE.small}"><a href="${esc(l.manage)}" style="${STYLE.link}">Change towns, topics or email</a> (private link, do not forward this email) · <a href="${esc(l.share)}" style="${STYLE.link}">Alerts page</a> (safe to share) · <a href="${esc(l.unsubscribe)}" style="${STYLE.link}">Unsubscribe</a></p>`,
+    `<p style="${STYLE.small}"><a href="${esc(l.manage)}" style="${STYLE.link}">Change towns, topics or email</a>. This link is private, so don't forward this email.</p>`,
+    `<p style="${STYLE.small}"><a href="${esc(l.share)}" style="${STYLE.link}">Alerts page</a>, safe to share. <a href="${esc(l.unsubscribe)}" style="${STYLE.link}">Unsubscribe</a>.</p>`,
     `<p style="${STYLE.small}">${esc(why)}</p>`,
     '</div>',
   ].join('\n'), `${summary}. ${matching}`);
@@ -435,9 +434,9 @@ export function linkPage(res, status, title, message, { form, link } = {}) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <title>${esc(title)} | ${esc(SITE_NAME)}</title><link rel="stylesheet" href="/styles.css"></head>
-<body><header class="site"><div class="wrap"><a class="brand" href="/">${esc(SITE_NAME)}</a></div></header>
-<main id="main"><div class="wrap"><section class="hero compact"><h1>${esc(title)}</h1><p class="lead">${esc(message)}</p>
-${formHtml}${linkHtml}</section></div></main>
+<body><header class="header"><div class="width"><a class="header-name" href="/"><span>${esc(SITE_NAME)}</span></a></div></header>
+<main id="main" class="width"><div class="wrap"><h1>${esc(title)}</h1><p class="lead">${esc(message)}</p>
+${formHtml}${linkHtml}</div></main>
 </body></html>
 `);
 }

@@ -282,7 +282,7 @@ await test('webhook test message still posts', async () => {
   assert.equal(t.status, 200, t.text);
   assert.equal(hooks.length, before + 1);
   assert.match(hooks.at(-1).url, /^https:\/\/hooks\.slack\.com\//);
-  assert.match(hooks.at(-1).body.blocks[0].text.text, /^Agenda Ahead: /);
+  assert.ok(hooks.at(-1).body.blocks[0].text.text.startsWith(`${W.SITE_NAME}: `));
 });
 
 // ---------- email opt-in ----------
@@ -303,8 +303,8 @@ await test('create with email: pending, masked, one confirmation email, index en
   listA = { id: r.json.id, feed: new URL(r.json.watchlist.links.share).pathname.split('/').pop() };
   const mail = await mailTo(A_STORED);
   assert.equal(mail.length, 1);
-  assert.equal(mail[0].from, 'Agenda Ahead <alerts@example.org>');
-  assert.equal(mail[0].subject, 'Agenda Ahead: confirm daily emails for Carver email');
+  assert.equal(mail[0].from, `${W.SITE_NAME} <alerts@example.org>`);
+  assert.equal(mail[0].subject, `${W.SITE_NAME}: confirm daily emails for Carver email`);
   assert.match(mail[0].text, /\/api\/email\?action=confirm&t=/);
   assert.match(mail[0].headers['List-Unsubscribe'], /^<http.*action=unsubscribe&t=.*>$/);
   assert.equal(mail[0].headers['List-Unsubscribe-Post'], 'List-Unsubscribe=One-Click');
@@ -413,7 +413,7 @@ await test('digest: nothing before new items; then only items first seen since t
   const digests = (await mailTo(A_STORED)).filter((m) => /: \d+ new items?/.test(m.subject));
   assert.equal(digests.length, 1);
   const d = digests[0];
-  assert.equal(d.subject, 'Agenda Ahead: 2 new items for Carver email');
+  assert.equal(d.subject, `${W.SITE_NAME}: 2 new items for Carver email`);
   assert.match(d.text, /^2 new items on town agendas for Carver email since you signed up\./);
   assert.match(d.text, /NEW ITEM ONE/);
   assert.match(d.text, /NEW ITEM TWO/);
@@ -444,11 +444,11 @@ await test('subjects read naturally for unnamed lists', async () => {
     email: { address: 'a@example.org', confirm_token: 'y.t', unsubscribe_token: 'y.u', last_email: { ok: true } } };
   const items = W.matchItems(hitsDoc.hits, { towns: ['MA:Plymouth'], topics: TOPICS }).slice(0, 2);
   const d = EA.digestMessage(wl, items, 0, 'https://example.org');
-  assert.equal(d.subject, 'Agenda Ahead: 2 new items for Carver and neighbors');
+  assert.equal(d.subject, `${W.SITE_NAME}: 2 new items for Carver and neighbors`);
   assert.match(d.text, /since the last email\./);
-  assert.equal(EA.digestMessage({ ...wl, towns: ['MA:Carver'] }, items.slice(0, 1), 0, 'https://example.org').subject, 'Agenda Ahead: 1 new item for Carver');
+  assert.equal(EA.digestMessage({ ...wl, towns: ['MA:Carver'] }, items.slice(0, 1), 0, 'https://example.org').subject, `${W.SITE_NAME}: 1 new item for Carver`);
   assert.equal(EA.watchlistLabel({ towns: ['MA:Boston', 'MA:Carver', 'NY:Southold'] }), 'Boston and 2 other towns');
-  assert.equal(EA.confirmationMessage(wl, 'https://example.org').subject, 'Agenda Ahead: confirm daily emails for Carver and neighbors');
+  assert.equal(EA.confirmationMessage(wl, 'https://example.org').subject, `${W.SITE_NAME}: confirm daily emails for Carver and neighbors`);
 });
 
 // ---------- unsubscribe ----------

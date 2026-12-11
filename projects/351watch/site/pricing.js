@@ -27,7 +27,7 @@
       const plan = config.plans[button.dataset.plan];
       if (!plan || !plan.enabled) continue;
       button.disabled = false;
-      button.classList.remove('ghost');
+      button.hidden = false;
       button.textContent = `Choose ${plan.name}`;
     }
     document.getElementById('plan-help').textContent = watchlistId

@@ -8,7 +8,8 @@ export const CANONICAL_BASE = 'https://351watch-sulmusic2-4637s-projects.vercel.
 
 // The product name in messages, feeds and emails: one default here, or the SITE_NAME env var.
 // Templates use this constant, never a literal name.
-export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'Agenda Ahead';
+// The product name in every alert. Keep it in step with SITE_NAME in build.py.
+export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'AgendaPing';
 
 export const TOPICS = {
   battery_storage: 'Battery storage',
@@ -437,7 +438,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
   const lead = intro || `${total} new agenda item${total === 1 ? '' : 's'} for your towns and topics.`;
 
   if (kind === 'slack') {
-    // Slack allows 50 blocks: header, summary, then two per item (what and where, then the links), then the footer.
+    // Slack allows 50 blocks: header, summary, then two per item (what and where, then the link), then the footer.
     const shown = items.slice(0, 22);
     const extra = more + items.length - shown.length;
     const blocks = [
@@ -448,19 +449,19 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
           type: 'section',
           text: {
             type: 'mrkdwn',
-            text: `*${slackEsc(h.town)}, ${slackEsc(h.state)}: ${slackEsc(h.board)}*\nMeeting ${slackEsc(fmtDate(h.meeting_date))} · ${slackEsc(topicText(h))}\n>${slackEsc(oneLine(h.snippet))}`.slice(0, 2900),
+            text: `*${slackEsc(h.town)}, ${slackEsc(h.state)}: ${slackEsc(h.board)}*\nMeets ${slackEsc(fmtDate(h.meeting_date))}. ${slackEsc(topicText(h))}\n>${slackEsc(oneLine(h.snippet))}`.slice(0, 2900),
           },
         },
         {
           type: 'context',
-          elements: [{ type: 'mrkdwn', text: `<${slackUrl(h.source_url)}|Open the agenda>  ·  Quote is the agenda’s own words` }],
+          elements: [{ type: 'mrkdwn', text: `<${slackUrl(h.source_url)}|Open the agenda>` }],
         },
       ]),
       {
         type: 'context',
         elements: [{
           type: 'mrkdwn',
-          text: extra ? `And ${extra} more. <${slackUrl(link)}|See them all on ${slackEsc(SITE_NAME)}>` : `<${slackUrl(link)}|Open this watchlist on ${slackEsc(SITE_NAME)}>`,
+          text: `${extra ? `And ${extra} more. <${slackUrl(link)}|See them all on ${slackEsc(SITE_NAME)}>` : `<${slackUrl(link)}|Open this watchlist on ${slackEsc(SITE_NAME)}>`}. Quotes are the agenda’s own words.`,
         }],
       },
     ];
@@ -469,7 +470,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
 
   if (kind === 'teams') {
     const lines = items.map(
-      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[Open the agenda](${h.source_url})`,
+      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeets ${fmtDate(h.meeting_date)}. ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[Open the agenda](${h.source_url})`,
     );
     if (more) lines.push(`…and ${more} more. [See them all on ${mdEsc(SITE_NAME)}](${link})`);
     return {
@@ -493,7 +494,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
         separator: true,
         items: [
           { type: 'TextBlock', text: `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**`, wrap: true },
-          { type: 'TextBlock', text: `Meeting ${fmtDate(h.meeting_date)} · ${topicText(h)}`, isSubtle: true, spacing: 'None', wrap: true },
+          { type: 'TextBlock', text: `Meets ${fmtDate(h.meeting_date)}. ${topicText(h)}`, isSubtle: true, spacing: 'None', wrap: true },
           { type: 'TextBlock', text: `“${mdEsc(oneLine(h.snippet))}”`, wrap: true, spacing: 'Small' },
           { type: 'TextBlock', text: `[Open the agenda](${h.source_url})`, wrap: true, spacing: 'None' },
         ],
@@ -524,7 +525,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
     let content = head;
     let shown = 0;
     for (const h of items) {
-      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\nOpen the agenda: <${h.source_url}>\n`;
+      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeets ${fmtDate(h.meeting_date)}. ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\nOpen the agenda: <${h.source_url}>\n`;
       if ((content + line + footer(more + items.length - shown - 1)).length > 1950) break;
       content += line;
       shown += 1;
