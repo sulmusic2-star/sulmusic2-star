@@ -3423,6 +3423,7 @@ def build_index(ctx):
     <div>
       <h2 id="home-teams" class="flush">For companies that watch many towns</h2>
       <p>Developers, site selectors and land-use lawyers can get every new item for their towns and topics in Slack, Microsoft Teams or email.</p>
+      <p>The Team plan is ${TEAM_PRICE_YEAR} a month, billed yearly, after a two-week free trial with no card. Following one town is free.</p>
       <p class="actions"><a class="btn" href="/teams">How it works for teams</a> <a class="btn quiet" href="/pricing">Prices</a></p>
     </div>
     <ul class="checks">
@@ -7088,7 +7089,7 @@ def build_teams(ctx):
     cards = "".join(f"<li>{alert_card_html(ctx, h, channel='email' if i % 2 == 0 else 'slack')}</li>" for i, h in enumerate(more))
     steps = ["Every morning we read the agendas, warrants and meeting packets that each town, city and county posts.",
              "We match each item to the towns and topics you choose: moratoriums, data centers, battery storage, solar or zoning.",
-             "Your team gets the item in Slack, Microsoft Teams, email or a webhook, as it lands or in one morning digest."]
+             "Your team gets each new item in Slack, Microsoft Teams or a webhook, or all of the day's items in one email."]
     who = [("Energy and data-center developers", "Learn about a moratorium or a bylaw change in a town on your map while it is still on the agenda."),
            ("Site selectors and land brokers", "Screen towns by what their boards are taking up now, with a dated source for each item."),
            ("Land-use lawyers and consultants", "Follow hearings for clients across many boards, with the date we first saw each item.")]
@@ -7103,6 +7104,7 @@ def build_teams(ctx):
   <h1 id="teams-title">Agenda alerts for siting and land-use teams</h1>
   <p class="lead">{e(SITE_NAME)} reads the agendas of {places:,} towns, cities and counties in {e(states)} every morning. When a moratorium, a zoning change or a project hearing comes up in a town you watch, your team gets the item in Slack, Microsoft Teams or email.</p>
   <p class="actions" id="trial"><a class="btn big" href="/contact#contact-form">Start a free trial</a>{' <a class="btn quiet big" href="#examples">See more real items</a>' if more else ""}</p>
+  <p class="plan-fine">Two weeks free. No card needed.</p>
   <p class="reassure">Two weeks free, no card. We set up your towns and topics with you.</p>
 </div>
 <div>{alert_card_html(ctx, picks[0], level=2) if picks else ""}</div>
@@ -7137,7 +7139,7 @@ def build_teams(ctx):
     <p class="actions"><a class="btn quiet" href="/pricing">Compare plans</a></p></div>
     <ul class="checks">
       <li>Every town, city and county we read, in every state we cover</li>
-      <li>Alerts as they land or in one morning digest, in Slack, Microsoft Teams, email or a webhook</li>
+      <li>Each new item in Slack, Microsoft Teams or a webhook, or one daily email</li>
       <li>A spreadsheet of every upcoming item, and calendar, RSS and JSON feeds</li>
     </ul>
   </div>
@@ -7160,13 +7162,14 @@ def build_pricing(ctx):
     plans = [
         dict(name="Free", for_="For anyone following one town", price="$0", unit="", note="One town and the towns next to it, by email.",
              feats=["Every board and topic for one town and its neighbors", "A daily email when there is something new", "Calendar feed"],
-             cta=('<a class="btn quiet" href="/watch">Get free alerts</a>')),
+             cta=('<a class="btn quiet" href="/watch">Get free alerts</a>'), fine="No account needed, only an email address."),
         dict(name="Team", for_="For companies watching many towns", price=f"${TEAM_PRICE_YEAR}", unit=" a month",
              note=f"Billed yearly. ${TEAM_PRICE_MONTH} a month, month to month.", featured=True,
-             feats=["Every town, city and county we read, in every state", "All topics, as they land or in one morning digest",
+             feats=["Every town, city and county we read, in every state", "All topics",
                     "Slack, Microsoft Teams, email and webhook", "A spreadsheet of every upcoming item", "As many people as you like"],
              cta=('<a class="btn" href="/contact#contact-form">Start a free trial</a>'
-                  '<button class="btn quiet" type="button" data-plan="siting_desk" disabled hidden>Pay by card</button>')),
+                  '<button class="btn quiet" type="button" data-plan="siting_desk" disabled hidden>Pay by card</button>'),
+             fine="Two weeks free. No card needed."),
         dict(name="Data feed", for_="For platforms and research teams", price="By quote", unit="", note="Priced by volume and states.",
              feats=["Every item as a daily file or through an API", "First-seen time, board, meeting date and source link", "History back to the first day we read each place"],
              cta='<a class="btn quiet" href="/contact#contact-form">Talk to us</a>', id_="feed"),
@@ -7177,7 +7180,7 @@ def build_pricing(ctx):
   <h2>{e(pl["name"])}</h2><p class="plan-for">{e(pl["for_"])}</p>
   <p class="plan-price">{e(pl["price"])}<small>{e(pl["unit"])}</small></p><p class="plan-note">{e(pl["note"])}</p>
   <ul class="checks">{"".join(f"<li>{e(f)}</li>" for f in pl["feats"])}</ul>
-  <p class="actions">{pl["cta"]}</p></li>"""
+  <p class="actions">{pl["cta"]}</p>{f'<p class="plan-fine">{e(pl["fine"])}</p>' if pl.get("fine") else ""}</li>"""
     faq = [("What does the free plan leave out?", "Slack, Microsoft Teams and webhooks, the spreadsheet, "
             "and towns beyond one area. Those come with the Team plan."),
            ("Is there a free trial?", "Yes. Two weeks of the Team plan, free, with no card. We set up your towns and topics with you."),
