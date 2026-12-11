@@ -28,6 +28,14 @@ curl -sSf -A "$UA" --max-time 300 -o "$SUB" \
   https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv \
   || { log "census sub-county estimates unavailable: batches 2 to 4 read counties and listed towns only"; rm -f "$SUB"; }
 
+# Places marked not readable when Legistar's Web API began refusing keyless calls: recheck them with the
+# account's key when the LEGISTAR_TOKEN secret is set (the token is never printed or stored)
+if [ -n "${LEGISTAR_TOKEN:-}" ] && ! fetch legistar/recheck.json /tmp/legistar_recheck.json; then
+  log "legistar: recheck with the account key"
+  python3 experiments/legistar_recheck.py ../data/towns_*.json --report /tmp/legistar_recheck.json >> /tmp/run.log 2>&1 || true
+  [ -f /tmp/legistar_recheck.json ] && send /tmp/legistar_recheck.json legistar/recheck.json
+fi
+
 for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
   OUT=../data/test/batch$b
   mkdir -p "$OUT"

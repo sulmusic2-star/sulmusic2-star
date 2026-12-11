@@ -1,6 +1,8 @@
 """Granicus Legistar (https://<client>.legistar.com), e.g. Boston City Council.
 
-Legistar's public Web API serves the meeting calendar as JSON, no key needed:
+Legistar's public Web API serves the meeting calendar as JSON. Since Dec 7, 2026 it answers HTTP 403 without a
+key. When the environment holds LEGISTAR_TOKEN (a secret the owner adds; never written to the repo, logs or
+results), it is sent as the API's `token` parameter on Web API calls only, never on <client>.legistar.com pages:
 
 * GET https://webapi.legistar.com/v1/<client>/events?$filter=EventDate ge datetime'YYYY-MM-DD' ...
   -> EventBodyName, EventDate, EventTime, EventAgendaFile, EventInSiteURL,
@@ -14,6 +16,7 @@ bots, so the adapter reads each meeting's public detail page instead
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime, timedelta
 
 from ..boards import classify_board
@@ -27,13 +30,20 @@ class LegistarAdapter(Adapter):
     def _api(self, cfg: dict) -> str:
         return f"https://webapi.legistar.com/v1/{cfg['client']}"
 
+    @staticmethod
+    def token() -> str | None:
+        return (os.environ.get("LEGISTAR_TOKEN") or "").strip() or None
+
     def events(self, cfg: dict, window: Window) -> list[dict]:
-        resp = self.get_listing(f"{self._api(cfg)}/events", params={
-            "$filter": f"EventDate ge datetime'{window.start.isoformat()}' and "
-                       f"EventDate le datetime'{window.end.isoformat()}'",
-            "$orderby": "EventDate"})
+        params = {"$filter": f"EventDate ge datetime'{window.start.isoformat()}' and "
+                             f"EventDate le datetime'{window.end.isoformat()}'",
+                  "$orderby": "EventDate"}
+        tok = self.token()
+        if tok:
+            params["token"] = tok
+        resp = self.get_listing(f"{self._api(cfg)}/events", params=params)
         if not resp.ok:
-            raise RuntimeError(f"Legistar events HTTP {resp.status}")
+            raise RuntimeError(f"Legistar events HTTP {resp.status}" + ("" if tok else " (no LEGISTAR_TOKEN set)"))
         return json.loads(resp.text)
 
     def discover(self, cfg: dict) -> list[dict]:

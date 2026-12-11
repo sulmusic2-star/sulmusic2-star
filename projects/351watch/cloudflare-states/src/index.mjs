@@ -52,7 +52,9 @@ export class StateReader extends DurableObject {
       image: container.images.base,
       instance: "standard-1",
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
-      env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES },
+      // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
+      env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
+             ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
     });
     const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger };
     await this.save(next);

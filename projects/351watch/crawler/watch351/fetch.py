@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import logging
 import threading
 import time
@@ -57,6 +58,14 @@ LISTING_PURPOSES = frozenset({"listing"})
 # 20 documents are about seven minutes on one worker; a backlog of 100 would otherwise take half an hour.
 SLOW_HOST_DELAY = 10.0
 SLOW_HOST_DOC_BUDGET = 20
+
+
+_SECRET_PARAM = re.compile(r"([?&]token=)[^&#]*", re.I)
+
+
+def redact(url: str) -> str:
+    """The URL with any `token=` query value replaced, for logs, cache metadata and error text."""
+    return _SECRET_PARAM.sub(r"\1REDACTED", url) if "token=" in url.lower() else url
 
 
 @dataclass
@@ -163,7 +172,7 @@ class PoliteFetcher:
             self.stats["network"] += 1
             self.requests_by_purpose[kind] += 1
             self.bytes_by_purpose[kind] += size
-            self.request_log.append((kind, url, status))
+            self.request_log.append((kind, redact(url), status))
 
     # ------------------------------------------------------------------ cache
     def _cache_paths(self, url: str) -> tuple[Path, Path]:
@@ -192,7 +201,7 @@ class PoliteFetcher:
         body_p.parent.mkdir(parents=True, exist_ok=True)
         body_p.write_bytes(resp.body)
         meta_p.write_text(json.dumps({
-            "url": resp.url, "final_url": resp.final_url, "status": resp.status,
+            "url": redact(resp.url), "final_url": redact(resp.final_url), "status": resp.status,
             "content_type": resp.content_type, "fetched_at": time.time(),
             **({"last_modified": resp.last_modified} if resp.last_modified else {}),
         }))
@@ -387,12 +396,17 @@ class PoliteFetcher:
             raise FetchError(f"offline mode and not cached: {url}")
         self._charge_slow_host(url)   # a document from a slow host: within this run's budget, or SlowHostBudget
 
-        r, body, final_url = self._get_following_redirects(url)
+        try:
+            r, body, final_url = self._get_following_redirects(url)
+        except FetchError as e:
+            if redact(url) != url:
+                raise FetchError(redact(str(e)).replace(url, redact(url))) from None
+            raise
         resp = Response(url, final_url, r.status_code, r.headers.get("Content-Type", ""), body,
                         last_modified=r.headers.get("Last-Modified"))
         if r.status_code in (200, 404, 410):
             self._write_cache(resp)  # cache successes and definitive misses
         if not resp.ok:
             self._count("errors")
-        log.debug("GET %s -> %s (%d bytes)", url, r.status_code, len(body))
+        log.debug("GET %s -> %s (%d bytes)", redact(url), r.status_code, len(body))
         return resp
