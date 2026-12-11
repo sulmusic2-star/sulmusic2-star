@@ -20527,7 +20527,7 @@
    "platform": null,
    "status": "not_automated",
    "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
+   "reason": "the township website (a Wix site) posts board, planning commission and ZBA minutes only; agendas are posted only for the DDA",
    "automated": false,
    "listings": [],
    "boards_tracked": [
@@ -20545,7 +20545,9 @@
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: checked by hand for the coverage push: minutes only for the tracked boards; agendas only for the DDA."
+   ],
    "pages_fetched": 24,
    "discovered_at": "2026-11-02T19:21:36+00:00",
    "coverage": "none",
