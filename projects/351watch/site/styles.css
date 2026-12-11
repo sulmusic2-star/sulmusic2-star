@@ -336,3 +336,10 @@ ol.meetings { border-top: 1px solid var(--rule); }
   a { color: var(--text); text-decoration: none; }
   .wrap { width: 100%; }
 }
+
+/* /teams: real agenda items as examples */
+.team-examples { margin: 0 0 30px; }
+.team-example { margin: 0 0 25px; padding: 15px; border: 1px solid var(--rule); }
+.team-example-head { margin: 0 0 10px; }
+.team-example .excerpt { margin-bottom: 10px; }
+.team-example-foot { margin: 0; color: var(--secondary); }

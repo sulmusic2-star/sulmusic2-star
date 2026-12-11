@@ -989,6 +989,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/towns", "Places"),
     ("/search", "Search"),
     ("/watch", "Follow"),
+    ("/teams", "For teams"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
 STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH"]
@@ -1013,6 +1014,8 @@ def nav_section(path):
         return "/towns"
     if path in ("/watch", "/w", "/alerts-for-groups"):
         return "/watch"
+    if path == "/pricing":
+        return "/teams"
     return path
 
 
@@ -3367,6 +3370,7 @@ def build_index(ctx):
 {town_box(ctx, label="Town or county" if ctx.has_counties else "Town", button="Search", examples=False)}
 {week}
 <p>Or browse by state: {state_links}.</p>
+<p>Watching many towns for work? <a href="/teams">{e(SITE_NAME)} for teams</a>.</p>
 </div>
 """
     return page(ctx, f"{SITE_NAME}: {HOME_H1}", home_line(ctx), body, "/", og_title=HOME_H1)
@@ -3590,11 +3594,11 @@ def build_about(ctx):
 <h1>About {e(SITE_NAME)}</h1>
 <p>{e(SITE_NAME)} reads the meeting agendas that {towns_read} towns, cities and counties in {e(states)} post online, every morning, and lists the items about solar, battery storage, data centers, moratoriums, zoning changes, affordable housing and cell towers, with the day, the time, the room and a link to the agenda.</p>
 <h2>Who makes it</h2>
-<p>{e(SITE_NAME)} is made by {e(who)}, not by a company or a town, and no town or company pays for it. It is not a government website.</p>
+<p>{e(SITE_NAME)} is made by {e(who)}, not by a company or a town, and no town pays for it. It is not a government website.</p>
 <h2>How the pages are made</h2>
 <p>Each row shows the agenda’s own words for the item, then the facts around it: whether it is a public hearing, a vote or a discussion, the board, the day, the time and the place. The words are the clerk’s, trimmed; nothing is added that the agenda does not carry. The agenda itself is one tap away under every row. <a href="/how-it-works">How it works</a>.</p>
 <h2>What it costs</h2>
-<p>Nothing. Following a town and the towns next to it is free, with no account and no advertising. If that changes, this page will say so first.</p>
+<p>Following a town and the towns next to it is free, with no account and no advertising, and it stays that way. Companies that watch many towns for work pay for a <a href="/teams">team plan</a>, which keeps the free side running.</p>
 <h2>Getting it wrong</h2>
 <p>A row can be wrong: an agenda is scanned badly, a board changes its name, a hearing moves. Tell us through {reach} and we fix it. The town clerk is the last word on dates.</p>
 <p><a href="/privacy">Privacy</a>. <a href="/bot">For website managers</a>. <a href="/attorney-general">Massachusetts Attorney General rulings</a>.</p>
@@ -6232,7 +6236,7 @@ def build_how(ctx):
 
 <section aria-labelledby="free">
   <h2 id="free">What it costs</h2>
-  <p>Following a town and the towns next to it is free, with no account. There’s nothing to buy. If we ever charge businesses that watch many towns, we’ll say so here first.</p>
+  <p>Following a town and the towns next to it is free, with no account. Companies that watch many towns for work can pay for a team plan. <a href="/pricing">Prices</a>.</p>
 </section>
 
 <section aria-labelledby="more-about">
@@ -6279,6 +6283,7 @@ def build_contact(ctx):
       <select name="kind">
         <option value="correction">A correction, a problem on a page, or town records</option>
         <option value="removal">Delete my alerts or my details</option>
+        <option value="teams">A team plan, a free trial or the data feed</option>
         <option value="message">Something else</option>
       </select>
     </label>
@@ -6894,28 +6899,138 @@ def build_ag_law(ctx):
                 body, "/attorney-general/law")
 
 
-# ---------------------------------------------------------------- beta (/pricing)
-# The page states what is free and that a paid plan comes later, with no prices. Plan definitions and the
-# (disabled) Stripe checkout live in site/api/checkout.js and site/pricing.js and are not rendered here.
+# ---------------------------------------------------------------- for teams (/teams) and prices (/pricing)
+# /teams sells the team plan to companies with real items from today's data; /pricing states the two offers.
+# The Stripe checkout (site/api/checkout.js, site/pricing.js) stays off until its keys are set; until then the
+# plan button stays grey and the page offers a free trial through the contact form.
+
+TEAM_PRICE_YEAR = 349  # a month, billed yearly; keep in step with site/api/checkout.js
+TEAM_PRICE_MONTH = 399
+TEAM_TOPICS = ("data_center", "battery_storage", "solar", "moratorium")
+
+
+def team_examples(ctx, n=3):
+    """Up to n agenda items ahead, on the siting topics, from different states, posted well before the meeting."""
+    rows = [h for h in ctx.hits if h.get("source") == "agenda" and (h.get("meeting_date") or "") >= ctx.today
+            and set(h.get("topics") or ()) & set(TEAM_TOPICS) and h.get("snippet") and h.get("source_url")
+            and (h.get("days_before_meeting") or 0) >= 3]
+    rows.sort(key=lambda h: (min(TEAM_TOPICS.index(t) for t in h["topics"] if t in TEAM_TOPICS), h["meeting_date"]))
+    picked, states = [], set()
+    for h in rows:
+        if h["state"] in states:
+            continue
+        picked.append(h)
+        states.add(h["state"])
+        if len(picked) == n:
+            break
+    return picked
+
+
+def team_example_html(h):
+    topic = next(TOPIC_LABELS[t] for t in TEAM_TOPICS if t in (h.get("topics") or ()))
+    snippet = " ".join(h["snippet"].split())
+    if len(snippet) > 240:
+        snippet = snippet[:240].rsplit(" ", 1)[0] + "…"
+    days = int(h.get("days_before_meeting") or 0)
+    return f"""<li class="team-example">
+  <p class="team-example-head"><b>{e(topic)}</b> · {e(h["town"])}, {e(STATE_NAMES.get(h["state"], h["state"]))} · {e(board_label(h))} · {fmt_date(h["meeting_date"])}</p>
+  <blockquote class="excerpt"><p>{e(snippet)}</p></blockquote>
+  <p class="team-example-foot">First seen {plural(days, "day")} before the meeting. <a href="{e(h["source_url"])}">The agenda</a></p>
+</li>"""
+
+
+def build_teams(ctx):
+    places = sum(m for _, m, _ in ctx.coverage())
+    states = join_and(STATE_NAMES.get(x, x) for x in states_in_order(ctx))
+    ahead = [h for h in ctx.hits if (h.get("meeting_date") or "") >= ctx.today]
+    lead = [h["days_before_meeting"] for h in ahead if h.get("days_before_meeting") is not None and h.get("source") == "agenda"]
+    lead_days = int(round(median(lead))) if lead else 0
+    counts = Counter(t for h in ahead for t in set(h.get("topics") or ()))
+    count_line = join_and(f"{counts[k]:,} on {TOPIC_LABELS[k].lower()}" for k in TEAM_TOPICS if counts.get(k))
+    examples = "".join(team_example_html(h) for h in team_examples(ctx))
+    example_block = f"""<section aria-labelledby="example-title">
+  <h2 id="example-title">What lands in your channel</h2>
+  <p>Real items from agendas posted for meetings still ahead:</p>
+  <ul class="plain-list team-examples">{examples}</ul>
+</section>""" if examples else ""
+    body = f"""
+<div class="wrap narrow prose">
+<section class="page-head" aria-labelledby="teams-title">
+  <h1 id="teams-title">Know what a town will vote on before the meeting</h1>
+  <p class="lead">{e(SITE_NAME)} reads the agendas of {places} towns, cities and counties in {e(states)} every morning. Your team gets the items about your projects in Slack, Teams or email, days or weeks before the vote.</p>
+  <p class="actions"><a class="btn" href="/contact#contact-form">Ask for a free trial</a> <a class="btn quiet" href="/pricing">Prices</a></p>
+</section>
+<section aria-labelledby="who-title">
+  <h2 id="who-title">Who it is for</h2>
+  <ul>
+    <li>Solar, battery storage and data-center developers who watch dozens of towns.</li>
+    <li>Site selectors and land brokers who need to know about a moratorium before it passes.</li>
+    <li>Land-use lawyers and consultants who need a dated, citable source for every item.</li>
+  </ul>
+</section>
+{example_block}
+<section aria-labelledby="what-title">
+  <h2 id="what-title">What your team gets</h2>
+  <ul>
+    <li>Every new item on your towns and topics, each morning, in Slack, Teams, email or your own system by webhook.</li>
+    <li>A Monday look-ahead of the hearings and votes in the next two weeks.</li>
+    <li>The agenda’s own words, the board, the date and a link to the agenda on every item.</li>
+    <li>The time we first saw each item, so you can show when the town posted it.</li>
+    <li>A spreadsheet export, and as many people on your team as you like.</li>
+  </ul>
+</section>
+<section aria-labelledby="now-title">
+  <h2 id="now-title">On agendas right now</h2>
+  <p>For meetings still ahead: {count_line}. Half of the items we flag reach us {plural(lead_days, "day")} or more before the meeting.</p>
+  <p>Every board we read, and the towns we can’t read yet, are listed on <a href="/how-it-works#coverage">How it works</a>.</p>
+</section>
+<section aria-labelledby="price-title">
+  <h2 id="price-title">Price</h2>
+  <p>${TEAM_PRICE_YEAR} a month, billed yearly, for your whole company. <a href="/pricing">Prices and the data feed</a>.</p>
+</section>
+</div>
+"""
+    return page(ctx, f"For teams | {SITE_NAME}",
+                f"Town agenda items on solar, battery storage, data centers and moratoriums in {states}, "
+                "sent to your team's Slack, Teams or email before the meeting.",
+                body, "/teams")
+
 
 def build_pricing(ctx):
     body = f"""
 <div class="wrap narrow prose">
 <section class="page-head" aria-labelledby="pricing-title">
-  <h1 id="pricing-title">It’s free</h1>
-  <p class="lead">Alerts for your town and the towns next to it are free: every board we check, every topic, and no account. Today that is a calendar feed and a private page that updates as agendas post; email alerts are coming, at most one a day. Your private link lets you change or delete your alerts.</p>
-  <p class="actions"><a class="btn" href="/watch">Get free alerts</a></p>
+  <h1 id="pricing-title">Prices</h1>
+  <p class="lead">Following your own town is free. Companies that watch many towns for work pay for a team plan.</p>
 </section>
 <p class="notice" id="checkout-note" role="status" hidden></p>
-<section aria-labelledby="later-title">
-  <h2 id="later-title">Later</h2>
-  <p>If we start charging businesses that watch many towns, we’ll say so here first. There’s nothing to buy today. <a href="/contact">Tell us what you need</a>.</p>
+<section aria-labelledby="free-title">
+  <h2 id="free-title">Free: your town and its neighbors</h2>
+  <p>Every board and every topic for one town and the towns next to it. You get a private page, a calendar feed and email alerts. You need no account.</p>
+  <p class="actions"><a class="btn quiet" href="/watch">Get free alerts</a></p>
+</section>
+<section aria-labelledby="desk-title">
+  <h2 id="desk-title">Siting Desk: ${TEAM_PRICE_YEAR} a month, billed yearly</h2>
+  <p>For one company, with as many people as you like. Month to month, it is ${TEAM_PRICE_MONTH} a month.</p>
+  <ul>
+    <li>All towns and counties we read, in every state we cover.</li>
+    <li>All topics, with daily alerts in Slack, Teams, email or by webhook.</li>
+    <li>A Monday look-ahead of the next two weeks.</li>
+    <li>A spreadsheet export of every item.</li>
+  </ul>
+  <p>The first five companies get their first year at half price.</p>
+  <p class="actions"><a class="btn" href="/contact#contact-form">Ask for a free trial</a> <button class="btn quiet ghost" type="button" data-plan="siting_desk" disabled>Pay by card soon</button></p>
+  <p id="plan-help">Card payment opens soon. Until then, ask for a trial and we set it up with you.</p>
+</section>
+<section aria-labelledby="feed-title">
+  <h2 id="feed-title">Data feed: priced by quote</h2>
+  <p>Every item as a daily file or through an API, for siting and energy data platforms. <a href="/contact#contact-form">Tell us what you need</a>.</p>
 </section>
 </div>
 """
-    return page(ctx, f"It’s free | {SITE_NAME}",
-                "Alerts for your town and the towns next to it are free, with no account. If we start charging businesses "
-                "that watch many towns, we'll say so here first.",
+    return page(ctx, f"Prices | {SITE_NAME}",
+                f"Following your own town is free. Siting Desk is ${TEAM_PRICE_YEAR} a month, billed yearly, for a whole company. "
+                "The data feed is priced by quote.",
                 body, "/pricing", scripts=("/pricing.js",))
 
 
@@ -6926,7 +7041,6 @@ REDIRECTS = {
     "proof.html": ("/how-it-works", "#coverage", {
         "#our-timing": "#timing", "#lead-title": "#timing", "#ag-title": "#attorney-general", "#gaps-title": "#gaps",
         "#boards-title": "#coverage", "#towns-title": "/towns", "#method-title": "#crawler"}, "Coverage and method"),
-    "pricing.html": ("/how-it-works", "#free", {}, "What it costs"),
 }
 
 
@@ -7227,6 +7341,8 @@ def main():
         "attorney-general/town-actions.html": (build_ag_actions(ctx), "/attorney-general/town-actions"),
         "attorney-general/law.html": (build_ag_law(ctx), "/attorney-general/law"),
         "bot.html": (build_bot(ctx), "/bot"),
+        "teams.html": (build_teams(ctx), "/teams"),
+        "pricing.html": (build_pricing(ctx), "/pricing"),
     }
     ledger = build_data_center_ledger(ctx)
     if ledger:

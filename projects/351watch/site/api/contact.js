@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import { bodySize, clean, noStore, readBody, save, postOnly, throttled } from './_store.js';
 
-const KINDS = new Set(['correction', 'removal', 'message']);
+const KINDS = new Set(['correction', 'removal', 'teams', 'message']);
 
 export default async function handler(req, res) {
   noStore(res);
