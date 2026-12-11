@@ -1,0 +1,2304 @@
+{
+ "_about": "Agenda Ahead North Carolina rows: county boards read cleanly by the all-states reader (run allstates-2026-12, batch 1, counties only). Same row shape as towns_mi.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-11T20:28:28+00:00",
+ "state": "NC",
+ "promotion_note": "Added 2026-12-11 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / City Council": "select_board",
+  "Planning Commission / Planning and Zoning": "planning_board",
+  "Board of Zoning Appeals / Board of Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "count": 37,
+ "automated": 37,
+ "towns": [
+  {
+   "town": "Alexander County",
+   "state": "NC",
+   "county": "Alexander",
+   "kind": "county",
+   "website": "https://alexandercountync.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://alexandercountync.gov/departments/planning/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC?\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://alexandercountync.gov/departments/planning/",
+     "n_recent": 8,
+     "latest": "2026-11-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:17:56+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Bertie County",
+   "state": "NC",
+   "county": "Bertie",
+   "kind": "county",
+   "website": "http://www.co.bertie.nc.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "http://www.co.bertie.nc.us/commissioners/meetings/2026/meetings.html",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "http://www.co.bertie.nc.us/commissioners/meetings/2026/meetings.html",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: listing address names the year (2026); update it in January."
+   ],
+   "discovered_at": "2026-12-11T21:18:43+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Brunswick County",
+   "state": "NC",
+   "county": "Brunswick",
+   "kind": "county",
+   "website": "http://www.brunsco.net",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://brunswickconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://brunswickconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://brunswickconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://brunswickconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://brunswickconc.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://brunswickconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-09-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:19:35+00:00",
+   "attribute_townships": true,
+   "tenant": "brunswickconc"
+  },
+  {
+   "town": "Buncombe County",
+   "state": "NC",
+   "county": "Buncombe",
+   "kind": "county",
+   "website": "https://www.buncombenc.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://buncombeconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://buncombeconc.portal.civicclerk.com",
+     "n_recent": 13,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:18:07+00:00",
+   "attribute_townships": true,
+   "tenant": "buncombeconc"
+  },
+  {
+   "town": "Burke County",
+   "state": "NC",
+   "county": "Burke",
+   "kind": "county",
+   "website": "https://www.burkenc.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.burkenc.org/AgendaCenter/Board-of-Adjustment-3"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.burkenc.org/AgendaCenter/Planning-Board-4"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://burkeconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.burkenc.org/AgendaCenter/Planning-Board-4",
+     "n_recent": 4,
+     "latest": "2026-11-12"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://burkeconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.burkenc.org/AgendaCenter/Board-of-Adjustment-3",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:17+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus",
+    "civicclerk"
+   ],
+   "tenant": "burkeconc"
+  },
+  {
+   "town": "Caldwell County",
+   "state": "NC",
+   "county": "Caldwell",
+   "kind": "county",
+   "website": "https://www.caldwellcountync.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://caldwellconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://caldwellconc.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-10-26"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:26+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "caldwellconc"
+  },
+  {
+   "town": "Camden County",
+   "state": "NC",
+   "county": "Camden",
+   "kind": "county",
+   "website": "https://www.camdencountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://camdenconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://camdenconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://camdenconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://camdenconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-10-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://camdenconc.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://camdenconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-11-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:18:56+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "camdenconc"
+  },
+  {
+   "town": "Carteret County",
+   "state": "NC",
+   "county": "Carteret",
+   "kind": "county",
+   "website": "https://www.carteretcountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/County-Commissioners-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "1",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/Planning-Commission-1"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/Zoning-Board-of-Adjustment-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/Planning-Commission-1",
+     "n_recent": 2,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/County-Commissioners-3",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.carteretcountync.gov/AgendaCenter/Zoning-Board-of-Adjustment-2",
+     "n_recent": 4,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:19:37+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Caswell County",
+   "state": "NC",
+   "county": "Caswell",
+   "kind": "county",
+   "website": "https://www.caswellcountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.caswellcountync.gov/government",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.caswellcountync.gov/government",
+     "n_recent": 11,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:18:59+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cherokee County",
+   "state": "NC",
+   "county": "Cherokee",
+   "kind": "county",
+   "website": "https://www.cherokeecounty-nc.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.cherokeecounty-nc.gov/AgendaCenter/Board-of-Commissioners-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.cherokeecounty-nc.gov/AgendaCenter/Board-of-Commissioners-4",
+     "n_recent": 2,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:19:12+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Chowan County",
+   "state": "NC",
+   "county": "Chowan",
+   "kind": "county",
+   "website": "https://www.chowancounty-nc.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.chowancounty-nc.gov/index.asp?SEC=8106AE8A-513C-4BE8-B9D2-C07406585A23&DE=A52D2516-6C1A-40DD-8D81-ED012BF12544",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board Meeting Notice/Agenda",
+     "board_key": "planning_board",
+     "url": "https://www.chowancounty-nc.gov/index.asp?SEC=8106AE8A-513C-4BE8-B9D2-C07406585A23&DE=2B72024D-7B0A-4D8C-80EA-71EEDBCC2299",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC?\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board Meeting Notice/Agenda",
+     "source": "agenda_page",
+     "url": "https://www.chowancounty-nc.gov/index.asp?SEC=8106AE8A-513C-4BE8-B9D2-C07406585A23&DE=2B72024D-7B0A-4D8C-80EA-71EEDBCC2299",
+     "n_recent": 19,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.chowancounty-nc.gov/index.asp?SEC=8106AE8A-513C-4BE8-B9D2-C07406585A23&DE=A52D2516-6C1A-40DD-8D81-ED012BF12544",
+     "n_recent": 2,
+     "latest": "2026-11-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:21:54+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cleveland County",
+   "state": "NC",
+   "county": "Cleveland",
+   "kind": "county",
+   "website": "https://www.clevelandcounty.com/main/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.clevelandcounty.com/main/government/board_of_county_commissioners/agendas___minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.clevelandcounty.com/main/government/board_of_county_commissioners/agendas___minutes.php",
+     "n_recent": 1,
+     "latest": "2026-09-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T21:19:43+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Columbus County",
+   "state": "NC",
+   "county": "Columbus",
+   "kind": "county",
+   "website": "https://www.columbusco.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.columbusco.org/agendas-and-minutes",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.columbusco.org/agendas-and-minutes",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:19:47+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Craven County",
+   "state": "NC",
+   "county": "Craven",
+   "kind": "county",
+   "website": "https://www.cravencountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.cravencountync.gov/AgendaCenter/Board-of-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.cravencountync.gov/AgendaCenter/Board-of-Commissioners-2",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:31+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Cumberland County",
+   "state": "NC",
+   "county": "Cumberland",
+   "kind": "county",
+   "website": "https://www.co.cumberland.nc.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://cumberlandconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://cumberlandconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Joint Planning Board",
+     "board_key": "planning_board",
+     "url": "https://cumberlandconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Joint Planning Board",
+     "source": "civicclerk",
+     "url": "https://cumberlandconc.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://cumberlandconc.portal.civicclerk.com",
+     "n_recent": 30,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://cumberlandconc.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:05+00:00",
+   "attribute_townships": true,
+   "tenant": "cumberlandconc"
+  },
+  {
+   "town": "Davie County",
+   "state": "NC",
+   "county": "Davie",
+   "kind": "county",
+   "website": "https://www.daviecountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://davieconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://davieconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://davieconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://davieconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-10-27"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://davieconc.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://davieconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:47+00:00",
+   "attribute_townships": true,
+   "tenant": "davieconc"
+  },
+  {
+   "town": "Duplin County",
+   "state": "NC",
+   "county": "Duplin",
+   "kind": "county",
+   "website": "https://www.duplinnc.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://duplinconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://duplinconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:55+00:00",
+   "attribute_townships": true,
+   "tenant": "duplinconc"
+  },
+  {
+   "town": "Durham County",
+   "state": "NC",
+   "county": "Durham",
+   "kind": "county",
+   "website": "https://dconc.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://dconc.gov/Board-of-Commissioners/Meetings-and-Announcements/Agendas-and-Minutes1",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://dconc.gov/Board-of-Commissioners/Meetings-and-Announcements/Agendas-and-Minutes1",
+     "n_recent": 7,
+     "latest": "2026-10-26"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:27+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Granville County",
+   "state": "NC",
+   "county": "Granville",
+   "kind": "county",
+   "website": "https://www.granvillecounty.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://granvilleconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://granvilleconc.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:20:52+00:00",
+   "attribute_townships": true,
+   "tenant": "granvilleconc"
+  },
+  {
+   "town": "Greene County",
+   "state": "NC",
+   "county": "Greene",
+   "kind": "county",
+   "website": "https://greenecountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://greeneconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://greeneconc.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: zoning_board_of_appeals listing left out: the listing is a single hearing notice post, not a page that keeps updating."
+   ],
+   "discovered_at": "2026-12-11T21:21:01+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "greeneconc"
+  },
+  {
+   "town": "Halifax County",
+   "state": "NC",
+   "county": "Halifax",
+   "kind": "county",
+   "website": "https://www.halifaxnc.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://halifaxconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://halifaxconc.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:21:44+00:00",
+   "attribute_townships": true,
+   "tenant": "halifaxconc"
+  },
+  {
+   "town": "Henderson County",
+   "state": "NC",
+   "county": "Henderson",
+   "kind": "county",
+   "website": "http://www.hendersoncountync.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hendersoncountync.gov/meetings",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.hendersoncountync.gov/meetings",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+adjustment|\\bBOA\\b|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|equalization|tax|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC?\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|planning\\s+board|planning\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hendersoncountync.gov/meetings",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.hendersoncountync.gov/meetings",
+     "n_recent": 2,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: planning_board listing left out: the listing is a single special-meeting post, not a page that keeps updating."
+   ],
+   "discovered_at": "2026-12-11T21:24:26+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Jackson County",
+   "state": "NC",
+   "county": "Jackson",
+   "kind": "county",
+   "website": "https://www.jacksonnc.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.jacksonnc.org/AgendaCenter/Board-of-Commissioners-3"
+    },
+    {
+     "board": "Jackson County Planning Board",
+     "board_key": "planning_board",
+     "category_id": "8",
+     "url": "https://www.jacksonnc.org/AgendaCenter/Jackson-County-Planning-Board-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Jackson County Planning Board",
+     "source": "civicplus",
+     "url": "https://www.jacksonnc.org/AgendaCenter/Jackson-County-Planning-Board-8",
+     "n_recent": 7,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.jacksonnc.org/AgendaCenter/Board-of-Commissioners-3",
+     "n_recent": 15,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:22:12+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Jones County",
+   "state": "NC",
+   "county": "Jones",
+   "kind": "county",
+   "website": "https://jonescountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://jonesconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://jonesconc.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:21:49+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "jonesconc"
+  },
+  {
+   "town": "Macon County",
+   "state": "NC",
+   "county": "Macon",
+   "kind": "county",
+   "website": "http://www.maconnc.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.maconcountync.gov/AgendaCenter/Board-of-County-Commissioners-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.maconcountync.gov/AgendaCenter/Board-of-County-Commissioners-7",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:23:43+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Madison County",
+   "state": "NC",
+   "county": "Madison",
+   "kind": "county",
+   "website": "https://www.madisoncountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.madisoncountync.gov/government/meeting_notices_and_agendas.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.madisoncountync.gov/government/meeting_notices_and_agendas.php",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:22:17+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Montgomery County",
+   "state": "NC",
+   "county": "Montgomery",
+   "kind": "county",
+   "website": "http://www.montgomery-county.com",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://montgomeryconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://montgomeryconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://montgomeryconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-11-23"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://montgomeryconc.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:22:23+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "montgomeryconc"
+  },
+  {
+   "town": "Moore County",
+   "state": "NC",
+   "county": "Moore",
+   "kind": "county",
+   "website": "https://www.moorecountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://mooreconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://mooreconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://mooreconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://mooreconc.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:46+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "mooreconc"
+  },
+  {
+   "town": "Pender County",
+   "state": "NC",
+   "county": "Pender",
+   "kind": "county",
+   "website": "https://www.pendercountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://penderconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://penderconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://penderconc.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-11-04"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://penderconc.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:11+00:00",
+   "attribute_townships": true,
+   "tenant": "penderconc"
+  },
+  {
+   "town": "Polk County",
+   "state": "NC",
+   "county": "Polk",
+   "kind": "county",
+   "website": "https://www.polknc.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://polkconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://polkconc.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:03+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "polkconc"
+  },
+  {
+   "town": "Randolph County",
+   "state": "NC",
+   "county": "Randolph",
+   "kind": "county",
+   "website": "http://www.co.randolph.nc.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://randolphconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://randolphconc.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://randolphconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://randolphconc.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://randolphconc.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://randolphconc.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-11-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:25:18+00:00",
+   "attribute_townships": true,
+   "tenant": "randolphconc"
+  },
+  {
+   "town": "Rowan County",
+   "state": "NC",
+   "county": "Rowan",
+   "kind": "county",
+   "website": "https://www.rowancountync.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.rowancountync.gov/1272/Planning-Board",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC?\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://rowancountync.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.rowancountync.gov/1272/Planning-Board",
+     "n_recent": 4,
+     "latest": "2026-11-23"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://rowancountync.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:27:42+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk",
+    "agenda_page"
+   ],
+   "tenant": "rowancountync"
+  },
+  {
+   "town": "Sampson County",
+   "state": "NC",
+   "county": "Sampson",
+   "kind": "county",
+   "website": "https://www.sampsoncountync.gov/Home",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.sampsoncountync.gov/Government/Board-of-Commissioners/Agendas-and-Minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.sampsoncountync.gov/Government/Board-of-Commissioners/Agendas-and-Minutes",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:53+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Stanly County",
+   "state": "NC",
+   "county": "Stanly",
+   "kind": "county",
+   "website": "http://www.co.stanly.nc.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://stanlyconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://stanlyconc.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:46+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "stanlyconc"
+  },
+  {
+   "town": "Swain County",
+   "state": "NC",
+   "county": "Swain",
+   "kind": "county",
+   "website": "https://www.swaincountync.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.swaincountync.gov/commissioners/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.swaincountync.gov/commissioners/",
+     "n_recent": 2,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:59+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Transylvania County",
+   "state": "NC",
+   "county": "Transylvania",
+   "kind": "county",
+   "website": "https://www.transylvaniacounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.transylvaniacounty.org/meetings",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|\\bBOC\\b|\\bBOCC\\b|town\\s+council|city\\s+council|board\\s+of\\s+aldermen|\\bregular\\s+meeting|\\bwork\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|equalization)|school\\s+board|social\\s+services|\\bABC\\s+board|alcoholic\\s+beverage|library\\s+board|tourism|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+board|planning\\s+commission|board\\s+of\\s+adjustment|\\bBOA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.transylvaniacounty.org/meetings",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:24:57+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wayne County",
+   "state": "NC",
+   "county": "Wayne",
+   "kind": "county",
+   "website": "https://www.waynegov.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (North Carolina, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://wayneconc.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://wayneconc.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T21:25:59+00:00",
+   "attribute_townships": true,
+   "tenant": "wayneconc"
+  }
+ ]
+}
