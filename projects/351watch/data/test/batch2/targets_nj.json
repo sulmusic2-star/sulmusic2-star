@@ -1,0 +1,408 @@
+{
+ "state": "NJ",
+ "generated": "2026-12-11T17:44:29+00:00",
+ "to_discover": [
+  "Atlantic County",
+  "Bergen County",
+  "Burlington County",
+  "Camden County",
+  "Cape May County",
+  "Cumberland County",
+  "Essex County",
+  "Gloucester County",
+  "Hudson County",
+  "Hunterdon County",
+  "Mercer County",
+  "Middlesex County",
+  "Monmouth County",
+  "Morris County",
+  "Ocean County",
+  "Passaic County",
+  "Salem County",
+  "Somerset County",
+  "Sussex County",
+  "Union County",
+  "Warren County"
+ ],
+ "rows": [
+  {
+   "town": "Atlantic County",
+   "state": "NJ",
+   "county": "Atlantic",
+   "kind": "county",
+   "fips": "34001",
+   "website": "https://www.atlanticcountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Bergen County",
+   "state": "NJ",
+   "county": "Bergen",
+   "kind": "county",
+   "fips": "34003",
+   "website": "https://bergencountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "legistar",
+    "vendors": "legistar=https://cobergennj.legistar.com/Calendar.aspx"
+   },
+   "legistar_client": "cobergennj",
+   "attribute_townships": true
+  },
+  {
+   "town": "Burlington County",
+   "state": "NJ",
+   "county": "Burlington",
+   "kind": "county",
+   "fips": "34005",
+   "website": "https://www.burlingtoncountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Camden County",
+   "state": "NJ",
+   "county": "Camden",
+   "kind": "county",
+   "fips": "34007",
+   "website": "https://www.camdencounty.com/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Cape May County",
+   "state": "NJ",
+   "county": "Cape May",
+   "kind": "county",
+   "fips": "34009",
+   "website": "http://www.co.cape-may.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Cumberland County",
+   "state": "NJ",
+   "county": "Cumberland",
+   "kind": "county",
+   "fips": "34011",
+   "website": "http://www.co.cumberland.nj.us/content/159/3747.aspx",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "slow_crawl_ok",
+    "platform_or_block": "crawl_delay_over_cap",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Essex County",
+   "state": "NJ",
+   "county": "Essex",
+   "kind": "county",
+   "fips": "34013",
+   "website": "http://www.essex-countynj.org/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "cloudflare_challenge",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Gloucester County",
+   "state": "NJ",
+   "county": "Gloucester",
+   "kind": "county",
+   "fips": "34015",
+   "website": "https://www.gloucestercountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Hudson County",
+   "state": "NJ",
+   "county": "Hudson",
+   "kind": "county",
+   "fips": "34017",
+   "website": "https://www.hcnj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Hunterdon County",
+   "state": "NJ",
+   "county": "Hunterdon",
+   "kind": "county",
+   "fips": "34019",
+   "website": "https://www.co.hunterdon.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicclerk",
+    "vendors": "civicclerk=https://hunterdonconj.portal.civicclerk.com/"
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Mercer County",
+   "state": "NJ",
+   "county": "Mercer",
+   "kind": "county",
+   "fips": "34021",
+   "website": "http://www.mercercounty.org/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Middlesex County",
+   "state": "NJ",
+   "county": "Middlesex",
+   "kind": "county",
+   "fips": "34023",
+   "website": "https://www.middlesexcountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Monmouth County",
+   "state": "NJ",
+   "county": "Monmouth",
+   "kind": "county",
+   "fips": "34025",
+   "website": "https://www.co.monmouth.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Morris County",
+   "state": "NJ",
+   "county": "Morris",
+   "kind": "county",
+   "fips": "34027",
+   "website": "http://www.co.morris.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Ocean County",
+   "state": "NJ",
+   "county": "Ocean",
+   "kind": "county",
+   "fips": "34029",
+   "website": "https://www.co.ocean.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Passaic County",
+   "state": "NJ",
+   "county": "Passaic",
+   "kind": "county",
+   "fips": "34031",
+   "website": "https://www.passaiccountynj.org/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Salem County",
+   "state": "NJ",
+   "county": "Salem",
+   "kind": "county",
+   "fips": "34033",
+   "website": "https://www.salemcountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "slow_crawl_ok",
+    "platform_or_block": "crawl_delay_over_cap",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Somerset County",
+   "state": "NJ",
+   "county": "Somerset",
+   "kind": "county",
+   "fips": "34035",
+   "website": "https://www.somersetcountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Sussex County",
+   "state": "NJ",
+   "county": "Sussex",
+   "kind": "county",
+   "fips": "34037",
+   "website": "https://www.sussex.nj.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Union County",
+   "state": "NJ",
+   "county": "Union",
+   "kind": "county",
+   "fips": "34039",
+   "website": "https://ucnj.org/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  },
+  {
+   "town": "Warren County",
+   "state": "NJ",
+   "county": "Warren",
+   "kind": "county",
+   "fips": "34041",
+   "website": "https://www.warrencountynj.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "akamai_403",
+    "vendors": ""
+   },
+   "attribute_townships": true
+  }
+ ]
+}

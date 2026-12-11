@@ -1,10 +1,11 @@
-// AgendaPing state reader: starts the batch-1 container once and keeps its results in R2.
+// AgendaPing state reader: starts the all-states container once and keeps its results in R2.
 //
 // - The hourly cron asks the StateReader Durable Object to run. It starts the container when this RUN_ID has
 //   not finished and is not running, and gives up after MAX_ATTEMPTS failed starts.
 // - The container sends its files to https://results.state-reader.internal/<name>; the Durable Object routes
 //   that address to ResultsGateway, which writes them to R2 at states/<RUN_ID>/<name>. Nothing else is
-//   routed back into the Worker, and the Worker sends no email, Slack or other alerts.
+//   routed back into the Worker, and the Worker sends no email, Slack or other alerts. A GET to the same
+//   address returns a file stored earlier in this run, so a restarted container picks up where it stopped.
 // - GET /status shows the run's state and the per-state report (counts only).
 import { DurableObject, WorkerEntrypoint } from "cloudflare:workers";
 
@@ -16,8 +17,13 @@ export class ResultsGateway extends WorkerEntrypoint {
   async fetch(request) {
     const url = new URL(request.url);
     const name = url.pathname.replace(/^\/+/, "");
-    if (request.method !== "PUT" || url.hostname !== RESULTS_HOST || !NAME_OK.test(name) || name.includes("..")) {
+    if (!["PUT", "GET"].includes(request.method) || url.hostname !== RESULTS_HOST || !NAME_OK.test(name)
+        || name.includes("..")) {
       return new Response("not allowed", { status: 403 });
+    }
+    if (request.method === "GET") {
+      const obj = await this.env.STORE.get(`states/${this.env.RUN_ID}/${name}`);
+      return obj ? new Response(obj.body, { status: 200 }) : new Response("not found", { status: 404 });
     }
     const body = await request.arrayBuffer();
     if (body.byteLength > MAX_BYTES) return new Response("too large", { status: 413 });
@@ -46,7 +52,7 @@ export class StateReader extends DurableObject {
       image: container.images.base,
       instance: "standard-1",
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
-      env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES },
+      env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES },
     });
     const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger };
     await this.save(next);
@@ -72,9 +78,12 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/status") {
       const run = await reader(env).state();
-      const obj = await env.STORE.get(`states/${env.RUN_ID}/report.json`);
-      const report = obj ? await obj.json() : null;
-      return Response.json({ run_id: env.RUN_ID, states: env.STATES, run, report });
+      const reports = {};
+      for (const b of String(env.BATCHES || "1").split(",")) {
+        const obj = await env.STORE.get(`states/${env.RUN_ID}/batch${b.trim()}/report.json`);
+        reports[`batch${b.trim()}`] = obj ? await obj.json() : null;
+      }
+      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports });
     }
     return new Response("AgendaPing state reader. GET /status for the current run.\n", { status: 200 });
   },

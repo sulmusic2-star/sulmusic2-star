@@ -1,0 +1,310 @@
+{
+ "state": "NV",
+ "generated": "2026-12-11T17:44:30+00:00",
+ "to_discover": [
+  "Churchill County",
+  "Clark County",
+  "Douglas County",
+  "Elko County",
+  "Esmeralda County",
+  "Eureka County",
+  "Humboldt County",
+  "Lander County",
+  "Lincoln County",
+  "Lyon County",
+  "Mineral County",
+  "Nye County",
+  "Pershing County",
+  "Storey County",
+  "Washoe County",
+  "White Pine County",
+  "Carson City"
+ ],
+ "rows": [
+  {
+   "town": "Churchill County",
+   "state": "NV",
+   "county": "Churchill",
+   "kind": "county",
+   "fips": "32001",
+   "website": "https://www.churchillcountynv.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Clark County",
+   "state": "NV",
+   "county": "Clark",
+   "kind": "county",
+   "fips": "32003",
+   "website": "https://www.clarkcountynv.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "legistar",
+    "vendors": "legistar=https://clark.legistar.com/Calendar.aspx"
+   },
+   "legistar_client": "clark"
+  },
+  {
+   "town": "Douglas County",
+   "state": "NV",
+   "county": "Douglas",
+   "kind": "county",
+   "fips": "32005",
+   "website": "https://www.douglascountynv.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=https://douglascountynv.granicus.com/ViewPublisher.php?view_id=1;iqm2=http://douglascountynv.iqm2.com/Citizens/Default.aspx"
+   }
+  },
+  {
+   "town": "Elko County",
+   "state": "NV",
+   "county": "Elko",
+   "kind": "county",
+   "fips": "32007",
+   "website": "https://elkocountynv.net",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=https://elkocounty.granicus.com/ViewPublisher.php?view_id=5"
+   }
+  },
+  {
+   "town": "Esmeralda County",
+   "state": "NV",
+   "county": "Esmeralda",
+   "kind": "county",
+   "fips": "32009",
+   "website": "https://www.accessesmeralda.com",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "robots_disallow",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Eureka County",
+   "state": "NV",
+   "county": "Eureka",
+   "kind": "county",
+   "fips": "32011",
+   "website": "http://www.co.eureka.nv.us",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Humboldt County",
+   "state": "NV",
+   "county": "Humboldt",
+   "kind": "county",
+   "fips": "32013",
+   "website": "https://www.humboldtcountynv.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=https://hcnv.granicus.com/ViewPublisher.php?view_id=1"
+   }
+  },
+  {
+   "town": "Lander County",
+   "state": "NV",
+   "county": "Lander",
+   "kind": "county",
+   "fips": "32015",
+   "website": "https://www.landercountynv.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=https://landercountynv.granicus.com/ViewPublisher.php?view_id=1"
+   }
+  },
+  {
+   "town": "Lincoln County",
+   "state": "NV",
+   "county": "Lincoln",
+   "kind": "county",
+   "fips": "32017",
+   "website": "https://lincolncountynv.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Lyon County",
+   "state": "NV",
+   "county": "Lyon",
+   "kind": "county",
+   "fips": "32019",
+   "website": "https://www.lyon-county.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Mineral County",
+   "state": "NV",
+   "county": "Mineral",
+   "kind": "county",
+   "fips": "32021",
+   "website": "http://mineralcountynv.us",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Nye County",
+   "state": "NV",
+   "county": "Nye",
+   "kind": "county",
+   "fips": "32023",
+   "website": "https://www.nyecountynv.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=http://nyecounty.granicus.com/ViewPublisher.php?view_id=4"
+   }
+  },
+  {
+   "town": "Pershing County",
+   "state": "NV",
+   "county": "Pershing",
+   "kind": "county",
+   "fips": "32027",
+   "website": "https://www.pershingcounty.net",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Storey County",
+   "state": "NV",
+   "county": "Storey",
+   "kind": "county",
+   "fips": "32029",
+   "website": "https://www.storeycounty.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Washoe County",
+   "state": "NV",
+   "county": "Washoe",
+   "kind": "county",
+   "fips": "32031",
+   "website": "https://www.washoecounty.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "legistar",
+    "vendors": "legistar=https://washoe-nv.legistar.com/DepartmentDetail.aspx?ID=30765&GUID=4B8B322D-C2C5-48F3-899F-45F45D87C758&Mode=MainBody;iqm2=http://renocitynv.iqm2.com/C"
+   },
+   "legistar_client": "washoe-nv"
+  },
+  {
+   "town": "White Pine County",
+   "state": "NV",
+   "county": "White Pine",
+   "kind": "county",
+   "fips": "32033",
+   "website": "https://www.whitepinecounty.net",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Carson City",
+   "state": "NV",
+   "county": "Carson City",
+   "kind": "county",
+   "fips": "32510",
+   "website": null,
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 3 statewide county list; county boards first"
+  }
+ ]
+}

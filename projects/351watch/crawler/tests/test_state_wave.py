@@ -1,0 +1,213 @@
+"""Batches 2 to 4 (every other state): board names, place lists, website checks and gating. Offline.
+
+    cd projects/351watch/crawler && python3 -m unittest tests.test_state_wave
+"""
+
+import csv
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+CRAWLER = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(CRAWLER))
+sys.path.insert(0, str(CRAWLER / "experiments"))
+
+import state_wave as W  # noqa: E402
+from watch351 import state_profiles as sp  # noqa: E402
+from watch351.boards import STATE_BOARD_PATTERNS, classify_board  # noqa: E402
+from watch351.discover_sites import BOARD_NAME, BOARD_RX, default_label, slug_hint  # noqa: E402
+
+LIVE = ("MI", "VA", "MD", "OH", "NY")
+
+
+def matches(st, key, label):
+    inc, exc = BOARD_RX[st][key]
+    return bool(re.search(inc, label, re.I)) and not re.search(exc, label, re.I)
+
+
+class Coverage(unittest.TestCase):
+    def test_every_state_in_a_batch(self):
+        ranked = set(sp.PROFILES) - {"OH", "MI", "PA", "GA", "NC", "IN"}
+        in_batches = {s for sts in W.BATCHES.values() for s in sts}
+        self.assertEqual(ranked, in_batches)
+        self.assertEqual(len(sp.PROFILES), 51)          # 50 states and DC
+        self.assertEqual(sum(len(v) for v in W.BATCHES.values()), 45)
+
+    def test_patterns_compile(self):
+        for st in sp.ALL_STATES:
+            if st in ("MA", "RI"):
+                continue
+            for key in ("select_board", "planning_board", "zoning_board_of_appeals"):
+                inc, exc = BOARD_RX[st][key]
+                re.compile(inc, re.I), re.compile(exc, re.I), re.compile(BOARD_NAME[st][key], re.I)
+                re.compile(slug_hint(st, key), re.I)
+
+
+class BoardNames(unittest.TestCase):
+    CASES = [
+        ("TX", "select_board", "Commissioners Court Regular Session"), ("TX", "select_board", "Commissioners' Court"),
+        ("KY", "select_board", "Fiscal Court Meeting"), ("LA", "select_board", "Police Jury"),
+        ("LA", "select_board", "Parish Council Agenda"), ("AR", "select_board", "Quorum Court"),
+        ("DE", "select_board", "Levy Court"), ("IL", "select_board", "County Board Meeting"),
+        ("AK", "select_board", "Borough Assembly"), ("OR", "select_board", "County Court"),
+        ("WI", "planning_board", "Planning and Zoning Committee"), ("IL", "planning_board", "Regional Planning Commission"),
+        ("FL", "planning_board", "Local Planning Agency"), ("NV", "planning_board", "Town Advisory Board"),
+        ("TN", "planning_board", "Regional Planning Commission"), ("IA", "planning_board", "Planning and Zoning Commission"),
+        ("WA", "zoning_board_of_appeals", "Hearing Examiner"), ("CA", "zoning_board_of_appeals", "Zoning Administrator"),
+        ("TX", "zoning_board_of_appeals", "Zoning Board of Adjustment"), ("NH", "zoning_board_of_appeals",
+                                                                          "Zoning Board of Adjustment"),
+        ("VT", "zoning_board_of_appeals", "Development Review Board"), ("NH", "select_board", "Select Board"),
+    ]
+    NOT = [
+        ("TX", "select_board", "Board of Health"), ("FL", "select_board", "School Board"),
+        ("CO", "planning_board", "Regional Transportation Planning"), ("MN", "planning_board", "Finance Committee"),
+        ("WA", "zoning_board_of_appeals", "Building Code Appeals"), ("KS", "select_board", "Board of Equalization"),
+    ]
+
+    def test_names(self):
+        for st, key, label in self.CASES:
+            self.assertTrue(matches(st, key, label), (st, key, label))
+        for st, key, label in self.NOT:
+            self.assertFalse(matches(st, key, label), (st, key, label))
+
+    def test_classifier(self):
+        self.assertEqual(classify_board("Commissioners Court", "TX"), "select_board")
+        self.assertEqual(classify_board("Board of County Commissioners", "FL"), "select_board")
+        self.assertEqual(classify_board("Board of Commissioners", "GA"), "select_board")
+        self.assertEqual(classify_board("Fiscal Court", "KY"), "select_board")
+        self.assertEqual(classify_board("Planning and Zoning Committee", "WI"), "planning_board")
+        self.assertIsNone(classify_board("County Board Finance Committee", "IL"))
+
+    def test_live_states_unchanged(self):
+        # the live states and Massachusetts / Rhode Island keep their hand-written patterns (or the defaults)
+        for st in LIVE:
+            self.assertNotIn(st, sp.GENERATED)
+            self.assertNotIn(st, sp.CLASSIFIED)
+        for st in ("MA", "RI"):
+            self.assertNotIn(st, BOARD_RX)
+            self.assertNotIn(st, STATE_BOARD_PATTERNS)
+        self.assertEqual(classify_board("Fiscal Court"), None)    # no state: Massachusetts callers unchanged
+
+    def test_labels(self):
+        self.assertEqual(default_label("TX", "county", "select_board"), "Commissioners Court")
+        self.assertEqual(default_label("KY", "county", "select_board"), "Fiscal Court")
+        self.assertEqual(default_label("WI", "county", "planning_board"), "Planning and Zoning Committee")
+        self.assertEqual(default_label("NH", "town", "zoning_board_of_appeals"), "Zoning Board of Adjustment")
+
+
+SUB_EST_HEADER = ["SUMLEV", "STATE", "COUNTY", "PLACE", "COUSUB", "CONCIT", "PRIMGEO_FLAG", "FUNCSTAT", "NAME",
+                  "STNAME", "ESTIMATESBASE2020", "POPESTIMATE2020", "POPESTIMATE2021", "POPESTIMATE2022",
+                  "POPESTIMATE2023", "POPESTIMATE2024"]
+
+
+def sub_est(rows):
+    f = tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, newline="")
+    w = csv.writer(f)
+    w.writerow(SUB_EST_HEADER)
+    for sumlev, state, county, place, cousub, funcstat, name, pop in rows:
+        w.writerow([sumlev, state, county, place, cousub, "00000", "0", funcstat, name, "", pop, pop, pop, pop, pop, pop])
+    f.close()
+    return Path(f.name)
+
+
+class Places(unittest.TestCase):
+    def test_clean_place(self):
+        self.assertEqual(W.clean_place("Salt Lake City city"), ("Salt Lake City", "city"))
+        self.assertEqual(W.clean_place("Princeton municipality"), ("Princeton", "municipality"))
+        self.assertEqual(W.clean_place("Nashville-Davidson metropolitan government (balance)"),
+                         ("Nashville-Davidson", "city"))
+        self.assertEqual(W.clean_place("Dover town"), ("Dover", "town"))
+
+    def test_sub_est(self):
+        path = sub_est([
+            ("162", "48", "000", "35000", "00000", "A", "Houston city", "2390000"),
+            ("162", "48", "000", "99999", "00000", "A", "Smallville city", "4000"),
+            ("162", "48", "000", "88888", "00000", "S", "Some CDP", "90000"),
+            ("157", "48", "201", "35000", "00000", "A", "Houston city", "2000000"),
+            ("162", "06", "000", "44000", "00000", "A", "Los Angeles city", "3800000"),
+            ("061", "33", "011", "00000", "45140", "A", "Manchester city", "116000"),
+            ("162", "33", "000", "45140", "00000", "A", "Manchester city", "116000"),
+            ("061", "33", "011", "00000", "12345", "A", "Bedford town", "23000"),
+        ])
+        tx = W.sub_est_places("TX", path, 50_000, False)
+        self.assertEqual([p["name"] for p in tx], ["Houston"])
+        self.assertEqual(tx[0]["fips"], "4835000")
+        nh = W.sub_est_places("NH", path, 5_000, True)
+        self.assertEqual(sorted(p["name"] for p in nh), ["Bedford", "Manchester"])
+        self.assertEqual(next(p for p in nh if p["name"] == "Manchester")["sumlev"], "162")
+
+    def test_counties(self):
+        self.assertEqual(len(W.fips_counties("TX")), 254)
+        self.assertEqual(len(W.fips_counties("DE")), 3)
+        ak = W.fips_counties("AK")
+        self.assertTrue(ak and all(re.search("Borough|Municipality", c["name"]) for c in ak))
+        self.assertNotIn("Kalawao County", [c["name"] for c in W.fips_counties("HI")])
+        self.assertNotIn("Kings County", [c["name"] for c in W.fips_counties("NY")])
+
+    def test_build_state(self):
+        rows, todo = W.build_state("TX", [], None, [{"name": "Houston", "kind": "city", "pop": 2_390_000,
+                                                     "fips": "4835000"}])
+        self.assertEqual(len(rows), 255)
+        self.assertIn("Houston", todo)
+        self.assertIn("Harris County", todo)
+        harris = next(r for r in rows if r["town"] == "Harris County")
+        self.assertEqual((harris["kind"], harris["fips"], harris["website"]), ("county", "48201", None))
+        # New Hampshire: towns, no counties
+        rows, todo = W.build_state("NH", [], None, [{"name": "Bedford", "kind": "town", "pop": 23_000, "fips": "3312345"}])
+        self.assertEqual([r["town"] for r in rows], ["Bedford"])
+
+    def test_existing_rows_kept(self):
+        existing = [{"town": "Fairfax County", "kind": "county", "automated": True, "website": "https://x"},
+                    {"town": "Alexandria", "kind": "city", "automated": False, "website": "https://y"}]
+        rows, todo = W.build_state("VA", [], existing, None)
+        self.assertEqual(rows[0], existing[0])
+        self.assertNotIn("Fairfax County", todo)            # read already
+        self.assertIn("Alexandria", todo)                   # not read yet: discovered again
+        self.assertNotIn("Alexandria city", [r["town"] for r in rows])   # the Census county-equivalent is the same place
+        rows, todo = W.build_state("MA", [], existing, [{"name": "Boston", "kind": "city", "pop": 1, "fips": "1"}])
+        self.assertEqual((len(rows), todo), (2, []))        # complete: counted only
+
+    def test_vermont_unorganized_skipped(self):
+        rows, todo = W.build_state("VT", [], [{"town": "Avery's Gore", "kind": "gore"},
+                                              {"town": "Barre", "kind": "city"}], None)
+        self.assertEqual(todo, ["Barre"])
+
+
+class Websites(unittest.TestCase):
+    def test_guesses(self):
+        g = W.guesses({"town": "St. Clair County", "county": "St. Clair", "state": "AL", "kind": "county"})
+        self.assertIn("https://stclaircountyal.gov/", g)
+        self.assertTrue(all(u.startswith("https://") for u in g))
+        g = W.guesses({"town": "Jefferson Parish", "county": "Jefferson", "state": "LA", "kind": "county"})
+        self.assertIn("https://jeffersonparish.gov/", g)
+        g = W.guesses({"town": "Boise", "state": "ID", "kind": "city"})
+        self.assertIn("https://www.cityofboise.org/", g)
+
+    def test_names_place(self):
+        row = {"town": "Ada County", "state": "ID", "kind": "county"}
+        self.assertTrue(W.names_place("Welcome to Ada County, Idaho", row, "Idaho"))
+        self.assertFalse(W.names_place("Welcome to Ada County, Oklahoma", row, "Idaho"))
+        self.assertFalse(W.names_place("Domain for sale", row, "Idaho"))
+
+    def test_resolve_prefers_wikidata(self):
+        row = {"town": "Ada County", "state": "ID", "kind": "county", "fips": "16001", "website": None}
+        out = W.resolve_row(None, row, "Idaho", {"16001": "https://adacounty.id.gov/"})
+        self.assertEqual(out["website"], "https://adacounty.id.gov/")
+        self.assertIn("Wikidata", out["website_source"])
+
+
+class Gating(unittest.TestCase):
+    def test_outputs_outside_data(self):
+        for b in W.BATCHES:
+            self.assertEqual(W.test_dir(b).parent.name, "test")
+        self.assertIn('"gated": True', Path(W.__file__).read_text().replace("'", '"'))
+
+    def test_towns_doc_gated(self):
+        doc = W.towns_doc("TX", 2, [])
+        self.assertTrue(doc["gated"])
+
+
+if __name__ == "__main__":
+    unittest.main()

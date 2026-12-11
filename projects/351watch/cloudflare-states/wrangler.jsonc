@@ -1,4 +1,5 @@
-// AgendaPing state reader (batch 1: OH, MI, PA, GA, NC, IN) on Cloudflare Containers.
+// AgendaPing state reader on Cloudflare Containers: batch 1 (OH, MI, PA, GA, NC, IN), then batches 2 to 4
+// (every other state, ranked by what is at stake; crawler/experiments/state_wave.py).
 // A separate Worker from the site: it never touches the site, the daily crawl routines, DNS or alerts.
 // Deployed from the repository by Workers Builds (branch claude/agenda-ahead-states):
 //   root directory  projects/351watch
@@ -15,9 +16,11 @@
   // hourly check: the first one after deploy starts the run; later ones do nothing once it has finished
   "triggers": { "crons": ["17 * * * *"] },
   "vars": {
-    "RUN_ID": "batch1-2026-12",
+    "RUN_ID": "allstates-2026-12",
     "STATES": "OH,MI,PA,GA,NC,IN",
-    "MAX_ATTEMPTS": "2"
+    "BATCHES": "1,2,3,4",
+    // a restarted run resumes from the files already in R2
+    "MAX_ATTEMPTS": "4"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "containers": [

@@ -1,0 +1,230 @@
+{
+ "generated": "2026-12-11T17:47:01+00:00",
+ "batch": 2,
+ "states": {
+  "VA": {
+   "state": "VA",
+   "places": 174,
+   "counties": 95,
+   "discovered": 174,
+   "read": 108,
+   "counties_read": 63,
+   "not_read": {
+    "vendor_blocked": 13,
+    "waf_block": 11,
+    "crawl_delay_exceeds_cap": 2,
+    "unreachable": 12,
+    "robots_disallow": 2,
+    "bot_challenge": 8,
+    "no_recent_agendas": 8,
+    "http_error": 1,
+    "documents_blocked": 2,
+    "no_agendas_found": 2,
+    "document_store": 2,
+    "js_only": 3
+   },
+   "census_buckets": {
+    "vendor_closed": 9,
+    "blocked": 18,
+    "slow_crawl_ok": 2,
+    "no_agenda_found": 15,
+    "generic_hand_listing": 9,
+    "unreachable": 11,
+    "stock_adapter": 29,
+    "agenda_links_no_recent_date": 2
+   },
+   "cities_and_towns": 79,
+   "no_website": 0
+  },
+  "TX": {
+   "state": "TX",
+   "places": 254,
+   "counties": 254,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 254
+   },
+   "census_buckets": {
+    "generic_hand_listing": 55,
+    "no_agenda_found": 110,
+    "agenda_links_no_recent_date": 25,
+    "blocked": 17,
+    "vendor_closed": 17,
+    "stock_adapter": 21,
+    "new_adapter_open": 4,
+    "unreachable": 2,
+    "slow_crawl_ok": 3
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "IL": {
+   "state": "IL",
+   "places": 102,
+   "counties": 102,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 102
+   },
+   "census_buckets": {
+    "blocked": 11,
+    "no_agenda_found": 30,
+    "generic_hand_listing": 23,
+    "unreachable": 17,
+    "agenda_links_no_recent_date": 3,
+    "stock_adapter": 10,
+    "vendor_closed": 2,
+    "slow_crawl_ok": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 6
+  },
+  "NY": {
+   "state": "NY",
+   "places": 167,
+   "counties": 61,
+   "discovered": 114,
+   "read": 92,
+   "counties_read": 8,
+   "not_read": {
+    "bot_challenge": 7,
+    "vendor_blocked": 4,
+    "vendor_robots_disallow": 2,
+    "tls_error": 1,
+    "no_agendas_online": 5,
+    "undecodable_response": 1,
+    "documents_blocked": 1,
+    "waf_block": 1,
+    "not_checked": 53
+   },
+   "census_buckets": {},
+   "cities_and_towns": 106,
+   "no_website": 53
+  },
+  "WI": {
+   "state": "WI",
+   "places": 72,
+   "counties": 72,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 72
+   },
+   "census_buckets": {
+    "no_agenda_found": 13,
+    "unreachable": 12,
+    "blocked": 21,
+    "stock_adapter": 11,
+    "generic_hand_listing": 9,
+    "agenda_links_no_recent_date": 3,
+    "slow_crawl_ok": 1,
+    "vendor_closed": 2
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "UT": {
+   "state": "UT",
+   "places": 29,
+   "counties": 29,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 29
+   },
+   "census_buckets": {
+    "stock_adapter": 6,
+    "unreachable": 5,
+    "generic_hand_listing": 4,
+    "new_adapter_open": 1,
+    "no_agenda_found": 7,
+    "agenda_links_no_recent_date": 2,
+    "blocked": 2,
+    "slow_crawl_ok": 1,
+    "vendor_closed": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "CA": {
+   "state": "CA",
+   "places": 58,
+   "counties": 58,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 58
+   },
+   "census_buckets": {},
+   "cities_and_towns": 0,
+   "no_website": 58
+  },
+  "MD": {
+   "state": "MD",
+   "places": 40,
+   "counties": 23,
+   "discovered": 40,
+   "read": 30,
+   "counties_read": 17,
+   "not_read": {
+    "waf_block": 3,
+    "robots_disallow": 2,
+    "vendor_blocked": 3,
+    "unreachable": 2
+   },
+   "census_buckets": {
+    "stock_adapter": 5,
+    "no_agenda_found": 3,
+    "blocked": 4,
+    "vendor_closed": 4,
+    "unreachable": 2,
+    "agenda_links_no_recent_date": 1,
+    "generic_hand_listing": 4
+   },
+   "cities_and_towns": 17,
+   "no_website": 0
+  },
+  "NJ": {
+   "state": "NJ",
+   "places": 21,
+   "counties": 21,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 21
+   },
+   "census_buckets": {
+    "blocked": 7,
+    "stock_adapter": 4,
+    "no_agenda_found": 5,
+    "generic_hand_listing": 1,
+    "unreachable": 2,
+    "slow_crawl_ok": 2
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "FL": {
+   "state": "FL",
+   "places": 67,
+   "counties": 67,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 67
+   },
+   "census_buckets": {},
+   "cities_and_towns": 0,
+   "no_website": 67
+  }
+ }
+}

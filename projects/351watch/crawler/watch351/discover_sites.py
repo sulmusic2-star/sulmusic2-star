@@ -805,6 +805,22 @@ STATE_BOARD_LABELS.update({
 })
 
 
+# Every other state (2026-12 expansion): entries built from watch351/state_profiles.py. setdefault keeps every
+# hand-written entry above, so the live states (and Massachusetts and Rhode Island, which use the defaults)
+# behave as before.
+def _merge_profiles() -> None:
+    from watch351 import state_profiles as sp
+    for code in sp.GENERATED:
+        BOARD_RX.setdefault(code, sp.board_rx(code))
+        BOARD_NAME.setdefault(code, sp.board_name(code))
+        hints = sp.slug_hints(code)
+        if hints:
+            STATE_SLUG_HINTS.setdefault(code, hints)
+        STATE_BOARD_LABELS.setdefault(code, sp.labels(code))
+
+
+_merge_profiles()
+
 def default_label(state: str, kind: str | None, key: str) -> str:
     return STATE_BOARD_LABELS.get(state, {}).get(kind or "", {}).get(key) or BOARD_LABELS[key]
 

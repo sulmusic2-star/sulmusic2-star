@@ -6,7 +6,9 @@ RUN apt-get update \
 RUN pip install --no-cache-dir requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
 WORKDIR /app/projects/351watch
 COPY crawler ./crawler
-COPY data/towns_oh.json data/towns_mi.json data/neighbors.json ./data/
+COPY data/reference ./data/reference
+COPY data/towns_oh.json data/towns_mi.json data/towns_va.json data/towns_md.json data/towns_ny.json \
+     data/towns_ct.json data/towns_vt.json data/towns_ma_all.json data/towns_ri.json data/neighbors.json ./data/
 COPY cloudflare-states/census.csv /app/census.csv
 COPY cloudflare-states/run_batch.sh /app/run_batch.sh
 ENV BATCH1_CENSUS_CSV=/app/census.csv PYTHONUNBUFFERED=1

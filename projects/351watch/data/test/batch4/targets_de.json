@@ -1,0 +1,62 @@
+{
+ "state": "DE",
+ "generated": "2026-12-11T17:44:30+00:00",
+ "to_discover": [
+  "Kent County",
+  "New Castle County",
+  "Sussex County"
+ ],
+ "rows": [
+  {
+   "town": "Kent County",
+   "state": "DE",
+   "county": "Kent",
+   "kind": "county",
+   "fips": "10001",
+   "website": "https://www.kentcountyde.gov/Home",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 4 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "New Castle County",
+   "state": "DE",
+   "county": "New Castle",
+   "kind": "county",
+   "fips": "10003",
+   "website": "https://www.newcastlede.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 4 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "cloudflare_challenge",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Sussex County",
+   "state": "DE",
+   "county": "Sussex",
+   "kind": "county",
+   "fips": "10005",
+   "website": "https://sussexcountyde.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 4 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": "ecode360=https://ecode360.com/SU1223"
+   }
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "state": "UT",
+ "generated": "2026-12-11T17:44:29+00:00",
+ "to_discover": [
+  "Beaver County",
+  "Box Elder County",
+  "Cache County",
+  "Carbon County",
+  "Daggett County",
+  "Davis County",
+  "Duchesne County",
+  "Emery County",
+  "Garfield County",
+  "Grand County",
+  "Iron County",
+  "Juab County",
+  "Kane County",
+  "Millard County",
+  "Morgan County",
+  "Piute County",
+  "Rich County",
+  "Salt Lake County",
+  "San Juan County",
+  "Sanpete County",
+  "Sevier County",
+  "Summit County",
+  "Tooele County",
+  "Uintah County",
+  "Utah County",
+  "Wasatch County",
+  "Washington County",
+  "Wayne County",
+  "Weber County"
+ ],
+ "rows": [
+  {
+   "town": "Beaver County",
+   "state": "UT",
+   "county": "Beaver",
+   "kind": "county",
+   "fips": "49001",
+   "website": "https://www.beaver.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Box Elder County",
+   "state": "UT",
+   "county": "Box Elder",
+   "kind": "county",
+   "fips": "49003",
+   "website": "http://www.boxeldercounty.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "http_404",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Cache County",
+   "state": "UT",
+   "county": "Cache",
+   "kind": "county",
+   "fips": "49005",
+   "website": "https://www.cachecounty.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Carbon County",
+   "state": "UT",
+   "county": "Carbon",
+   "kind": "county",
+   "fips": "49007",
+   "website": "https://www.carbon.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "new_adapter_open",
+    "platform_or_block": "onbase",
+    "vendors": "onbase=https://onbase21.carbon.utah.gov/OnBaseAgendaOnline"
+   }
+  },
+  {
+   "town": "Daggett County",
+   "state": "UT",
+   "county": "Daggett",
+   "kind": "county",
+   "fips": "49009",
+   "website": "https://www.daggettcounty.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Davis County",
+   "state": "UT",
+   "county": "Davis",
+   "kind": "county",
+   "fips": "49011",
+   "website": "https://www.co.davis.ut.us",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Duchesne County",
+   "state": "UT",
+   "county": "Duchesne",
+   "kind": "county",
+   "fips": "49013",
+   "website": "https://duchesne.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Emery County",
+   "state": "UT",
+   "county": "Emery",
+   "kind": "county",
+   "fips": "49015",
+   "website": "https://emery.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "agenda_links_no_recent_date",
+    "platform_or_block": "agenda links, no Aug26+ date seen",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Garfield County",
+   "state": "UT",
+   "county": "Garfield",
+   "kind": "county",
+   "fips": "49017",
+   "website": "https://www.garfield.utah.gov/Home",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Grand County",
+   "state": "UT",
+   "county": "Grand",
+   "kind": "county",
+   "fips": "49019",
+   "website": "https://www.grandcountyutah.net/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicclerk",
+    "vendors": "civicclerk=https://grandcountyut.portal.civicclerk.com/event/2996/overview"
+   }
+  },
+  {
+   "town": "Iron County",
+   "state": "UT",
+   "county": "Iron",
+   "kind": "county",
+   "fips": "49021",
+   "website": "https://ironcountyut.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "agenda_links_no_recent_date",
+    "platform_or_block": "agenda links, no Aug26+ date seen",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Juab County",
+   "state": "UT",
+   "county": "Juab",
+   "kind": "county",
+   "fips": "49023",
+   "website": "http://www.co.juab.ut.us",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Kane County",
+   "state": "UT",
+   "county": "Kane",
+   "kind": "county",
+   "fips": "49025",
+   "website": "https://kane.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicplus_agendacenter",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Millard County",
+   "state": "UT",
+   "county": "Millard",
+   "kind": "county",
+   "fips": "49027",
+   "website": "http://www.millardcounty.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Morgan County",
+   "state": "UT",
+   "county": "Morgan",
+   "kind": "county",
+   "fips": "49029",
+   "website": "http://www.morgan-county.net",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Piute County",
+   "state": "UT",
+   "county": "Piute",
+   "kind": "county",
+   "fips": "49031",
+   "website": "http://piutecounty.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "http_403",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Rich County",
+   "state": "UT",
+   "county": "Rich",
+   "kind": "county",
+   "fips": "49033",
+   "website": "https://www.richcounty.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Salt Lake County",
+   "state": "UT",
+   "county": "Salt Lake",
+   "kind": "county",
+   "fips": "49035",
+   "website": "https://www.saltlakecounty.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicclerk",
+    "vendors": "civicclerk=https://saltlakecounty.portal.civicclerk.com/?category_id=26"
+   }
+  },
+  {
+   "town": "San Juan County",
+   "state": "UT",
+   "county": "San Juan",
+   "kind": "county",
+   "fips": "49037",
+   "website": "http://www.sanjuancounty.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "slow_crawl_ok",
+    "platform_or_block": "crawl_delay_over_cap",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Sanpete County",
+   "state": "UT",
+   "county": "Sanpete",
+   "kind": "county",
+   "fips": "49039",
+   "website": "https://www.sanpetecountyutah.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Sevier County",
+   "state": "UT",
+   "county": "Sevier",
+   "kind": "county",
+   "fips": "49041",
+   "website": "https://www.sevier.utah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Summit County",
+   "state": "UT",
+   "county": "Summit",
+   "kind": "county",
+   "fips": "49043",
+   "website": "https://www.summitcountyutah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "vendor_closed",
+    "platform_or_block": "granicus",
+    "vendors": "granicus=https://summitcounty.granicus.com/ViewPublisher.php?view_id=1"
+   }
+  },
+  {
+   "town": "Tooele County",
+   "state": "UT",
+   "county": "Tooele",
+   "kind": "county",
+   "fips": "49045",
+   "website": "https://www.tooeleco.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Uintah County",
+   "state": "UT",
+   "county": "Uintah",
+   "kind": "county",
+   "fips": "49047",
+   "website": "https://www.co.uintah.ut.us/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "no_agenda_found",
+    "platform_or_block": "no agenda listing found in 7 pages",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Utah County",
+   "state": "UT",
+   "county": "Utah",
+   "kind": "county",
+   "fips": "49049",
+   "website": "https://www.utahcounty.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Wasatch County",
+   "state": "UT",
+   "county": "Wasatch",
+   "kind": "county",
+   "fips": "49051",
+   "website": "https://www.wasatchcounty.gov",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "stock_adapter",
+    "platform_or_block": "civicclerk",
+    "vendors": "civicclerk=https://wasatchcout.portal.civicclerk.com/event/1853/files"
+   }
+  },
+  {
+   "town": "Washington County",
+   "state": "UT",
+   "county": "Washington",
+   "kind": "county",
+   "fips": "49053",
+   "website": "http://www.washco.state.ut.us",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "unreachable",
+    "platform_or_block": "robots_unreachable(5xx/timeout)",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Wayne County",
+   "state": "UT",
+   "county": "Wayne",
+   "kind": "county",
+   "fips": "49055",
+   "website": "http://www.waynecountyutah.org",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "blocked",
+    "platform_or_block": "robots_disallow",
+    "vendors": ""
+   }
+  },
+  {
+   "town": "Weber County",
+   "state": "UT",
+   "county": "Weber",
+   "kind": "county",
+   "fips": "49057",
+   "website": "https://webercountyutah.gov/",
+   "selection_group": "county",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
+   "selection_reason": "batch 2 statewide county list; county boards first",
+   "website_source": "October county census (Wikidata)",
+   "census_oct_2026": {
+    "bucket": "generic_hand_listing",
+    "platform_or_block": "site pages (recent agenda links)",
+    "vendors": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "generated": "2026-12-11T17:47:01+00:00",
+ "batch": 3,
+ "states": {
+  "MA": {
+   "state": "MA",
+   "places": 351,
+   "counties": 0,
+   "discovered": 351,
+   "read": 243,
+   "counties_read": 0,
+   "not_read": {
+    "agendas_stale_or_undated": 14,
+    "bot_challenge": 50,
+    "waf_block": 11,
+    "js_only": 9,
+    "robots_disallow_site": 6,
+    "vendor_blocked": 3,
+    "no_adapter": 6,
+    "no_agenda_listing_found": 4,
+    "crawl_delay_exceeds_cap": 2,
+    "vendor_robots_disallow": 3
+   },
+   "census_buckets": {},
+   "cities_and_towns": 351,
+   "no_website": 0
+  },
+  "MN": {
+   "state": "MN",
+   "places": 87,
+   "counties": 87,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 87
+   },
+   "census_buckets": {
+    "generic_hand_listing": 7,
+    "stock_adapter": 26,
+    "unreachable": 7,
+    "no_agenda_found": 13,
+    "slow_crawl_ok": 2,
+    "blocked": 22,
+    "agenda_links_no_recent_date": 6,
+    "vendor_closed": 4
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "AZ": {
+   "state": "AZ",
+   "places": 15,
+   "counties": 15,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 15
+   },
+   "census_buckets": {
+    "blocked": 7,
+    "vendor_closed": 4,
+    "generic_hand_listing": 1,
+    "no_agenda_found": 2,
+    "slow_crawl_ok": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "IA": {
+   "state": "IA",
+   "places": 99,
+   "counties": 99,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 99
+   },
+   "census_buckets": {
+    "unreachable": 22,
+    "blocked": 17,
+    "generic_hand_listing": 10,
+    "agenda_links_no_recent_date": 18,
+    "no_agenda_found": 25,
+    "stock_adapter": 6,
+    "vendor_closed": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "KY": {
+   "state": "KY",
+   "places": 120,
+   "counties": 120,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 120
+   },
+   "census_buckets": {
+    "no_agenda_found": 48,
+    "blocked": 16,
+    "unreachable": 38,
+    "generic_hand_listing": 8,
+    "stock_adapter": 5,
+    "agenda_links_no_recent_date": 1,
+    "slow_crawl_ok": 3
+   },
+   "cities_and_towns": 0,
+   "no_website": 2
+  },
+  "NV": {
+   "state": "NV",
+   "places": 17,
+   "counties": 17,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 17
+   },
+   "census_buckets": {
+    "generic_hand_listing": 3,
+    "stock_adapter": 5,
+    "vendor_closed": 5,
+    "blocked": 1,
+    "unreachable": 1,
+    "no_agenda_found": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 1
+  },
+  "NM": {
+   "state": "NM",
+   "places": 33,
+   "counties": 33,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 33
+   },
+   "census_buckets": {
+    "blocked": 6,
+    "no_agenda_found": 7,
+    "generic_hand_listing": 8,
+    "stock_adapter": 5,
+    "unreachable": 5,
+    "new_adapter_open": 1,
+    "vendor_closed": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "OR": {
+   "state": "OR",
+   "places": 36,
+   "counties": 36,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 36
+   },
+   "census_buckets": {},
+   "cities_and_towns": 0,
+   "no_website": 36
+  },
+  "WA": {
+   "state": "WA",
+   "places": 39,
+   "counties": 39,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 39
+   },
+   "census_buckets": {},
+   "cities_and_towns": 0,
+   "no_website": 39
+  },
+  "CO": {
+   "state": "CO",
+   "places": 64,
+   "counties": 64,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 64
+   },
+   "census_buckets": {
+    "unreachable": 13,
+    "stock_adapter": 20,
+    "blocked": 13,
+    "slow_crawl_ok": 2,
+    "no_agenda_found": 8,
+    "vendor_closed": 4,
+    "new_adapter_open": 2,
+    "generic_hand_listing": 3,
+    "agenda_links_no_recent_date": 1
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  },
+  "SC": {
+   "state": "SC",
+   "places": 46,
+   "counties": 46,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 46
+   },
+   "census_buckets": {
+    "no_agenda_found": 12,
+    "blocked": 14,
+    "generic_hand_listing": 8,
+    "agenda_links_no_recent_date": 4,
+    "unreachable": 3,
+    "vendor_closed": 2,
+    "stock_adapter": 3
+   },
+   "cities_and_towns": 0,
+   "no_website": 0
+  }
+ }
+}

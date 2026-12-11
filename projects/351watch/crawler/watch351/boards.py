@@ -154,6 +154,15 @@ STATE_BOARD_PATTERNS: dict[str, dict[str, tuple[str, str]]] = {
 }
 
 
+def _merge_state_profiles() -> None:
+    """Every expansion state's names (watch351/state_profiles.py); hand-written states are kept as they are."""
+    from watch351 import state_profiles as sp
+    for code in sp.CLASSIFIED:
+        STATE_BOARD_PATTERNS.setdefault(code, sp.classify_patterns(code))
+
+
+_merge_state_profiles()
+
 def classify_board(name: str, state: str | None = None) -> str | None:
     """Return the board key for a category/board name, or None if it is not
     one of the boards 351 Watch tracks. `state` adds that state's aliases
