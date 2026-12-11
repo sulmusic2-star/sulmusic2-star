@@ -4,13 +4,13 @@ Checked 2026-12-11 against the daily crawl's own files on claude/massachusetts-m
 (data/state/town_health.json and data/state/runs/2026-12-11.json).
 
 - Every place read through the Legistar web API (webapi.legistar.com, no key) returns HTTP 403 on its events list.
-  Last good read 2026-12-06 for 11 of them; Somerville and Baltimore City failed from today's run.
+  Last good read 2026-12-06 for 9 of them; Somerville and Baltimore City failed from today's run.
 - Places: Boston and Somerville MA; Baltimore City, Prince George's County, Rockville MD; Yonkers NY;
-  Alexandria, Hampton, Harrisonburg, Richmond, Vienna VA. 13 places.
+  Alexandria, Hampton, Harrisonburg, Richmond, Vienna VA. 11 places.
 - Cause not confirmed. All at once on one host looks like a change on Granicus's side (a key now required, or
   automated readers refused). Until we know, treat it as a deliberate block: no other Legistar host, no browser
   workaround. Asking Granicus for a key or permission is an outside contact and needs Timothy's yes.
-- Effect on coverage: the 646 "monitored" places include these 13. With the other 9 failing places in
+- Effect on coverage: the 646 "monitored" places include these 11. With the other 9 failing places in
   town_health, about 624 read cleanly today.
 
 ## Public sources on the places' own sites (found by search 2026-12-11; not yet tried by the reader)
