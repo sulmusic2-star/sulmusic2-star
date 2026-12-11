@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Agenda Ahead//Meeting//EN
+PRODID:-//AgendaPing//Meeting//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
@@ -30,10 +30,10 @@ SUMMARY:York County Board of Supervisors: Discusses solar and battery stora
 LOCATION:York County\, VA
 DESCRIPTION:• Discusses solar and battery storage rules (no vote listed).
  \n\nAgenda: https://yorkcova.api.civicclerk.com/v1/Meetings/GetMeetingFile
- Stream(fileId=5646\,plainText=false)\nPage: https://agendaahead.vercel.app
- /m/york-county-board-of-supervisors-2026-12-15\nConfirm the time and place
-  with the town\; agendas can change.
-URL:https://agendaahead.vercel.app/m/york-county-board-of-supervisors-2026-
- 12-15
+ Stream(fileId=5646\,plainText=false)\nPage: https://agendaping.pulse-track
+ er.workers.dev/m/york-county-board-of-supervisors-2026-12-15\nConfirm the 
+ time and place with the town\; agendas can change.
+URL:https://agendaping.pulse-tracker.workers.dev/m/york-county-board-of-sup
+ ervisors-2026-12-15
 END:VEVENT
 END:VCALENDAR

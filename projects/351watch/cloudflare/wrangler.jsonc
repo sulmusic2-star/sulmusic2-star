@@ -1,9 +1,9 @@
-// Agenda Ahead on Cloudflare Workers. Deployed from the repository by Workers Builds:
+// AgendaPing on Cloudflare Workers. Deployed from the repository by Workers Builds:
 //   root directory  projects/351watch
 //   build command   sh cloudflare/build.sh
 //   deploy command  npx wrangler@4 deploy -c cloudflare/wrangler.jsonc
 {
-  "name": "agenda-ahead",
+  "name": "agendaping",
   "main": "worker.mjs",
   "compatibility_date": "2025-09-01",
   "compatibility_flags": ["nodejs_compat"],

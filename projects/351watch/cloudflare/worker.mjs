@@ -1,4 +1,4 @@
-// Agenda Ahead on Cloudflare Workers: the static site comes from Workers Static Assets (../dist),
+// AgendaPing on Cloudflare Workers: the static site comes from Workers Static Assets (../dist),
 // and this worker runs the existing site/api handlers unchanged (Vercel-style req/res), with
 // private storage on R2 instead of Vercel Blob and the daily alert job on a cron trigger.
 //

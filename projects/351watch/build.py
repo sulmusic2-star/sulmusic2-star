@@ -44,11 +44,11 @@ DATA = ROOT / "data"
 # SITE_OUT=DIR writes the pages somewhere else (a preview build); the published site is site/.
 SITE = Path(os.environ["SITE_OUT"]) if os.environ.get("SITE_OUT") else ROOT / "site"
 GEO = ROOT / "geo"
-# Canonical base for links, sitemaps and canonical tags. Switches to https://agendaahead.com once the domain is live.
-BASE_URL = "https://agendaahead.vercel.app"
+# Canonical base for links, sitemaps and canonical tags: the Cloudflare address until agenda-ping.com is set up.
+BASE_URL = "https://agendaping.pulse-tracker.workers.dev"
 # The product name, used everywhere it appears (titles, wordmark, copy). A new name is being chosen;
 # change it here. The wordmark in styles.css (.brand) fits any short name.
-SITE_NAME = "Agenda Ahead"
+SITE_NAME = "AgendaPing"
 # Who runs the site (the owner's choice; still to come). While OWNER_NAME is the placeholder the line
 # isn't shown anywhere. OWNER_TOWN is optional ("Carver").
 OWNER_NAME = "OWNER_NAME_TBD"
@@ -547,7 +547,7 @@ PLAIN_AG = [
     (r"\bATM\b", "Annual Town Meeting"),
     (r"\bSTM\b", "Special Town Meeting"),
     (r"\bs\. 3\b", "§ 3"),
-    (r"Found by the (?:351 Watch|Agenda Ahead) agenda scan\.", "From the town’s posted agenda."),
+    (r"Found by the (?:351 Watch|Agenda Ahead|AgendaPing) agenda scan\.", "From the town’s posted agenda."),
     (r"\bSept\.?(?=\s\d)", "Sep"),
     (r"\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\.(?=\s\d)", r"\1"),
     (r"Seen on the town’s posted agenda\.", "From the town’s posted agenda."),
@@ -3117,13 +3117,13 @@ def ag_row(ctx, r, filters=False):
     src = abs_url(r.get("letter_url") or "")
     if r.get("record_type") == "court_ruling":
         citation = (f"{court_cite(r)}. {smart_quotes(r.get('summary') or '')}" + (f" Source: {src}." if src else "")
-                    + f" Via Agenda Ahead, {BASE_URL}/attorney-general/rulings.")
+                    + f" Via {SITE_NAME}, {BASE_URL}/attorney-general/rulings.")
     else:
         citation = (f"{town}, MA, {r.get('article') or what}: {r.get('outcome') or 'pending'}"
                     + (f" by the Massachusetts Attorney General, case {r['case_number']}{r.get('letter_note') or ''}" if r.get("case_number") else "")
                     + (f", {fmt_date(r['decision_date'])}" if len(r.get("decision_date") or "") == 10 else "")
                     + f". {smart_quotes(r.get('summary') or '')}"
-                    + (f" Source: {src}." if src else "") + f" Via Agenda Ahead, {BASE_URL}/attorney-general/rulings.")
+                    + (f" Source: {src}." if src else "") + f" Via {SITE_NAME}, {BASE_URL}/attorney-general/rulings.")
     if r.get("date_note"):  # "decided between Sep 14 and Sep 22": the caveat travels with the pasted citation
         citation = citation.replace(f", {fmt_date(r['decision_date'])}.", f", {fmt_date(r['decision_date'])} ({r['date_note']}).", 1)
     cite_btn = f' <button type="button" class="link-btn cite" data-copy="{e(citation)}" hidden>Copy citation</button>'
@@ -6635,7 +6635,7 @@ def build_data_center_ledger(ctx):
         citation = (f"{town}, {st}: {r.get('measure') or 'measure'} on data centers, {label[r['status']].lower()}"
                     + (f" ({cite_dates})" if cite_dates else "") + f". {smart_quotes(r.get('summary') or '')} "
                     f"Sources: {' | '.join(abs_url(u) for u in (r.get('sources') or []))}. "
-                    f"Agenda Ahead data-center ledger, {BASE_URL}/attorney-general/data-centers#{rid}, checked {generated}.")
+                    f"{SITE_NAME} data-center ledger, {BASE_URL}/attorney-general/data-centers#{rid}, checked {generated}.")
         cite_btn = f'<button type="button" class="link-btn cite" data-copy="{e(citation)}" hidden>Copy citation</button>'
         # the next meeting with a data-center item in this town, from the same agendas as Coming up
         nxt = next((m for m in upcoming_meetings(ctx, f"{st}:{town}")

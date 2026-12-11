@@ -8,7 +8,7 @@ export const CANONICAL_BASE = 'https://351watch-sulmusic2-4637s-projects.vercel.
 
 // The product name in messages, feeds and emails: one default here, or the SITE_NAME env var.
 // Templates use this constant, never a literal name.
-export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'Agenda Ahead';
+export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'AgendaPing';
 
 export const TOPICS = {
   battery_storage: 'Battery storage',
