@@ -1,56 +1,50 @@
 {
  "by_state": {
   "MA": {
-   "new_documents": 284,
-   "new_hits": 141,
-   "towns_attempted": 243,
-   "towns_succeeded": 240
-  },
-  "MD": {
-   "new_documents": 7,
-   "new_hits": 2,
-   "towns_attempted": 30,
-   "towns_succeeded": 28
+   "new_documents": 5,
+   "new_hits": 20,
+   "towns_attempted": 24,
+   "towns_succeeded": 24
   },
   "MI": {
-   "new_documents": 51,
-   "new_hits": 120,
-   "towns_attempted": 101,
-   "towns_succeeded": 99
+   "new_documents": 2,
+   "new_hits": 0,
+   "towns_attempted": 6,
+   "towns_succeeded": 5
   },
   "NY": {
-   "new_documents": 38,
-   "new_hits": 16,
-   "towns_attempted": 92,
-   "towns_succeeded": 87
+   "new_documents": 1,
+   "new_hits": 2,
+   "towns_attempted": 3,
+   "towns_succeeded": 3
   },
   "OH": {
-   "new_documents": 10,
-   "new_hits": 2,
-   "towns_attempted": 33,
-   "towns_succeeded": 32
+   "new_documents": 0,
+   "new_hits": 0,
+   "towns_attempted": 1,
+   "towns_succeeded": 1
   },
   "RI": {
-   "new_documents": 53,
-   "new_hits": 27,
-   "towns_attempted": 39,
-   "towns_succeeded": 39
+   "new_documents": 0,
+   "new_hits": 0,
+   "towns_attempted": 8,
+   "towns_succeeded": 8
   },
   "VA": {
-   "new_documents": 54,
-   "new_hits": 84,
-   "towns_attempted": 108,
-   "towns_succeeded": 102
+   "new_documents": 0,
+   "new_hits": 0,
+   "towns_attempted": 4,
+   "towns_succeeded": 4
   }
  },
  "date": "2026-12-11",
- "document_errors": 11,
- "documents_already_indexed": 3213,
+ "document_errors": 1,
+ "documents_already_indexed": 313,
  "documents_deferred": 0,
- "documents_listed": 3723,
+ "documents_listed": 378,
  "documents_needing_ocr": 0,
- "documents_rematched": 0,
- "documents_retried": 2,
+ "documents_rematched": 56,
+ "documents_retried": 0,
  "documents_too_large": [
   {
    "error": "too large (53128537 > 41943040 bytes): https://www.bedfordma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2788",
@@ -121,27 +115,6 @@
    "state": "MA",
    "town": "Westport",
    "url": "https://www.westport-ma.com/Documents/Departments/Planning/Agendas And Minutes/2026/Packets/Packet 2026-10-20.pdf"
-  },
-  {
-   "error": "too large (215650287 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_11102026-2355",
-   "meeting_date": "2026-11-10",
-   "state": "MD",
-   "town": "City of College Park",
-   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_11102026-2355"
-  },
-  {
-   "error": "too large (63441232 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2359",
-   "meeting_date": "2026-12-01",
-   "state": "MD",
-   "town": "City of College Park",
-   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2359"
-  },
-  {
-   "error": "too large (59302705 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2365",
-   "meeting_date": "2026-12-01",
-   "state": "MD",
-   "town": "City of College Park",
-   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2365"
   },
   {
    "error": "too large (156225594 > 41943040 bytes): https://cms2.revize.com/revize/bedford/NOV PC Packet.pdf",
@@ -557,182 +530,34 @@
    "url": "https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-9b5fc19ddd514cfd8666232bf1efb4c6.pdf"
   }
  ],
- "duration_seconds": 2094.0,
+ "duration_seconds": 216.3,
  "errors": [
   {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "MA:Boston"
+   "error": "listing agenda_page: listing https://howelltownshipmi.org/board-of-trustees/ returned HTTP 403",
+   "town": "MI:Howell Township"
   },
   {
-   "error": "listing generic: listing https://www.dunstable-ma.gov/planning-board returned HTTP 404",
-   "town": "MA:Dunstable"
+   "error": "listing agenda_page: listing https://howelltownshipmi.org/planning-commission/ returned HTTP 403",
+   "town": "MI:Howell Township"
   },
   {
-   "error": "listing generic: listing https://www.dunstable-ma.gov/conservation-commission returned HTTP 404",
-   "town": "MA:Dunstable"
-  },
-  {
-   "error": "document: extract failed (content-type application/msword): https://www.saugus-ma.gov/AgendaCenter/ViewFile/Agenda/_11192026-1510",
-   "town": "MA:Saugus"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "MA:Somerville"
-  },
-  {
-   "error": "listing generic: listing https://www.swanseama.gov/government/planning_board/agendas___minutes.php returned HTTP 404",
-   "town": "MA:Swansea"
-  },
-  {
-   "error": "listing generic: listing https://www.swanseama.gov/departments/zoning_board_of_appeals/meeting_minutes.php returned HTTP 404",
-   "town": "MA:Swansea"
-  },
-  {
-   "error": "listing generic: listing https://www.swanseama.gov/departments/conservation_commission/agendas___minutes.php returned HTTP 404",
-   "town": "MA:Swansea"
-  },
-  {
-   "error": "listing generic: listing https://www.swanseama.gov/government/board_of_selectmen/agendas___minutes.php returned HTTP 404",
-   "town": "MA:Swansea"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "MD:Baltimore City"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "MD:City of Rockville"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "MD:Prince George's County"
-  },
-  {
-   "error": "document: too large (72483716 > 41943040 bytes): https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_12142026-2390",
-   "town": "MI:Brighton Township"
-  },
-  {
-   "error": "document: HTTP 403: https://meetings.municode.com/adaHtmlDocument/index?cc=HAMBURGTMI&me=3cea83f2fba3470b9401425e17455684&ip=False",
-   "town": "MI:Hamburg Township"
-  },
-  {
-   "error": "document: HTTP 403: https://meetings.municode.com/adaHtmlDocument/index?cc=HAMBURGTMI&me=3cea83f2fba3470b9401425e17455684&ip=True",
-   "town": "MI:Hamburg Township"
-  },
-  {
-   "error": "listing agenda_page: listing https://lasalletwpmi.com/township-minutes/ returned HTTP 500",
-   "town": "MI:LaSalle Township"
-  },
-  {
-   "error": "listing agenda_page: listing https://macontwp.com/planning-commission-meetings/ returned HTTP 403",
-   "town": "MI:Macon Township"
-  },
-  {
-   "error": "listing agenda_page: listing https://summerfieldtwpmonroemi.gov/boar-of-trustees-meeting-agenda-september-21st/ returned HTTP 404",
-   "town": "MI:Summerfield Township"
-  },
-  {
-   "error": "document: https://cms4files1.revize.com/summitmi/DEC 8 2026 AGENDA.docx",
-   "town": "MI:Summit Township"
-  },
-  {
-   "error": "listing agenda_page: https://www.alleganyco.gov/meeting-minutes/: HTTPSConnectionPool(host='www.alleganyco.gov', port=443): Read timed out. (read timeout=45)",
-   "town": "NY:Allegany County"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
-   "town": "NY:Campbell"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
-   "town": "NY:Campbell"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
-   "town": "NY:Campbell"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.townofmoreau.org/townboard_agenda.asp returned HTTP 404",
-   "town": "NY:Moreau"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.townofmoreau.org/planningboard_agenda.asp returned HTTP 404",
-   "town": "NY:Moreau"
-  },
-  {
-   "error": "listing agenda_page: listing https://www.townofmoreau.org/zoningboard_agenda.asp returned HTTP 404",
-   "town": "NY:Moreau"
-  },
-  {
-   "error": "document: extract failed (content-type application/msword): https://cmm.compassweb.dev/files/9983ea6c-03fb-4f00-b72c-68687866a2fd/view",
-   "town": "NY:Ripley"
-  },
-  {
-   "error": "listing generic_ny: listing https://stanfordny.gov/advisory-committees/town-laws/minsagenda/agenda-archives/ returned HTTP 404",
-   "town": "NY:Stanford"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "NY:Yonkers"
-  },
-  {
-   "error": "document: https://webgen1files1.revize.com/berlintwpoh/BZA Agenda 12-17-2026.docx",
-   "town": "OH:Berlin Township"
-  },
-  {
-   "error": "listing agenda_page: https://unioncountydarbytwp.com/ (crawl-delay 30.0s above the 20 s cap)",
-   "town": "OH:Darby Township"
+   "error": "listing agenda_page: listing https://howelltownshipmi.org/zoning-board-of-appeals/ returned HTTP 403",
+   "town": "MI:Howell Township"
   },
   {
    "error": "document: https://cms9files.revize.com/buckinghamcounty/December 14, 2026 agenda.docx",
    "town": "VA:Buckingham County"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "VA:City of Alexandria"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "VA:City of Hampton"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "VA:City of Harrisonburg"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "VA:City of Richmond"
-  },
-  {
-   "error": "document: too large (43497480 > 41943040 bytes): https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/meeting-materials/2026/December8-Final-Board-Package.pdf",
-   "town": "VA:Fairfax County"
-  },
-  {
-   "error": "document: too large (49588386 > 41943040 bytes): https://kingandqueenco.net/wp-content/uploads/2026/12/2026-12-14-Board-of-Supervisors-Meeting-Packet.pdf",
-   "town": "VA:King and Queen County"
-  },
-  {
-   "error": "listing legistar: Legistar events HTTP 403",
-   "town": "VA:Town of Vienna"
-  },
-  {
-   "error": "document: too large (113222321 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-9b5fc19ddd514cfd8666232bf1efb4c6.pdf",
-   "town": "VA:Town of Warrenton"
-  },
-  {
-   "error": "listing agenda_page: listing https://meetings.municode.com/PublishPage/index?cid=WYTHEVILVA&ppid=dd3e12be-0db5-4371-8a7b-41369f93e324&p=1 returned HTTP 403",
-   "town": "VA:Town of Wytheville"
   }
  ],
- "errors_total": 41,
- "finished": "2026-12-11T12:41:04+00:00",
- "hits_current": 4769,
+ "errors_total": 4,
+ "finished": "2026-12-11T19:33:35+00:00",
+ "hits_current": 4783,
  "index": {
   "by_state": {
-   "MA": 6604,
+   "MA": 6608,
    "MD": 296,
-   "MI": 729,
-   "NY": 1007,
+   "MI": 731,
+   "NY": 1008,
    "OH": 265,
    "RI": 826,
    "VA": 865
@@ -740,62 +565,55 @@
   "by_status": {
    "error": 118,
    "needs_ocr": 15,
-   "ok": 10161,
-   "replaced": 298
+   "ok": 10167,
+   "replaced": 299
   },
   "by_text_source": {
    "docx": 102,
    "html": 549,
    "none": 128,
-   "ocr": 2031,
-   "pdf": 7782
+   "ocr": 2032,
+   "pdf": 7788
   },
-  "documents": 10592,
-  "hits": 5368,
-  "pruned": 27,
+  "documents": 10599,
+  "hits": 5379,
+  "pruned": 1,
   "towns": 624,
-  "with_hits": 2230
+  "with_hits": 2233
  },
  "network": {
   "bytes_by_purpose": {
-   "document": 616747180,
-   "listing": 236141899,
-   "robots": 1956291
+   "document": 229946774,
+   "listing": 72559516
   },
-  "cache_hits": 109,
-  "errors": 36,
-  "requests": 2736,
+  "cache_hits": 42,
+  "errors": 3,
+  "requests": 210,
   "requests_by_purpose": {
-   "document": 579,
-   "listing": 1534,
-   "robots": 623
+   "document": 74,
+   "listing": 136
   },
-  "robots_blocked": 3,
+  "robots_blocked": 1,
   "slow_host_documents": {}
  },
- "new_alert_items": 291,
+ "new_alert_items": 17,
  "new_alert_items_by_topic": {
-  "40b_comprehensive_permit": 17,
-  "battery_storage": 38,
-  "clean_energy_siting": 32,
-  "data_center": 84,
-  "moratorium": 30,
-  "solar": 70,
-  "wetlands_filing": 4,
-  "wireless_telecom": 18,
-  "zoning_amendment": 85
+  "40b_comprehensive_permit": 1,
+  "battery_storage": 2,
+  "data_center": 5,
+  "moratorium": 2,
+  "solar": 1,
+  "zoning_amendment": 10
  },
- "new_documents": 497,
- "new_hits": 392,
+ "new_documents": 8,
+ "new_hits": 22,
  "new_hits_by_topic": {
-  "40b_comprehensive_permit": 22,
-  "battery_storage": 57,
-  "clean_energy_siting": 33,
-  "data_center": 95,
-  "moratorium": 45,
-  "solar": 90,
-  "wireless_telecom": 20,
-  "zoning_amendment": 139
+  "40b_comprehensive_permit": 1,
+  "data_center": 2,
+  "moratorium": 1,
+  "solar": 5,
+  "wireless_telecom": 2,
+  "zoning_amendment": 12
  },
  "options": {
   "matcher_version": "ca9b9d486f",
@@ -805,44 +623,41 @@
   "tesseract": true,
   "workers": 16
  },
- "started": "2026-12-11T12:06:10+00:00",
+ "previous_runs_today": [
+  {
+   "duration_seconds": 2094.0,
+   "new_documents": 497,
+   "new_hits": 392,
+   "requests": 2736,
+   "started": "2026-12-11T12:06:10+00:00",
+   "states": [
+    "MA",
+    "MD",
+    "MI",
+    "NY",
+    "OH",
+    "RI",
+    "VA"
+   ],
+   "towns_attempted": 646,
+   "towns_succeeded": 627
+  }
+ ],
+ "started": "2026-12-11T19:29:58+00:00",
  "states": [
   "MA",
-  "MD",
   "MI",
   "NY",
   "OH",
   "RI",
   "VA"
  ],
- "towns_attempted": 646,
+ "towns_attempted": 46,
  "towns_failed": [
-  "MA:Boston",
-  "MA:Dunstable",
-  "MA:Swansea",
-  "MD:City of Rockville",
-  "MD:Prince George's County",
-  "MI:LaSalle Township",
-  "MI:Summerfield Township",
-  "NY:Allegany County",
-  "NY:Campbell",
-  "NY:Moreau",
-  "NY:Stanford",
-  "NY:Yonkers",
-  "OH:Darby Township",
-  "VA:City of Alexandria",
-  "VA:City of Hampton",
-  "VA:City of Harrisonburg",
-  "VA:City of Richmond",
-  "VA:Town of Vienna",
-  "VA:Town of Wytheville"
+  "MI:Howell Township"
  ],
- "towns_partial": [
-  "MA:Somerville",
-  "MD:Baltimore City",
-  "MI:Macon Township"
- ],
- "towns_succeeded": 627,
+ "towns_partial": [],
+ "towns_succeeded": 45,
  "window": {
   "end": "2027-04-10",
   "start": "2026-11-11"
