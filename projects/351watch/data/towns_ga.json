@@ -1,0 +1,2450 @@
+{
+ "_about": "Agenda Ahead Georgia rows: county boards read cleanly by the all-states reader (run allstates-2026-12, batch 1, counties only). Same row shape as towns_mi.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-11T20:28:28+00:00",
+ "state": "GA",
+ "promotion_note": "Added 2026-12-11 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / City Council": "select_board",
+  "Planning Commission / Planning and Zoning": "planning_board",
+  "Board of Zoning Appeals / Board of Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "count": 40,
+ "automated": 40,
+ "towns": [
+  {
+   "town": "Bacon County",
+   "state": "GA",
+   "county": "Bacon",
+   "kind": "county",
+   "website": "https://baconcounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://baconcounty.org/minutes-agendas.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://baconcounty.org/minutes-agendas.php",
+     "n_recent": 2,
+     "latest": "2026-09-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:18:18+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Baker County",
+   "state": "GA",
+   "county": "Baker",
+   "kind": "county",
+   "website": "https://www.bakercountyga.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.bakercountyga.com/minutes-and-agendas",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.bakercountyga.com/minutes-and-agendas",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:17:55+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Banks County",
+   "state": "GA",
+   "county": "Banks",
+   "kind": "county",
+   "website": "https://www.bankscountyga.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Banks County Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://bankscoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Banks County Commissioners Public Hearing",
+     "board_key": "select_board",
+     "url": "https://bankscoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Banks County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://bankscoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Banks County Planning Commission",
+     "source": "civicclerk",
+     "url": "https://bankscoga.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-10-06"
+    },
+    "select_board": {
+     "board": "Banks County Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://bankscoga.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:18:35+00:00",
+   "attribute_townships": true,
+   "tenant": "bankscoga"
+  },
+  {
+   "town": "Bibb County",
+   "state": "GA",
+   "county": "Bibb",
+   "kind": "county",
+   "website": "https://www.maconbibb.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://maconbibbcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://maconbibbcoga.portal.civicclerk.com",
+     "n_recent": 12,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:18:05+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "maconbibbcoga"
+  },
+  {
+   "town": "Bulloch County",
+   "state": "GA",
+   "county": "Bulloch",
+   "kind": "county",
+   "website": "https://bullochcounty.net/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://bullochcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://bullochcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicclerk",
+     "url": "https://bullochcoga.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-10-20"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://bullochcoga.portal.civicclerk.com",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:19:23+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "bullochcoga"
+  },
+  {
+   "town": "Butts County",
+   "state": "GA",
+   "county": "Butts",
+   "kind": "county",
+   "website": "https://buttscountyga.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://buttsco.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://buttsco.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:18:24+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "buttsco"
+  },
+  {
+   "town": "Carroll County",
+   "state": "GA",
+   "county": "Carroll",
+   "kind": "county",
+   "website": "https://www.carrollcountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Appeals (Community Development)",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://carrollcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://carrollcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning and Zoning (Community Development)",
+     "board_key": "planning_board",
+     "url": "https://carrollcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning (Community Development)",
+     "source": "civicclerk",
+     "url": "https://carrollcoga.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-11-17"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://carrollcoga.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Appeals (Community Development)",
+     "source": "civicclerk",
+     "url": "https://carrollcoga.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:20:07+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "carrollcoga"
+  },
+  {
+   "town": "Charlton County",
+   "state": "GA",
+   "county": "Charlton",
+   "kind": "county",
+   "website": "https://www.charltoncountyga.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://charltoncoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://charltoncoga.portal.civicclerk.com",
+     "n_recent": 14,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:19:25+00:00",
+   "attribute_townships": true,
+   "tenant": "charltoncoga"
+  },
+  {
+   "town": "Cobb County",
+   "state": "GA",
+   "county": "Cobb",
+   "kind": "county",
+   "website": "https://www.cobbcounty.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission Zoning Hearing",
+     "board_key": "planning_board",
+     "url": "https://cobbcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Zoning Appeals Variance Hearing",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://cobbcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission Zoning Hearing",
+     "source": "civicclerk",
+     "url": "https://cobbcoga.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2027-02-02"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals Variance Hearing",
+     "source": "civicclerk",
+     "url": "https://cobbcoga.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2027-01-13"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:19:16+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "cobbcoga"
+  },
+  {
+   "town": "Columbia County",
+   "state": "GA",
+   "county": "Columbia",
+   "kind": "county",
+   "website": "https://www.columbiacountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://columbiacoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://columbiacoga.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:20:07+00:00",
+   "attribute_townships": true,
+   "tenant": "columbiacoga"
+  },
+  {
+   "town": "Coweta County",
+   "state": "GA",
+   "county": "Coweta",
+   "kind": "county",
+   "website": "https://www.coweta.ga.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://cowetacoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://cowetacoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://cowetacoga.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicclerk",
+     "url": "https://cowetacoga.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:21:04+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "cowetacoga"
+  },
+  {
+   "town": "DeKalb County",
+   "state": "GA",
+   "county": "DeKalb",
+   "kind": "county",
+   "website": "https://dekalbcountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners' Meetings",
+     "board_key": "select_board",
+     "url": "https://dekalbcountyga.gov/government/board-of-commissioners/board-of-commissioners-meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://dekalbcountyga.gov/departments/planning-and-sustainability/public-hearings-agenda-and-minutes",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|tax|assessment|equalization|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners' Meetings",
+     "source": "agenda_page",
+     "url": "https://dekalbcountyga.gov/government/board-of-commissioners/board-of-commissioners-meetings",
+     "n_recent": 32,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://dekalbcountyga.gov/departments/planning-and-sustainability/public-hearings-agenda-and-minutes",
+     "n_recent": 18,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:19:47+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Douglas County",
+   "state": "GA",
+   "county": "Douglas",
+   "kind": "county",
+   "website": "https://douglascountygeorgia.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board Of Commissioners",
+     "board_key": "select_board",
+     "url": "https://douglascountyga.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning & Zoning / Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://douglascountyga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board Of Commissioners",
+     "source": "civicclerk",
+     "url": "https://douglascountyga.portal.civicclerk.com",
+     "n_recent": 13,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:20:16+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "douglascountyga"
+  },
+  {
+   "town": "Fayette County",
+   "state": "GA",
+   "county": "Fayette",
+   "kind": "county",
+   "website": "https://www.fayettecountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners Meetings",
+     "board_key": "select_board",
+     "url": "https://www.fayettecountyga.gov/government/board_of_commissioners/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.fayettecountyga.gov/departments/planning_zoning/planning_commission.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.fayettecountyga.gov/departments/planning_zoning/zoning_board_of_appeals.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.fayettecountyga.gov/departments/planning_zoning/planning_commission.php",
+     "n_recent": 8,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Commissioners Meetings",
+     "source": "agenda_page",
+     "url": "https://www.fayettecountyga.gov/government/board_of_commissioners/agendas_minutes.php",
+     "n_recent": 21,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.fayettecountyga.gov/departments/planning_zoning/zoning_board_of_appeals.php",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:20:53+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Floyd County",
+   "state": "GA",
+   "county": "Floyd",
+   "kind": "county",
+   "website": "https://www.floydcountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://floydcountyga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://floydcountyga.portal.civicclerk.com",
+     "n_recent": 10,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:21:02+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "floydcountyga"
+  },
+  {
+   "town": "Forsyth County",
+   "state": "GA",
+   "county": "Forsyth",
+   "kind": "county",
+   "website": "https://www.forsythco.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners Work Sessions",
+     "board_key": "select_board",
+     "url": "https://forsythcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners Regular Meetings/Public Hearings",
+     "board_key": "select_board",
+     "url": "https://forsythcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners Work Sessions",
+     "source": "civicclerk",
+     "url": "https://forsythcoga.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:21:21+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "forsythcoga"
+  },
+  {
+   "town": "Gordon County",
+   "state": "GA",
+   "county": "Gordon",
+   "kind": "county",
+   "website": "https://www.gordoncountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.gordoncountyga.gov/AgendaCenter/Board-of-Commissioners-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://www.gordoncountyga.gov/AgendaCenter/Planning-Commission-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.gordoncountyga.gov/AgendaCenter/Planning-Commission-5",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.gordoncountyga.gov/AgendaCenter/Board-of-Commissioners-3",
+     "n_recent": 11,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:23:02+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Grady County",
+   "state": "GA",
+   "county": "Grady",
+   "kind": "county",
+   "website": "http://www.gradycountyga.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://gradycoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://gradycoga.portal.civicclerk.com",
+     "n_recent": 13,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:21:19+00:00",
+   "attribute_townships": true,
+   "tenant": "gradycoga"
+  },
+  {
+   "town": "Greene County",
+   "state": "GA",
+   "county": "Greene",
+   "kind": "county",
+   "website": "https://www.greenecountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://greenecoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://greenecoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicclerk",
+     "url": "https://greenecoga.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-29"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://greenecoga.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:22:10+00:00",
+   "attribute_townships": true,
+   "tenant": "greenecoga"
+  },
+  {
+   "town": "Gwinnett County",
+   "state": "GA",
+   "county": "Gwinnett",
+   "kind": "county",
+   "website": "https://www.gwinnettcounty.com/home",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.gwinnettcounty.gov/government/departments/board-of-commissioners/public-meetings/-/bacs/meetings/52/2026",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.gwinnettcounty.gov/government/departments/board-of-commissioners/public-meetings/-/bacs/meetings/52/2026",
+     "n_recent": 60,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: listing address names the year (2026); update it in January."
+   ],
+   "discovered_at": "2026-12-11T20:22:12+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Haralson County",
+   "state": "GA",
+   "county": "Haralson",
+   "kind": "county",
+   "website": "https://www.haralsoncountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.haralsoncountyga.gov/agenda-center.cfm",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.haralsoncountyga.gov/agenda-center.cfm",
+     "n_recent": 11,
+     "latest": "2026-11-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:21:39+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Hart County",
+   "state": "GA",
+   "county": "Hart",
+   "kind": "county",
+   "website": "http://www.hartcountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hartcountyga.gov/agenda.html",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hartcountyga.gov/agenda.html",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T20:22:07+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Heard County",
+   "state": "GA",
+   "county": "Heard",
+   "kind": "county",
+   "website": "http://HeardCountyGA.com",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Heard County Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://HeardCountyGA.com/boardAgenda.html",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Heard County Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://HeardCountyGA.com/boardAgenda.html",
+     "n_recent": 5,
+     "latest": "2026-11-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:22:09+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Henry County",
+   "state": "GA",
+   "county": "Henry",
+   "kind": "county",
+   "website": "https://www.henrycountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://henrycoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://henrycoga.portal.civicclerk.com",
+     "n_recent": 10,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:25:10+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "henrycoga"
+  },
+  {
+   "town": "Jackson County",
+   "state": "GA",
+   "county": "Jackson",
+   "kind": "county",
+   "website": "http://www.jacksoncountygov.com",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://jacksoncoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://jacksoncoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://jacksoncoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://jacksoncoga.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://jacksoncoga.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "civicclerk",
+     "url": "https://jacksoncoga.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:23:45+00:00",
+   "attribute_townships": true,
+   "tenant": "jacksoncoga"
+  },
+  {
+   "town": "Lee County",
+   "state": "GA",
+   "county": "Lee",
+   "kind": "county",
+   "website": "https://www.leecountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.leecountyga.gov/government/meeting-agendas-minutes",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.leecountyga.gov/government/meeting-agendas-minutes",
+     "n_recent": 14,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:22:50+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Liberty County",
+   "state": "GA",
+   "county": "Liberty",
+   "kind": "county",
+   "website": "https://www.libertycountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.libertycountyga.gov/AgendaCenter/Board-of-Commissioners-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.libertycountyga.gov/AgendaCenter/Board-of-Commissioners-3",
+     "n_recent": 9,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:22:46+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Lumpkin County",
+   "state": "GA",
+   "county": "Lumpkin",
+   "kind": "county",
+   "website": "http://www.lumpkincounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://lumpkincoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://lumpkincoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://lumpkincoga.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://lumpkincoga.portal.civicclerk.com",
+     "n_recent": 23,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:24:31+00:00",
+   "attribute_townships": true,
+   "tenant": "lumpkincoga"
+  },
+  {
+   "town": "Madison County",
+   "state": "GA",
+   "county": "Madison",
+   "kind": "county",
+   "website": "https://www.madisoncountyga.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.madisoncountyga.us/government-offices/board-of-commissioners/agendas-minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.madisoncountyga.us/government-offices/planning-zoning/planning-zoning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "agenda_page",
+     "url": "https://www.madisoncountyga.us/government-offices/planning-zoning/planning-zoning-commission",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.madisoncountyga.us/government-offices/board-of-commissioners/agendas-minutes",
+     "n_recent": 17,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:23:22+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "McDuffie County",
+   "state": "GA",
+   "county": "McDuffie",
+   "kind": "county",
+   "website": "http://www.thomson-mcduffie.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://mcduffiecoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://mcduffiecoga.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:25:44+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "mcduffiecoga"
+  },
+  {
+   "town": "Oconee County",
+   "state": "GA",
+   "county": "Oconee",
+   "kind": "county",
+   "website": "https://www.oconeecountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners Meeting",
+     "board_key": "select_board",
+     "url": "https://oconeecountyga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners Meeting",
+     "source": "civicclerk",
+     "url": "https://oconeecountyga.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:25:20+00:00",
+   "attribute_townships": true,
+   "tenant": "oconeecountyga"
+  },
+  {
+   "town": "Oglethorpe County",
+   "state": "GA",
+   "county": "Oglethorpe",
+   "kind": "county",
+   "website": "https://onlineoglethorpe.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://oglethorpecoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://oglethorpecoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://oglethorpecoga.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board",
+     "source": "civicclerk",
+     "url": "https://oglethorpecoga.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:24:33+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "oglethorpecoga"
+  },
+  {
+   "town": "Peach County",
+   "state": "GA",
+   "county": "Peach",
+   "kind": "county",
+   "website": "https://peachcounty.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://peachcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://peachcoga.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:24:40+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "peachcoga"
+  },
+  {
+   "town": "Pickens County",
+   "state": "GA",
+   "county": "Pickens",
+   "kind": "county",
+   "website": "https://www.pickenscountyga.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.pickenscountyga.gov/AgendaCenter/Board-of-Commissioners-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.pickenscountyga.gov/AgendaCenter/Planning-Commission-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.pickenscountyga.gov/AgendaCenter/Planning-Commission-3",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.pickenscountyga.gov/AgendaCenter/Board-of-Commissioners-2",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:25:27+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Putnam County",
+   "state": "GA",
+   "county": "Putnam",
+   "kind": "county",
+   "website": "https://www.putnamcountyga.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Board",
+     "board_key": "planning_board",
+     "url": "https://putnamcoga.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://putnamcoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Board",
+     "source": "civicclerk",
+     "url": "https://putnamcoga.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2027-01-07"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://putnamcoga.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:26:02+00:00",
+   "attribute_townships": true,
+   "tenant": "putnamcoga"
+  },
+  {
+   "town": "Screven County",
+   "state": "GA",
+   "county": "Screven",
+   "kind": "county",
+   "website": "https://www.screvencountyboc.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.screvencountyboc.com/board-of-commissioners",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.screvencountyboc.com/board-of-commissioners",
+     "n_recent": 1,
+     "latest": "2026-08-27"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T20:25:43+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Seminole County",
+   "state": "GA",
+   "county": "Seminole",
+   "kind": "county",
+   "website": "https://www.seminolecountyga.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://seminolecoga.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://seminolecoga.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:26:22+00:00",
+   "attribute_townships": true,
+   "tenant": "seminolecoga"
+  },
+  {
+   "town": "Toombs County",
+   "state": "GA",
+   "county": "Toombs",
+   "kind": "county",
+   "website": "https://toombscountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "COUNTY COMMISSION",
+     "board_key": "select_board",
+     "url": "https://toombscountyga.gov/agendas-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "COUNTY COMMISSION",
+     "source": "agenda_page",
+     "url": "https://toombscountyga.gov/agendas-minutes/",
+     "n_recent": 2,
+     "latest": "2026-11-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:26:10+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Turner County",
+   "state": "GA",
+   "county": "Turner",
+   "kind": "county",
+   "website": "http://www.turnercountygeorgia.com",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "http://www.turnercountygeorgia.com/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "http://www.turnercountygeorgia.com/",
+     "n_recent": 1,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T20:27:07+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Union County",
+   "state": "GA",
+   "county": "Union",
+   "kind": "county",
+   "website": "https://www.unioncountyga.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Georgia, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.unioncountyga.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.unioncountyga.gov/AgendaCenter",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T20:27:16+00:00",
+   "attribute_townships": true,
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}
