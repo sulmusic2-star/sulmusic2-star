@@ -7150,8 +7150,9 @@ def build_teams(ctx):
 
 def build_pricing(ctx):
     plans = [
-        dict(name="Free", for_="For residents following one town", price="$0", unit="", note="Your town and the towns next to it.",
-             feats=["Every board and topic for your town and its neighbors", "Email alerts and a private page", "Calendar feed", "No account needed"],
+        dict(name="Free", for_="For anyone following one town", price="$0", unit="", note="One town and the towns next to it, by email.",
+             feats=["Every board and topic for one town and its neighbors", "Daily email alerts and a private page", "Calendar feed",
+                    "Slack, Teams and more towns come with the Team plan"],
              cta=('<a class="btn quiet" href="/watch">Get free alerts</a>')),
         dict(name="Team", for_="For companies watching many towns", price=f"${TEAM_PRICE_YEAR}", unit="/month",
              note=f"Billed yearly. ${TEAM_PRICE_MONTH} a month, month to month.", featured=True,
@@ -7171,15 +7172,17 @@ def build_pricing(ctx):
   <p class="plan-price">{e(pl["price"])}<small>{e(pl["unit"])}</small></p><p class="plan-note">{e(pl["note"])}</p>
   <ul class="checks">{"".join(f"<li>{e(f)}</li>" for f in pl["feats"])}</ul>
   <p class="actions">{pl["cta"]}</p></li>"""
-    faq = [("Is there a free trial?", "Yes. Two weeks of the Team plan, free, with no card. We set up your towns and topics with you."),
+    faq = [("What does the free plan leave out?", "Slack, Microsoft Teams and webhooks, the Monday look-ahead, spreadsheet export, "
+            "and towns beyond one area. Those come with the Team plan."),
+           ("Is there a free trial?", "Yes. Two weeks of the Team plan, free, with no card. We set up your towns and topics with you."),
            ("Can we pay by card?", "Card payment opens soon. Until then we send an invoice once your trial ends."),
            ("Is there an offer for early customers?", "The first five companies get their first year of the Team plan at half price."),
            ("Can we cancel?", "Yes. Month-to-month plans stop at the end of the month; yearly plans run to the end of the year you paid for.")]
     body = f"""
 <section class="page-head narrow-head" aria-labelledby="pricing-title">
   <p class="eyebrow">Prices</p>
-  <h1 id="pricing-title">Free for your own town. One flat price for teams.</h1>
-  <p class="lead">Residents follow their town for free. Companies that watch many towns pay one price for the whole team.</p>
+  <h1 id="pricing-title">Free for one town. One flat price for teams.</h1>
+  <p class="lead">Anyone can follow one town by email for free. Companies that watch many towns, or want alerts in Slack or Teams, pay one price for the whole team.</p>
 </section>
 <p class="notice" id="checkout-note" role="status" hidden></p>
 <ul class="plans">{cards}</ul>
@@ -7188,7 +7191,7 @@ def build_pricing(ctx):
 {cta_band("Try it on your own towns", "Two weeks free. We send the first alerts the morning after we set you up.", secondary=("/teams", "How teams use it"))}</section>
 """
     return page(ctx, f"Prices | {SITE_NAME}",
-                f"Free for your own town. The Team plan is ${TEAM_PRICE_YEAR} a month, billed yearly, for a whole company. "
+                f"Free for one town by email. The Team plan is ${TEAM_PRICE_YEAR} a month, billed yearly, for a whole company. "
                 "The data feed is priced by quote.",
                 body, "/pricing", scripts=("/pricing.js",))
 
