@@ -157,12 +157,24 @@ def load_rows(dirs):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--run-dir", action="append", default=[], help="folder with the run's towns_<st>.json files")
+    p.add_argument("--health", default=str(DATA / "state" / "town_health.json"),
+                   help="town_health.json: places on the list that have failed 3+ runs in a row count as unread")
     p.add_argument("--census", default=None, help="Census sub-est2024.csv for populations")
     p.add_argument("--print", dest="show", type=int, default=0)
     p.add_argument("--out", default=str(DATA / "rank_missing.json"))
     a = p.parse_args(argv)
 
     rows = load_rows([DATA, *a.run_dir])
+    health = json.loads(Path(a.health).read_text()) if a.health and Path(a.health).exists() else {}
+    for key, h in health.items():
+        t = rows.get(key)
+        if not t or not (t.get("automated") or t.get("monitored")):
+            continue
+        if h.get("status") == "failed" and (h.get("consecutive_failures") or 0) >= 3:
+            err = h.get("last_error") or ""
+            code = "vendor_blocked" if "403" in err else "unreachable"
+            rows[key] = {**t, "automated": False, "monitored": False, "reason_code": code,
+                         "reason": f"failing since {(h.get('last_success') or '')[:10]}: {err}"}
     states = state_scores()
     pops = census_pops(a.census)
     news = json.loads((DATA / "news" / "matches.json").read_text()) if (DATA / "news" / "matches.json").exists() else {}
