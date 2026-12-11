@@ -14,8 +14,8 @@
   "Board of Zoning Appeals (BZA)": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 174,
- "automated": 108,
+ "count": 192,
+ "automated": 123,
  "towns": [
   {
    "town": "Accomack County",
@@ -4801,37 +4801,46 @@
    },
    "final_url": "https://www.montva.com/",
    "cms": [],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "document_store",
-   "reason": "agendas kept in a Laserfiche WebLink repository (https://weblink.montva.com//WebLink/Browse.aspx?id=801&amp;dbid=4&amp;repo=PIO); no listing with dates",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.montva.com/1/departments-services/planning/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "planning_board"
+   ],
    "boards_missing": [
     "select_board",
-    "planning_board",
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.montva.com/1/departments-services/planning/planning-commission",
+     "n_recent": 3,
+     "latest": "2026-12-04"
+    }
+   },
    "board_stale": {
     "select_board": {
      "board": "Board of Supervisors",
      "source": "agenda_page",
      "url": "https://www.montva.com/1/government/board-of-supervisors",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agendas in window"
-    },
-    "planning_board": {
-     "board": "Planning Commission",
-     "source": "agenda_page",
-     "url": "https://www.montva.com/1/departments-services/planning/planning-commission",
      "n_recent": 0,
      "latest": null,
      "note": "board page found, no dated agendas in window"
@@ -4857,9 +4866,14 @@
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: the all-states reader (run allstates-2026-12, batch 2) found dated agendas on the Planning Commission page; that board is added to the daily crawl. The Board of Supervisors and BZA agendas are still kept in the Laserfiche repository."
+   ],
    "pages_fetched": 23,
-   "discovered_at": "2026-11-02T18:56:08+00:00"
+   "discovered_at": "2026-12-11T22:09:31+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
   },
   {
    "town": "Nelson County",
@@ -13671,6 +13685,1175 @@
    "notes": [],
    "pages_fetched": 16,
    "discovered_at": "2026-11-02T19:09:03+00:00"
+  },
+  {
+   "town": "Town of Marion",
+   "state": "VA",
+   "county": "Smyth",
+   "kind": "town",
+   "website": "https://www.marionva.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.marionva.org/",
+   "cms": [],
+   "platforms": [
+    "civicplus"
+   ],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://www.marionva.org/AgendaCenter/Planning-Commission-2"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.marionva.org/AgendaCenter/Town-Council-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.marionva.org/AgendaCenter/Planning-Commission-2",
+     "n_recent": 1,
+     "latest": "2026-11-09"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.marionva.org/AgendaCenter/Town-Council-3",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:13:49+00:00"
+  },
+  {
+   "town": "Town of Big Stone Gap",
+   "state": "VA",
+   "county": "Wise",
+   "kind": "town",
+   "website": "https://www.bigstonegap.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.bigstonegap.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.bigstonegap.org/town-council/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.bigstonegap.org/planning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.bigstonegap.org/planning-commission/",
+     "n_recent": 1,
+     "latest": "2026-08-25"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.bigstonegap.org/town-council/",
+     "n_recent": 6,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:13:40+00:00"
+  },
+  {
+   "town": "Town of Amherst",
+   "state": "VA",
+   "county": "Amherst",
+   "kind": "town",
+   "website": "https://amherstva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://amherstva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council Agendas",
+     "board_key": "select_board",
+     "url": "https://amherstva.gov/government/town-council/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council Agendas",
+     "source": "agenda_page",
+     "url": "https://amherstva.gov/government/town-council/agendas/",
+     "n_recent": 1,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T22:13:58+00:00"
+  },
+  {
+   "town": "Town of Dayton",
+   "state": "VA",
+   "county": "Rockingham",
+   "kind": "town",
+   "website": "https://www.daytonva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.daytonva.gov/",
+   "cms": [],
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Dayton Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.daytonva.gov/AgendaCenter/Dayton-Planning-Commission-3"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.daytonva.gov/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Dayton Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.daytonva.gov/AgendaCenter/Dayton-Planning-Commission-3",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.daytonva.gov/agendacenter",
+     "n_recent": 2,
+     "latest": "2026-09-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:46+00:00"
+  },
+  {
+   "town": "Town of Middletown",
+   "state": "VA",
+   "county": "Frederick",
+   "kind": "town",
+   "website": "https://www.middletownva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.middletownva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.middletownva.gov/agendas-and-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.middletownva.gov/agendas-and-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|\\bPC\\b",
+     "board_exclude": "planning\\s+district|regional|emergency\\s+planning|committee|\\bPDC\\b|board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.middletownva.gov/agendas-and-minutes/",
+     "n_recent": 3,
+     "latest": "2026-10-26"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.middletownva.gov/agendas-and-minutes/",
+     "n_recent": 3,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:13:57+00:00"
+  },
+  {
+   "town": "Town of Clintwood",
+   "state": "VA",
+   "county": "Dickenson",
+   "kind": "town",
+   "website": "https://townofclintwood.com/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://townofclintwood.com/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://townofclintwood.com/council-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://townofclintwood.com/council-agendas",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:02+00:00"
+  },
+  {
+   "town": "Town of Occoquan",
+   "state": "VA",
+   "county": "Prince William",
+   "kind": "town",
+   "website": "https://occoquanva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://occoquanva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://occoquanva.gov/government/boards-and-commissions/planning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://occoquanva.gov/government/boards-and-commissions/planning-commission/",
+     "n_recent": 3,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:44+00:00"
+  },
+  {
+   "town": "Town of St. Paul",
+   "state": "VA",
+   "county": "Wise",
+   "kind": "town",
+   "website": "https://www.stpaulva.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.stpaulva.org/",
+   "cms": [],
+   "platforms": [
+    "civicplus"
+   ],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.stpaulva.org/AgendaCenter/Town-Council-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.stpaulva.org/AgendaCenter/Town-Council-4",
+     "n_recent": 2,
+     "latest": "2026-10-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:16+00:00"
+  },
+  {
+   "town": "Town of Fincastle",
+   "state": "VA",
+   "county": "Botetourt",
+   "kind": "town",
+   "website": "https://www.townoffincastle.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.townoffincastle.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.townoffincastle.org/agenda-minutes-packets.php",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.townoffincastle.org/agenda-minutes-packets.php",
+     "n_recent": 5,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:24+00:00"
+  },
+  {
+   "town": "Town of Parksley",
+   "state": "VA",
+   "county": "Accomack",
+   "kind": "town",
+   "website": "https://www.parksley.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.parksley.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.parksley.org/meeting-minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.parksley.org/meeting-minutes",
+     "n_recent": 4,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:25+00:00"
+  },
+  {
+   "town": "Town of Damascus",
+   "state": "VA",
+   "county": "Washington",
+   "kind": "town",
+   "website": "https://www.damascus.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.damascus.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.damascus.org/public-notices.html",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.damascus.org/public-notices.html",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|\\bPC\\b",
+     "board_exclude": "planning\\s+district|regional|emergency\\s+planning|committee|\\bPDC\\b|board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.damascus.org/public-notices.html",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals",
+     "board_exclude": "building|construction|fire|code\\s+appeals|board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|planning\\s+commission|\\bPC\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.damascus.org/public-notices.html",
+     "n_recent": 3,
+     "latest": "2027-01-04"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.damascus.org/public-notices.html",
+     "n_recent": 10,
+     "latest": "2027-01-04"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "agenda_page",
+     "url": "https://www.damascus.org/public-notices.html",
+     "n_recent": 3,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:36+00:00"
+  },
+  {
+   "town": "Town of Accomac",
+   "state": "VA",
+   "county": "Accomack",
+   "kind": "town",
+   "website": "https://www.accomac.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.accomac.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.accomac.org/upcoming-meetings-and-events",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.accomac.org/upcoming-meetings-and-events",
+     "n_recent": 3,
+     "latest": "2026-10-27"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:03+00:00"
+  },
+  {
+   "town": "Town of Urbanna",
+   "state": "VA",
+   "county": "Middlesex",
+   "kind": "town",
+   "website": "https://www.urbannava.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.urbannava.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://urbannava.gov/pages/agenda-minutes-archive.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://urbannava.gov/pages/agenda-minutes-archive.php",
+     "n_recent": 6,
+     "latest": "2026-11-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:14:56+00:00"
+  },
+  {
+   "town": "Town of Irvington",
+   "state": "VA",
+   "county": "Lancaster",
+   "kind": "town",
+   "website": "https://irvingtonva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://irvingtonva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council (138)",
+     "board_key": "select_board",
+     "url": "https://irvingtonva.gov/category/meetings/town-council/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission (64)",
+     "board_key": "planning_board",
+     "url": "https://irvingtonva.gov/category/meetings/planning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission (64)",
+     "source": "agenda_page",
+     "url": "https://irvingtonva.gov/category/meetings/planning-commission/",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Town Council (138)",
+     "source": "agenda_page",
+     "url": "https://irvingtonva.gov/category/meetings/town-council/",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:11+00:00"
+  },
+  {
+   "town": "Town of Claremont",
+   "state": "VA",
+   "county": "Surry",
+   "kind": "town",
+   "website": "https://claremontva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://claremontva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://claremontva.gov/agendas-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://claremontva.gov/agendas-minutes/",
+     "n_recent": 1,
+     "latest": "2026-09-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-11: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-11T22:15:10+00:00"
+  },
+  {
+   "town": "Town of Wachapreague",
+   "state": "VA",
+   "county": "Accomack",
+   "kind": "town",
+   "website": "https://www.wachapreague.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.wachapreague.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.wachapreague.org/council-meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.wachapreague.org/council-meetings",
+     "n_recent": 4,
+     "latest": "2026-11-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:37+00:00"
+  },
+  {
+   "town": "Town of Clifton",
+   "state": "VA",
+   "county": "Fairfax",
+   "kind": "town",
+   "website": "https://www.cliftonva.gov/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.cliftonva.gov/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.cliftonva.gov/town_administration/planning_commission.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.cliftonva.gov/town_administration/town_council/council_minutes.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.cliftonva.gov/town_administration/planning_commission.php",
+     "n_recent": 2,
+     "latest": "2026-11-24"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.cliftonva.gov/town_administration/town_council/council_minutes.php",
+     "n_recent": 9,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:27+00:00"
+  },
+  {
+   "town": "Town of Saxis",
+   "state": "VA",
+   "county": "Accomack",
+   "kind": "town",
+   "website": "https://www.saxis.org/",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Virginia, batch 2)",
+   "selection_source": "all-states reader, run allstates-2026-12",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "final_url": "https://www.saxis.org/",
+   "cms": [],
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.saxis.org/agendas",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.saxis.org/agendas",
+     "n_recent": 2,
+     "latest": "2026-09-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T22:15:33+00:00"
   }
  ]
 }
