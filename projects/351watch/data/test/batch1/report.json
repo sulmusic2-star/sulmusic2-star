@@ -1,0 +1,156 @@
+{
+ "generated": "2026-12-11T17:32:35+00:00",
+ "states": {
+  "OH": {
+   "state": "OH",
+   "places": 219,
+   "counties": 89,
+   "discovered": 219,
+   "read": 33,
+   "counties_read": 11,
+   "not_read": {
+    "no_website": 36,
+    "no_recent_agendas": 56,
+    "http_error": 7,
+    "unreachable": 17,
+    "no_agendas_found": 47,
+    "js_only": 9,
+    "robots_disallow": 1,
+    "waf_block": 2,
+    "crawl_delay_exceeds_cap": 5,
+    "documents_blocked": 3,
+    "website_mismatch": 1,
+    "bot_challenge": 2
+   },
+   "census_buckets": {
+    "unreachable": 14,
+    "no_agenda_found": 43,
+    "generic_hand_listing": 7,
+    "vendor_closed": 1,
+    "stock_adapter": 11,
+    "slow_crawl_ok": 3,
+    "blocked": 6,
+    "agenda_links_no_recent_date": 1,
+    "new_adapter_open": 1
+   }
+  },
+  "MI": {
+   "state": "MI",
+   "places": 367,
+   "counties": 83,
+   "discovered": 308,
+   "read": 101,
+   "counties_read": 7,
+   "not_read": {
+    "robots_disallow": 10,
+    "no_agendas_found": 40,
+    "bot_challenge": 11,
+    "no_website": 38,
+    "website_mismatch": 4,
+    "no_recent_agendas": 76,
+    "documents_blocked": 4,
+    "unreachable": 10,
+    "vendor_blocked": 6,
+    "waf_block": 2,
+    "js_only": 6,
+    "not_checked": 59
+   },
+   "census_buckets": {
+    "no_agenda_found": 22,
+    "blocked": 17,
+    "new_adapter_open": 1,
+    "unreachable": 9,
+    "generic_hand_listing": 16,
+    "stock_adapter": 8,
+    "agenda_links_no_recent_date": 6,
+    "vendor_closed": 2,
+    "slow_crawl_ok": 2
+   }
+  },
+  "PA": {
+   "state": "PA",
+   "places": 67,
+   "counties": 67,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 67
+   },
+   "census_buckets": {
+    "unreachable": 10,
+    "no_agenda_found": 16,
+    "generic_hand_listing": 18,
+    "stock_adapter": 7,
+    "blocked": 15,
+    "slow_crawl_ok": 1
+   }
+  },
+  "GA": {
+   "state": "GA",
+   "places": 159,
+   "counties": 159,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 159
+   },
+   "census_buckets": {
+    "no_agenda_found": 61,
+    "generic_hand_listing": 15,
+    "agenda_links_no_recent_date": 15,
+    "unreachable": 14,
+    "stock_adapter": 25,
+    "blocked": 18,
+    "vendor_closed": 4,
+    "slow_crawl_ok": 4,
+    "new_adapter_open": 3
+   }
+  },
+  "NC": {
+   "state": "NC",
+   "places": 100,
+   "counties": 100,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 100
+   },
+   "census_buckets": {
+    "vendor_closed": 6,
+    "no_agenda_found": 24,
+    "agenda_links_no_recent_date": 7,
+    "stock_adapter": 25,
+    "blocked": 19,
+    "unreachable": 11,
+    "generic_hand_listing": 6,
+    "slow_crawl_ok": 1,
+    "new_adapter_open": 1
+   }
+  },
+  "IN": {
+   "state": "IN",
+   "places": 92,
+   "counties": 92,
+   "discovered": 0,
+   "read": 0,
+   "counties_read": 0,
+   "not_read": {
+    "not_checked": 92
+   },
+   "census_buckets": {
+    "stock_adapter": 10,
+    "no_agenda_found": 23,
+    "generic_hand_listing": 12,
+    "blocked": 9,
+    "unreachable": 15,
+    "slow_crawl_ok": 19,
+    "new_adapter_open": 2,
+    "vendor_closed": 1,
+    "agenda_links_no_recent_date": 1
+   }
+  }
+ }
+}

@@ -143,6 +143,65 @@ BOARD_RX = {
                                     r"zoning\s+appeals|board\s+of\s+appeals",
                                     r"building|construction|code\s+appeals|property\s+maintenance"),
     },
+    # Batch 1 (2026-12): county governments first. Pennsylvania: county commissioners or (home-rule counties)
+    # county council, township boards of supervisors, borough councils; county planning commissions (every
+    # township zoning change is referred to them, MPC 609); zoning hearing boards
+    "PA": {
+        "select_board": (r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|\bcommissioners\b|"
+                         r"county\s+council|board\s+of\s+supervisors|\bsupervisors\b|borough\s+council|city\s+council|"
+                         r"\bBOC\b|\bBOS\b|\bboard\s+(?:regular\s+|special\s+)?meeting|\bboard\s+agenda",
+                         r"prison\s+board|retirement\s+board|board\s+of\s+elections?|election\s+board|salary\s+board|"
+                         r"school\s+board|board\s+of\s+(?:assessment|health)|assessment\s+appeals|library\s+board|"
+                         r"conservation\s+district|authority|committee|parks?\s+(?:and|&)\s+rec"),
+        "planning_board": (r"planning\s+commission|planning\s+agency|planning\s+(?:&|and)\s+development|\bPC\b|"
+                           r"planning\b",
+                           r"regional\s+planning\s+commission|\bMPO\b|transportation|emergency\s+planning|committee|"
+                           r"zoning\s+hearing"),
+        "zoning_board_of_appeals": (r"zoning\s+hearing\s+board|\bZHB\b|zoning\s+board|board\s+of\s+(?:zoning\s+)?appeals",
+                                    r"building|construction|code\s+appeals|assessment|\bUCC\b"),
+    },
+    # Georgia: county boards of commissioners (sole commissioner in a few counties); planning commissions or
+    # planning and zoning boards; zoning boards of appeals / boards of appeals
+    "GA": {
+        "select_board": (r"board\s+of\s+(?:county\s+)?commissioners|county\s+commission|\bcommissioners\b|\bBOC\b|"
+                         r"sole\s+commissioner|city\s+council|mayor\s+(?:and|&)\s+council|"
+                         r"\bregular\s+(?:business\s+)?meeting|\bwork\s+session|\bvoting\s+session",
+                         r"board\s+of\s+(?:education|elections?|health|assessors|tax\s+assessors)|school\s+board|"
+                         r"development\s+authority|water\s+(?:and\s+sewer\s+)?authority|library\s+board|"
+                         r"hospital\s+authority|committee|parks?\s+(?:and|&)\s+rec"),
+        "planning_board": (r"planning\s+commission|planning\s+(?:&|and)\s+zoning|\bP\s*&\s*Z\b|\bPZC?\b|"
+                           r"planning\s+board|zoning\s+commission|\bPC\b|planning\b",
+                           r"regional\s+commission|\bMPO\b|transportation|emergency|committee|zoning\s+(?:board\s+of\s+)?appeals"),
+        "zoning_board_of_appeals": (r"zoning\s+board\s+of\s+appeals|board\s+of\s+zoning\s+appeals|\bZBA\b|\bBZA\b|"
+                                    r"zoning\s+appeals|board\s+of\s+appeals",
+                                    r"building|construction|code\s+appeals|tax|assessment|equalization"),
+    },
+    # North Carolina: county boards of commissioners; planning boards; boards of adjustment
+    "NC": {
+        "select_board": (r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|\bcommissioners\b|\bBOC\b|"
+                         r"\bBOCC\b|town\s+council|city\s+council|board\s+of\s+aldermen|"
+                         r"\bregular\s+meeting|\bwork\s+session",
+                         r"board\s+of\s+(?:education|elections?|health|equalization)|school\s+board|social\s+services|"
+                         r"\bABC\s+board|alcoholic\s+beverage|library\s+board|tourism|committee|parks?\s+(?:and|&)\s+rec"),
+        "planning_board": (r"planning\s+board|planning\s+commission|planning\s+(?:&|and)\s+zoning|\bPB\b|\bPC\b|planning\b",
+                           r"regional|\bMPO\b|\bRPO\b|transportation|emergency|committee|board\s+of\s+adjustment"),
+        "zoning_board_of_appeals": (r"board\s+of\s+adjustment|\bBOA\b|zoning\s+board\s+of\s+adjustment|"
+                                    r"board\s+of\s+(?:zoning\s+)?appeals|zoning\s+appeals",
+                                    r"building|construction|code\s+appeals|equalization|tax"),
+    },
+    # Indiana: county boards of commissioners (they vote rezonings) and county councils (the fiscal body);
+    # plan commissions and area plan commissions; boards of zoning appeals
+    "IN": {
+        "select_board": (r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|\bcommissioners\b|"
+                         r"county\s+council|town\s+council|city\s+council|common\s+council|\bBOC\b",
+                         r"board\s+of\s+(?:health|elections?|finance)|school\s+board|drainage\s+board|"
+                         r"redevelopment\s+commission|park\s+board|parks?\s+(?:and|&)\s+rec|library\s+board|committee|"
+                         r"solid\s+waste|convention|tourism"),
+        "planning_board": (r"(?:area\s+)?plan\s+commission|\bAPC\b|planning\s+commission|\bPC\b|planning\b",
+                           r"regional|\bMPO\b|transportation|emergency|committee|board\s+of\s+zoning\s+appeals|\bBZA\b"),
+        "zoning_board_of_appeals": (r"board\s+of\s+zoning\s+appeals|\bBZA\b|zoning\s+appeals|board\s+of\s+appeals",
+                                    r"building|construction|code\s+appeals|property\s+tax|assessment"),
+    },
     # New York (Wave 1): town boards, village boards of trustees, city / common councils
     "NY": {
         "select_board": (r"town\s+board|\bTB\b|board\s+of\s+trustees|village\s+board|\btrustees\b|city\s+council|"
@@ -177,6 +236,23 @@ BOARD_NAME = {  # strict names, used to drop another board's links
            "planning_board": r"planning\s+commission|regional\s+planning|zoning\s+commission|\bRZC\b|\bRPC\b|\bPC\b",
            "zoning_board_of_appeals": r"board\s+of\s+zoning\s+appeals|\bBZA\b|zoning\s+board\s+of\s+appeals|\bZBA\b|"
                                       r"zoning\s+appeals"},
+    "PA": {"select_board": r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|county\s+council|"
+                           r"board\s+of\s+supervisors|borough\s+council|city\s+council",
+           "planning_board": r"planning\s+commission|planning\s+agency|\bPC\b",
+           "zoning_board_of_appeals": r"zoning\s+hearing\s+board|\bZHB\b"},
+    "GA": {"select_board": r"board\s+of\s+(?:county\s+)?commissioners|county\s+commission|\bBOC\b|sole\s+commissioner|"
+                           r"city\s+council|mayor\s+(?:and|&)\s+council",
+           "planning_board": r"planning\s+commission|planning\s+(?:&|and)\s+zoning|\bP\s*&\s*Z\b|planning\s+board",
+           "zoning_board_of_appeals": r"zoning\s+board\s+of\s+appeals|board\s+of\s+zoning\s+appeals|\bZBA\b|\bBZA\b|"
+                                      r"zoning\s+appeals"},
+    "NC": {"select_board": r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|\bBOCC?\b|town\s+council|"
+                           r"city\s+council|board\s+of\s+aldermen",
+           "planning_board": r"planning\s+board|planning\s+commission",
+           "zoning_board_of_appeals": r"board\s+of\s+adjustment|\bBOA\b"},
+    "IN": {"select_board": r"board\s+of\s+(?:county\s+)?commissioners|county\s+commissioners|county\s+council|"
+                           r"town\s+council|city\s+council|common\s+council",
+           "planning_board": r"(?:area\s+)?plan\s+commission|\bAPC\b|planning\s+commission",
+           "zoning_board_of_appeals": r"board\s+of\s+zoning\s+appeals|\bBZA\b"},
     "NY": {"select_board": r"town\s+board|board\s+of\s+trustees|village\s+board|city\s+council|common\s+council|"
                            r"\bTB\b",
            "planning_board": r"planning\s+board|planning\s+commission|\bPB\b",
@@ -196,6 +272,13 @@ SLUG_HINTS = {
 # bodies are regional planning commissions). Other states' slug hints are unchanged.
 STATE_SLUG_HINTS = {
     "OH": {"planning_board": r"zoning[-_ ]?commission|regional[-_ ]?planning|/zoning/?$|/rpc/?$|/zc/?$|rural[-_ ]zoning"},
+    "PA": {"planning_board": r"planning[-_ ]?agency|planning[-_ ]?department|/planning/?$",
+           "zoning_board_of_appeals": r"zoning[-_ ]?hearing[-_ ]?board|/zhb\b"},
+    "GA": {"planning_board": r"planning[-_ ]?(?:and|&)[-_ ]?zoning|/p-?z/?$|/pz/?$",
+           "zoning_board_of_appeals": r"zoning[-_ ]?board[-_ ]?of[-_ ]?appeals"},
+    "NC": {"zoning_board_of_appeals": r"board[-_ ]?of[-_ ]?adjustment|/boa/?$"},
+    "IN": {"planning_board": r"(?:area[-_ ]?)?plan[-_ ]?commission|/apc/?$",
+           "zoning_board_of_appeals": r"board[-_ ]?of[-_ ]?zoning[-_ ]?appeals|/bza/?$"},
 }
 
 
@@ -479,6 +562,13 @@ def civicclerk_guesses(row: dict, state: str) -> list[str]:
         if kind == "city":
             return [f"{n}oh", f"cityof{n}oh"]
         return [f"{n}twpoh", f"{n}townshipoh", f"{n}oh"]
+    if state in ("PA", "GA", "NC", "IN"):   # batch 1: counties ("<name>county<st>", "<name>co<st>") and cities
+        s = state.lower()
+        if kind == "county":
+            return [f"{n}county{s}", f"{n}co{s}"]
+        if kind in ("city", "borough", "town"):
+            return [f"{n}{s}", f"cityof{n}{s}", f"townof{n}{s}"]
+        return [f"{n}twp{s}", f"{n}township{s}"]
     if state == "NY":   # NY pilot tenants: doverny, amherstny, northhempsteadny, smithtownny
         if kind == "city":
             return [f"{n}ny", f"cityof{n}ny"]
@@ -687,6 +777,32 @@ STATE_BOARD_LABELS = {
            "town": {"select_board": "Town Council", "planning_board": "Planning Commission",
                     "zoning_board_of_appeals": "Board of Appeals"}},
 }
+
+
+def _county_labels(gov: str, plan: str, appeals: str) -> dict:
+    return {"select_board": gov, "planning_board": plan, "zoning_board_of_appeals": appeals}
+
+
+# Batch 1 (2026-12): the county bodies in the six first-batch states. A home-rule Pennsylvania county's
+# governing body is its council; the label is only the default for an unnamed hub listing.
+STATE_BOARD_LABELS.update({
+    "OH": {"county": _county_labels("Board of County Commissioners", "County Planning Commission",
+                                    "Board of Zoning Appeals"),
+           "township": _county_labels("Board of Trustees", "Zoning Commission", "Board of Zoning Appeals")},
+    "MI": {"county": _county_labels("Board of Commissioners", "County Planning Commission", "Zoning Board of Appeals"),
+           "township": _county_labels("Township Board", "Planning Commission", "Zoning Board of Appeals")},
+    "PA": {"county": _county_labels("Board of Commissioners", "County Planning Commission", "Zoning Hearing Board"),
+           "township": _county_labels("Board of Supervisors", "Planning Commission", "Zoning Hearing Board"),
+           "borough": _county_labels("Borough Council", "Planning Commission", "Zoning Hearing Board")},
+    "GA": {"county": _county_labels("Board of Commissioners", "Planning Commission", "Zoning Board of Appeals"),
+           "city": _county_labels("City Council", "Planning Commission", "Zoning Board of Appeals")},
+    "NC": {"county": _county_labels("Board of Commissioners", "Planning Board", "Board of Adjustment"),
+           "city": _county_labels("City Council", "Planning Board", "Board of Adjustment"),
+           "town": _county_labels("Town Council", "Planning Board", "Board of Adjustment")},
+    "IN": {"county": _county_labels("Board of Commissioners", "Plan Commission", "Board of Zoning Appeals"),
+           "city": _county_labels("City Council", "Plan Commission", "Board of Zoning Appeals"),
+           "town": _county_labels("Town Council", "Plan Commission", "Board of Zoning Appeals")},
+})
 
 
 def default_label(state: str, kind: str | None, key: str) -> str:

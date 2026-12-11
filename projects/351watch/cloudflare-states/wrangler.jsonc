@@ -1,0 +1,35 @@
+// AgendaPing state reader (batch 1: OH, MI, PA, GA, NC, IN) on Cloudflare Containers.
+// A separate Worker from the site: it never touches the site, the daily crawl routines, DNS or alerts.
+// Deployed from the repository by Workers Builds (branch claude/agenda-ahead-states):
+//   root directory  projects/351watch
+//   build command   sh cloudflare-states/build.sh
+//   deploy command  npx wrangler@4 deploy -c cloudflare-states/wrangler.jsonc
+// Needs the Workers Paid plan (Containers are not on the free plan).
+{
+  "name": "agendaping-state-reader",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-11-09",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // hourly check: the first one after deploy starts the run; later ones do nothing once it has finished
+  "triggers": { "crons": ["17 * * * *"] },
+  "vars": {
+    "RUN_ID": "batch1-2026-12",
+    "STATES": "OH,MI,PA,GA,NC,IN",
+    "MAX_ATTEMPTS": "2"
+  },
+  "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
+  "containers": [
+    {
+      "class_name": "StateReader",
+      "scheduling_policy": "durable_object",
+      "max_instances": 1,
+      "images": { "base": { "dockerfile": "./Dockerfile", "build_context": ".." } }
+    }
+  ],
+  "durable_objects": { "bindings": [{ "name": "READER", "class_name": "StateReader" }] },
+  "exports": {
+    "StateReader": { "type": "durable-object", "storage": "sqlite" }
+  }
+}
