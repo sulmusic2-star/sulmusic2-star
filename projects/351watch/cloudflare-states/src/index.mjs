@@ -12,6 +12,10 @@ import { DurableObject, WorkerEntrypoint } from "cloudflare:workers";
 const RESULTS_HOST = "results.state-reader.internal";
 const NAME_OK = /^[a-z0-9][a-z0-9._/-]{0,120}$/i;
 const MAX_BYTES = 50 * 1024 * 1024;
+// Keep the container running after the Durable Object leaves memory. Without a timeout Cloudflare stops it shortly
+// after: the run then stopped about 15 minutes in, once the pending monitor() call let the object go. The hourly cron
+// wakes the object again, and the constructor sets the timeout again, so a timeout longer than an hour covers the run.
+const INACTIVITY_TIMEOUT_MS = 90 * 60 * 1000;
 
 export class ResultsGateway extends WorkerEntrypoint {
   async fetch(request) {
@@ -33,6 +37,14 @@ export class ResultsGateway extends WorkerEntrypoint {
 }
 
 export class StateReader extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    const container = ctx.container;
+    if (container?.running) {
+      void ctx.blockConcurrencyWhile(() => container.setInactivityTimeout(INACTIVITY_TIMEOUT_MS));
+    }
+  }
+
   async state() {
     return (await this.ctx.storage.get("run:" + this.env.RUN_ID)) || { status: "not_started", attempts: 0 };
   }
@@ -46,6 +58,12 @@ export class StateReader extends DurableObject {
     const container = this.ctx.container;
     if (s.status === "finished") return s;
     if (container.running) return { ...s, status: "running" };
+    // the container writes "finished" when every batch is done; the monitor() call may not be around to see it
+    if (await this.env.STORE.head(`states/${this.env.RUN_ID}/finished`)) {
+      const done = { ...s, status: "finished", finished_at: s.finished_at || new Date().toISOString() };
+      await this.save(done);
+      return done;
+    }
     if (s.attempts >= Number(this.env.MAX_ATTEMPTS || 2)) return { ...s, status: "gave_up" };
     container.interceptOutboundHttps(RESULTS_HOST, this.ctx.exports.ResultsGateway);
     container.start({
@@ -56,6 +74,7 @@ export class StateReader extends DurableObject {
       env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
     });
+    await container.setInactivityTimeout(INACTIVITY_TIMEOUT_MS);
     const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger };
     await this.save(next);
     this.ctx.waitUntil(

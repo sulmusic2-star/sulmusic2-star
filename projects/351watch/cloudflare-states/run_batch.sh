@@ -93,3 +93,4 @@ for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
   log "batch $b: done"
 done
 log "done"
+date -u +%FT%TZ > /tmp/finished && send /tmp/finished finished
