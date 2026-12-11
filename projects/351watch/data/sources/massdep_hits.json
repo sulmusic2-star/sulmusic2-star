@@ -1,18 +1,154 @@
 {
- "generated": "2026-12-08T19:29:47+00:00",
+ "generated": "2026-12-11T12:01:03+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-12-08"
+  "end": "2026-12-11"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5385,
- "hits_count": 106,
+ "filings_total": 5429,
+ "hits_count": 110,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
+  {
+   "id": "435d441165fc",
+   "state": "MA",
+   "town": "Royalston",
+   "county": "Worcester",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-12-10",
+   "topics": [
+    "wetlands_filing",
+    "solar"
+   ],
+   "snippet": "NOI, New Leaf Energy, Inc.: no description. 0 Jolly Rd.",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214330",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Royalston",
+   "text_source": "api",
+   "first_seen": "2026-12-11T12:01:03+00:00",
+   "days_before_meeting": -1.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214330",
+    "dep_file_number": null,
+    "filing_type": "Notice of Intent",
+    "project_type": "Commercial/Industrial",
+    "received_date": "2026-12-10",
+    "issued_date": null,
+    "status": "received",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "NEW LEAF ENERGY, INC.",
+    "payor": null,
+    "parent": "New Leaf Energy",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "0 JOLLY RD",
+    "description": null,
+    "category": "developer_other",
+    "confidence": "medium",
+    "signals": [
+     "name:New Leaf Energy"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214330"
+   }
+  },
+  {
+   "id": "c57da9cef8f6",
+   "state": "MA",
+   "town": "Sunderland",
+   "county": "Franklin",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-12-08",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Sunderland",
+   "text_source": "api",
+   "first_seen": "2026-12-11T12:01:03+00:00",
+   "days_before_meeting": -3.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214297",
+    "dep_file_number": null,
+    "filing_type": "Notice of Intent",
+    "project_type": "Utilities",
+    "received_date": "2026-12-08",
+    "issued_date": null,
+    "status": "received",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "NEP",
+    "payor": null,
+    "parent": "National Grid (New England Power / Mass. Electric)",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
+    "description": null,
+    "category": "transmission_substation",
+    "confidence": "low",
+    "signals": [
+     "name:New England Power (transmission owner)"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214297"
+   }
+  },
+  {
+   "id": "8188bd69f642",
+   "state": "MA",
+   "town": "Deerfield",
+   "county": "Franklin",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-12-08",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Deerfield",
+   "text_source": "api",
+   "first_seen": "2026-12-11T12:01:03+00:00",
+   "days_before_meeting": -3.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214295",
+    "dep_file_number": null,
+    "filing_type": "Notice of Intent",
+    "project_type": "Utilities",
+    "received_date": "2026-12-08",
+    "issued_date": null,
+    "status": "received",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "NEP",
+    "payor": null,
+    "parent": "National Grid (New England Power / Mass. Electric)",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
+    "description": null,
+    "category": "transmission_substation",
+    "confidence": "low",
+    "signals": [
+     "name:New England Power (transmission owner)"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214295"
+   }
+  },
   {
    "id": "99dd1e10d82a",
    "state": "MA",
@@ -511,6 +647,51 @@
      "name:Agilitas Energy"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/213736"
+   }
+  },
+  {
+   "id": "142decbfeb57",
+   "state": "MA",
+   "town": "Leominster",
+   "county": "Worcester",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-10-26",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "NOI, Massachusetts Electric Company (MECO): Improvement/maintenance of electrical utility right-of-way including structure removals and replacements, access roadway creation and improvement, work pad cre… J136s Tap Line Right-of-way (ROW).",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213691",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing 199-1242 — Notice of Intent, Leominster",
+   "text_source": "api",
+   "first_seen": "2026-10-27T11:02:19+00:00",
+   "days_before_meeting": -1.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "213691",
+    "dep_file_number": "199-1242",
+    "filing_type": "Notice of Intent",
+    "project_type": "Utilities, I-LP: Public utilities",
+    "received_date": "2026-10-26",
+    "issued_date": null,
+    "status": "file_number_issued",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
+    "payor": null,
+    "parent": "National Grid (New England Power / Mass. Electric)",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "J136S TAP LINE RIGHT-OF-WAY (ROW)",
+    "description": "IMPROVEMENT/MAINTENANCE OF ELECTRICAL UTILITY RIGHT-OF-WAY INCLUDING STRUCTURE REMOVALS AND REPLACEMENTS, ACCESS ROADWAY CREATION AND IMPROVEMENT, WORK PAD CREATION AND VEGETATION MANAGEMENT",
+    "category": "transmission_substation",
+    "confidence": "medium",
+    "signals": [
+     "desc:ELECTRICAL UTILITY RIGHT-OF-WAY"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/213691"
    }
   },
   {

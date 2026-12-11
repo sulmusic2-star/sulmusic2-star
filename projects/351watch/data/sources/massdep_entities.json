@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:29:47+00:00",
+ "generated": "2026-12-11T12:01:03+00:00",
  "source": "massdep_wetlands",
  "scope": "energy and data-center related wetlands filings (same set as massdep_hits.json); top_third_party_payors_all_filings covers every filing",
  "link_types": {
@@ -17,9 +17,10 @@
   {
    "parent": "National Grid (New England Power / Mass. Electric)",
    "kind": "utility",
-   "filings": 40,
+   "filings": 43,
    "project_applicants": [
     "MASSACHUSETTS ELECTRIC COMPANY",
+    "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
     "NEP",
     "NEW ENGLAND POWER CO AND MASSACHUSETTS ELECTRIC COMPANY",
     "NEW ENGLAND POWER COMPANY",
@@ -39,10 +40,12 @@
     "Charlton: CARPENTER HILL RD",
     "Chelmsford: K137E L138E 337 TRANSMISSION LINE ROW",
     "Clinton: EXISTING UTILITY RIGHT OF WAY",
+    "Deerfield: E5 F6 TRANSMISISON LINES RIGHT OF WAY",
     "Georgetown: 394 AND B154 C155 TAP TRANSMISSION LINE ROW",
     "Groveland: 209 KING ST",
     "Hanover: 191 WATER ST",
     "Leicester: 408 STAFFORD ST",
+    "Leominster: J136S TAP LINE RIGHT OF WAY",
     "Littleton: K137E L138E 337 TRANSMISSION LINE ROW",
     "Marlborough: 365 SOUTH ST",
     "Millbury: 33 PROVIDENCE ST",
@@ -56,6 +59,7 @@
     "Shutesbury: E5 F6 TRANSMISSION LINE RIGHT OF WAY",
     "Southbridge: SNOW ST",
     "Spencer: 7 5 MEADOW RD 9 MEADOW RD",
+    "Sunderland: E5 F6 TRANSMISISON LINES RIGHT OF WAY",
     "Swansea: 677 GRAND ARMY OF THE REPUBLIC HWY",
     "Ware: 33 GILBERTVILLE RD O15N TRANSMISSION LINE",
     "Wendell: 431 WENDELL DEPOT RD",
@@ -75,10 +79,12 @@
     "Charlton",
     "Chelmsford",
     "Clinton",
+    "Deerfield",
     "Georgetown",
     "Groveland",
     "Hanover",
     "Leicester",
+    "Leominster",
     "Littleton",
     "Marlborough",
     "Millbury",
@@ -90,6 +96,7 @@
     "Shutesbury",
     "Southbridge",
     "Spencer",
+    "Sunderland",
     "Swansea",
     "Ware",
     "Wendell",
@@ -99,10 +106,10 @@
     "Winchendon"
    ],
    "categories": {
-    "transmission_substation": 40
+    "transmission_substation": 43
    },
    "links": {
-    "applicant_name": 39,
+    "applicant_name": 42,
     "description_mention": 1
    },
    "consultants": [],
@@ -380,6 +387,14 @@
      "evidence": "applicant name 'NEW ENGLAND POWER COMPANY (NEP)' matches National Grid (New England Power / Mass. Electric)"
     },
     {
+     "dep_file_number": "199-1242",
+     "town": "Leominster",
+     "applicant": "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
+     "received_date": "2026-10-26",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213691",
+     "evidence": "applicant name 'MASSACHUSETTS ELECTRIC COMPANY (MECO)' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
      "dep_file_number": null,
      "town": "Millbury",
      "applicant": "NEW ENGLAND POWER COMPANY (NEP)",
@@ -426,17 +441,33 @@
      "received_date": "2026-12-01",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214226",
      "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Deerfield",
+     "applicant": "NEP",
+     "received_date": "2026-12-08",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295",
+     "evidence": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Sunderland",
+     "applicant": "NEP",
+     "received_date": "2026-12-08",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297",
+     "evidence": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)"
     }
    ],
-   "distinct_applicants": 7,
-   "distinct_sites": 36,
+   "distinct_applicants": 8,
+   "distinct_sites": 39,
    "in_target_list": true,
    "target_segment": "transmission/utility"
   },
   {
    "parent": "New Leaf Energy",
    "kind": "developer",
-   "filings": 9,
+   "filings": 10,
    "project_applicants": [
     "FEDERAL FURNACE ROAD SOLAR 1, LLC",
     "FEDERAL FURNANCE ROAD SOLAR 1, LLC",
@@ -455,7 +486,8 @@
     "Plymouth: 737R FEDERAL FURNACE RD",
     "Rochester: HIGH ST",
     "Rochester: WALNUT PLAIN RD",
-    "Royalston: 4 STOCKWELL RD"
+    "Royalston: 4 STOCKWELL RD",
+    "Royalston: JOLLY RD"
    ],
    "towns": [
     "Carver",
@@ -466,11 +498,11 @@
    "categories": {
     "solar": 5,
     "solar_and_storage": 3,
-    "developer_other": 1
+    "developer_other": 2
    },
    "links": {
     "payor": 7,
-    "applicant_name": 2
+    "applicant_name": 3
    },
    "consultants": [],
    "dep_files": [
@@ -545,10 +577,18 @@
      "received_date": "2026-11-24",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214147",
      "evidence": "applicant name 'NEW LEAF ENERGY, INC.' matches New Leaf Energy"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Royalston",
+     "applicant": "NEW LEAF ENERGY, INC.",
+     "received_date": "2026-12-10",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214330",
+     "evidence": "applicant name 'NEW LEAF ENERGY, INC.' matches New Leaf Energy"
     }
    ],
    "distinct_applicants": 8,
-   "distinct_sites": 8,
+   "distinct_sites": 9,
    "in_target_list": true,
    "target_segment": "solar; storage"
   },
@@ -1822,6 +1862,67 @@
    "shares_contact_with": []
   },
   {
+   "applicant": "NEP",
+   "parent": "National Grid (New England Power / Mass. Electric)",
+   "parent_kind": "utility",
+   "link": "applicant_name",
+   "confidence": "high",
+   "filings": 4,
+   "towns": [
+    "Deerfield",
+    "North Brookfield",
+    "Shutesbury",
+    "Sunderland"
+   ],
+   "payors": [],
+   "consultants": [],
+   "categories": {
+    "transmission_substation": 4
+   },
+   "evidence": [
+    {
+     "dep_file_number": "286-0314",
+     "town": "Shutesbury",
+     "received_date": "2026-10-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213464"
+    },
+    {
+     "dep_file_number": null,
+     "town": "North Brookfield",
+     "received_date": "2026-11-12",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Deerfield",
+     "received_date": "2026-12-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Sunderland",
+     "received_date": "2026-12-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297"
+    }
+   ]
+  },
+  {
    "applicant": "NSTAR ELECTRIC COMPANY D/B/A EVERSOURCE ENERGY",
    "parent": "Eversource (NSTAR Electric)",
    "parent_kind": "utility",
@@ -2048,6 +2149,60 @@
    ]
   },
   {
+   "applicant": "NEW LEAF ENERGY, INC",
+   "parent": "New Leaf Energy",
+   "parent_kind": "developer",
+   "link": "applicant_name",
+   "confidence": "high",
+   "filings": 3,
+   "towns": [
+    "Carver",
+    "Royalston"
+   ],
+   "payors": [],
+   "consultants": [],
+   "categories": {
+    "developer_other": 2,
+    "solar": 1
+   },
+   "evidence": [
+    {
+     "dep_file_number": "126-0708",
+     "town": "Carver",
+     "received_date": "2026-05-14",
+     "filing_type": "Notice of Intent",
+     "payor": "NEW LEAF ENERGY, INC",
+     "link": "applicant_name",
+     "how": "applicant name 'NEW LEAF ENERGY, INC' matches New Leaf Energy",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/211471"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Royalston",
+     "received_date": "2026-11-24",
+     "filing_type": "Notice of Intent (buffer zone only)",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEW LEAF ENERGY, INC.' matches New Leaf Energy",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214147"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Royalston",
+     "received_date": "2026-12-10",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEW LEAF ENERGY, INC.' matches New Leaf Energy",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214330"
+    }
+   ],
+   "shares_contact_with": [
+    "FEDERAL FURNACE ROAD SOLAR 1, LLC",
+    "LOWELL STREET STORAGE 1, LLC"
+   ]
+  },
+  {
    "applicant": "HIGH STREET SOLAR 1, LLC & HIGH STREET SOLAR 2, LLC",
    "parent": "New Leaf Energy",
    "parent_kind": "developer",
@@ -2090,45 +2245,6 @@
    "shares_contact_with": []
   },
   {
-   "applicant": "NEP",
-   "parent": "National Grid (New England Power / Mass. Electric)",
-   "parent_kind": "utility",
-   "link": "applicant_name",
-   "confidence": "high",
-   "filings": 2,
-   "towns": [
-    "North Brookfield",
-    "Shutesbury"
-   ],
-   "payors": [],
-   "consultants": [],
-   "categories": {
-    "transmission_substation": 2
-   },
-   "evidence": [
-    {
-     "dep_file_number": "286-0314",
-     "town": "Shutesbury",
-     "received_date": "2026-10-08",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213464"
-    },
-    {
-     "dep_file_number": null,
-     "town": "North Brookfield",
-     "received_date": "2026-11-12",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928"
-    }
-   ]
-  },
-  {
    "applicant": "NEW ENGLAND POWER CO AND MASSACHUSETTS ELECTRIC COMPANY",
    "parent": "National Grid (New England Power / Mass. Electric)",
    "parent_kind": "utility",
@@ -2169,50 +2285,6 @@
    "shares_contact_with": [
     "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
     "NEW ENGLAND POWER COMPANY"
-   ]
-  },
-  {
-   "applicant": "NEW LEAF ENERGY, INC",
-   "parent": "New Leaf Energy",
-   "parent_kind": "developer",
-   "link": "applicant_name",
-   "confidence": "high",
-   "filings": 2,
-   "towns": [
-    "Carver",
-    "Royalston"
-   ],
-   "payors": [],
-   "consultants": [],
-   "categories": {
-    "solar": 1,
-    "developer_other": 1
-   },
-   "evidence": [
-    {
-     "dep_file_number": "126-0708",
-     "town": "Carver",
-     "received_date": "2026-05-14",
-     "filing_type": "Notice of Intent",
-     "payor": "NEW LEAF ENERGY, INC",
-     "link": "applicant_name",
-     "how": "applicant name 'NEW LEAF ENERGY, INC' matches New Leaf Energy",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/211471"
-    },
-    {
-     "dep_file_number": null,
-     "town": "Royalston",
-     "received_date": "2026-11-24",
-     "filing_type": "Notice of Intent (buffer zone only)",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEW LEAF ENERGY, INC.' matches New Leaf Energy",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214147"
-    }
-   ],
-   "shares_contact_with": [
-    "FEDERAL FURNACE ROAD SOLAR 1, LLC",
-    "LOWELL STREET STORAGE 1, LLC"
    ]
   },
   {
@@ -2585,6 +2657,38 @@
     }
    ],
    "shares_contact_with": []
+  },
+  {
+   "applicant": "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
+   "parent": "National Grid (New England Power / Mass. Electric)",
+   "parent_kind": "utility",
+   "link": "applicant_name",
+   "confidence": "high",
+   "filings": 1,
+   "towns": [
+    "Leominster"
+   ],
+   "payors": [],
+   "consultants": [],
+   "categories": {
+    "transmission_substation": 1
+   },
+   "evidence": [
+    {
+     "dep_file_number": "199-1242",
+     "town": "Leominster",
+     "received_date": "2026-10-26",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'MASSACHUSETTS ELECTRIC COMPANY (MECO)' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213691"
+    }
+   ],
+   "shares_contact_with": [
+    "NEW ENGLAND POWER COMPANY",
+    "NEW ENGLAND POWER COMPANY (NEP)"
+   ]
   },
   {
    "applicant": "MORAGA STORAGE, LLC",
@@ -3441,7 +3545,7 @@
  "top_third_party_payors_all_filings": [
   {
    "payor": "ZENITH ENG",
-   "filings": 51,
+   "filings": 52,
    "towns": 19,
    "kind": "consultant"
   },
@@ -3453,7 +3557,7 @@
   },
   {
    "payor": "OAKHILL ENG",
-   "filings": 36,
+   "filings": 37,
    "towns": 6,
    "kind": "consultant"
   },
@@ -3464,14 +3568,14 @@
    "kind": "consultant"
   },
   {
-   "payor": "GRADY CONSULT",
+   "payor": "Farland Corp",
    "filings": 30,
    "towns": 15,
    "kind": "consultant"
   },
   {
-   "payor": "Farland Corp",
-   "filings": 29,
+   "payor": "GRADY CONSULT",
+   "filings": 30,
    "towns": 15,
    "kind": "consultant"
   },
@@ -3485,6 +3589,12 @@
    "payor": "CLARK ENG",
    "filings": 24,
    "towns": 3,
+   "kind": "consultant"
+  },
+  {
+   "payor": "FALMOUTH ENG",
+   "filings": 23,
+   "towns": 4,
    "kind": "consultant"
   },
   {
@@ -3503,12 +3613,6 @@
    "payor": "GRADY CONSULTING",
    "filings": 23,
    "towns": 13,
-   "kind": "consultant"
-  },
-  {
-   "payor": "FALMOUTH ENG",
-   "filings": 22,
-   "towns": 4,
    "kind": "consultant"
   },
   {
@@ -3542,6 +3646,12 @@
    "kind": "consultant"
   },
   {
+   "payor": "SITE DESIGN ENG",
+   "filings": 15,
+   "towns": 1,
+   "kind": "consultant"
+  },
+  {
    "payor": "SOURATI ENG",
    "filings": 14,
    "towns": 5,
@@ -3554,9 +3664,15 @@
    "kind": "consultant"
   },
   {
-   "payor": "SITE DESIGN ENG",
-   "filings": 14,
-   "towns": 1,
+   "payor": "RIM ENG",
+   "filings": 13,
+   "towns": 6,
+   "kind": "consultant"
+  },
+  {
+   "payor": "VHB",
+   "filings": 13,
+   "towns": 11,
    "kind": "consultant"
   },
   {
@@ -3566,25 +3682,13 @@
    "kind": "company"
   },
   {
-   "payor": "RIM ENG",
-   "filings": 12,
-   "towns": 5,
-   "kind": "consultant"
-  },
-  {
-   "payor": "VHB",
-   "filings": 12,
-   "towns": 11,
-   "kind": "consultant"
-  },
-  {
-   "payor": "SOUTHCOAST ENG",
-   "filings": 10,
+   "payor": "BRACKEN ENG",
+   "filings": 11,
    "towns": 1,
    "kind": "consultant"
   },
   {
-   "payor": "BRACKEN ENG",
+   "payor": "SOUTHCOAST ENG",
    "filings": 10,
    "towns": 1,
    "kind": "consultant"
@@ -3599,6 +3703,12 @@
    "payor": "MCKENZIE ENG",
    "filings": 9,
    "towns": 7,
+   "kind": "consultant"
+  },
+  {
+   "payor": "TIGHE & BOND",
+   "filings": 8,
+   "towns": 5,
    "kind": "consultant"
   },
   {
@@ -3618,12 +3728,6 @@
    "filings": 7,
    "towns": 3,
    "kind": "developer"
-  },
-  {
-   "payor": "TIGHE & BOND",
-   "filings": 7,
-   "towns": 4,
-   "kind": "consultant"
   },
   {
    "payor": "W ENG",

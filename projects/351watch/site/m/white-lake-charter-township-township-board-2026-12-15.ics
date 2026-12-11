@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-white-lake-charter-township-township-board-2026-12-15@agendaahead
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=America/New_York:20261215T183000
+DTEND;TZID=America/New_York:20261215T203000
+SUMMARY:White Lake Charter Township Township Board: Discusses a temporary b
+ an on new data centers (a moratorium\; no vote listed).
+LOCATION:7527 Highland Road\, White Lake Charter Township\, MI
+DESCRIPTION:• Discusses a temporary ban on new data centers (a moratorium
+ \; no vote listed).\n• Discusses a zoning change (no vote listed).\n• 
+ Discusses a zoning change (no vote listed).\n\nAgenda: https://mccmeetings
+ .blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-56ecd4829b2347619
+ 78b6cbe12a43441.pdf\nPage: https://agendaahead.vercel.app/m/white-lake-cha
+ rter-township-township-board-2026-12-15\nConfirm the time and place with t
+ he town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/white-lake-charter-township-township-b
+ oard-2026-12-15
+END:VEVENT
+END:VCALENDAR
