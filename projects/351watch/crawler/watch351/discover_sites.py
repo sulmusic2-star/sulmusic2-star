@@ -27,9 +27,11 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
@@ -66,6 +68,7 @@ VENDOR_RX = [
     ("escribe", r"https?://pub-[a-z0-9-]+\.escribemeetings\.com[^\s\"'<>]*"),
     ("heygov", r"https?://(?:[a-z0-9-]+\.)?heygov\.com/[^\s\"'<>]*meeting[^\s\"'<>]*"),
     ("laserfiche", r"https?://[^\s\"'<>]*/WebLink/[^\s\"'<>]*"),
+    ("google_drive", r"https?://drive\.google\.com/(?:drive/(?:u/\d+/)?folders|file/d)/[^\s\"'<>]*"),
 ]
 # Platforms whose robots.txt or firewall refuses AgendaAheadBot (coverage_feasibility.md Q3):
 # never crawled, recorded as vendor_blocked with the platform name.
@@ -320,6 +323,32 @@ class Page:
     title: str
     h1: str
     links: list
+
+
+SAMPLE_VENDORS = ("municode_meetings", "novusagenda", "boardbook", "agendasuite", "heygov", "laserfiche", "google_drive")
+SAMPLE_CAP = 25      # pages kept per vendor in one run
+
+
+def save_vendor_samples(st: "SiteState", sample_dir: str) -> None:
+    """Keep the vendor page of a place we could not read, so a reader for that vendor can be built from real
+    pages. Off unless DISCOVER_SAMPLE_DIR is set. Uses the fetcher's cache, so it adds no new requests in the
+    usual case. Best effort: never changes the result."""
+    for key, v in st.vendors.items():
+        if key not in SAMPLE_VENDORS or v.get("status") not in ("open", "document_store", None):
+            continue
+        d = Path(sample_dir) / key
+        try:
+            d.mkdir(parents=True, exist_ok=True)
+            if len(list(d.glob("*.html"))) >= SAMPLE_CAP:
+                continue
+            url = v["urls"][0]
+            r = st.fetcher.get(url, max_age=LISTING_AGE)
+            if r.status != 200 or not r.text:
+                continue
+            name = re.sub(r"[^a-z0-9]+", "-", f"{st.state} {st.row.get('town', '')}".lower()).strip("-")[:80]
+            (d / f"{name}.html").write_text(f"<!-- {url} -->\n" + r.text, encoding="utf-8")
+        except Exception:  # noqa: BLE001
+            continue
 
 
 @dataclass
@@ -1029,6 +1058,8 @@ def _discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list
         rec["pages_fetched"] = st.pages_fetched
         rec["discovered_at"] = _now()
         rec["_posted_rows"] = st.posted_rows
+        if not rec["automated"] and os.environ.get("DISCOVER_SAMPLE_DIR"):
+            save_vendor_samples(st, os.environ["DISCOVER_SAMPLE_DIR"])
         return rec
 
     website = (row.get("website") or "").strip()

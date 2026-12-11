@@ -31,6 +31,7 @@ curl -sSf -A "$UA" --max-time 300 -o "$SUB" \
 for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
   OUT=../data/test/batch$b
   mkdir -p "$OUT"
+  export DISCOVER_SAMPLE_DIR=/tmp/samples/batch$b   # open-vendor pages we could not read, for building readers
   if fetch "batch$b/crawled" "/tmp/crawled_$b"; then log "batch $b already finished"; continue; fi
   if [ "$b" = 1 ]; then
     W="python3 experiments/batch1_wave.py"
@@ -76,6 +77,9 @@ for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
   send "$OUT/hits_batch$b.json" "batch$b/hits_batch$b.json"
   for f in "$OUT"/state/runs/*.json; do send "$f" "batch$b/runs/$(basename "$f")"; done
   send /tmp/report.txt "batch$b/report.txt"
+  if [ -d "$DISCOVER_SAMPLE_DIR" ]; then
+    tar -czf "/tmp/samples_$b.tgz" -C "$DISCOVER_SAMPLE_DIR" . && send "/tmp/samples_$b.tgz" "batch$b/vendor_samples.tgz"
+  fi
   date -u +%FT%TZ > "/tmp/crawled_$b"
   send "/tmp/crawled_$b" "batch$b/crawled"
   log "batch $b: done"
