@@ -11404,8 +11404,8 @@
    ],
    "platform": null,
    "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
+   "reason_code": "vendor_blocked",
+   "reason": "agendas are on documents-on-demand.com (Ameriscan), whose robots.txt disallows all crawlers; not bypassed. The township posts public hearing notice PDFs on its own site (checked 2026-12-11)",
    "automated": false,
    "listings": [],
    "boards_tracked": [
@@ -11423,7 +11423,9 @@
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: checked by hand for the coverage push: agendas are on documents-on-demand.com (Ameriscan), whose robots.txt disallows all crawlers; not bypassed. The township posts public hearing notice PDFs on its own site (checked 2026-12-11)"
+   ],
    "pages_fetched": 9,
    "discovered_at": "2026-11-02T19:15:37+00:00",
    "coverage": "none",
