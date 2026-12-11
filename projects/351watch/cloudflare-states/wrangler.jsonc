@@ -27,7 +27,6 @@
     {
       "class_name": "StateReader",
       "scheduling_policy": "durable_object",
-      "max_instances": 1,
       "images": { "base": { "dockerfile": "./Dockerfile", "build_context": ".." } }
     }
   ],
