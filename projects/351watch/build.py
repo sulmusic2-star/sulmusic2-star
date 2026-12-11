@@ -1104,6 +1104,8 @@ def page(ctx, title, description, body, path, scripts=(), noindex=False, head=""
 <meta name="theme-color" content="#0b5d63">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/libre-franklin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/libre-franklin-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="{FAVICON}" type="image/svg+xml">
@@ -3399,7 +3401,7 @@ def build_index(ctx):
     states = states_in_order(ctx)
     state_links = ", ".join(f'<a href="/{s.lower()}">{e(STATE_NAMES.get(s, s))}</a>' for s in states)
     sample = team_examples(ctx, n=1)
-    card = alert_card_html(ctx, sample[0], channel="email") if sample else ""
+    card = alert_card_html(ctx, sample[0], channel="email", level=2) if sample else ""
     places, _, _ = team_numbers(ctx)
     body = f"""
 <div class="home">
@@ -5685,6 +5687,8 @@ def build_town_page(ctx, t):
     via = bool(t.get("coverage") == "via_county" and t.get("coverage_county_body") and not t["monitored"])
     parts = [f'<h1>{e(name)}, {e(state_name)}</h1>']
     if t["monitored"]:
+        parts.append(f'<p class="town-intro">What {e(the)}\'s boards have put on their agendas about solar, batteries, '
+                     'data centers, zoning and housing. We read the agendas every morning.</p>')
         parts.append(f'<p class="follow"><a class="button" href="{e(alerts_url(tid))}">Follow {e(name)}</a></p>'
                      '<p class="hint">Email or calendar feed. Free.</p>')
         # an item the agenda moves to a later day is listed under that day; a meeting whose every item moved reads as
@@ -7004,7 +7008,7 @@ def team_examples(ctx, n=3):
     return picked
 
 
-def alert_card_html(ctx, h, channel="slack"):
+def alert_card_html(ctx, h, channel="slack", level=3):
     """One real agenda item drawn the way it arrives in a Slack channel or an inbox. The item is real; the frame
     is labeled as a sample and carries no made-up time."""
     topic = next((t for t in TEAM_TOPICS if t in (h.get("topics") or ())), (h.get("topics") or ["zoning_amendment"])[0])
@@ -7017,8 +7021,8 @@ def alert_card_html(ctx, h, channel="slack"):
   <p class="alert-card-top">{where} alert, from a real agenda</p>
   <div class="alert-card-body">
     <p class="tags"><span class="tag status">Before the vote</span><span class="tag">{e(TOPIC_LABELS.get(topic, topic))}</span></p>
-    <h3 data-slop-ignore><a href="{town_path(h["state"], h["town"])}">{e(h["town"])}, {e(state)}: {e(board_label(h))}</a></h3>
-    <p class="alert-meta">Meets {e(meets)}. First seen {plural(days, "day")} before.</p>
+    <h{level} class="alert-card-title" data-slop-ignore><a href="{town_path(h["state"], h["town"])}">{e(h["town"])}, {e(state)}: {e(board_label(h))}</a></h{level}>
+    <p class="alert-meta">Meets {e(meets)}. {f"First seen {plural(days, 'day')} before." if days > 0 else "First seen the day of the meeting."}</p>
     <blockquote class="excerpt"><p>{e(snippet)}</p></blockquote>
     <p class="alert-foot"><a href="{e(h["source_url"])}" rel="nofollow noopener">Open the agenda</a><a href="{town_path(h["state"], h["town"])}">All items in {e(h["town"])}</a></p>
   </div>
@@ -7101,7 +7105,7 @@ def build_teams(ctx):
   <p class="actions" id="trial"><a class="btn big" href="/contact#contact-form">Start a free trial</a>{' <a class="btn quiet big" href="#examples">See more real items</a>' if more else ""}</p>
   <p class="reassure">Two weeks free, no card. We set up your towns and topics with you.</p>
 </div>
-<div>{alert_card_html(ctx, picks[0]) if picks else ""}</div>
+<div>{alert_card_html(ctx, picks[0], level=2) if picks else ""}</div>
 </section>
 
 {examples}
@@ -7424,6 +7428,13 @@ def build_meeting_page(ctx, m):
         rows.append((what[:1].upper() + what[1:], f'<a href="{e(d["url"])}" rel="nofollow noopener" target="_blank">{label}</a>'))
     if m.get("date"):
         rows.append(("Add to calendar", f'<a href="/m/{m["id"][2:]}.ics" download="{e(m["id"][2:])}.ics">Calendar file</a>'))
+    if m.get("found") and not dep:
+        found = day_label(m["found"], ctx)
+        if m.get("date"):
+            ahead = (datetime.strptime(m["date"][:10], "%Y-%m-%d") - datetime.strptime(m["found"][:10], "%Y-%m-%d")).days
+            if ahead > 0:
+                found += f", {plural(ahead, 'day')} before the meeting"
+        rows.append(("We found it", e(found)))
     summary = ('<dl class="summary-list">'
                + "".join(f'<div class="summary-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows) + "</dl>")
     excerpt = item_excerpt(ctx, m, text, entry)
@@ -7439,7 +7450,8 @@ def build_meeting_page(ctx, m):
             others.append((h2, own2, note))
     also = (f'<h2>Also on this {e(what)}</h2><ul class="list">'
             + "".join(f'<li{" data-slop-ignore" if o else ""}>{e(x)}{e(n)}</li>' for x, o, n in others) + "</ul>" if others else "")
-    back = f'<a class="back-link" href="{town_path(m["state"], m["town"])}">{e(shown_town(m))}</a>'
+    back = (f'<a class="back-link" href="{town_path(m["state"], m["town"])}">'
+            f'{e(shown_town(m))}, {e(STATE_NAMES.get(m["state"], m["state"]))}</a>')
     topics = [t for t in ordered_topics(entry.get("topics") or []) if t in TOPIC_LABELS] if entry else []
     status = ('<span class="tag status">Before the vote</span>' if (m.get("date") or "") >= ctx.today and not m.get("cancelled") else "")
     tags = (f'<p class="tags item-tags">{status}' + "".join(f'<span class="tag t-{e(t)}">{e(TOPIC_LABELS[t])}</span>' for t in topics) + "</p>"
@@ -7447,7 +7459,7 @@ def build_meeting_page(ctx, m):
     if quote_html:
         quote_html += ('<p class="ai-note">The headline above is written by a program from the agenda text. '
                        'The quote is the agenda’s own words. Check the agenda before you act.</p>')
-    follow = (f'<section class="follow"><h2>Get new items for {e(shown_town(m))}</h2>'
+    follow = (f'<section class="follow-box"><h2>Get new items for {e(shown_town(m))}</h2>'
               f'<p>Free email alerts for one town and its neighbors, or every town you watch on a team plan.</p>'
               f'<p class="actions"><a class="btn" href="{alerts_url(m["state"] + ":" + m["town"])}">Get free alerts</a> '
               f'<a class="btn quiet" href="/teams">For teams</a></p></section>')
@@ -7465,7 +7477,8 @@ def build_meeting_page(ctx, m):
     desc = f"{board}, {when}. {head}"
     if len(desc) > 200:
         desc = desc[:196].rsplit(" ", 1)[0] + "…"
-    return page(ctx, f"{head} | {SITE_NAME}", desc, body, f"/m/{m['id'][2:]}", noindex=True, og_title=head)
+    return page(ctx, f"{head}, {shown_town(m)}, {m['state']} | {SITE_NAME}", desc, body, f"/m/{m['id'][2:]}",
+                noindex=True, og_title=head)
 
 
 LONG_SENTENCE_WORDS = 25

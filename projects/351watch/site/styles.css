@@ -14,7 +14,7 @@
   --ink: #0e1726;        /* headings */
   --text: #1f2a37;       /* body, 14.6:1 on white */
   --secondary: #566173;  /* meta, 6.1:1 */
-  --muted: #6b7686;      /* small print, 4.7:1 */
+  --muted: #647080;      /* small print, 5.0:1 on white, 4.7:1 on the grey panel */
   --brand: #0b5d63;      /* teal: links, buttons, mark; 7.3:1 */
   --brand-dark: #08464b;
   --brand-tint: #e7f3f3;
@@ -147,6 +147,7 @@ blockquote.excerpt p { margin: 0; }
 .hint, .form-note { margin: -4px 0 14px; font-size: 15px; }
 .count { margin: 10px 0 0; }
 p.follow { margin: 0 0 6px; }
+.town-intro { margin: -8px 0 20px; color: var(--secondary); max-width: 40em; }
 .source, .in-county, .next-door { margin-top: 20px; }
 .source { font-size: 15px; }
 .ai-note { font-size: 14px; color: var(--muted); }
@@ -405,9 +406,9 @@ dl.who dd { margin: 2px 0 14px; color: var(--secondary); }
 .alert-card { border: 1px solid var(--rule-strong); border-radius: var(--radius); background: var(--page); overflow: hidden; margin: 0 0 16px; }
 .alert-card-top { margin: 0; padding: 10px 16px; border-bottom: 1px solid var(--rule); background: var(--surface); font-size: 14px; color: var(--secondary); }
 .alert-card-body { padding: 16px; }
-.alert-card-body h3 { margin: 10px 0 4px; font-size: 18px; line-height: 1.35; }
-.alert-card-body h3 a { color: var(--ink); text-decoration: none; }
-.alert-card-body h3 a:hover { color: var(--brand); text-decoration: underline; }
+.alert-card-title { margin: 10px 0 4px; font-size: 18px; line-height: 1.35; }
+.alert-card-title a { color: var(--ink); text-decoration: none; }
+.alert-card-title a:hover { color: var(--brand); text-decoration: underline; }
 .alert-meta { margin: 0 0 12px; font-size: 14px; color: var(--secondary); }
 .alert-card .excerpt { margin: 0 0 14px; font-size: 17px; }
 .alert-foot { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; font-size: 14px; }
@@ -442,10 +443,10 @@ ul.examples > li { margin: 0; }
 .faq details > :not(summary) { border: 0; padding: 8px 0 0; margin: 0; color: var(--text); }
 
 /* the closing ask at the foot of a page, and the follow box on an item page */
-.closing, .follow { margin: 48px 0 0; padding: 28px 0 0; border-top: 2px solid var(--ink); max-width: 760px; }
-.closing h2, .follow h2 { margin: 0 0 8px; font-size: 24px; }
-.closing p, .follow p { margin: 0 0 16px; color: var(--secondary); max-width: 40em; }
-.closing .actions, .follow .actions { margin: 0; }
+.closing, .follow-box { margin: 48px 0 0; padding: 28px 0 0; border-top: 2px solid var(--ink); max-width: 760px; }
+.closing h2, .follow-box h2 { margin: 0 0 8px; font-size: 24px; }
+.closing p, .follow-box p { margin: 0 0 16px; color: var(--secondary); max-width: 40em; }
+.closing .actions, .follow-box .actions { margin: 0; }
 
 .split { display: grid; grid-template-columns: 1fr; gap: 28px; }
 @media (min-width: 52em) { .split { grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; } }
