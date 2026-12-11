@@ -320,7 +320,7 @@ class RenderTests(unittest.TestCase):
         # the rules read a special permit request as a decision for the board: the label says so, in one word
         self.assertIn('<p class="row-meta">Vote. Planning Board, Tue Oct 13, time not yet posted.', html)
         page = self.build.build_meeting_page(ctx, m)
-        self.assertIn('<h2>From the agenda</h2><blockquote class="excerpt"><p>Federal Pond Solar, LLC, requesting a Special Permit '
+        self.assertIn('<h2>From the agenda, word for word</h2><blockquote class="excerpt"><p>Federal Pond Solar, LLC, requesting a Special Permit '
                       'and Site Plan Review</p></blockquote>', page)
         self.assertNotIn("no vote is listed", page)
 
