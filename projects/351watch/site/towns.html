@@ -29,6 +29,16 @@
 
 <div class="wrap wide places">
 <h1>Places</h1>
+<details class="coverage-check" id="check">
+<summary>Do you cover my places? Check a list</summary>
+<form data-coverage action="/towns#check" method="get">
+<label class="label" for="coverage-q">Your towns, cities or counties</label>
+<p class="hint" id="coverage-hint">One a line, or commas between, with the state if you know it: Carver, MA</p>
+<textarea class="input" id="coverage-q" name="list" rows="5" aria-describedby="coverage-hint" spellcheck="false"></textarea>
+<p><button class="button" type="submit">Check</button></p>
+</form>
+<div id="coverage-result" aria-live="polite"></div>
+</details>
 <form class="filter" data-list-filter data-noun="places" role="search" action="/towns" method="get">
 <label class="label" for="place-q">Town or county</label>
 <input class="input" id="place-q" type="search" name="q" data-search autocomplete="off" autocapitalize="words" spellcheck="false">
@@ -49,5 +59,6 @@
 <div class="footer-base"><span>© 2026 AgendaPing. Not a government website.</span><span>Agenda text is quoted from public records, with a link to each source.</span></div>
 </div></footer>
 <script src="/app.js" defer></script>
+<script src="/coverage.js" defer></script>
 </body>
 </html>
