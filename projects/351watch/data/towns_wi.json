@@ -11,8 +11,8 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "left_out": {},
- "count": 14,
- "automated": 14,
+ "count": 16,
+ "automated": 16,
  "towns": [
   {
    "town": "Brown County",
@@ -1020,6 +1020,145 @@
    "platforms": [
     "civicplus"
    ]
+  },
+  {
+   "town": "Manitowoc County",
+   "state": "WI",
+   "county": "Manitowoc",
+   "kind": "county",
+   "fips": "55071",
+   "website": "https://manitowoccountywi.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://manitowoccountywi.gov/government/agendas-and-minutes/county-board/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://manitowoccountywi.gov/government/agendas-and-minutes/county-board/",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T19:57:42+00:00"
+  },
+  {
+   "town": "Oneida County",
+   "state": "WI",
+   "county": "Oneida",
+   "kind": "county",
+   "fips": "55085",
+   "website": "https://oneidacountywi.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.oneidacountywi.gov/meetings/county-board/county-board-56/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning & Development Committee",
+     "board_key": "planning_board",
+     "url": "https://www.oneidacountywi.gov/meetings/planning-development/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.oneidacountywi.gov/meetings/board-of-adjustment/board-of-adjustment-101/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Development Committee",
+     "source": "agenda_page",
+     "url": "https://www.oneidacountywi.gov/meetings/planning-development/",
+     "n_recent": 14,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.oneidacountywi.gov/meetings/county-board/county-board-56/",
+     "n_recent": 1,
+     "latest": "2026-11-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.oneidacountywi.gov/meetings/board-of-adjustment/board-of-adjustment-101/",
+     "n_recent": 1,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T19:56:56+00:00"
   }
  ]
 }

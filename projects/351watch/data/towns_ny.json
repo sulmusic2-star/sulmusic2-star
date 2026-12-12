@@ -15,8 +15,8 @@
   "Conservation Advisory Council / Conservation Board": "conservation_commission"
  },
  "evidence_rule": "discovery: board automated only if its listing shows >=1 agenda dated in [today-120d, today+120d]; curated listings were checked by hand",
- "count": 132,
- "automated": 115,
+ "count": 134,
+ "automated": 117,
  "towns": [
   {
    "town": "Southold",
@@ -12149,6 +12149,179 @@
    "notes": [
     "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
    ]
+  },
+  {
+   "town": "Village of Hamburg",
+   "state": "NY",
+   "county": "Erie",
+   "kind": "village",
+   "fips": "3631654",
+   "website": "https://villageofhamburgny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment\\s+review|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "n_recent": 6,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://villageofhamburgny.gov/agendasmotions",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: the census place code and the .gov site are the Village of Hamburg; the Town of Hamburg is a separate government and is still not read."
+   ],
+   "discovered_at": "2026-12-12T19:42:33+00:00"
+  },
+  {
+   "town": "Village of Pittsford",
+   "state": "NY",
+   "county": "Monroe",
+   "kind": "village",
+   "fips": "3658365",
+   "website": "https://villageofpittsfordny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://villageofpittsfordny.gov/2026-meetings-agendas-packets",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board and Zoning Board of Appeals Regular Meeting",
+     "board_key": "planning_board",
+     "url": "https://villageofpittsfordny.gov/index.asp?SEC=042A8CFC-E441-44A7-A21C-B23D74F75CB5&DE=2BDC0ECB-9717-4EC4-B103-9B60C983D68A",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://villageofpittsfordny.gov/index.asp?SEC=042A8CFC-E441-44A7-A21C-B23D74F75CB5",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment\\s+review|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board and Zoning Board of Appeals Regular Meeting",
+     "source": "agenda_page",
+     "url": "https://villageofpittsfordny.gov/index.asp?SEC=042A8CFC-E441-44A7-A21C-B23D74F75CB5&DE=2BDC0ECB-9717-4EC4-B103-9B60C983D68A",
+     "n_recent": 1,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://villageofpittsfordny.gov/2026-meetings-agendas-packets",
+     "n_recent": 28,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://villageofpittsfordny.gov/index.asp?SEC=042A8CFC-E441-44A7-A21C-B23D74F75CB5",
+     "n_recent": 7,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: the census place code and the .gov site are the Village of Pittsford; the Town of Pittsford is a separate government and is still not read."
+   ],
+   "discovered_at": "2026-12-12T19:50:26+00:00"
   }
  ],
  "left_out_2026_12": {
