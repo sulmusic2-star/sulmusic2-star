@@ -1,0 +1,448 @@
+{
+ "_about": "Agenda Ahead Oregon rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 3). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "OR",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / County Court / City Council": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Coos County": "the same set of documents matched every board"
+ },
+ "count": 7,
+ "automated": 7,
+ "towns": [
+  {
+   "town": "Hood River County",
+   "state": "OR",
+   "county": "Hood River",
+   "kind": "county",
+   "fips": "41027",
+   "website": "https://www.hoodrivercounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hoodrivercounty.gov/?Type=B_BASIC&SEC=%7BF81149EB-3F6B-4367-9E9E-1E460F2F8532%7D",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|hearings?\\s+officer|hearings?\\s+examiner|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.hoodrivercounty.gov/index.asp?SEC=BA8551A1-F0DD-49DC-A92A-D0B1C7A57059",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+court|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|hearings?\\s+officer|hearings?\\s+examiner|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.hoodrivercounty.gov/index.asp?SEC=BA8551A1-F0DD-49DC-A92A-D0B1C7A57059",
+     "n_recent": 35,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hoodrivercounty.gov/?Type=B_BASIC&SEC=%7BF81149EB-3F6B-4367-9E9E-1E460F2F8532%7D",
+     "n_recent": 31,
+     "latest": "2026-11-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:48:31+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Marion County",
+   "state": "OR",
+   "county": "Marion",
+   "kind": "county",
+   "fips": "41047",
+   "website": "https://www.co.marion.or.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.co.marion.or.us/BOC/Pages/currentagenda.aspx",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+court|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|hearings?\\s+officer|hearings?\\s+examiner|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.co.marion.or.us/BOC/Pages/currentagenda.aspx",
+     "n_recent": 7,
+     "latest": "2027-01-04"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:47:18+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Morrow County",
+   "state": "OR",
+   "county": "Morrow",
+   "kind": "county",
+   "fips": "41049",
+   "website": "https://www.morrowcountyor.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://morrowcoor.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://morrowcoor.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://morrowcoor.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicclerk",
+     "url": "https://morrowcoor.portal.civicclerk.com",
+     "n_recent": 14,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:48:47+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "morrowcoor"
+  },
+  {
+   "town": "Sherman County",
+   "state": "OR",
+   "county": "Sherman",
+   "kind": "county",
+   "fips": "41055",
+   "website": "https://www.shermancountyor.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Court",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.shermancountyor.gov/AgendaCenter/County-Court-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Court",
+     "source": "civicplus",
+     "url": "https://www.shermancountyor.gov/AgendaCenter/County-Court-3",
+     "n_recent": 9,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:47:44+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Umatilla County",
+   "state": "OR",
+   "county": "Umatilla",
+   "kind": "county",
+   "fips": "41059",
+   "website": "https://umatillacounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://umatillacounty.gov/departments/board-of-commissioners/agendas-minutes-videos",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|hearings?\\s+officer|hearings?\\s+examiner|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://umatillacounty.gov/departments/board-of-commissioners/agendas-minutes-videos",
+     "n_recent": 23,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:47:30+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wallowa County",
+   "state": "OR",
+   "county": "Wallowa",
+   "kind": "county",
+   "fips": "41063",
+   "website": "https://www.wallowacounty.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.wallowacounty.gov/AgendaCenter/Board-of-Commissioners-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.wallowacounty.gov/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.wallowacounty.gov/AgendaCenter/Planning-Commission-4",
+     "n_recent": 2,
+     "latest": "2026-09-29"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.wallowacounty.gov/AgendaCenter/Board-of-Commissioners-5",
+     "n_recent": 5,
+     "latest": "2026-09-21"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:48:20+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Yamhill County",
+   "state": "OR",
+   "county": "Yamhill",
+   "kind": "county",
+   "fips": "41071",
+   "website": "https://yamhillcounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Oregon, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://yamhillcounty.gov/AgendaCenter/Board-of-Commissioners-Meeting-Location-400-NE-Baker-Street-Gov-Services-Building-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://yamhillcounty.gov/AgendaCenter/Board-of-Commissioners-Meeting-Location-400-NE-Baker-Street-Gov-Services-Building-4",
+     "n_recent": 22,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:48:00+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  }
+ ]
+}

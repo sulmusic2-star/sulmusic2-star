@@ -71,7 +71,7 @@ STATE_NAMES = {
     "GA": "Georgia", "NC": "North Carolina", "IN": "Indiana", "TX": "Texas",
     "IL": "Illinois", "WI": "Wisconsin", "UT": "Utah", "CA": "California",
     "FL": "Florida", "MN": "Minnesota", "AZ": "Arizona", "IA": "Iowa", "KY": "Kentucky",
-    "NV": "Nevada",
+    "NV": "Nevada", "NM": "New Mexico", "OR": "Oregon", "WA": "Washington", "CO": "Colorado",
 }
 
 STATUS_GROUPS = {
@@ -275,7 +275,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -424,6 +424,14 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Adjustment"},
     "NV": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Board of Adjustment"},
+    "NM": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "OR": {"select_board": "Board of Commissioners, County Court or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "WA": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Hearing Examiner or Board of Adjustment"},
+    "CO": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -485,8 +493,13 @@ def board_for_place(key, t):
             return "Board of Supervisors" if kind == "county" else "City Council"
         if st == "KY":
             return "Fiscal Court" if kind == "county" else "City Council"
-        if st == "NV":
+        if st in ("NV", "NM", "WA", "CO"):
             return "Board of County Commissioners" if kind == "county" else "City Council"
+        if st == "OR":
+            if kind != "county":
+                return "City Council"
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            return "County Court" if "County Court" in gov else "Board of Commissioners"
     if key == "planning_board":
         if st == "MD" and kind == "county" and (t.get("county") or "") in MD_DISTRICT_COUNCIL:
             return "Planning Board"
@@ -504,6 +517,9 @@ def board_for_place(key, t):
             return "Planning Commission" if pl == "Planning Commission" else "Planning and Zoning Commission"
         if st == "IN":
             return "Plan Commission"
+        if st == "NM":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
         if st == "TX":
             return "Planning and Zoning Commission"
         if st == "WI":
@@ -513,13 +529,18 @@ def board_for_place(key, t):
         if st == "FL" and any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
                                if l.get("board_key") == key):
             return "Hearing Examiner"
+        if st == "WA" and any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
+                               if l.get("board_key") == key):
+            return "Hearing Examiner"
         return {"VA": "Board of Zoning Appeals", "MD": "Board of Appeals", "MI": "Zoning Board of Appeals",
                 "OH": "Board of Zoning Appeals", "GA": "Board of Zoning Appeals",
                 "NC": "Board of Adjustment", "IN": "Board of Zoning Appeals", "PA": "Zoning Hearing Board",
                 "TX": "Zoning Board of Adjustment", "IL": "Zoning Board of Appeals", "WI": "Board of Adjustment",
                 "UT": "Board of Adjustment", "CA": "Zoning Administrator", "NJ": "Zoning Board of Adjustment",
                 "FL": "Board of Adjustment", "MN": "Board of Adjustment", "AZ": "Board of Adjustment",
-                "IA": "Board of Adjustment", "KY": "Board of Adjustment", "NV": "Board of Adjustment"}[st]
+                "IA": "Board of Adjustment", "KY": "Board of Adjustment", "NV": "Board of Adjustment",
+                "NM": "Board of Adjustment", "OR": "Board of Adjustment", "WA": "Board of Adjustment",
+                "CO": "Board of Adjustment"}[st]
     return ""
 
 
@@ -1097,7 +1118,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/watch", "Follow"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
