@@ -1,0 +1,807 @@
+{
+ "_about": "Agenda Ahead Nebraska rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 4). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "NE",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / County Board": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {},
+ "count": 12,
+ "automated": 12,
+ "towns": [
+  {
+   "town": "Boyd County",
+   "state": "NE",
+   "county": "Boyd",
+   "kind": "county",
+   "fips": "31015",
+   "website": "https://www.boydcounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.boydcounty.org/vnews/display.v/SEC/Board%20Agendas%20%26%20Minutes",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.boydcounty.org/vnews/display.v/SEC/Board%20Agendas%20%26%20Minutes",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:04+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cass County",
+   "state": "NE",
+   "county": "Cass",
+   "kind": "county",
+   "fips": "31025",
+   "website": "https://www.casscountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.casscountyne.gov/board-of-commissioners-meetings-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.casscountyne.gov/planning-commission-meetings-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.casscountyne.gov/planning-commission-meetings-agendas",
+     "n_recent": 2,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.casscountyne.gov/board-of-commissioners-meetings-agendas",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:17+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cedar County",
+   "state": "NE",
+   "county": "Cedar",
+   "kind": "county",
+   "fips": "31027",
+   "website": "https://cedarcountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://cedarcountyne.gov/county-board/board-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://cedarcountyne.gov/county-board/board-meetings/",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:28+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cherry County",
+   "state": "NE",
+   "county": "Cherry",
+   "kind": "county",
+   "fips": "31031",
+   "website": "https://cherrycountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://cherrycountyne.gov/county-board/board-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://cherrycountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://cherrycountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://cherrycountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://cherrycountyne.gov/county-board/board-meetings/",
+     "n_recent": 19,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://cherrycountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "n_recent": 2,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:34+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Custer County",
+   "state": "NE",
+   "county": "Custer",
+   "kind": "county",
+   "fips": "31041",
+   "website": "https://custercountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://custercountyne.gov/county-board/board-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://custercountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://custercountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://custercountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "n_recent": 3,
+     "latest": "2026-12-23"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://custercountyne.gov/county-board/board-meetings/",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://custercountyne.gov/planning-and-zoning/planning-and-zoning-meetings/",
+     "n_recent": 1,
+     "latest": "2026-12-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:36+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Gage County",
+   "state": "NE",
+   "county": "Gage",
+   "kind": "county",
+   "fips": "31067",
+   "website": "https://gagecountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://gagecountyne.gov/county-board/board-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://gagecountyne.gov/all-meetings-archive/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://gagecountyne.gov/all-meetings-archive/",
+     "n_recent": 1,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://gagecountyne.gov/county-board/board-meetings/",
+     "n_recent": 10,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:42+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Gosper County",
+   "state": "NE",
+   "county": "Gosper",
+   "kind": "county",
+   "fips": "31073",
+   "website": "https://gospercountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://gospercountyne.gov/county-board/board-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://gospercountyne.gov/county-board/board-meetings/",
+     "n_recent": 6,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:44+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Kimball County",
+   "state": "NE",
+   "county": "Kimball",
+   "kind": "county",
+   "fips": "31105",
+   "website": "https://www.kimballcountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.kimballcountyne.gov/commissioners",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.kimballcountyne.gov/commissioners",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:42+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Lincoln County",
+   "state": "NE",
+   "county": "Lincoln",
+   "kind": "county",
+   "fips": "31111",
+   "website": "https://lincolncountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://lincolncountyne.gov/county-commissioner/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://lincolncountyne.gov/planning-and-zoning/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://lincolncountyne.gov/meeting-agenda/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://lincolncountyne.gov/planning-and-zoning/",
+     "n_recent": 3,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://lincolncountyne.gov/county-commissioner/",
+     "n_recent": 2,
+     "latest": "2026-11-24"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://lincolncountyne.gov/meeting-agenda/",
+     "n_recent": 1,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:57:56+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Madison County",
+   "state": "NE",
+   "county": "Madison",
+   "kind": "county",
+   "fips": "31119",
+   "website": "https://madisoncountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://madisoncountyne.gov/planning-and-zoning/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://madisoncountyne.gov/planning-and-zoning/",
+     "n_recent": 4,
+     "latest": "2026-11-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:56:50+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Thayer County",
+   "state": "NE",
+   "county": "Thayer",
+   "kind": "county",
+   "fips": "31169",
+   "website": "https://thayercountyne.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://thayercountyne.gov/all-agendas-and-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://thayercountyne.gov/all-agendas-and-minutes/",
+     "n_recent": 2,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:57:08+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "York County",
+   "state": "NE",
+   "county": "York",
+   "kind": "county",
+   "fips": "31185",
+   "website": "https://www.yorkcounty.ne.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nebraska, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.yorkcounty.ne.gov/zoning.html",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.yorkcounty.ne.gov/zoning.html",
+     "n_recent": 1,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T13:57:13+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}

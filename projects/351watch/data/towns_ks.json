@@ -1,0 +1,369 @@
+{
+ "_about": "Agenda Ahead Kansas rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 4). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "KS",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of County Commissioners / County Commission": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Zoning Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Douglas County": "zoning appeals board only, last agenda August 17",
+  "Rooks County": "last agenda October 20",
+  "Lenexa": "pages for single meetings only"
+ },
+ "count": 6,
+ "automated": 6,
+ "towns": [
+  {
+   "town": "Cherokee County",
+   "state": "KS",
+   "county": "Cherokee",
+   "kind": "county",
+   "fips": "20021",
+   "website": "https://cherokee-county.cichosting.com/main/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://cherokee-county.cichosting.com/main/departments/planning-zoning",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://cherokee-county.cichosting.com/main/departments/planning-zoning",
+     "n_recent": 3,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:29:22+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cowley County",
+   "state": "KS",
+   "county": "Cowley",
+   "kind": "county",
+   "fips": "20035",
+   "website": "https://www.cowleycountyks.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.cowleycountyks.gov/AgendaCenter/Board-of-County-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.cowleycountyks.gov/AgendaCenter/Board-of-County-Commissioners-2",
+     "n_recent": 7,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:29:21+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Kiowa County",
+   "state": "KS",
+   "county": "Kiowa",
+   "kind": "county",
+   "fips": "20097",
+   "website": "https://www.kiowacountyks.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commission",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.kiowacountyks.gov/AgendaCenter/County-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commission",
+     "source": "civicplus",
+     "url": "https://www.kiowacountyks.gov/AgendaCenter/County-Commission-2",
+     "n_recent": 15,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:29:49+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Linn County",
+   "state": "KS",
+   "county": "Linn",
+   "kind": "county",
+   "fips": "20107",
+   "website": "https://www.linncountyks.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commission",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.linncountyks.gov/AgendaCenter/County-Commission-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.linncountyks.gov/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.linncountyks.gov/agendacenter",
+     "n_recent": 3,
+     "latest": "2026-11-10"
+    },
+    "select_board": {
+     "board": "County Commission",
+     "source": "civicplus",
+     "url": "https://www.linncountyks.gov/AgendaCenter/County-Commission-3",
+     "n_recent": 17,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:30:42+00:00",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Riley County",
+   "state": "KS",
+   "county": "Riley",
+   "kind": "county",
+   "fips": "20161",
+   "website": "https://www.rileycountyks.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://rileycoks.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://rileycoks.portal.civicclerk.com",
+     "n_recent": 35,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:32:07+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "rileycoks"
+  },
+  {
+   "town": "Thomas County",
+   "state": "KS",
+   "county": "Thomas",
+   "kind": "county",
+   "fips": "20193",
+   "website": "https://www.thomascountyks.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Kansas, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.thomascountyks.gov/AgendaCenter/Board-of-County-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.thomascountyks.gov/AgendaCenter/Board-of-County-Commissioners-2",
+     "n_recent": 13,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T13:30:24+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  }
+ ]
+}
