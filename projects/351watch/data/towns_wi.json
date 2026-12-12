@@ -1,0 +1,1025 @@
+{
+ "_about": "Agenda Ahead Wisconsin rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 2). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "WI",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "County Board of Supervisors / Common Council": "select_board",
+  "Planning and Zoning Committee / Plan Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {},
+ "count": 14,
+ "automated": 14,
+ "towns": [
+  {
+   "town": "Brown County",
+   "state": "WI",
+   "county": "Brown",
+   "kind": "county",
+   "fips": "55009",
+   "website": "https://www.browncountywi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.browncountywi.gov/government/minutes_and_agendas/agendas/county-board-of-supervisors/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning and Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://www.browncountywi.gov/government/minutes_and_agendas/agendas/brown-county-planning-commission-board-of-directors/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://www.browncountywi.gov/government/minutes_and_agendas/agendas/brown-county-planning-commission-board-of-directors/",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.browncountywi.gov/government/minutes_and_agendas/agendas/county-board-of-supervisors/",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:07:52+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Buffalo County",
+   "state": "WI",
+   "county": "Buffalo",
+   "kind": "county",
+   "fips": "55011",
+   "website": "https://www.buffalocountywi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.buffalocountywi.gov/government/boards-committees/county-board/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.buffalocountywi.gov/government/boards-committees/board-of-adjustments/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning and Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://www.buffalocountywi.gov/government/agenda-center/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://www.buffalocountywi.gov/government/agenda-center/",
+     "n_recent": 2,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.buffalocountywi.gov/government/boards-committees/county-board/",
+     "n_recent": 45,
+     "latest": "2026-12-18"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "agenda_page",
+     "url": "https://www.buffalocountywi.gov/government/boards-committees/board-of-adjustments/",
+     "n_recent": 41,
+     "latest": "2026-12-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:09:43+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Douglas County",
+   "state": "WI",
+   "county": "Douglas",
+   "kind": "county",
+   "fips": "55031",
+   "website": "https://www.douglascountywi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/Board-of-Adjustment-3"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/County-Board-5"
+    },
+    {
+     "board": "Zoning Committee",
+     "board_key": "planning_board",
+     "category_id": "20",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/Zoning-Committee-20"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Zoning Committee",
+     "source": "civicplus",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/Zoning-Committee-20",
+     "n_recent": 4,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/County-Board-5",
+     "n_recent": 6,
+     "latest": "2026-12-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.douglascountywi.gov/AgendaCenter/Board-of-Adjustment-3",
+     "n_recent": 2,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:09:29+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Iron County",
+   "state": "WI",
+   "county": "Iron",
+   "kind": "county",
+   "fips": "55051",
+   "website": "https://www.co.iron.wi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "18",
+     "url": "https://www.co.iron.wi.gov/AgendaCenter/County-Board-18"
+    },
+    {
+     "board": "Planning and Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://www.co.iron.wi.gov/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://www.co.iron.wi.gov/agendacenter",
+     "n_recent": 7,
+     "latest": "2026-11-17"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.co.iron.wi.gov/AgendaCenter/County-Board-18",
+     "n_recent": 4,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:10:20+00:00",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Jefferson County",
+   "state": "WI",
+   "county": "Jefferson",
+   "kind": "county",
+   "fips": "55055",
+   "website": "https://www.jeffersoncountywi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/6/County-Board",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning & Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/30/Planning-&-Zoning-Committee",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning & Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/32/Planning-&-Zoning-Board-of-Adjustment",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/30/Planning-&-Zoning-Committee",
+     "n_recent": 10,
+     "latest": "2026-11-30"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/6/County-Board",
+     "n_recent": 11,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Planning & Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://apps.jeffersoncountywi.gov/jc/meetings/list/32/Planning-&-Zoning-Board-of-Adjustment",
+     "n_recent": 6,
+     "latest": "2026-12-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:09:16+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Lincoln County",
+   "state": "WI",
+   "county": "Lincoln",
+   "kind": "county",
+   "fips": "55069",
+   "website": "http://www.co.lincoln.wi.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://lincolncowi.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://lincolncowi.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicclerk",
+     "url": "https://lincolncowi.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://lincolncowi.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-10-27"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:09:48+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "lincolncowi"
+  },
+  {
+   "town": "Pepin County",
+   "state": "WI",
+   "county": "Pepin",
+   "kind": "county",
+   "fips": "55091",
+   "website": "http://www.co.pepin.wi.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Boards",
+     "board_key": "select_board",
+     "url": "https://www.co.pepin.wi.us/boards",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Boards",
+     "source": "agenda_page",
+     "url": "https://www.co.pepin.wi.us/boards",
+     "n_recent": 1,
+     "latest": "2026-11-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T08:12:40+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Portage County",
+   "state": "WI",
+   "county": "Portage",
+   "kind": "county",
+   "fips": "55097",
+   "website": "https://www.co.portage.wi.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://portagecowi.portal.civicclerk.com"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://portagecowi.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://portagecowi.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Committee",
+     "source": "civicclerk",
+     "url": "https://portagecowi.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicclerk",
+     "url": "https://portagecowi.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://portagecowi.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:12:05+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "portagecowi"
+  },
+  {
+   "town": "Rusk County",
+   "state": "WI",
+   "county": "Rusk",
+   "kind": "county",
+   "fips": "55107",
+   "website": "http://www.ruskcounty.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://ruskcounty.org/supervisors",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Land Information/Surveyor & Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://ruskcounty.org/landzoning",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Land Information/Surveyor & Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://ruskcounty.org/landzoning",
+     "n_recent": 12,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://ruskcounty.org/supervisors",
+     "n_recent": 10,
+     "latest": "2026-11-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:13:00+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Sauk County",
+   "state": "WI",
+   "county": "Sauk",
+   "kind": "county",
+   "fips": "55111",
+   "website": "http://www.co.sauk.wi.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.co.sauk.wi.us/countyboard/county-board-meeting-vote-tallys",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.co.sauk.wi.us/meetings",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.co.sauk.wi.us/countyboard/county-board-meeting-vote-tallys",
+     "n_recent": 4,
+     "latest": "2026-11-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.co.sauk.wi.us/meetings",
+     "n_recent": 3,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:13:16+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Shawano County",
+   "state": "WI",
+   "county": "Shawano",
+   "kind": "county",
+   "fips": "55115",
+   "website": "https://www.co.shawano.wi.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://www.co.shawano.wi.us/government/page/public-notices/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.co.shawano.wi.us/government/page/public-notices/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Committee",
+     "source": "agenda_page",
+     "url": "https://www.co.shawano.wi.us/government/page/public-notices/",
+     "n_recent": 3,
+     "latest": "2026-11-04"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.co.shawano.wi.us/government/page/public-notices/",
+     "n_recent": 2,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:11:37+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wood County",
+   "state": "WI",
+   "county": "Wood",
+   "kind": "county",
+   "fips": "55141",
+   "website": "https://www.woodcountywi.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.woodcountywi.gov/CountyBoard/Meetings.aspx",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.woodcountywi.gov/CountyBoard/Meetings.aspx",
+     "n_recent": 9,
+     "latest": "2026-12-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:12:44+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Green Bay",
+   "state": "WI",
+   "county": "Brown",
+   "kind": "city",
+   "fips": "5531000",
+   "website": "https://www.greenbaywi.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Common Council",
+     "board_key": "select_board",
+     "url": "https://greenbaywi.portal.civicclerk.com"
+    },
+    {
+     "board": "Green Bay Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://greenbaywi.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Green Bay Plan Commission",
+     "source": "civicclerk",
+     "url": "https://greenbaywi.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Common Council",
+     "source": "civicclerk",
+     "url": "https://greenbaywi.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: The reader filed the Zoning and Planning Board of Appeals under the plan commission; that listing is left out."
+   ],
+   "discovered_at": "2026-12-12T08:14:23+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "greenbaywi"
+  },
+  {
+   "town": "City of Eau Claire",
+   "state": "WI",
+   "county": "Eau Claire",
+   "kind": "city",
+   "fips": "5522300",
+   "website": "https://www.eauclairewi.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Wisconsin, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/City-Council-9"
+    },
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/Plan-Commission-10"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "16",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/Zoning-Board-of-Appeals-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "civicplus",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/Plan-Commission-10",
+     "n_recent": 9,
+     "latest": "2026-11-30"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/City-Council-9",
+     "n_recent": 15,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.eauclairewi.gov/AgendaCenter/Zoning-Board-of-Appeals-16",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T08:13:37+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  }
+ ]
+}

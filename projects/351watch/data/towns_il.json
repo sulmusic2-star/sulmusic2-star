@@ -1,0 +1,1495 @@
+{
+ "_about": "Agenda Ahead Illinois rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 2). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "IL",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "County Board / Village Board": "select_board",
+  "Planning Commission / Plan Commission": "planning_board",
+  "Zoning Board of Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Marion County": "only one agenda found, more than 60 days old",
+  "Saline County": "only one agenda found, more than 60 days old",
+  "Sangamon County": "the county's robots rules disallow reading its agenda files"
+ },
+ "count": 23,
+ "automated": 23,
+ "towns": [
+  {
+   "town": "Champaign County",
+   "state": "IL",
+   "county": "Champaign",
+   "kind": "county",
+   "fips": "17019",
+   "website": "https://www.champaigncountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board Meetings",
+     "board_key": "select_board",
+     "url": "https://www.champaigncountyil.gov/CountyBoard/meetings_CB.php",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.champaigncountyil.gov/CountyBoard/meetings_ZBA.php",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board Meetings",
+     "source": "agenda_page",
+     "url": "https://www.champaigncountyil.gov/CountyBoard/meetings_CB.php",
+     "n_recent": 7,
+     "latest": "2026-12-06"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.champaigncountyil.gov/CountyBoard/meetings_ZBA.php",
+     "n_recent": 13,
+     "latest": "2027-04-05"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:24:21+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Clinton County",
+   "state": "IL",
+   "county": "Clinton",
+   "kind": "county",
+   "fips": "17027",
+   "website": "https://clintonco.illinois.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://clintonco.illinois.gov/county-offices/county-board/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://clintonco.illinois.gov/county-offices/zoning/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://clintonco.illinois.gov/county-offices/county-board/",
+     "n_recent": 5,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://clintonco.illinois.gov/county-offices/zoning/",
+     "n_recent": 1,
+     "latest": "2027-01-06"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:24:08+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cumberland County",
+   "state": "IL",
+   "county": "Cumberland",
+   "kind": "county",
+   "fips": "17035",
+   "website": "https://cumberlandcoil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://cumberlandcoil.gov/board-agendas-meetings-archives/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://cumberlandcoil.gov/board-agendas-meetings-archives/",
+     "n_recent": 17,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:24:19+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Ford County",
+   "state": "IL",
+   "county": "Ford",
+   "kind": "county",
+   "fips": "17053",
+   "website": "https://fordcounty.illinois.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Ford County Board Meeting Agendas & Minutes",
+     "board_key": "select_board",
+     "url": "https://fordcounty.illinois.gov/ford-county-board/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Ford County Board Meeting Agendas & Minutes",
+     "source": "agenda_page",
+     "url": "https://fordcounty.illinois.gov/ford-county-board/",
+     "n_recent": 43,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:24:40+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Franklin County",
+   "state": "IL",
+   "county": "Franklin",
+   "kind": "county",
+   "fips": "17055",
+   "website": "https://franklincountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://franklincountyil.gov/board-meeting-minutes-downloads/",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://franklincountyil.gov/board-meeting-minutes-downloads/",
+     "n_recent": 5,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:25:05+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Hamilton County",
+   "state": "IL",
+   "county": "Hamilton",
+   "kind": "county",
+   "fips": "17065",
+   "website": "https://www.hamiltoncountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.hamiltoncountyil.gov/departments/county-board",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.hamiltoncountyil.gov/departments/county-board",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:24:54+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Henry County",
+   "state": "IL",
+   "county": "Henry",
+   "kind": "county",
+   "fips": "17073",
+   "website": "https://www.henrycty.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.henrycty.com/AgendaCenter/County-Board-2"
+    },
+    {
+     "board": "Zoning Board of Appeals Committee",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "14",
+     "url": "https://www.henrycty.com/AgendaCenter/Zoning-Board-of-Appeals-Committee-14"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.henrycty.com/AgendaCenter/County-Board-2",
+     "n_recent": 5,
+     "latest": "2026-11-19"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals Committee",
+     "source": "civicplus",
+     "url": "https://www.henrycty.com/AgendaCenter/Zoning-Board-of-Appeals-Committee-14",
+     "n_recent": 5,
+     "latest": "2026-12-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:25:47+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Jo Daviess County",
+   "state": "IL",
+   "county": "Jo Daviess",
+   "kind": "county",
+   "fips": "17085",
+   "website": "https://www.jodaviesscountyil.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://jodaviesscoil.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission/Zoning Board of Appeals",
+     "board_key": "planning_board",
+     "url": "https://jodaviesscoil.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission/Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://jodaviesscoil.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicclerk",
+     "url": "https://jodaviesscoil.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:27:04+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "jodaviesscoil"
+  },
+  {
+   "town": "Kankakee County",
+   "state": "IL",
+   "county": "Kankakee",
+   "kind": "county",
+   "fips": "17091",
+   "website": "https://www.k3county.net/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "23",
+     "url": "https://www.k3county.net/AgendaCenter/County-Board-23"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.k3county.net/AgendaCenter/County-Board-23",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: planning_board listing left out: only one agenda found, from October.",
+    "2026-12-12: zoning_board_of_appeals listing left out: only one agenda found, from October."
+   ],
+   "discovered_at": "2026-12-12T07:25:45+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "LaSalle County",
+   "state": "IL",
+   "county": "LaSalle",
+   "kind": "county",
+   "fips": "17099",
+   "website": "https://lasallecountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://lasallecountyil.gov/AgendaCenter/County-Board-2"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "23",
+     "url": "https://lasallecountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-23"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://lasallecountyil.gov/AgendaCenter/County-Board-2",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://lasallecountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-23",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:26:31+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "McLean County",
+   "state": "IL",
+   "county": "McLean",
+   "kind": "county",
+   "fips": "17113",
+   "website": "https://www.mcleancountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.mcleancountyil.gov/AgendaCenter/County-Board-1"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "27",
+     "url": "https://www.mcleancountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-27"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.mcleancountyil.gov/AgendaCenter/County-Board-1",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.mcleancountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-27",
+     "n_recent": 5,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:27:53+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Madison County",
+   "state": "IL",
+   "county": "Madison",
+   "kind": "county",
+   "fips": "17119",
+   "website": "http://www.co.madison.il.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Zoning Board of Appeals (ZBA)",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://madisoncoil.portal.civicclerk.com"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://madisoncoil.portal.civicclerk.com"
+    },
+    {
+     "board": "Building & Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://madisoncoil.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Building & Zoning Committee",
+     "source": "civicclerk",
+     "url": "https://madisoncoil.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicclerk",
+     "url": "https://madisoncoil.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals (ZBA)",
+     "source": "civicclerk",
+     "url": "https://madisoncoil.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-11-24"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:27:30+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "madisoncoil"
+  },
+  {
+   "town": "Marshall County",
+   "state": "IL",
+   "county": "Marshall",
+   "kind": "county",
+   "fips": "17123",
+   "website": "https://marshallcountyillinois.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://marshallcountyillinois.gov/board-of-appeals-zba/",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Regional Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://marshallcountyillinois.gov/directory/zoning/",
+     "platform": "agenda_page",
+     "board_pattern": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Regional Planning Commission",
+     "source": "agenda_page",
+     "url": "https://marshallcountyillinois.gov/directory/zoning/",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://marshallcountyillinois.gov/board-of-appeals-zba/",
+     "n_recent": 1,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T07:27:17+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Menard County",
+   "state": "IL",
+   "county": "Menard",
+   "kind": "county",
+   "fips": "17129",
+   "website": "https://menardcountyil.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://menardcountyil.gov/county-information/agendas-minutes/commissioners/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://menardcountyil.gov/county-information/agendas-minutes/commissioners/",
+     "n_recent": 1,
+     "latest": "2026-11-05"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T07:27:34+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Peoria County",
+   "state": "IL",
+   "county": "Peoria",
+   "kind": "county",
+   "fips": "17143",
+   "website": "https://www.peoriacounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/County-Board-3"
+    },
+    {
+     "board": "County Board - Land Use Committee",
+     "board_key": "planning_board",
+     "category_id": "16",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/County-Board-Land-Use-Committee-16"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/Zoning-Board-of-Appeals-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Board - Land Use Committee",
+     "source": "civicplus",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/County-Board-Land-Use-Committee-16",
+     "n_recent": 5,
+     "latest": "2026-11-23"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/County-Board-3",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.peoriacounty.gov/AgendaCenter/Zoning-Board-of-Appeals-2",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: The reader also listed the Finance, Audit and Legislative Affairs committee under the county board; that listing is left out."
+   ],
+   "discovered_at": "2026-12-12T07:28:47+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "St. Clair County",
+   "state": "IL",
+   "county": "St. Clair",
+   "kind": "county",
+   "fips": "17163",
+   "website": "https://www.co.st-clair.il.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.co.st-clair.il.us/meetings-agendas",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.co.st-clair.il.us/meetings-agendas",
+     "n_recent": 2,
+     "latest": "2026-10-29"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:29:04+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Warren County",
+   "state": "IL",
+   "county": "Warren",
+   "kind": "county",
+   "fips": "17187",
+   "website": "https://warrencountyil.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board Meeting Minutes",
+     "board_key": "select_board",
+     "url": "https://warrencountyil.gov/government/meeting-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board Meeting Minutes",
+     "source": "agenda_page",
+     "url": "https://warrencountyil.gov/government/meeting-agendas/",
+     "n_recent": 1,
+     "latest": "2026-11-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T07:29:54+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Washington County",
+   "state": "IL",
+   "county": "Washington",
+   "kind": "county",
+   "fips": "17189",
+   "website": "https://washingtonco.illinois.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://washingtonco.illinois.gov/county-board/agendas-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://washingtonco.illinois.gov/county-board/agendas-minutes/",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:29:47+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "White County",
+   "state": "IL",
+   "county": "White",
+   "kind": "county",
+   "fips": "17193",
+   "website": "https://www.whitecounty-il.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "url": "https://www.whitecounty-il.gov/agendas",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "agenda_page",
+     "url": "https://www.whitecounty-il.gov/agendas",
+     "n_recent": 5,
+     "latest": "2026-11-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:30:03+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Village of Bolingbrook",
+   "state": "IL",
+   "county": "Will",
+   "kind": "village",
+   "fips": "1707133",
+   "website": "https://www.bolingbrook.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Village Board",
+     "board_key": "select_board",
+     "url": "https://www.bolingbrook.gov/villageboardmeetings",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.bolingbrook.gov/planning",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.bolingbrook.gov/planning",
+     "n_recent": 3,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Village Board",
+     "source": "agenda_page",
+     "url": "https://www.bolingbrook.gov/villageboardmeetings",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:32:01+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Village of Mount Prospect",
+   "state": "IL",
+   "county": "Cook",
+   "kind": "village",
+   "fips": "1751089",
+   "website": "https://www.mountprospect.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://mountprospectil.portal.civicclerk.com"
+    },
+    {
+     "board": "Village Board",
+     "board_key": "select_board",
+     "url": "https://mountprospectil.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicclerk",
+     "url": "https://mountprospectil.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Village Board",
+     "source": "civicclerk",
+     "url": "https://mountprospectil.portal.civicclerk.com",
+     "n_recent": 14,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:31:23+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "mountprospectil"
+  },
+  {
+   "town": "Village of Tinley Park",
+   "state": "IL",
+   "county": "Cook",
+   "kind": "village",
+   "fips": "1775484",
+   "website": "https://www.tinleypark.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Village Board",
+     "board_key": "select_board",
+     "url": "https://www.tinleypark.org/government/village_board/village_board_minutes_and_agendas.php",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Village Board",
+     "source": "agenda_page",
+     "url": "https://www.tinleypark.org/government/village_board/village_board_minutes_and_agendas.php",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:31:18+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Village of Hoffman Estates",
+   "state": "IL",
+   "county": "Cook",
+   "kind": "village",
+   "fips": "1735411",
+   "website": "https://www.hoffmanestates.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the all-states reader (Illinois, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://hoffmanestatesil.portal.civicclerk.com"
+    },
+    {
+     "board": "Village Board of Trustees",
+     "board_key": "select_board",
+     "url": "https://hoffmanestatesil.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning, Building & Zoning Committee",
+     "board_key": "planning_board",
+     "url": "https://hoffmanestatesil.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "civicclerk",
+     "url": "https://hoffmanestatesil.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "Village Board of Trustees",
+     "source": "civicclerk",
+     "url": "https://hoffmanestatesil.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T07:31:42+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "hoffmanestatesil"
+  }
+ ]
+}
