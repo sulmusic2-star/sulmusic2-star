@@ -29,8 +29,15 @@ one() {  # one <batch>:<state>
   if [ -n "${BASE_REFRESH:-}" ]; then src="$BASE_REFRESH/towns_$l.json"; else src="$BASE_RUN/batch$b/towns_$l.json"; fi
   curl -sSf --cacert /tmp/ca.pem "$BASE/$src" -o "$IN/towns_$l.json" 2>/dev/null || { log "$st: no towns file"; return 0; }
   WIDER=""; [ "${MODE:-refresh}" = gapfill ] && WIDER="--wider"
+  RESTORE=""
+  if [ -n "${BASE_REFRESH:-}" ] && [ -n "${BASE_RUN:-}" ]; then   # bring back places a failed check dropped
+    mkdir -p "$IN/full"
+    curl -sSf --cacert /tmp/ca.pem "$BASE/$BASE_RUN/batch$b/towns_$l.json" -o "$IN/full/towns_$l.json" 2>/dev/null \
+      && RESTORE="--restore-from $IN/full"
+  fi
   timeout "$((STATE_LIMIT + 300))" python3 experiments/light_refresh.py state --in "$IN" --out "$OUT" --state "$st" \
-    --label "$RUN_ID" --workers 8 --time-limit "$STATE_LIMIT" --sites experiments/gov_sites.json $WIDER >> /tmp/run.log 2>&1
+    --label "$RUN_ID" --workers 8 --time-limit "$STATE_LIMIT" --sites experiments/gov_sites.json $WIDER $RESTORE \
+    >> /tmp/run.log 2>&1
   send "$OUT/towns_$l.json" "towns_$l.json"
   send "$OUT/changes_$l.json" "changes_$l.json"
   log "$st refreshed"

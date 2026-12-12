@@ -2,7 +2,8 @@
 
 For each place in the towns file from the last full pass (or the last refresh):
   read places      fetch each agenda listing once; only if one fails (gone, moved, error) is the place discovered
-                   again, and the result is recorded as moved (read again at a new page) or broke (no longer read)
+                   again, and the result is recorded as moved (read again at a new page) or broke (no longer read;
+                   the last good row is kept, marked check_failed, so one bad day does not drop the place)
   no website       look for its official website again (Wikidata, then the usual government domains); when one is
                    found, discover the place, and record it as new if it now reads cleanly
   failed to load   places that were unreachable or answered with a server error last time are discovered once more,
@@ -98,6 +99,23 @@ def listings_ok(fetcher, row: dict) -> tuple[bool, str]:
     return True, ""
 
 
+def restore_read(rows: list, full) -> list:
+    """Rows that read cleanly in the full pass but were dropped by an earlier refresh's failed check come back as
+    they were in the full pass, marked check_failed, so this refresh checks them again instead of losing them."""
+    if not full:
+        return rows
+    good = {r["town"]: r for r in (full.get("towns", []) if isinstance(full, dict) else full) if r.get("automated")}
+    out = []
+    for r in rows:
+        g = good.get(r["town"])
+        if g and not r.get("automated") and r.get("refresh_label"):
+            out.append({**g, "check_failed": f"dropped by {r['refresh_label']}: {r.get('reason_code')}",
+                        "check_failed_reason_code": r.get("reason_code")})
+        else:
+            out.append(r)
+    return out
+
+
 def try_gov(row: dict, *, fetcher, state: str, discover, sites: dict | None) -> dict | None:
     """Discover the place at each of its official .gov addresses; the first that reads cleanly, else None."""
     for site in gov_sites(row, sites):
@@ -125,8 +143,11 @@ def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, di
             kind = "unchanged" if old == cur else "moved"
             change = None if kind == "unchanged" else {**base, "change": "moved", "was": why}
             return {**new, "refresh_label": label}, change
-        return {**new, "refresh_label": label}, {**base, "change": "broke", "was": why,
-                                                 "reason_code": new.get("reason_code")}
+        # Keep the last good row: one failed check (often a passing bot check or a slow robots.txt) must not
+        # drop a place that read cleanly before. The failure is recorded on the row and in the changes file.
+        kept = {**row, "refresh_label": label, "check_failed": why[:200],
+                "check_failed_reason_code": new.get("reason_code")}
+        return kept, {**base, "change": "broke", "was": why, "reason_code": new.get("reason_code")}
     if what == "website":
         gov = try_gov(row, fetcher=fetcher, state=state, discover=discover, sites=sites)
         if gov:
@@ -170,6 +191,9 @@ def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
     if not doc:
         sys.exit(f"no towns file for {st}: {src}")
     rows = doc.get("towns", []) if isinstance(doc, dict) else doc
+    restore = getattr(args, "restore_from", None)
+    if restore and not load(out):
+        rows[:] = restore_read(rows, load(Path(restore) / f"towns_{st.lower()}.json"))
     changes = (load(ch_path) or {}).get("changes", [])
     if fetcher is None:
         from watch351.fetch import PoliteFetcher
@@ -259,6 +283,8 @@ def main(argv=None) -> int:
     r.add_argument("--time-limit", type=int, default=0)
     r.add_argument("--sites", help="JSON {\"ST|town\": [domain, ...]} from the public .gov domain list")
     r.add_argument("--wider", action="store_true", help="gap fill: also try .gov addresses for places with no agendas")
+    r.add_argument("--restore-from", dest="restore_from",
+                   help="full pass towns dir: restore places an earlier refresh dropped after one failed check")
     q = sub.add_parser("report")
     q.add_argument("--out", required=True)
     q.add_argument("--label", required=True)

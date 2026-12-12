@@ -120,7 +120,11 @@ class Run(unittest.TestCase):
             doc = json.loads((out / "towns_oh.json").read_text())
             by = {r["town"]: r for r in doc["towns"]}
             self.assertTrue(by["Nositetown"]["automated"])
-            self.assertFalse(by["Broketown"]["automated"])
+            # a failed check keeps the last good row, marked, so one bad day does not drop the place
+            self.assertTrue(by["Broketown"]["automated"])
+            self.assertEqual(by["Broketown"]["listings"], BROKE["listings"])
+            self.assertIn("b.gov/gone", by["Broketown"]["check_failed"])
+            self.assertEqual(by["Broketown"]["check_failed_reason_code"], "no_agendas_found")
             self.assertEqual(by["Blockedtown"], BLOCKED)   # left exactly as it was
             self.assertEqual(by["Staletown"], STALE)
             # a second start with the same label checks nothing again
@@ -129,6 +133,18 @@ class Run(unittest.TestCase):
             self.assertEqual(f2.calls, [])
             rep = L.report(out, "refresh-2027-01")
             self.assertEqual(rep["totals"]["new"], 2)
+
+
+class Restore(unittest.TestCase):
+    def test_dropped_rows_come_back(self):
+        dropped = {**BROKE, "automated": False, "listings": [], "reason_code": "bot_challenge", "refresh_label": "gapfill-1"}
+        never = {**STALE, "refresh_label": "gapfill-1"}
+        rows = L.restore_read([dropped, never, READ], {"towns": [BROKE, READ]})
+        self.assertTrue(rows[0]["automated"])
+        self.assertEqual(rows[0]["listings"], BROKE["listings"])
+        self.assertEqual(rows[0]["check_failed_reason_code"], "bot_challenge")
+        self.assertEqual(rows[1], never)   # never read in the full pass: left alone
+        self.assertEqual(rows[2], READ)
 
 
 if __name__ == "__main__":
