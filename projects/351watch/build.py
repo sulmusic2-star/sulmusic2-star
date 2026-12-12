@@ -68,7 +68,7 @@ STATE_NAMES = {
     "MA": "Massachusetts", "NY": "New York", "RI": "Rhode Island", "CT": "Connecticut", "NH": "New Hampshire",
     "VT": "Vermont", "ME": "Maine", "NJ": "New Jersey", "PA": "Pennsylvania",
     "VA": "Virginia", "MD": "Maryland", "MI": "Michigan", "OH": "Ohio",
-    "GA": "Georgia", "NC": "North Carolina", "IN": "Indiana",
+    "GA": "Georgia", "NC": "North Carolina", "IN": "Indiana", "TX": "Texas",
 }
 
 STATUS_GROUPS = {
@@ -271,7 +271,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -394,6 +394,8 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Zoning Appeals"},
     "PA": {"select_board": "Board of Commissioners, County Council or borough council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Zoning Hearing Board"},
+    "TX": {"select_board": "Commissioners Court or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -427,6 +429,8 @@ def board_for_place(key, t):
             if kind == "county":
                 return "County Council" if (t.get("county") or "") in PA_COUNTY_COUNCIL else "Board of Commissioners"
             return {"city": "City Council", "township": "Board of Supervisors"}.get(kind, "Borough Council")
+        if st == "TX":
+            return "Commissioners Court" if kind == "county" else "City Council"
     if key == "planning_board":
         if st == "MD" and kind == "county" and (t.get("county") or "") in MD_DISTRICT_COUNCIL:
             return "Planning Board"
@@ -436,11 +440,14 @@ def board_for_place(key, t):
             return "Planning Board"
         if st == "IN":
             return "Plan Commission"
+        if st == "TX":
+            return "Planning and Zoning Commission"
         return "Planning Commission"
     if key == "zoning_board_of_appeals":
         return {"VA": "Board of Zoning Appeals", "MD": "Board of Appeals", "MI": "Zoning Board of Appeals",
                 "OH": "Board of Zoning Appeals", "GA": "Board of Zoning Appeals",
-                "NC": "Board of Adjustment", "IN": "Board of Zoning Appeals", "PA": "Zoning Hearing Board"}[st]
+                "NC": "Board of Adjustment", "IN": "Board of Zoning Appeals", "PA": "Zoning Hearing Board",
+                "TX": "Zoning Board of Adjustment"}[st]
     return ""
 
 
@@ -1018,7 +1025,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/watch", "Follow"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
