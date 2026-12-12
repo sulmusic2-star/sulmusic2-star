@@ -20,7 +20,9 @@ const INACTIVITY_TIMEOUT_MS = 90 * 60 * 1000;
 const REFRESH_ID = /^refresh-\d{4}-\d{2}$/;
 // a one-off gap fill (GAPFILL var): tries the official .gov address of places the full pass couldn't read
 const GAPFILL_ID = /^gapfill-[a-z0-9-]{1,40}$/;
-const JOB_ID = (x) => REFRESH_ID.test(x) || GAPFILL_ID.test(x);
+// a day of the daily-crawl stand-in (DAILY_FROM..DAILY_UNTIL): daily-YYYY-MM-DD
+const DAILY_ID = /^daily-\d{4}-\d{2}-\d{2}$/;
+const JOB_ID = (x) => REFRESH_ID.test(x) || GAPFILL_ID.test(x) || DAILY_ID.test(x);
 
 // Where a container's file lives in R2. "<name>" is the full pass's (states/<RUN_ID>/<name>); "refresh-YYYY-MM/<name>"
 // a monthly refresh's own folder; "base/<run>/<name>" reads (never writes) the full pass's or an earlier refresh's file.
@@ -98,7 +100,11 @@ export class StateReader extends DurableObject {
       instance: "standard-1",
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
       // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
-      env: job.mode === "refresh" || job.mode === "gapfill"
+      // GITHUB_TOKEN: a secret the owner may add in Cloudflare; passed only to the daily stand-in, used only to push
+      env: job.mode === "daily"
+        ? { MODE: "daily", RUN_ID: id, DAILY_REPO: this.env.DAILY_REPO, DAILY_BRANCH: this.env.DAILY_BRANCH,
+            ...(this.env.GITHUB_TOKEN ? { GITHUB_TOKEN: this.env.GITHUB_TOKEN } : {}) }
+        : job.mode === "refresh" || job.mode === "gapfill"
         ? { MODE: job.mode, RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
         : { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
              PARALLEL: String(this.env.PARALLEL || "3"),
@@ -139,6 +145,17 @@ async function lastRefresh(env, id) {
   return "";
 }
 
+// Today's daily stand-in id: from the first hourly check at or after DAILY_HOUR (UTC) on each day from DAILY_FROM
+// through DAILY_UNTIL (YYYY-MM-DD), or null outside that window or when the settings are missing.
+export function dailyId(env, when) {
+  const t = new Date(when);
+  const day = t.toISOString().slice(0, 10);
+  const ok = /^\d{4}-\d{2}-\d{2}$/;
+  if (!ok.test(env.DAILY_FROM || "") || !ok.test(env.DAILY_UNTIL || "") || !env.DAILY_REPO || !env.DAILY_BRANCH) return null;
+  if (day < env.DAILY_FROM || day > env.DAILY_UNTIL || t.getUTCHours() < Number(env.DAILY_HOUR || 12)) return null;
+  return `daily-${day}`;
+}
+
 export function gapfillId(env) {
   return env.GAPFILL && GAPFILL_ID.test(env.GAPFILL) ? env.GAPFILL : null;
 }
@@ -150,6 +167,9 @@ export default {
   async scheduled(controller, env, ctx) {
     const trigger = "cron " + new Date(controller.scheduledTime).toISOString();
     ctx.waitUntil((async () => {
+      // the daily stand-in runs on its own, whatever the full pass is doing
+      const did = dailyId(env, controller.scheduledTime);
+      if (did) await reader(env, did).run(trigger, { id: did, mode: "daily" }).catch(() => null);
       const full = await reader(env).run(trigger);
       if (full.status !== "finished") return;
       const gid = gapfillId(env);
@@ -182,7 +202,10 @@ export default {
         const rep = await env.STORE.get(`states/${gid}/report.json`);
         gapfill = { id: gid, run: await reader(env, gid).state(gid), report: rep ? await rep.json() : null };
       }
-      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh, gapfill });
+      const did = dailyId(env, Date.now());
+      const daily = { window: `${env.DAILY_FROM || "(not set)"} to ${env.DAILY_UNTIL || "(not set)"}`, current: did,
+                      run: did ? await reader(env, did).state(did) : null };
+      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh, gapfill, daily });
     }
     return new Response("AgendaPing state reader. GET /status for the current run.\n", { status: 200 });
   },

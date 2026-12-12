@@ -5,7 +5,7 @@ d=$(mktemp -d)
 sed 's#import { DurableObject, WorkerEntrypoint } from "cloudflare:workers";#class DurableObject{}; class WorkerEntrypoint{};#' \
   "$(dirname "$0")/src/index.mjs" > "$d/index.mjs"
 cp /dev/stdin "$d/t.mjs" <<'JS'
-import { storeKey, refreshId, gapfillId } from "./index.mjs";
+import { storeKey, refreshId, gapfillId, dailyId } from "./index.mjs";
 import assert from "node:assert";
 const env = { RUN_ID: "allstates-2026-12", REFRESH_FROM: "2027-01" };
 assert.equal(storeKey(env, "batch1/report.json", "PUT"), "states/allstates-2026-12/batch1/report.json");
@@ -23,6 +23,17 @@ assert.equal(storeKey(env, "base/gapfill-1/towns_oh.json", "PUT"), null);
 assert.equal(gapfillId({ GAPFILL: "gapfill-1" }), "gapfill-1");
 assert.equal(gapfillId({ GAPFILL: "../x" }), null);
 assert.equal(gapfillId({}), null);
+const d = { DAILY_FROM: "2026-12-13", DAILY_UNTIL: "2026-12-17", DAILY_HOUR: "12", DAILY_REPO: "o/r", DAILY_BRANCH: "b" };
+assert.equal(dailyId(d, Date.parse("2026-12-12T23:17:00Z")), null);
+assert.equal(dailyId(d, Date.parse("2026-12-13T11:17:00Z")), null);
+assert.equal(dailyId(d, Date.parse("2026-12-13T12:17:00Z")), "daily-2026-12-13");
+assert.equal(dailyId(d, Date.parse("2026-12-17T23:17:00Z")), "daily-2026-12-17");
+assert.equal(dailyId(d, Date.parse("2026-12-18T12:17:00Z")), null);
+assert.equal(dailyId({ ...d, DAILY_BRANCH: "" }, Date.parse("2026-12-14T12:17:00Z")), null);
+assert.equal(storeKey(env, "daily-2026-12-13/outputs.tgz", "PUT"), "states/daily-2026-12-13/outputs.tgz");
+assert.equal(storeKey(env, "base/daily-2026-12-13/outputs.tgz", "GET"), "states/daily-2026-12-13/outputs.tgz");
+assert.equal(storeKey(env, "base/daily-2026-12-13/outputs.tgz", "PUT"), null);
+assert.equal(storeKey(env, "daily-2026-1/x", "PUT"), "states/allstates-2026-12/daily-2026-1/x");
 console.log("worker tests ok");
 JS
 node "$d/t.mjs"

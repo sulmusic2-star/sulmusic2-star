@@ -30,7 +30,14 @@
     // one-off gap fill (refresh.sh, MODE=gapfill): once the full pass has finished, the next hourly check tries the
     // official .gov address of places it couldn't read (no website, no agendas found, failed to load); blocked
     // places are left alone. Results: R2 states/<GAPFILL>/. The January refresh starts from it.
-    "GAPFILL": "gapfill-1"
+    "GAPFILL": "gapfill-1",
+    // daily-crawl stand-in (daily.sh, MODE=daily) while the usual daily crawl is paused (weekly limit, back Dec 18):
+    // the first hourly check at or after DAILY_HOUR UTC on each day from DAILY_FROM through DAILY_UNTIL clones
+    // DAILY_BRANCH and runs ops/daily.sh. It pushes only when the owner has added the GITHUB_TOKEN secret; otherwise
+    // the day's data files go to R2 states/daily-YYYY-MM-DD/ and the next day carries on from them. Ends before the
+    // usual crawl is back, so the two never read the same places on the same day.
+    "DAILY_FROM": "2026-12-13", "DAILY_UNTIL": "2026-12-17", "DAILY_HOUR": "12",
+    "DAILY_REPO": "sulmusic2-star/sulmusic2-star", "DAILY_BRANCH": "claude/massachusetts-market-service-ead9ho"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "containers": [

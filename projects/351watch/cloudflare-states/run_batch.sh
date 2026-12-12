@@ -5,7 +5,7 @@
 # states/<RUN_ID>/batch<N>/. Then each batch is crawled once. No alerts are sent: the crawl writes files only,
 # into data/test/batch<N>/. A restarted container fetches the files already stored and carries on.
 set -u
-case "${MODE:-full}" in refresh|gapfill) exec sh /app/refresh.sh ;; esac   # monthly light refresh, gap fill
+case "${MODE:-full}" in refresh|gapfill) exec sh /app/refresh.sh ;; daily) exec sh /app/daily.sh ;; esac   # monthly light refresh, gap fill, daily crawl stand-in
 cd /app/projects/351watch/crawler
 cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containers-ca.crt > /tmp/ca.pem 2>/dev/null \
   || cp /etc/ssl/certs/ca-certificates.crt /tmp/ca.pem

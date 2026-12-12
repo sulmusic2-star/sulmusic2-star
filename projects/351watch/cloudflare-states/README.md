@@ -34,3 +34,20 @@ site gave no agendas and places that failed to load are tried at their official 
 public .gov domain list (`experiments/gov_sites_build.py`); places that failed to load are also retried as they were.
 Blocked places are never touched. Results: R2 `states/gapfill-1/`; `GET /status` shows it under `gapfill`. The first
 monthly refresh starts from its towns files. Alerts stay off.
+
+## Daily crawl stand-in (Dec 13 to 17, 2026)
+
+While the usual daily crawl is paused (its session's weekly limit, back on Dec 18), the first hourly check at or after
+12:00 UTC (about 7 AM Eastern) on each day from `DAILY_FROM` through `DAILY_UNTIL` starts `daily.sh` (`MODE=daily`)
+in its own container: it clones `DAILY_BRANCH` (the live daily branch) and runs the usual runbook,
+`ops/daily.sh`, with the same crawler, robots.txt rules, rate limits and bot name. It reads every place in the
+daily crawl except the sites Cloudflare's network can't reach (most Massachusetts towns on Dec 12).
+
+- With the `GITHUB_TOKEN` secret (added by the owner in the Worker's settings; a fine-grained token with write
+  access to this repository's contents only), it commits "Daily refresh YYYY-MM-DD" and pushes, like the usual crawl.
+- Without it, nothing is pushed: the day's changed data files (never the towns files or the site) go to R2
+  `states/daily-YYYY-MM-DD/outputs.tgz`, with `summary.json` and `daily.log`, and the next day carries on from them.
+
+One complete attempt a day; a stopped container is restarted by the next hourly check. `GET /status` shows it under
+`daily`. It ends on Dec 17 so it never runs on the same day as the usual crawl. Alerts stay off. Test of the Worker
+side: `sh cloudflare-states/test_worker.sh`.
