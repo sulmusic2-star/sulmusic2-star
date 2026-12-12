@@ -864,6 +864,8 @@ class Ctx:
 
     def __init__(self):
         self.today = today_et()
+        # PDF page of each hit's snippet (tools/hit_pages.py, run where the crawl runs): agenda links open at #page=N
+        self.hit_pages = load("hit_pages.json", {}).get("pages", {})
         self.tracker = load("tracker.json", {"generated": date.today().isoformat(), "framework": [], "items": []})
         for item in self.tracker.get("items", []):  # summaries written under the old product name
             item["summary"] = plain_ag((item.get("summary") or "").replace("351 Watch", SITE_NAME))
@@ -2609,6 +2611,60 @@ def posted_text(ctx, m):
         return ""
     what = "Filed" if m["source"] == "massdep_wetlands" else "first seen"
     return f"{what} {datetime.strptime(m['found'][:10], '%Y-%m-%d').strftime('%b %-d')}"
+
+
+def days_ahead_text(n):
+    """"9 days before the meeting", "the day before the meeting", "on the day of the meeting"."""
+    if n is None or n < 0:
+        return ""
+    if n == 0:
+        return "on the day of the meeting"
+    if n == 1:
+        return "the day before the meeting"
+    return f"{n} days before the meeting"
+
+
+def proof_facts(ctx, m):
+    """(first seen date, days before the meeting) when we know the posting day (known_posting), else (None, None)."""
+    if not m.get("found") or not ctx.known_posting(m["state"], m["found"], m.get("date")):
+        return None, None
+    seen = datetime.strptime(m["found"][:10], "%Y-%m-%d").date()
+    n = (date.fromisoformat(m["date"][:10]) - seen).days if m.get("date") else None
+    return seen, n
+
+
+def proof_text(ctx, m, short=False):
+    """"First seen Oct 12, 9 days before the meeting": the proof that the item was public in time. Empty when the
+    posting day is not known (found by a state's first sweep, or first seen after the meeting)."""
+    seen, n = proof_facts(ctx, m)
+    if not seen:
+        return ""
+    what = "Filed" if m["source"] == "massdep_wetlands" else "First seen"
+    ahead = days_ahead_text(n)
+    if short and n is not None and n >= 2:
+        ahead = f"{n} days ahead"
+    return f"{what} {seen.strftime('%b %-d')}" + (f", {ahead}" if ahead else "")
+
+
+def item_page(ctx, m, entry=None):
+    """The PDF page that holds the row's item, when tools/hit_pages.py found it in the agenda the row links to."""
+    d = m["docs"][0] if m.get("docs") else None
+    if not d or not d.get("pdf"):
+        return None
+    if entry is None:
+        entry = main_line(ctx, m)[1]
+    hid = (entry or {}).get("hit")
+    page = ctx.hit_pages.get(hid or "")
+    if not page:
+        return None
+    h = hit_of(ctx, entry)
+    if h and d["url"] not in (h.get("source_url"), h.get("doc_url")):
+        return None  # the row links another document than the one the page was found in
+    return int(page)
+
+
+def page_href(url, page):
+    return f"{url}#page={page}" if page and url and "#" not in url else url
 
 
 def place_text(place):
@@ -4664,8 +4720,9 @@ def row_place(m):
     return place
 
 
-def doc_link_html(ctx, m, verb=True, short=False):
-    """"Read the Oct 28 agenda (PDF)": one link per meeting, named for what it opens, the town and board for a screen reader."""
+def doc_link_html(ctx, m, verb=True, short=False, page=None):
+    """"Read the Oct 28 agenda (PDF)": one link per meeting, named for what it opens, the town and board for a screen reader.
+    With `page` (item_page) the link opens the PDF at the item's page and says which."""
     d = m["docs"][0] if m["docs"] else None
     if not d:
         return ""
@@ -4678,10 +4735,12 @@ def doc_link_html(ctx, m, verb=True, short=False):
     label = (f"Read {what}" if verb else what[:1].upper() + what[1:]) + (" (PDF)" if d["pdf"] else "")
     where = f"{m['town']} {meeting_board(m)}"
     if short:  # in a row's who-line: "Agenda (PDF)", the town, board and day for a screen reader
-        label = ("Warrant" if m["board_key"] == "town_meeting" else ("Filing" if m["source"] == "massdep_wetlands" else "Agenda")) + (" (PDF)" if d["pdf"] else "")
+        label = ("Warrant" if m["board_key"] == "town_meeting" else ("Filing" if m["source"] == "massdep_wetlands" else "Agenda")) + (f", page {page}" if page else "") + (" (PDF)" if d["pdf"] else "")
         day = m.get("from_date") or m.get("date")  # a virtual meeting's document is the earlier agenda that set the day
         where = f"{m['town']} {meeting_board(m)}, {short_day(day) if day else 'undated'}"
-    return (f'<a class="item-link" href="{e(d["url"])}" rel="nofollow noopener" target="_blank">{e(label)}'
+    elif page:
+        label = label.replace(" (PDF)", f", page {page} (PDF)")
+    return (f'<a class="item-link" href="{e(page_href(d["url"], page))}" rel="nofollow noopener" target="_blank">{e(label)}'
             f'<span class="sr-only">: {e(where)}</span></a>')
 
 
@@ -5313,7 +5372,10 @@ def row_html(ctx, m, show_town=True, show_state=True, rank=None, attrs=""):
     label = row_label(ctx, m, text, entry)
     facts = row_facts(ctx, m, text, entry, show_town, show_state)
     meta = (e(label) + ". " if label else "") + ", ".join(facts) + "."
-    link = doc_link_html(ctx, m, short=True)
+    link = doc_link_html(ctx, m, short=True, page=item_page(ctx, m, entry))
+    proof = proof_text(ctx, m, short=True)
+    if proof:
+        link = (link + " " if link else "") + f'<span class="proof">{e(proof)}.</span>'
     county = county_key(ctx, m["state"], m["town"])
     subjects = sorted({t for v in m["lines"].values() for t in (v.get("topics") or [])})
     num = f'<span class="row-rank">{rank}</span> ' if rank else ""
@@ -7703,8 +7765,14 @@ def build_meeting_page(ctx, m):
     if not dep:
         rows.append(("Public hearing", e(hearing_value(m, text, entry))))
     if d:
-        label = what[:1].upper() + what[1:] + (" (PDF)" if d["pdf"] else "")
-        rows.append((what[:1].upper() + what[1:], f'<a href="{e(d["url"])}" rel="nofollow noopener" target="_blank">{label}</a>'))
+        pg = item_page(ctx, m, entry)
+        label = what[:1].upper() + what[1:] + (f", page {pg}" if pg else "") + (" (PDF)" if d["pdf"] else "")
+        rows.append((what[:1].upper() + what[1:], f'<a href="{e(page_href(d["url"], pg))}" rel="nofollow noopener" target="_blank">{e(label)}</a>'))
+    seen, ahead = proof_facts(ctx, m)
+    if seen:
+        said = f"{'Filed' if dep else 'First seen online'} {fmt_date(seen.isoformat())}"
+        said += (f", {days_ahead_text(ahead)}" if days_ahead_text(ahead) else "") + ". We check every day."
+        rows.append(("Public since", e(said)))
     if m.get("date"):
         rows.append(("Add to calendar", f'<a href="/m/{m["id"][2:]}.ics" download="{e(m["id"][2:])}.ics">Calendar file</a>'))
     summary = ('<dl class="summary-list">'
@@ -7841,6 +7909,8 @@ def main():
     write("sitemap.xml", build_sitemap([p for _, p in pages.values() if p]))
     write("robots.txt", build_robots())
     write("data/towns.json", town_index_json(ctx))
+    # the alert API reads this beside hits_current.json, so emails and webhooks link to the item's page too
+    write("data/hit_pages.json", json.dumps({"pages": ctx.hit_pages}, separators=(",", ":")) + "\n")
     search_dir = DATA / "search" if SITE == ROOT / "site" else SITE / "data" / "search"  # a preview build leaves data/ alone
     search_dir.mkdir(parents=True, exist_ok=True)
     (search_dir / "titles.json").write_text(json.dumps(search_titles(ctx), ensure_ascii=False, sort_keys=True, indent=0) + "\n")

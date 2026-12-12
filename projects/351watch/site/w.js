@@ -147,7 +147,8 @@ function stageWord(s) {
       entry.isNew = entry.isNew || NEW.has(it.id);
       entry.note = entry.note || t.note;
       if (!m.docs.some((x) => x.url === it.source_url)) {
-        m.docs.push({ url: it.source_url, pdf: /\.pdf$/i.test(String(it.source_url).split('?')[0]) || /\(pdf\)/i.test(it.document_title || '') });
+        // page: the PDF page that holds this item (hit_pages.json via the feed); the link opens there
+        m.docs.push({ url: it.source_url, page: it.page || null, pdf: /\.pdf$/i.test(String(it.source_url).split('?')[0]) || /\(pdf\)/i.test(it.document_title || '') });
       }
       if (it.first_seen && (!m.found || it.first_seen < m.found)) m.found = it.first_seen;
     }
@@ -267,8 +268,9 @@ function stageWord(s) {
     };
     const where = `${m.town} ${meetingBoard(m)}, ${m.date ? dayLabel(m.date) : 'no date'}`;
     const d = m.docs[0];
-    const link = d ? el('a', { class: 'item-link', href: d.url, rel: 'nofollow noopener', target: '_blank' },
-      `${what.charAt(0).toUpperCase()}${what.slice(1)}${d.pdf ? ' (PDF)' : ''}`, el('span', { class: 'sr-only', text: `: ${where}` })) : null;
+    const href = d && d.page && !String(d.url).includes('#') ? `${d.url}#page=${d.page}` : d && d.url;
+    const link = d ? el('a', { class: 'item-link', href, rel: 'nofollow noopener', target: '_blank' },
+      `${what.charAt(0).toUpperCase()}${what.slice(1)}${d.page ? `, page ${d.page}` : ''}${d.pdf ? ' (PDF)' : ''}`, el('span', { class: 'sr-only', text: `: ${where}` })) : null;
     // The speak line only for a hearing that is still on: not one postponed, canceled or withdrawn.
     const entries = m.cancelled ? [] : [...m.lines.values()].filter((v) => !/^(Postponed|Asks to postpone|Canceled|Withdrawn)/.test(v.stage || ''));
     // The brief's own rule from the agenda when the writer found one; otherwise the general line.

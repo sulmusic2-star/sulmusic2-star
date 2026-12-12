@@ -3,7 +3,7 @@
 // The iCalendar feed has one all-day event per upcoming meeting with matched items.
 import { createHash } from 'node:crypto';
 import { allow, noStore } from './_store.js';
-import { SITE_NAME, TOPICS, fmtDate, loadHits, loadLines, matchItems, publicBase, publicItem, resolveWatchlist, shareId } from './_watch.js';
+import { SITE_NAME, TOPICS, agendaLinkText, agendaUrl, fmtDate, loadHits, loadLines, matchItems, proofLine, publicBase, publicItem, resolveWatchlist, shareId } from './_watch.js';
 
 const RSS_LIMIT = 100;
 const JSON_LIMIT = 500;
@@ -56,7 +56,8 @@ function rss(wl, items, base, feedUrl, generated, lines = {}) {
       `<p>${html(lineFor(lines, h))}</p>` +
       (lineFor(lines, h) !== h.snippet ? `<p>Agenda wording: ${html(h.snippet)}</p>` : '') +
       `<p>${html(town)} · ${html(h.board)} · meeting ${html(when)}</p>` +
-      `<p><a href="${html(h.source_url)}">Open the agenda</a> · <a href="${html(publicItem(h, base).town_url)}">${html(h.town)} on ${html(SITE_NAME)}</a></p>`;
+      `<p><a href="${html(agendaUrl(h))}">${html(agendaLinkText(h))}</a> · <a href="${html(publicItem(h, base).town_url)}">${html(h.town)} on ${html(SITE_NAME)}</a></p>`
+      + (proofLine(h) ? `<p>${html(proofLine(h))}.</p>` : '');
     return `<item>
 <title>${xml(`${at[2] ? 'Canceled: ' : ''}${town}: ${h.board}, ${fmtDate(h.meeting_date)} (${topicText(h)})`)}</title>
 <link>${xml(h.source_url)}</link>

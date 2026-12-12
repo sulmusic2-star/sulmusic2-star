@@ -113,8 +113,60 @@ async function fetchStatic(req, path) {
 }
 
 export async function loadHits(req) {
-  const doc = await fetchStatic(req, '/data/hits_current.json');
-  return { ...doc, hits: Array.isArray(doc.hits) ? doc.hits : [] };
+  const [doc, pages] = await Promise.all([fetchStatic(req, '/data/hits_current.json'), loadPages(req)]);
+  const hits = Array.isArray(doc.hits) ? doc.hits : [];
+  return { ...doc, hits: withPages(hits, pages) };
+}
+
+// /data/hit_pages.json ({pages: {hit id: page}}, from tools/hit_pages.py): the PDF page that holds each item, so an
+// alert opens the agenda at the item. Missing or unreadable: links open the agenda at its first page, as before.
+async function loadPages(req) {
+  try {
+    const doc = await fetchStatic(req, '/data/hit_pages.json');
+    return doc && typeof doc.pages === 'object' && doc.pages ? doc.pages : {};
+  } catch {
+    return {};
+  }
+}
+
+export function withPages(hits, pages) {
+  if (!pages || !Object.keys(pages).length) return hits;
+  return hits.map((h) => {
+    const page = Number(pages[h.id]);
+    return Number.isInteger(page) && page > 0 ? { ...h, page } : h;
+  });
+}
+
+// ---------- proof: where the item is, and when it was public ----------
+
+// The agenda link, opened at the item's page when we know it (PDF viewers honour #page=N).
+export function agendaUrl(h) {
+  const url = String(h.source_url || '');
+  return h.page && url && !url.includes('#') ? `${url}#page=${h.page}` : url;
+}
+
+export function agendaLinkText(h) {
+  return h.page ? `Open the agenda at page ${h.page}` : 'Open the agenda';
+}
+
+// Days from first seen to the meeting: the contract's days_before_meeting, else worked out from the dates.
+export function daysBefore(h) {
+  if (typeof h.days_before_meeting === 'number') return h.days_before_meeting;
+  if (!h.first_seen || !h.meeting_date) return null;
+  const a = Date.parse(`${String(h.first_seen).slice(0, 10)}T12:00:00Z`);
+  const b = Date.parse(`${h.meeting_date}T12:00:00Z`);
+  return Number.isNaN(a) || Number.isNaN(b) ? null : Math.round((b - a) / (24 * 60 * 60 * 1000));
+}
+
+// "First seen Dec 3, 9 days before the meeting": when the item was on the town's site, so the alert is its own
+// proof of notice. Empty without a first-seen date.
+export function proofLine(h) {
+  const seen = String(h.first_seen || '').slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(seen)) return '';
+  const day = new Date(`${seen}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  const n = daysBefore(h);
+  const ahead = n == null || n < 0 ? '' : n === 0 ? ', on the day of the meeting' : n === 1 ? ', the day before the meeting' : `, ${n} days before the meeting`;
+  return `First seen ${day}${ahead}`;
 }
 
 // /data/lines.json: the site's own sentence for each item, and each agenda's time, place and cancellation
@@ -197,6 +249,9 @@ export function publicItem(h, base) {
     document_title: h.document_title || null,
     first_seen: h.first_seen,
     days_before_meeting: typeof h.days_before_meeting === 'number' ? h.days_before_meeting : null,
+    page: h.page || null,
+    agenda_url: agendaUrl(h),
+    proof: proofLine(h) || null,
     source: h.source || 'agenda',
     town_url: `${base}/${String(h.state).toLowerCase()}/${townSlug(h.town)}`,
   };
@@ -453,7 +508,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
         },
         {
           type: 'context',
-          elements: [{ type: 'mrkdwn', text: `<${slackUrl(h.source_url)}|Open the agenda>  ·  Quote is the agenda’s own words` }],
+          elements: [{ type: 'mrkdwn', text: `<${slackUrl(agendaUrl(h))}|${agendaLinkText(h)}>  ·  ${proofLine(h) ? `${slackEsc(proofLine(h))}  ·  ` : ''}Quote is the agenda’s own words` }],
         },
       ]),
       {
@@ -469,7 +524,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
 
   if (kind === 'teams') {
     const lines = items.map(
-      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[Open the agenda](${h.source_url})`,
+      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[${agendaLinkText(h)}](${agendaUrl(h)})${proofLine(h) ? ` · ${mdEsc(proofLine(h))}` : ''}`,
     );
     if (more) lines.push(`…and ${more} more. [See them all on ${mdEsc(SITE_NAME)}](${link})`);
     return {
@@ -495,7 +550,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
           { type: 'TextBlock', text: `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**`, wrap: true },
           { type: 'TextBlock', text: `Meeting ${fmtDate(h.meeting_date)} · ${topicText(h)}`, isSubtle: true, spacing: 'None', wrap: true },
           { type: 'TextBlock', text: `“${mdEsc(oneLine(h.snippet))}”`, wrap: true, spacing: 'Small' },
-          { type: 'TextBlock', text: `[Open the agenda](${h.source_url})`, wrap: true, spacing: 'None' },
+          { type: 'TextBlock', text: `[${agendaLinkText(h)}](${agendaUrl(h)})${proofLine(h) ? ` · ${mdEsc(proofLine(h))}` : ''}`, wrap: true, spacing: 'None' },
         ],
       })),
     ];
@@ -524,7 +579,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
     let content = head;
     let shown = 0;
     for (const h of items) {
-      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\nOpen the agenda: <${h.source_url}>\n`;
+      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\n${agendaLinkText(h)}: <${agendaUrl(h)}>${proofLine(h) ? `\n${mdEsc(proofLine(h))}` : ''}\n`;
       if ((content + line + footer(more + items.length - shown - 1)).length > 1950) break;
       content += line;
       shown += 1;
