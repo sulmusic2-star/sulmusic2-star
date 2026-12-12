@@ -1,5 +1,5 @@
 {
- "_about": "351 Watch New York pilot: agenda platform and crawlable listing per tracked board, or the precise reason a town is not automated. Same per-town schema as towns_ma_all.json plus state, agenda_platform and why the town was chosen (selection_reason / selection_source_url). Built by `python3 experiments/ny_pilot.py discover` (watch351.discover_census with NY board names) and hand curation (CURATED in experiments/ny_pilot.py). Listings with \"platform\": \"generic_ny\" or \"escribe\" use the adapters added for this pilot. Wave 1 promotion (2026-11-02): 22 places moved in from data/test/wave1/config/towns_ny.json by `python3 experiments/wave2_test.py promote --wave 1`. Follow-up promotion (2026-11-03): Lansing, Southampton and Pound Ridge, plus the Wayne County and Schoharie County planning boards, from data/test/ny_followup/config/towns_ny.json (experiments/ny_followup.py); the document crawl-delay cap rose to 20 s the same day. Wave 2 promotion (2026-11-03): 26 places moved in from data/test/wave2/config/towns_ny.json by `python3 experiments/wave2_test.py promote --wave 2`; county rows (kind county, attribute_townships, county_body) are county planning boards read for GML 239-m referrals, and places with coverage via_county are read only through them. Wave 2 promotion (2026-11-03): 26 towns by `promote --wave 2`, plus the six county planning boards read in the county run (Allegany, Chemung, Greene, Lewis, Livingston, Orleans) by hand.",
+ "_about": "351 Watch New York pilot: agenda platform and crawlable listing per tracked board, or the precise reason a town is not automated. Same per-town schema as towns_ma_all.json plus state, agenda_platform and why the town was chosen (selection_reason / selection_source_url). Built by `python3 experiments/ny_pilot.py discover` (watch351.discover_census with NY board names) and hand curation (CURATED in experiments/ny_pilot.py). Listings with \"platform\": \"generic_ny\" or \"escribe\" use the adapters added for this pilot. Wave 1 promotion (2026-11-02): 22 places moved in from data/test/wave1/config/towns_ny.json by `python3 experiments/wave2_test.py promote --wave 1`. Follow-up promotion (2026-11-03): Lansing, Southampton and Pound Ridge, plus the Wayne County and Schoharie County planning boards, from data/test/ny_followup/config/towns_ny.json (experiments/ny_followup.py); the document crawl-delay cap rose to 20 s the same day. Wave 2 promotion (2026-11-03): 26 places moved in from data/test/wave2/config/towns_ny.json by `python3 experiments/wave2_test.py promote --wave 2`; county rows (kind county, attribute_townships, county_body) are county planning boards read for GML 239-m referrals, and places with coverage via_county are read only through them. Wave 2 promotion (2026-11-03): 26 towns by `promote --wave 2`, plus the six county planning boards read in the county run (Allegany, Chemung, Greene, Lewis, Livingston, Orleans) by hand. All-states reader (2026-12-12): 23 new places and 5 upgrades of rows the pilot could not read, from run allstates-2026-12 batch 2; places left out are in left_out_2026_12.",
  "generated": "2026-11-03T15:32:27+00:00",
  "state": "NY",
  "boards_tracked": [
@@ -15,8 +15,8 @@
   "Conservation Advisory Council / Conservation Board": "conservation_commission"
  },
  "evidence_rule": "discovery: board automated only if its listing shows >=1 agenda dated in [today-120d, today+120d]; curated listings were checked by hand",
- "count": 114,
- "automated": 92,
+ "count": 132,
+ "automated": 115,
  "towns": [
   {
    "town": "Southold",
@@ -822,33 +822,64 @@
    "pop_2024_est": null,
    "legislative_body": "Town Board",
    "has_town_meeting": false,
-   "status": "not_automated",
-   "reason_code": "bot_challenge",
-   "reason": "Cloudflare bot challenge ('Just a moment...', HTTP 403) on the town site for 351WatchBot; not bypassed. Its data-center moratorium (Intro LL 11 of 2026) cannot be followed from the town site.",
-   "automated": false,
-   "platform": null,
-   "listings": [],
-   "boards_found": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "platform": "civicclerk",
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://brookhavenny.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://brookhavenny.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
    "boards_missing": [
     "planning_board",
-    "zoning_board_of_appeals",
-    "conservation_commission",
-    "select_board"
+    "conservation_commission"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicclerk",
+     "url": "https://brookhavenny.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-11-19"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicclerk",
+     "url": "https://brookhavenny.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-16"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); now automated in the daily crawl.",
+    "2026-12-12: The town's home page still shows a bot challenge, which was not bypassed; the town's own CivicClerk portal is read instead."
+   ],
    "pages_fetched": 1,
-   "discovered_at": "2026-10-10T22:22:31+00:00",
+   "discovered_at": "2026-12-12T07:56:09+00:00",
    "agenda_platform": "CivicPlus (behind Cloudflare)",
    "curated": true,
    "selection_reason": "Data-center moratorium: Introductory Local Law 11 of 2026 (new Chapter 17), hearing 2026-07-16",
    "selection_source_url": "https://www.brookhavenny.gov/CivicAlerts.aspx?AID=4859",
-   "coverage": "none",
+   "coverage": "direct",
    "coverage_county_body": null,
-   "coverage_note": null
+   "coverage_note": null,
+   "tenant": "brookhavenny"
   },
   {
    "town": "Cortlandt",
@@ -1634,33 +1665,80 @@
    "pop_2024_est": null,
    "legislative_body": "Town Board",
    "has_town_meeting": false,
-   "status": "not_automated",
-   "reason_code": "bot_challenge",
-   "reason": "Cloudflare bot challenge ('Just a moment...', HTTP 403) on the town site for 351WatchBot; not bypassed",
-   "automated": false,
-   "platform": null,
-   "listings": [],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board",
-    "zoning_board_of_appeals",
-    "conservation_commission",
-    "select_board"
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "platform": "civicplus",
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Town-Board-2"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "4",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Zoning-Board-of-Appeals-4"
+    }
    ],
-   "board_evidence": {},
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicplus",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Town-Board-2",
+     "n_recent": 9,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.townofhurleyny.gov/AgendaCenter/Zoning-Board-of-Appeals-4",
+     "n_recent": 1,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); now automated in the daily crawl."
+   ],
    "pages_fetched": 1,
-   "discovered_at": "2026-10-10T22:22:51+00:00",
+   "discovered_at": "2026-12-12T07:56:48+00:00",
    "agenda_platform": "unknown",
    "curated": true,
    "selection_reason": "BESS moratorium ACTIVE through 2026-06-30 (Carina)",
    "selection_source_url": "https://carina.energy/bess-moratoriums/",
-   "coverage": "none",
+   "coverage": "direct",
    "coverage_county_body": null,
-   "coverage_note": null
+   "coverage_note": null,
+   "platforms": [
+    "civicplus"
+   ]
   },
   {
    "town": "Wawarsing",
@@ -1714,58 +1792,85 @@
    "cms": [
     "wordpress"
    ],
-   "platforms": [],
-   "platform": "generic",
-   "warrants_found": false,
-   "status": "not_automated",
-   "reason_code": "no_agendas_online",
-   "reason": "Board pages (Town, Planning, Zoning) post no agendas: Town Board meetings appear only as 'hybrid meeting information' news posts and the site keeps minutes only.",
-   "automated": false,
-   "listings": [],
-   "boards_found": [],
-   "boards_missing": [
-    "planning_board",
-    "zoning_board_of_appeals",
-    "conservation_commission",
-    "select_board"
+   "platforms": [
+    "agenda_page"
    ],
-   "board_evidence": {},
-   "board_stale": {
+   "platform": "agenda_page",
+   "warrants_found": false,
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment\\s+review|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
     "planning_board": {
      "board": "Planning Board",
-     "source": "generic",
-     "url": "https://townofhighlandny.gov/boards-meetings/planning-board/",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agenda links in window"
-    },
-    "zoning_board_of_appeals": {
-     "board": "Zoning Board",
-     "source": "generic",
-     "url": "https://townofhighlandny.gov/boards-meetings/zoning-board/",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agenda links in window"
+     "source": "agenda_page",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "n_recent": 6,
+     "latest": "2026-12-16"
     },
     "select_board": {
-     "board": "Next »",
-     "source": "generic",
-     "url": "https://townofhighlandny.gov/hybrid-meeting-information-regular-town-board-meeting-08-11-26/",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agenda links in window"
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "n_recent": 9,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://townofhighlandny.gov/meeting-minutes/2026/",
+     "n_recent": 1,
+     "latest": "2026-11-19"
     }
    },
+   "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); now automated in the daily crawl."
+   ],
    "pages_fetched": 11,
-   "discovered_at": "2026-10-10T22:23:04+00:00",
+   "discovered_at": "2026-12-12T07:56:18+00:00",
    "agenda_platform": "WordPress",
    "curated": true,
    "selection_reason": "12-month data-center moratorium enacted 2026 (extendable to 24 months)",
    "selection_source_url": "https://townofhighlandny.gov/?p=6403",
-   "coverage": "none",
+   "coverage": "direct",
    "coverage_county_body": null,
    "coverage_note": null
   },
@@ -2373,33 +2478,55 @@
    "has_town_meeting": false,
    "final_url": "https://townoflivingston.org/",
    "cms": [],
-   "platforms": [],
-   "platform": null,
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
    "warrants_found": false,
-   "status": "not_automated",
-   "reason_code": "undecodable_response",
-   "reason": "townoflivingston.org (Sucuri + Cloudflare front end) returns a body that is not decodable HTML to 351WatchBot; no agenda listing could be read. Not pursued.",
-   "automated": false,
-   "listings": [],
-   "boards_found": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://townoflivingston.org/home-livingston-ny/town-board/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
     "planning_board",
     "zoning_board_of_appeals",
-    "conservation_commission",
-    "select_board"
+    "conservation_commission"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "https://townoflivingston.org/home-livingston-ny/town-board/",
+     "n_recent": 1,
+     "latest": "2026-12-01"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); now automated in the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
    "pages_fetched": 1,
-   "discovered_at": "2026-10-10T23:51:45+00:00",
+   "discovered_at": "2026-12-12T07:56:18+00:00",
    "agenda_platform": "unknown",
    "curated": true,
    "selection_reason": "BESS moratorium ACTIVE through 2026-06-01 (Carina)",
    "selection_source_url": "https://carina.energy/bess-moratoriums/",
-   "coverage": "none",
+   "coverage": "direct",
    "coverage_county_body": null,
    "coverage_note": null
   },
@@ -3824,33 +3951,68 @@
    "has_town_meeting": false,
    "final_url": "https://www.townofcamillus.gov/",
    "cms": [],
-   "platforms": [],
-   "platform": "generic",
+   "platforms": [
+    "agenda_page"
+   ],
+   "platform": "agenda_page",
    "warrants_found": false,
-   "status": "not_automated",
-   "reason_code": "no_agendas_online",
-   "reason": "Town site calendar lists Town Board, Planning Board and ZBA meetings as events with no agenda files; no agenda listing found on the pages reached.",
-   "automated": false,
-   "listings": [],
-   "boards_found": [],
-   "boards_missing": [
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://www.townofcamillus.gov/town-board-meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.townofcamillus.gov/planning-board-meetings",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
     "planning_board",
-    "zoning_board_of_appeals",
-    "conservation_commission",
     "select_board"
    ],
-   "board_evidence": {},
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.townofcamillus.gov/planning-board-meetings",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "https://www.townofcamillus.gov/town-board-meetings",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); now automated in the daily crawl."
+   ],
    "pages_fetched": 1,
-   "discovered_at": "2026-10-10T22:23:21+00:00",
+   "discovered_at": "2026-12-12T07:56:42+00:00",
    "agenda_platform": "custom ASP.NET CMS",
    "curated": true,
    "selection_reason": "BESS moratorium ACTIVE through 2027-03-10 (Carina)",
    "selection_source_url": "https://carina.energy/bess-moratoriums/",
-   "coverage": "none",
+   "coverage": "direct",
    "coverage_county_body": null,
    "coverage_note": null
   },
@@ -10770,6 +10932,1233 @@
    "promoted_at": "2026-11-03",
    "promotion_note": "Promoted by hand 2026-11-03: read in the wave-2 county run (data/test/wave2/ny_extended), which the promote command does not look at.",
    "legislative_body": "Board of Supervisors / Legislature"
+  },
+  {
+   "town": "Genesee County",
+   "state": "NY",
+   "website": "https://www.geneseeny.gov/Home",
+   "county": "Genesee",
+   "kind": "county",
+   "fips": "36037",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County planning board read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.geneseeny.gov/Department-Content/Planning/Planning-Board",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.geneseeny.gov/Department-Content/Planning/Planning-Board",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:57:21+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "boards_tracked": [
+    "planning_board"
+   ]
+  },
+  {
+   "town": "Monroe County",
+   "state": "NY",
+   "website": "https://www.monroecounty.gov/",
+   "county": "Monroe",
+   "kind": "county",
+   "fips": "36055",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County planning board read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.monroecounty.gov/planning-agendas-minutes",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.monroecounty.gov/planning-agendas-minutes",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:57:57+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: The reader's town board and appeals listings were the Town of Monroe's portal, not the county's; they are left out."
+   ],
+   "boards_tracked": [
+    "planning_board"
+   ]
+  },
+  {
+   "town": "Buffalo",
+   "state": "NY",
+   "website": "https://www.buffalo.org/",
+   "county": "Erie",
+   "kind": "city",
+   "fips": "3611000",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://buffalony.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://buffalony.portal.civicclerk.com"
+    },
+    {
+     "board": "Common Council",
+     "board_key": "select_board",
+     "url": "https://buffalony.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://buffalony.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Common Council",
+     "source": "civicclerk",
+     "url": "https://buffalony.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://buffalony.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:58:21+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "buffalony",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Ramapo",
+   "state": "NY",
+   "website": "https://www.ramapo.gov/",
+   "county": "Rockland",
+   "kind": "town",
+   "fips": "3660510",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://ramapony.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicclerk",
+     "url": "https://ramapony.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:58:23+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "ramapony",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Colonie",
+   "state": "NY",
+   "website": "https://www.townofcolonie.gov/",
+   "county": "Albany",
+   "kind": "town",
+   "fips": "3617343",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://colonieny.portal.civicclerk.com"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://colonieny.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://colonieny.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://colonieny.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicclerk",
+     "url": "https://colonieny.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://colonieny.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:58:42+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "colonieny",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Utica",
+   "state": "NY",
+   "website": "https://www.cityofutica.com/",
+   "county": "Oneida",
+   "kind": "city",
+   "fips": "3676540",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.cityofutica.com/departments/urban-and-economic-development/boards/planning-board/index",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission",
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.cityofutica.com/departments/urban-and-economic-development/boards/planning-board/index",
+     "n_recent": 2,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:58:59+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Irondequoit",
+   "state": "NY",
+   "website": "https://www.irondequoit.gov/",
+   "county": "Monroe",
+   "kind": "town",
+   "fips": "3637726",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.irondequoit.gov/government/boards_commissions/planning_board/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.irondequoit.gov/government/boards_commissions/zoning_board_of_appeals/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission",
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.irondequoit.gov/government/boards_commissions/planning_board/agendas_minutes.php",
+     "n_recent": 7,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.irondequoit.gov/government/boards_commissions/zoning_board_of_appeals/agendas_minutes.php",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:59:44+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Orangetown",
+   "state": "NY",
+   "website": "https://www.orangetown.com/",
+   "county": "Rockland",
+   "kind": "town",
+   "fips": "3655211",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "http://www.orangetown.com/agendasminutes/",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "http://www.orangetown.com/meeting/?group=8&yyear=2026",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "http://www.orangetown.com/meeting/?group=7&yyear=2026",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment\\s+review|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "http://www.orangetown.com/meeting/?group=8&yyear=2026",
+     "n_recent": 85,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "http://www.orangetown.com/agendasminutes/",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "http://www.orangetown.com/meeting/?group=7&yyear=2026",
+     "n_recent": 42,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T07:59:53+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: The planning and appeals listings are for 2026 (yyear=2026 in the address); move them to 2027 in January."
+   ]
+  },
+  {
+   "town": "West Seneca",
+   "state": "NY",
+   "website": "https://www.westseneca.gov/",
+   "county": "Erie",
+   "kind": "town",
+   "fips": "3680918",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://westsenecany.portal.civicclerk.com"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://westsenecany.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://westsenecany.portal.civicclerk.com"
+    },
+    {
+     "board": "Special Town Board Meeting",
+     "board_key": "select_board",
+     "url": "https://westsenecany.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://westsenecany.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicclerk",
+     "url": "https://westsenecany.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://westsenecany.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:01:08+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "westsenecany",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Valley Stream",
+   "state": "NY",
+   "website": "https://valleystreamny.gov/",
+   "county": "Nassau",
+   "kind": "village",
+   "fips": "3676705",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Trustees",
+     "board_key": "select_board",
+     "url": "https://valleystreamny.gov/index.asp?SEC=7688056C-67A0-42DE-9A59-69D72093951A&DE=395CE9E4-B1E4-4979-8F47-10BAB34F53C4",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Trustees",
+     "source": "agenda_page",
+     "url": "https://valleystreamny.gov/index.asp?SEC=7688056C-67A0-42DE-9A59-69D72093951A&DE=395CE9E4-B1E4-4979-8F47-10BAB34F53C4",
+     "n_recent": 1,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:00:28+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ]
+  },
+  {
+   "town": "Haverstraw",
+   "state": "NY",
+   "website": "https://townofhaverstraw.gov/",
+   "county": "Rockland",
+   "kind": "town",
+   "fips": "3632765",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://townofhaverstraw.gov/minutes.html",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://townofhaverstraw.gov/pzbinfo.html",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://townofhaverstraw.gov/pzbinfo.html",
+     "n_recent": 2,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "https://townofhaverstraw.gov/minutes.html",
+     "n_recent": 18,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:02:33+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Long Beach",
+   "state": "NY",
+   "website": "https://www.longbeachny.gov/",
+   "county": "Nassau",
+   "kind": "city",
+   "fips": "3643335",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://www.longbeachny.gov/councilmeetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.longbeachny.gov/planning",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.longbeachny.gov/planning",
+     "n_recent": 8,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://www.longbeachny.gov/councilmeetings",
+     "n_recent": 18,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:02:58+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Manlius",
+   "state": "NY",
+   "website": "https://www.townofmanlius.gov/",
+   "county": "Onondaga",
+   "kind": "town",
+   "fips": "3645029",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://manliusny.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://manliusny.portal.civicclerk.com"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://manliusny.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://manliusny.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicclerk",
+     "url": "https://manliusny.portal.civicclerk.com",
+     "n_recent": 17,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://manliusny.portal.civicclerk.com",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:00:27+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "manliusny",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Middletown",
+   "state": "NY",
+   "website": "https://www.middletownny.gov/",
+   "county": "Orange",
+   "kind": "city",
+   "fips": "3647042",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://middletownny.portal.civicclerk.com"
+    },
+    {
+     "board": "Common Council",
+     "board_key": "select_board",
+     "url": "https://middletownny.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://middletownny.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "Common Council",
+     "source": "civicclerk",
+     "url": "https://middletownny.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:03:25+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "middletownny",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Chili",
+   "state": "NY",
+   "website": "https://www.chiliny.gov/",
+   "county": "Monroe",
+   "kind": "town",
+   "fips": "3615462",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.chiliny.gov/AgendaCenter/Planning-Board-3"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.chiliny.gov/AgendaCenter/Town-Board-5"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "4",
+     "url": "https://www.chiliny.gov/AgendaCenter/Zoning-Board-of-Appeals-4"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.chiliny.gov/AgendaCenter/Planning-Board-3",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicplus",
+     "url": "https://www.chiliny.gov/AgendaCenter/Town-Board-5",
+     "n_recent": 4,
+     "latest": "2026-11-18"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.chiliny.gov/AgendaCenter/Zoning-Board-of-Appeals-4",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:02:05+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicplus"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Gates",
+   "state": "NY",
+   "website": "https://www.townofgatesny.gov/",
+   "county": "Monroe",
+   "kind": "town",
+   "fips": "3628442",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "url": "https://www.townofgatesny.gov/agenda-meeting-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.townofgatesny.gov/agenda-meeting-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals",
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.townofgatesny.gov/agenda-meeting-minutes/",
+     "n_recent": 4,
+     "latest": "2026-11-01"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "agenda_page",
+     "url": "https://www.townofgatesny.gov/agenda-meeting-minutes/",
+     "n_recent": 5,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:04:34+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
+  },
+  {
+   "town": "Wappinger",
+   "state": "NY",
+   "website": "https://townofwappingerny.gov/",
+   "county": "Dutchess",
+   "kind": "town",
+   "fips": "3678157",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://townofwappingerny.gov/planning-board-meetings-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://townofwappingerny.gov/zoning-board-minutes-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|planning\\s+board|planning\\s+commission|\\bPB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission",
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://townofwappingerny.gov/planning-board-meetings-minutes/",
+     "n_recent": 60,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://townofwappingerny.gov/zoning-board-minutes-agendas/",
+     "n_recent": 29,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:02:37+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "agenda_page"
+   ],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: The reader's town board listing pointed at the appeals board's page; it is left out."
+   ]
+  },
+  {
+   "town": "Auburn",
+   "state": "NY",
+   "website": "https://www.auburnny.gov/",
+   "county": "Cayuga",
+   "kind": "city",
+   "fips": "3603078",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New York, batch 2)",
+   "vendors": {},
+   "robots_blocked": [],
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://auburnny.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://auburnny.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://auburnny.portal.civicclerk.com"
+    }
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "conservation_commission"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://auburnny.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicclerk",
+     "url": "https://auburnny.portal.civicclerk.com",
+     "n_recent": 15,
+     "latest": "2026-12-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://auburnny.portal.civicclerk.com",
+     "n_recent": 3,
+     "latest": "2026-10-26"
+    }
+   },
+   "board_stale": {},
+   "discovered_at": "2026-12-12T08:03:25+00:00",
+   "coverage": "direct",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "auburnny",
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ]
   }
- ]
+ ],
+ "left_out_2026_12": {
+  "Gardiner": "the reader found agendas on a different web address from the town's known site; check the address first",
+  "Fulton County": "only the county board was found; New York county legislatures are not labelled on the site yet",
+  "Oswego County": "the reader's listing was the City of Oswego's portal, not the county's",
+  "Saratoga County": "only the county board was found; New York county legislatures are not labelled on the site yet",
+  "Seneca County": "only the county board was found; New York county legislatures are not labelled on the site yet",
+  "Tompkins County": "the reader matched a council of governments and a tourism board, not the county's land-use boards",
+  "Greenburgh": "one agenda matched all three boards; recheck before adding",
+  "Newburgh": "the reader's listings were the City of Newburgh's portal and a single meeting page, not the town's"
+ }
 }
