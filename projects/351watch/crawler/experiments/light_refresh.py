@@ -31,6 +31,9 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 
 RETRY = {"unreachable", "http_error", "tls_error", "undecodable_response", "discovery_error"}
+# --wider (the gap fill): places whose site gave no agendas are tried again at their official .gov address when that
+# differs from the site we read. Blocked places are never in here: nothing gets around a block.
+ALT = {"no_agendas_found", "website_mismatch", "no_recent_agendas", "agendas_stale_or_undated", "no_agenda_listing_found"}
 NO_SITE = {"no_website"}
 TRACKED = ["select_board", "planning_board", "zoning_board_of_appeals"]
 
@@ -49,8 +52,23 @@ def save(path: Path, doc) -> None:
     os.replace(tmp, path)
 
 
-def plan(row: dict) -> str | None:
-    """What this refresh does with a row: 'check', 'website', 'retry' or None (left as it is)."""
+def host_of(url: str | None) -> str:
+    from urllib.parse import urlsplit
+    h = (urlsplit(url or "").hostname or "").lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def gov_sites(row: dict, sites: dict | None) -> list[str]:
+    """Official .gov addresses for this place (from the public .gov domain list), other than the site already read."""
+    if not sites:
+        return []
+    cur = host_of(row.get("website"))
+    return [f"https://{d}/" for d in sites.get(f"{row.get('state', '')}|{row.get('town', '')}", [])
+            if d.lower() != cur and not cur.endswith("." + d.lower())]
+
+
+def plan(row: dict, sites: dict | None = None, wider: bool = False) -> str | None:
+    """What this refresh does with a row: 'check', 'website', 'retry', 'alt' or None (left as it is)."""
     if row.get("automated"):
         return "check" if row.get("listings") else None
     code = (row.get("reason_code") or "").lower()
@@ -58,6 +76,8 @@ def plan(row: dict) -> str | None:
         return "website"
     if code in RETRY:
         return "retry"
+    if wider and code in ALT and gov_sites(row, sites):
+        return "alt"
     return None
 
 
@@ -78,9 +98,20 @@ def listings_ok(fetcher, row: dict) -> tuple[bool, str]:
     return True, ""
 
 
-def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, discover, resolve, label: str) -> tuple[dict, dict | None]:
+def try_gov(row: dict, *, fetcher, state: str, discover, sites: dict | None) -> dict | None:
+    """Discover the place at each of its official .gov addresses; the first that reads cleanly, else None."""
+    for site in gov_sites(row, sites):
+        new = discover(fetcher, {**row, "website": site, "listings": []}, state, TRACKED)
+        new.pop("_posted_rows", None)
+        if new.get("automated"):
+            return {**new, "website_source": "dotgov"}
+    return None
+
+
+def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, discover, resolve, label: str,
+                sites: dict | None = None, wider: bool = False) -> tuple[dict, dict | None]:
     """(new row, change or None)."""
-    what = plan(row)
+    what = plan(row, sites, wider)
     base = {"town": row["town"], "state": state}
     if what == "check":
         ok, why = listings_ok(fetcher, row)
@@ -97,6 +128,10 @@ def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, di
         return {**new, "refresh_label": label}, {**base, "change": "broke", "was": why,
                                                  "reason_code": new.get("reason_code")}
     if what == "website":
+        gov = try_gov(row, fetcher=fetcher, state=state, discover=discover, sites=sites)
+        if gov:
+            return {**gov, "refresh_label": label}, {**base, "change": "new", "website": gov["website"],
+                                                     "was": row.get("reason_code")}
         found = resolve(fetcher, {k: v for k, v in row.items() if k != "no_website_note"}, state_name, wd)
         if not found.get("website"):
             return {**row, "refresh_label": label}, None
@@ -110,7 +145,17 @@ def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, di
         new.pop("_posted_rows", None)
         if new.get("automated"):
             return {**new, "refresh_label": label}, {**base, "change": "new", "was": row.get("reason_code")}
+        gov = try_gov(row, fetcher=fetcher, state=state, discover=discover, sites=sites) if wider else None
+        if gov:
+            return {**gov, "refresh_label": label}, {**base, "change": "new", "website": gov["website"],
+                                                     "was": row.get("reason_code")}
         return {**new, "refresh_label": label}, None
+    if what == "alt":
+        gov = try_gov(row, fetcher=fetcher, state=state, discover=discover, sites=sites)
+        if gov:
+            return {**gov, "refresh_label": label}, {**base, "change": "new", "website": gov["website"],
+                                                     "was": row.get("reason_code")}
+        return {**row, "refresh_label": label}, None
     return row, None
 
 
@@ -135,10 +180,12 @@ def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
     if resolve is None:
         resolve = sw.resolve_row
     state_name = sw.state_names().get(st, st)
-    todo = [i for i, r in enumerate(rows) if r.get("refresh_label") != args.label and plan(r)]
+    sites = load(Path(args.sites)) if getattr(args, "sites", None) else None
+    wider = bool(getattr(args, "wider", False))
+    todo = [i for i, r in enumerate(rows) if r.get("refresh_label") != args.label and plan(r, sites, wider)]
     if wd is None:
         wd = {}
-        if any(plan(rows[i]) == "website" for i in todo):
+        if any(plan(rows[i], sites, wider) == "website" and not gov_sites(rows[i], sites) for i in todo):
             wd.update(sw.wikidata_sites(fetcher, "county"))
             wd.update(sw.wikidata_sites(fetcher, "place"))
 
@@ -155,7 +202,7 @@ def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
     def one(i):
         try:
             return i, *refresh_row(rows[i], fetcher=fetcher, state=st, state_name=state_name, wd=wd,
-                                   discover=discover, resolve=resolve, label=args.label)
+                                   discover=discover, resolve=resolve, label=args.label, sites=sites, wider=wider)
         except Exception as e:  # noqa: BLE001 - one site must not stop the state
             logging.exception("refresh crashed for %s", rows[i].get("town"))
             return i, {**rows[i], "refresh_label": args.label, "refresh_error": f"{type(e).__name__}: {str(e)[:120]}"}, None
@@ -210,6 +257,8 @@ def main(argv=None) -> int:
     r.add_argument("--label", required=True)
     r.add_argument("--workers", type=int, default=8)
     r.add_argument("--time-limit", type=int, default=0)
+    r.add_argument("--sites", help="JSON {\"ST|town\": [domain, ...]} from the public .gov domain list")
+    r.add_argument("--wider", action="store_true", help="gap fill: also try .gov addresses for places with no agendas")
     q = sub.add_parser("report")
     q.add_argument("--out", required=True)
     q.add_argument("--label", required=True)

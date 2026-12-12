@@ -5,6 +5,9 @@
 # listing fails), places without a website get a new website search, and places that failed to load are tried once
 # more. Blocked places are left as they are. Results go to R2 under states/<RUN_ID>/ (towns_<st>.json,
 # changes_<st>.json, report.json). No alerts, no crawl of agenda items, nothing written to the live site's data.
+# MODE=gapfill (a one-off gap fill, GAPFILL in wrangler.jsonc) runs the same steps from the full pass with --wider:
+# places with no website, or whose site gave no agendas, are also tried at their official .gov address
+# (experiments/gov_sites.json, from the public .gov domain list). Blocked places are never touched.
 set -u
 cd /app/projects/351watch/crawler
 cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containers-ca.crt > /tmp/ca.pem 2>/dev/null \
@@ -13,7 +16,7 @@ cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containe
 RESULTS="$RESULTS/$RUN_ID"          # this refresh's own folder
 BASE="https://results.state-reader.internal/base"
 fetch run.log /tmp/run.log
-log "light refresh $RUN_ID from ${BASE_REFRESH:-$BASE_RUN}"
+log "${MODE:-refresh} $RUN_ID from ${BASE_REFRESH:-$BASE_RUN}"
 IN=/tmp/refresh_in; OUT=/tmp/refresh_out
 mkdir -p "$IN" "$OUT"
 PAIRS=$(python3 -c "
@@ -25,8 +28,9 @@ one() {  # one <batch>:<state>
   fetch "changes_$l.json" "$OUT/changes_$l.json" || true
   if [ -n "${BASE_REFRESH:-}" ]; then src="$BASE_REFRESH/towns_$l.json"; else src="$BASE_RUN/batch$b/towns_$l.json"; fi
   curl -sSf --cacert /tmp/ca.pem "$BASE/$src" -o "$IN/towns_$l.json" 2>/dev/null || { log "$st: no towns file"; return 0; }
+  WIDER=""; [ "${MODE:-refresh}" = gapfill ] && WIDER="--wider"
   timeout "$((STATE_LIMIT + 300))" python3 experiments/light_refresh.py state --in "$IN" --out "$OUT" --state "$st" \
-    --label "$RUN_ID" --workers 8 --time-limit "$STATE_LIMIT" >> /tmp/run.log 2>&1
+    --label "$RUN_ID" --workers 8 --time-limit "$STATE_LIMIT" --sites experiments/gov_sites.json $WIDER >> /tmp/run.log 2>&1
   send "$OUT/towns_$l.json" "towns_$l.json"
   send "$OUT/changes_$l.json" "changes_$l.json"
   log "$st refreshed"

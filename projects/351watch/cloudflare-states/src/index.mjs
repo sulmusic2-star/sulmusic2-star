@@ -18,6 +18,9 @@ const MAX_BYTES = 50 * 1024 * 1024;
 const INACTIVITY_TIMEOUT_MS = 90 * 60 * 1000;
 
 const REFRESH_ID = /^refresh-\d{4}-\d{2}$/;
+// a one-off gap fill (GAPFILL var): tries the official .gov address of places the full pass couldn't read
+const GAPFILL_ID = /^gapfill-[a-z0-9-]{1,40}$/;
+const JOB_ID = (x) => REFRESH_ID.test(x) || GAPFILL_ID.test(x);
 
 // Where a container's file lives in R2. "<name>" is the full pass's (states/<RUN_ID>/<name>); "refresh-YYYY-MM/<name>"
 // a monthly refresh's own folder; "base/<run>/<name>" reads (never writes) the full pass's or an earlier refresh's file.
@@ -25,10 +28,10 @@ export function storeKey(env, name, method) {
   const [first, ...rest] = name.split("/");
   if (first === "base") {
     const run = rest[0] || "";
-    if (method !== "GET" || rest.length < 2 || !(run === env.RUN_ID || REFRESH_ID.test(run))) return null;
+    if (method !== "GET" || rest.length < 2 || !(run === env.RUN_ID || JOB_ID(run))) return null;
     return `states/${rest.join("/")}`;
   }
-  if (REFRESH_ID.test(first)) return rest.length ? `states/${name}` : null;
+  if (JOB_ID(first)) return rest.length ? `states/${name}` : null;
   return `states/${env.RUN_ID}/${name}`;
 }
 
@@ -95,8 +98,8 @@ export class StateReader extends DurableObject {
       instance: "standard-1",
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
       // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
-      env: job.mode === "refresh"
-        ? { MODE: "refresh", RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
+      env: job.mode === "refresh" || job.mode === "gapfill"
+        ? { MODE: job.mode, RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
         : { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
              PARALLEL: String(this.env.PARALLEL || "3"),
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
@@ -125,13 +128,19 @@ export function refreshId(env, when) {
   return env.REFRESH_FROM && month >= env.REFRESH_FROM ? `refresh-${month}` : null;
 }
 
-// The newest earlier refresh that finished: the next one starts from its towns files.
+// The newest earlier refresh that finished: the next one starts from its towns files. Before any refresh has
+// finished, a finished gap fill (GAPFILL) is the starting point instead of the full pass.
 async function lastRefresh(env, id) {
   const listed = await env.STORE.list({ prefix: "states/refresh-", delimiter: "/" });
   const ids = (listed.delimitedPrefixes || []).map((p) => p.slice(7, -1)).filter((x) => REFRESH_ID.test(x) && x < id)
     .sort().reverse();
   for (const x of ids) if (await env.STORE.head(`states/${x}/finished`)) return x;
+  if (gapfillId(env) && await env.STORE.head(`states/${env.GAPFILL}/finished`)) return env.GAPFILL;
   return "";
+}
+
+export function gapfillId(env) {
+  return env.GAPFILL && GAPFILL_ID.test(env.GAPFILL) ? env.GAPFILL : null;
 }
 
 export default {
@@ -143,6 +152,8 @@ export default {
     ctx.waitUntil((async () => {
       const full = await reader(env).run(trigger);
       if (full.status !== "finished") return;
+      const gid = gapfillId(env);
+      if (gid) await reader(env, gid).run(trigger, { id: gid, mode: "gapfill" });
       const id = refreshId(env, controller.scheduledTime);
       if (!id) return;
       await reader(env, id).run(trigger, { id, mode: "refresh", base: await lastRefresh(env, id) });
@@ -165,7 +176,13 @@ export default {
         const rep = await env.STORE.get(`states/${rid}/report.json`);
         refresh.report = rep ? await rep.json() : null;
       }
-      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh });
+      const gid = gapfillId(env);
+      let gapfill = null;
+      if (gid) {
+        const rep = await env.STORE.get(`states/${gid}/report.json`);
+        gapfill = { id: gid, run: await reader(env, gid).state(gid), report: rep ? await rep.json() : null };
+      }
+      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh, gapfill });
     }
     return new Response("AgendaPing state reader. GET /status for the current run.\n", { status: 200 });
   },

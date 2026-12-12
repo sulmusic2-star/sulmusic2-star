@@ -73,6 +73,38 @@ class Plan(unittest.TestCase):
         self.assertIsNone(L.plan(STALE))     # no full re-read
 
 
+class Gov(unittest.TestCase):
+    SITES = {"OH|Staletown": ["staletown.gov"], "OH|Blockedtown": ["blocked.gov"], "OH|Govtown": ["govtown.gov"],
+             "OH|Sametown": ["s.gov"]}
+
+    def test_plan_wider(self):
+        same = row("Sametown", automated=False, reason_code="no_agendas_found", website="https://www.s.gov/")
+        self.assertEqual(L.plan(STALE, self.SITES, wider=True), "alt")
+        self.assertIsNone(L.plan(STALE, self.SITES))                   # monthly refresh: no .gov retry
+        self.assertIsNone(L.plan(BLOCKED, self.SITES, wider=True))     # blocked stays blocked
+        self.assertIsNone(L.plan(same, self.SITES, wider=True))        # .gov is the site we already read
+
+    def test_gov_address_used_first(self):
+        seen = []
+
+        def disc(fetcher, r, st, tracked):
+            seen.append(r.get("website"))
+            ok = r.get("website") in ("https://govtown.gov/", "https://staletown.gov/")
+            return {**r, "automated": ok, "reason_code": None if ok else "no_agendas_found",
+                    "listings": [{"url": r["website"] + "agendas"}] if ok else []}
+
+        nosite = row("Govtown", automated=False, reason_code="no_website")
+        new, ch = L.refresh_row(nosite, fetcher=Fetcher(), state="OH", state_name="Ohio", wd={}, discover=disc,
+                                resolve=lambda *a: self.fail("no website search needed"), label="g", sites=self.SITES)
+        self.assertTrue(new["automated"])
+        self.assertEqual(new["website_source"], "dotgov")
+        self.assertEqual(ch["change"], "new")
+        new, ch = L.refresh_row(STALE, fetcher=Fetcher(), state="OH", state_name="Ohio", wd={}, discover=disc,
+                                resolve=None, label="g", sites=self.SITES, wider=True)
+        self.assertTrue(new["automated"])
+        self.assertEqual(seen[-1], "https://staletown.gov/")
+
+
 class Run(unittest.TestCase):
     def test_changes_and_resume(self):
         with tempfile.TemporaryDirectory() as d:
