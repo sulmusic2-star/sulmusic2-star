@@ -1,0 +1,162 @@
+{
+ "_about": "Agenda Ahead Nevada rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 3). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "NV",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of County Commissioners / City Council": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Reno": "the listing was the page of staff memos to the council, not the council agendas"
+ },
+ "count": 2,
+ "automated": 2,
+ "towns": [
+  {
+   "town": "Mineral County",
+   "state": "NV",
+   "county": "Mineral",
+   "kind": "county",
+   "fips": "32021",
+   "website": "http://mineralcountynv.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Nevada, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://mineralcountynv.us/government/board_of_county_commissioners/agendas_and_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning|town\\s+advisory\\s+board|\\bTAB\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://mineralcountynv.us/community/planning_commission/agendas.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://mineralcountynv.us/community/planning_commission/agendas.php",
+     "n_recent": 18,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://mineralcountynv.us/government/board_of_county_commissioners/agendas_and_minutes.php",
+     "n_recent": 20,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:35:30+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Sparks",
+   "state": "NV",
+   "county": "Washoe",
+   "kind": "city",
+   "fips": "3268400",
+   "website": "https://www.sparksnv.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Nevada, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://agendas.sparksnv.gov/OnBaseAgendaOnline",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|regional\\s+planning|town\\s+advisory\\s+board|\\bTAB\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://agendas.sparksnv.gov/OnBaseAgendaOnline",
+     "platform": "agenda_page",
+     "board_pattern": "regional\\s+planning|town\\s+advisory\\s+board|\\bTAB\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://agendas.sparksnv.gov/OnBaseAgendaOnline",
+     "n_recent": 16,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://agendas.sparksnv.gov/OnBaseAgendaOnline",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:35:55+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}
