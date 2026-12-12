@@ -1,0 +1,1338 @@
+{
+ "_about": "Agenda Ahead New Jersey rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 2). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "NJ",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of County Commissioners / Township Committee / Council": "select_board",
+  "Planning Board": "planning_board",
+  "Zoning Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Bayonne": "both listings pointed at the planning board application page, and the newest agenda was from September",
+  "Teaneck": "every board's listing was the home page, and the same two notices matched all three boards",
+  "Willingboro": "only one planning board agenda found, from October",
+  "Elmwood Park": "the same 18 documents matched all three boards, so the reader could not tell them apart",
+  "Wyckoff": "the only listing was a single meeting's page"
+ },
+ "count": 19,
+ "automated": 19,
+ "towns": [
+  {
+   "town": "Bergen County",
+   "state": "NJ",
+   "county": "Bergen",
+   "kind": "county",
+   "fips": "34003",
+   "website": "https://bergencountynj.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://bergencountynj.gov/boards-commissions/planning-board-meeting-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://bergencountynj.gov/boards-commissions/planning-board-meeting-minutes/",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T09:25:27+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Hudson County",
+   "state": "NJ",
+   "county": "Hudson",
+   "kind": "county",
+   "fips": "34017",
+   "website": "https://www.hcnj.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hcnj.us/countycommissioners/2026-meeting-dates-and-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "County Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.hcnj.us/planning/planning-board-agendas-and-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.hcnj.us/planning/planning-board-agendas-and-minutes/",
+     "n_recent": 5,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hcnj.us/countycommissioners/2026-meeting-dates-and-agendas/",
+     "n_recent": 17,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T09:25:16+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Sussex County",
+   "state": "NJ",
+   "county": "Sussex",
+   "kind": "county",
+   "fips": "34037",
+   "website": "https://www.sussex.nj.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.sussex.nj.us/AgendaCenter/Board-of-County-Commissioners-3"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "16",
+     "url": "https://www.sussex.nj.us/AgendaCenter/Planning-Board-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.sussex.nj.us/AgendaCenter/Planning-Board-16",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.sussex.nj.us/AgendaCenter/Board-of-County-Commissioners-3",
+     "n_recent": 1,
+     "latest": "2027-01-04"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T09:26:50+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Lakewood Township",
+   "state": "NJ",
+   "county": "Ocean",
+   "kind": "township",
+   "fips": "3438550",
+   "website": "https://www.lakewoodnj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.lakewoodnj.gov/department/planning",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.lakewoodnj.gov/department/zoning",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.lakewoodnj.gov/department/planning",
+     "n_recent": 3,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.lakewoodnj.gov/department/zoning",
+     "n_recent": 3,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:26:54+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Camden",
+   "state": "NJ",
+   "county": "Camden",
+   "kind": "city",
+   "fips": "3410000",
+   "website": "https://www.camdennj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.camdennj.gov/planning-board-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.camdennj.gov/zoning-agendas/",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.camdennj.gov/planning-board-agendas/",
+     "n_recent": 2,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.camdennj.gov/zoning-agendas/",
+     "n_recent": 2,
+     "latest": "2026-10-26"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:26:56+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Town of West New York",
+   "state": "NJ",
+   "county": "Hudson",
+   "kind": "town",
+   "fips": "3479610",
+   "website": "https://www.westnewyorknj.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Council",
+     "board_key": "select_board",
+     "url": "https://www.westnewyorknj.org/meetings/",
+     "platform": "agenda_page",
+     "board_pattern": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.westnewyorknj.org/meetings/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.westnewyorknj.org/meetings/",
+     "n_recent": 5,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Council",
+     "source": "agenda_page",
+     "url": "https://www.westnewyorknj.org/meetings/",
+     "n_recent": 10,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: the listing was a single meeting's page."
+   ],
+   "discovered_at": "2026-12-12T11:27:05+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Hillsborough Township",
+   "state": "NJ",
+   "county": "Somerset",
+   "kind": "township",
+   "fips": "3431890",
+   "website": "https://www.hillsboroughnj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://hillsboroughnj.portal.civicclerk.com"
+    },
+    {
+     "board": "Township Committee",
+     "board_key": "select_board",
+     "url": "https://hillsboroughnj.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://hillsboroughnj.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://hillsboroughnj.portal.civicclerk.com",
+     "n_recent": 10,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Township Committee",
+     "source": "civicclerk",
+     "url": "https://hillsboroughnj.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://hillsboroughnj.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:27:26+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "hillsboroughnj"
+  },
+  {
+   "town": "North Brunswick Township",
+   "state": "NJ",
+   "county": "Middlesex",
+   "kind": "township",
+   "fips": "3452560",
+   "website": "https://www.northbrunswicknj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Planning-Board-4"
+    },
+    {
+     "board": "Township Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Township-Council-2"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Zoning-Board-of-Adjustment-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Planning-Board-4",
+     "n_recent": 2,
+     "latest": "2026-11-10"
+    },
+    "select_board": {
+     "board": "Township Council",
+     "source": "civicplus",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Township-Council-2",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.northbrunswicknj.gov/AgendaCenter/Zoning-Board-of-Adjustment-3",
+     "n_recent": 2,
+     "latest": "2026-10-20"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:27:44+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Montclair Township",
+   "state": "NJ",
+   "county": "Essex",
+   "kind": "township",
+   "fips": "3447500",
+   "website": "https://www.montclairnjusa.org/Home",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://www.montclairnjusa.org/Public-Notices/Meeting-Notices",
+     "platform": "agenda_page",
+     "board_pattern": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://www.montclairnjusa.org/Public-Notices/Meeting-Notices",
+     "n_recent": 1,
+     "latest": "2026-11-24"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T11:27:59+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "West Windsor Township",
+   "state": "NJ",
+   "county": "Mercer",
+   "kind": "township",
+   "fips": "3480240",
+   "website": "https://www.westwindsortwp.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.westwindsortwp.gov/government/boards_committees/planning_board/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.westwindsortwp.gov/government/boards_committees/zoning_board_of_adjustment/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.westwindsortwp.gov/government/boards_committees/planning_board/agendas_minutes.php",
+     "n_recent": 8,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.westwindsortwp.gov/government/boards_committees/zoning_board_of_adjustment/agendas_minutes.php",
+     "n_recent": 5,
+     "latest": "2027-01-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: select_board listing left out: the listing was the home page, with one agenda."
+   ],
+   "discovered_at": "2026-12-12T11:28:42+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Borough of Bergenfield",
+   "state": "NJ",
+   "county": "Bergen",
+   "kind": "borough",
+   "fips": "3405170",
+   "website": "https://bergenfieldnj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "borough",
+   "selection_reason": "Borough read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://bergenfieldnj.gov/documents/planning-board-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://bergenfieldnj.gov/documents/planning-board-agendas/",
+     "n_recent": 3,
+     "latest": "2026-10-26"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:28:40+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wall Township",
+   "state": "NJ",
+   "county": "Monmouth",
+   "kind": "township",
+   "fips": "3476460",
+   "website": "https://www.wallnj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "8",
+     "url": "https://www.wallnj.gov/AgendaCenter/2-Planning-Board-Agendas-Minutes-8"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.wallnj.gov/AgendaCenter/3-Zoning-Board-Agendas-Minutes-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.wallnj.gov/AgendaCenter/2-Planning-Board-Agendas-Minutes-8",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.wallnj.gov/AgendaCenter/3-Zoning-Board-Agendas-Minutes-3",
+     "n_recent": 6,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: select_board listing left out: the listing was the whole agenda center, which mixes every board."
+   ],
+   "discovered_at": "2026-12-12T11:29:31+00:00",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "West Milford Township",
+   "state": "NJ",
+   "county": "Passaic",
+   "kind": "township",
+   "fips": "3479460",
+   "website": "https://www.westmilford.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.westmilford.org/cn/meetings/?did=779",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.westmilford.org/cn/meetings/?did=781",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://www.westmilford.org/cn/Meetings/?tpid=1446",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.westmilford.org/cn/meetings/?did=779",
+     "n_recent": 2,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://www.westmilford.org/cn/Meetings/?tpid=1446",
+     "n_recent": 7,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.westmilford.org/cn/meetings/?did=781",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:28:50+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Montgomery Township",
+   "state": "NJ",
+   "county": "Somerset",
+   "kind": "township",
+   "fips": "3447580",
+   "website": "https://www.montgomerynj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Planning-Board-5"
+    },
+    {
+     "board": "Township Committee",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Township-Committee-2"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Zoning-Board-of-Adjustment-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Planning-Board-5",
+     "n_recent": 5,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Township Committee",
+     "source": "civicplus",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Township-Committee-2",
+     "n_recent": 1,
+     "latest": "2027-01-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.montgomerynj.gov/AgendaCenter/Zoning-Board-of-Adjustment-6",
+     "n_recent": 2,
+     "latest": "2026-11-24"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:29:31+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Hillside Township",
+   "state": "NJ",
+   "county": "Union",
+   "kind": "township",
+   "fips": "3431980",
+   "website": "https://www.hillsidenj.us/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://www.hillsidenj.us/agendas-and-minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://www.hillsidenj.us/agendas-and-minutes",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:29:09+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Borough of Lindenwold",
+   "state": "NJ",
+   "county": "Camden",
+   "kind": "borough",
+   "fips": "3440440",
+   "website": "https://www.lindenwoldnj.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "borough",
+   "selection_reason": "Borough read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Borough Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.lindenwoldnj.gov/AgendaCenter/Borough-Council-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Borough Council",
+     "source": "civicplus",
+     "url": "https://www.lindenwoldnj.gov/AgendaCenter/Borough-Council-2",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:29:32+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Town of Morristown",
+   "state": "NJ",
+   "county": "Morris",
+   "kind": "town",
+   "fips": "3448300",
+   "website": "https://www.townofmorristown.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.townofmorristown.org/index.asp?SEC=6B49840C-B684-45A9-B5AC-BA9C158C5933&DE=3BEEB97D-1E4E-4FF2-B5AE-C51D3844B670",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.townofmorristown.org/index.asp?SEC=49C7158C-4B3A-4A79-81C0-17C373E14085&DE=C71E75F0-04FF-43CB-BAF2-870D5F0082E6",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.townofmorristown.org/index.asp?SEC=6B49840C-B684-45A9-B5AC-BA9C158C5933&DE=3BEEB97D-1E4E-4FF2-B5AE-C51D3844B670",
+     "n_recent": 6,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.townofmorristown.org/index.asp?SEC=49C7158C-4B3A-4A79-81C0-17C373E14085&DE=C71E75F0-04FF-43CB-BAF2-870D5F0082E6",
+     "n_recent": 5,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:32:42+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Cinnaminson Township",
+   "state": "NJ",
+   "county": "Burlington",
+   "kind": "township",
+   "fips": "3412940",
+   "website": "https://cinnaminsonnj.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "township",
+   "selection_reason": "Township read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://cinnaminsonnj.org/agendas-resolutions-minutes/",
+     "platform": "agenda_page",
+     "board_pattern": "township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://cinnaminsonnj.org/public-notices-2/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://cinnaminsonnj.org/public-notices-2/",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|township\\s+committee|township\\s+council|borough\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://cinnaminsonnj.org/public-notices-2/",
+     "n_recent": 5,
+     "latest": "2026-12-11"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://cinnaminsonnj.org/agendas-resolutions-minutes/",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://cinnaminsonnj.org/public-notices-2/",
+     "n_recent": 7,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:29:46+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Town of Hammonton",
+   "state": "NJ",
+   "county": "Atlantic",
+   "kind": "town",
+   "fips": "3429430",
+   "website": "https://www.townofhammonton.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Jersey, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Council",
+     "board_key": "select_board",
+     "url": "https://www.townofhammonton.org/council-minutes/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Council",
+     "source": "agenda_page",
+     "url": "https://www.townofhammonton.org/council-minutes/",
+     "n_recent": 4,
+     "latest": "2026-11-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:30:13+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}

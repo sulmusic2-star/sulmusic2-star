@@ -1,0 +1,602 @@
+{
+ "_about": "Agenda Ahead Florida rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 2). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "FL",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of County Commissioners / City Commission or Council": "select_board",
+  "Planning and Zoning Board / Local Planning Agency": "planning_board",
+  "Board of Adjustment / Hearing Examiner": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Pasco County": "the only listing was the home page, with one agenda",
+  "Tampa": "only one City Council agenda found, from October",
+  "Fort Lauderdale": "the listing was the staff Development Review Committee, not the Planning Commission",
+  "North Port": "the listing was the staff Development Review Committee, not the Planning Commission",
+  "Palm Coast": "the listing was a single meeting's page",
+  "Doral": "the only listing was code enforcement hearings, the newest from September",
+  "Bradenton": "the only listing was code enforcement hearings"
+ },
+ "count": 9,
+ "automated": 9,
+ "towns": [
+  {
+   "town": "Charlotte County",
+   "state": "FL",
+   "county": "Charlotte",
+   "kind": "county",
+   "fips": "12015",
+   "website": "https://charlottecountyfl.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://charlottecountyfl.gov/agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "local\\s+planning\\s+agency|\\bLPA\\b|development\\s+review|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|hearing\\s+examiner|special\\s+magistrate|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning and Zoning Board",
+     "board_key": "planning_board",
+     "url": "https://charlottecountyfl.gov/boards-committees/planning-zoning-board/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|hearing\\s+examiner|special\\s+magistrate|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Board",
+     "source": "agenda_page",
+     "url": "https://charlottecountyfl.gov/boards-committees/planning-zoning-board/",
+     "n_recent": 1,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://charlottecountyfl.gov/agendas/",
+     "n_recent": 15,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:46:28+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Citrus County",
+   "state": "FL",
+   "county": "Citrus",
+   "kind": "county",
+   "fips": "12017",
+   "website": "https://www.citruscounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://citrusclerk.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://citrusclerk.portal.civicclerk.com",
+     "n_recent": 48,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: it was the code enforcement special magistrate, not a zoning board.",
+    "2026-12-12: the separate special-meeting listing was left out; the main Board of County Commissioners listing covers it."
+   ],
+   "discovered_at": "2026-12-12T11:46:20+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "citrusclerk"
+  },
+  {
+   "town": "Collier County",
+   "state": "FL",
+   "county": "Collier",
+   "kind": "county",
+   "fips": "12021",
+   "website": "https://www.collier.gov/Home",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Hearing Examiner",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://colliercofl.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://colliercofl.portal.civicclerk.com"
+    },
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://colliercofl.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://colliercofl.portal.civicclerk.com",
+     "n_recent": 6,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://colliercofl.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Hearing Examiner",
+     "source": "civicclerk",
+     "url": "https://colliercofl.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: the Special Magistrate listing was left out: it hears code enforcement cases, not zoning appeals."
+   ],
+   "discovered_at": "2026-12-12T11:46:28+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "colliercofl"
+  },
+  {
+   "town": "Flagler County",
+   "state": "FL",
+   "county": "Flagler",
+   "kind": "county",
+   "fips": "12035",
+   "website": "https://www.flaglercounty.gov/Home",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://flaglercofl.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://flaglercofl.portal.civicclerk.com",
+     "n_recent": 15,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:46:32+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "flaglercofl"
+  },
+  {
+   "town": "Hernando County",
+   "state": "FL",
+   "county": "Hernando",
+   "kind": "county",
+   "fips": "12053",
+   "website": "https://www.hernandocounty.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hernandocounty.us/county-government/board-of-county-commissioners/",
+     "platform": "agenda_page",
+     "board_exclude": "local\\s+planning\\s+agency|\\bLPA\\b|development\\s+review|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|hearing\\s+examiner|special\\s+magistrate|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hernandocounty.us/county-government/board-of-county-commissioners/",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:47:31+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Suwannee County",
+   "state": "FL",
+   "county": "Suwannee",
+   "kind": "county",
+   "fips": "12121",
+   "website": "https://suwanneecountyfl.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://suwanneecofl.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicclerk",
+     "url": "https://suwanneecofl.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:46:54+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "suwanneecofl"
+  },
+  {
+   "town": "City of Hialeah",
+   "state": "FL",
+   "county": "Miami-Dade",
+   "kind": "city",
+   "fips": "1230000",
+   "website": "https://www.hialeahfl.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://www.hialeahfl.gov/AgendaCenter/City-Council-9"
+    },
+    {
+     "board": "Planning & Zoning Board",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.hialeahfl.gov/AgendaCenter/Planning-Zoning-Board-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Board",
+     "source": "civicplus",
+     "url": "https://www.hialeahfl.gov/AgendaCenter/Planning-Zoning-Board-3",
+     "n_recent": 7,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://www.hialeahfl.gov/AgendaCenter/City-Council-9",
+     "n_recent": 14,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:47:24+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "City of Cape Coral",
+   "state": "FL",
+   "county": "Lee",
+   "kind": "city",
+   "fips": "1210275",
+   "website": "https://www.capecoral.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "escribe",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Hearing Examiner",
+     "board_key": "zoning_board_of_appeals",
+     "platform": "escribe",
+     "url": "https://pub-capecoral.escribemeetings.com/",
+     "meeting_type": "^Hearing\\ Examiner$",
+     "format": "html"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board",
+    "planning_board"
+   ],
+   "board_evidence": {
+    "zoning_board_of_appeals": {
+     "board": "Hearing Examiner",
+     "source": "escribe",
+     "url": "https://pub-capecoral.escribemeetings.com/",
+     "n_recent": 1,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T11:47:47+00:00",
+   "platforms": [
+    "escribe"
+   ]
+  },
+  {
+   "town": "City of Melbourne",
+   "state": "FL",
+   "county": "Brevard",
+   "kind": "city",
+   "fips": "1243975",
+   "website": "https://www.melbourneflorida.org/Home",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Florida, batch 2)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Local Planning Agency/Planning & Zoning",
+     "board_key": "planning_board",
+     "url": "https://melbournefl.portal.civicclerk.com"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://melbournefl.portal.civicclerk.com"
+    },
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://melbournefl.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Local Planning Agency/Planning & Zoning",
+     "source": "civicclerk",
+     "url": "https://melbournefl.portal.civicclerk.com",
+     "n_recent": 9,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicclerk",
+     "url": "https://melbournefl.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://melbournefl.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T11:47:55+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "melbournefl"
+  }
+ ]
+}

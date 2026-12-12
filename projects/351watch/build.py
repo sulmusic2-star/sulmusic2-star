@@ -70,6 +70,7 @@ STATE_NAMES = {
     "VA": "Virginia", "MD": "Maryland", "MI": "Michigan", "OH": "Ohio",
     "GA": "Georgia", "NC": "North Carolina", "IN": "Indiana", "TX": "Texas",
     "IL": "Illinois", "WI": "Wisconsin", "UT": "Utah", "CA": "California",
+    "FL": "Florida",
 }
 
 STATUS_GROUPS = {
@@ -265,6 +266,7 @@ PLACES = {}  # "VA:Loudoun County": the place's row (kind, county, coverage, zon
 # where the kind is unknown and the kind's own noun where a row is known; a county is "Loudoun County", a
 # township "Pittsfield Township", a chartered place "the City of Manassas".
 KIND_NOUN = {"county": "county", "city": "city", "town": "town", "township": "township", "village": "village",
+             "borough": "borough",
              "municipality": "municipality"}
 # Maryland counties governed by a board of county commissioners; the others have a county council.
 MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Garrett", "Kent", "Queen Anne's",
@@ -272,7 +274,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -299,7 +301,7 @@ def place_paren(t):
 def the_place(t, cap=False):
     """"Loudoun County", "Pittsfield Township", "the City of Manassas", "Carver": the place inside a sentence."""
     name = place_name(t)
-    if re.match(r"^(?:City|Town|Village) of ", name) or re.search(r"\b(?:Commission|Board|Council|Authority)$", name):
+    if re.match(r"^(?:City|Town|Village|Borough) of ", name) or re.search(r"\b(?:Commission|Board|Council|Authority)$", name):
         return ("The " if cap else "the ") + name
     return name
 
@@ -307,7 +309,7 @@ def the_place(t, cap=False):
 def bare_name(t):
     """"Culpeper" for both Culpeper County and the Town of Culpeper; "Pittsfield" for Pittsfield Charter Township."""
     n = place_name(t)
-    n = re.sub(r"^(?:City|Town|Village) of ", "", n)
+    n = re.sub(r"^(?:City|Town|Village|Borough) of ", "", n)
     n = re.sub(r"\s+(?:Charter Township|Township|County|City)$", "", n)
     return n
 
@@ -351,6 +353,8 @@ def hall_phrase(t):
         return "City Hall"
     if kind == "village":
         return "the Village Hall"
+    if kind == "borough":
+        return "Borough Hall"
     return "Town Hall"
 
 
@@ -405,6 +409,10 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Adjustment"},
     "CA": {"select_board": "Board of Supervisors or city council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Zoning Administrator"},
+    "NJ": {"select_board": "Board of County Commissioners, township committee or council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
+    "FL": {"select_board": "Board of County Commissioners or city council",
+           "planning_board": "Planning and Zoning Board or Local Planning Agency", "zoning_board_of_appeals": "Board of Adjustment"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -451,13 +459,25 @@ def board_for_place(key, t):
             return "City Council"
         if st == "CA":
             return "Board of Supervisors" if kind == "county" else "City Council"
+        if st == "NJ":
+            if kind == "county":
+                return "Board of County Commissioners"
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if "Committee" in gov:
+                return "Township Committee"
+            return {"city": "City Council", "borough": "Borough Council", "township": "Township Council"}.get(kind, "Town Council")
+        if st == "FL":
+            return "Board of County Commissioners" if kind == "county" else "City Council"
     if key == "planning_board":
         if st == "MD" and kind == "county" and (t.get("county") or "") in MD_DISTRICT_COUNCIL:
             return "Planning Board"
         if st == "OH":
             return "Zoning Commission" if kind == "township" else "Planning Commission"
-        if st == "NC":
+        if st in ("NC", "NJ"):
             return "Planning Board"
+        if st == "FL":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning Commission" if "Commission" in pl else "Planning and Zoning Board"
         if st == "IN":
             return "Plan Commission"
         if st == "TX":
@@ -466,11 +486,15 @@ def board_for_place(key, t):
             return "Planning and Zoning Committee" if kind == "county" else "Plan Commission"
         return "Planning Commission"
     if key == "zoning_board_of_appeals":
+        if st == "FL" and any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
+                               if l.get("board_key") == key):
+            return "Hearing Examiner"
         return {"VA": "Board of Zoning Appeals", "MD": "Board of Appeals", "MI": "Zoning Board of Appeals",
                 "OH": "Board of Zoning Appeals", "GA": "Board of Zoning Appeals",
                 "NC": "Board of Adjustment", "IN": "Board of Zoning Appeals", "PA": "Zoning Hearing Board",
                 "TX": "Zoning Board of Adjustment", "IL": "Zoning Board of Appeals", "WI": "Board of Adjustment",
-                "UT": "Board of Adjustment", "CA": "Zoning Administrator"}[st]
+                "UT": "Board of Adjustment", "CA": "Zoning Administrator", "NJ": "Zoning Board of Adjustment",
+                "FL": "Board of Adjustment"}[st]
     return ""
 
 
@@ -1048,7 +1072,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/watch", "Follow"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
