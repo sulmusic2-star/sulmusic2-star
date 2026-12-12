@@ -1,0 +1,1448 @@
+{
+ "_about": "Agenda Ahead New Hampshire rows: cities and towns read cleanly by the all-states reader (run allstates-2026-12, batch 4). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "NH",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Select Board / Board of Selectmen / Town Council / City Council / Board of Mayor and Aldermen": "select_board",
+  "Planning Board": "planning_board",
+  "Zoning Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Conway": "a catch-all documents page with one agenda"
+ },
+ "count": 19,
+ "automated": 19,
+ "towns": [
+  {
+   "town": "Manchester",
+   "state": "NH",
+   "county": null,
+   "kind": "city",
+   "fips": "3345140",
+   "website": "https://www.manchesternh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Mayor and Aldermen",
+     "board_key": "select_board",
+     "url": "https://manchesternh.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Mayor and Aldermen",
+     "source": "civicclerk",
+     "url": "https://manchesternh.portal.civicclerk.com",
+     "n_recent": 41,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:33+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "manchesternh"
+  },
+  {
+   "town": "Derry",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3317940",
+   "website": "https://www.derrynh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "14",
+     "url": "https://www.derrynh.gov/AgendaCenter/Planning-Board-14"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.derrynh.gov/AgendaCenter/Town-Council-7"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "12",
+     "url": "https://www.derrynh.gov/AgendaCenter/Zoning-Board-12"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.derrynh.gov/AgendaCenter/Planning-Board-14",
+     "n_recent": 9,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.derrynh.gov/AgendaCenter/Town-Council-7",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.derrynh.gov/AgendaCenter/Zoning-Board-12",
+     "n_recent": 8,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:19+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Merrimack",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3347540",
+   "website": "https://www.merrimacknh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Town-Council-9"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "11",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Zoning-Board-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Town-Council-9",
+     "n_recent": 22,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.merrimacknh.gov/AgendaCenter/Zoning-Board-11",
+     "n_recent": 5,
+     "latest": "2026-12-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:19+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Hudson",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3337940",
+   "website": "https://www.hudsonnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Board-of-Selectmen-3"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Planning-Board-10"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "4",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Planning-Board-10",
+     "n_recent": 12,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Board-of-Selectmen-3",
+     "n_recent": 11,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.hudsonnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-4",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:09+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Keene",
+   "state": "NH",
+   "county": null,
+   "kind": "city",
+   "fips": "3339300",
+   "website": "https://keenenh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://keenenh.gov/my-city-government/city-council/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://keenenh.gov/community-development/boards-and-committees/planning-board/",
+     "platform": "agenda_page",
+     "board_exclude": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://keenenh.gov/agendas/",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://keenenh.gov/community-development/boards-and-committees/planning-board/",
+     "n_recent": 5,
+     "latest": "2026-12-21"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://keenenh.gov/my-city-government/city-council/",
+     "n_recent": 10,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://keenenh.gov/agendas/",
+     "n_recent": 1,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:13:59+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Portsmouth",
+   "state": "NH",
+   "county": null,
+   "kind": "city",
+   "fips": "3362900",
+   "website": "https://www.portsmouthnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://www.portsmouthnh.gov/citycouncil/city-council-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.portsmouthnh.gov/planportsmouth/meetings-schedule",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.portsmouthnh.gov/planportsmouth/meetings-schedule",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.portsmouthnh.gov/planportsmouth/meetings-schedule",
+     "n_recent": 2,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://www.portsmouthnh.gov/citycouncil/city-council-agendas",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.portsmouthnh.gov/planportsmouth/meetings-schedule",
+     "n_recent": 4,
+     "latest": "2026-12-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:04+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Exeter",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3325380",
+   "website": "https://www.exeternh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "8",
+     "url": "https://www.exeternh.gov/AgendaCenter/Planning-Board-8"
+    },
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "category_id": "26",
+     "url": "https://www.exeternh.gov/AgendaCenter/Select-Board-26"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "17",
+     "url": "https://www.exeternh.gov/AgendaCenter/Zoning-Board-of-Adjustment-17"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.exeternh.gov/AgendaCenter/Planning-Board-8",
+     "n_recent": 1,
+     "latest": "2027-01-07"
+    },
+    "select_board": {
+     "board": "Select Board",
+     "source": "civicplus",
+     "url": "https://www.exeternh.gov/AgendaCenter/Select-Board-26",
+     "n_recent": 6,
+     "latest": "2027-03-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.exeternh.gov/AgendaCenter/Zoning-Board-of-Adjustment-17",
+     "n_recent": 3,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:33+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Durham",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3319700",
+   "website": "https://www.durhamnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "9",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Planning-Board-9"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "14",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Town-Council-14"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Planning-Board-9",
+     "n_recent": 9,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Town-Council-14",
+     "n_recent": 9,
+     "latest": "2026-12-21"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.durhamnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-6",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:30+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Amherst",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3301300",
+   "website": "https://www.amherstnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "18",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Board-of-Selectmen-18"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "15",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Planning-Board-15"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "10",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Planning-Board-15",
+     "n_recent": 10,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Board-of-Selectmen-18",
+     "n_recent": 11,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.amherstnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-10",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:55+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Berlin",
+   "state": "NH",
+   "county": null,
+   "kind": "city",
+   "fips": "3305140",
+   "website": "https://www.berlinnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://www.berlinnh.gov/AgendaCenter/City-Council-9"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://www.berlinnh.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.berlinnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.berlinnh.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://www.berlinnh.gov/AgendaCenter/City-Council-9",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.berlinnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-2",
+     "n_recent": 5,
+     "latest": "2026-12-21"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:14:41+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Hampstead",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3332900",
+   "website": "https://www.hampsteadnh.us/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Board-of-Selectmen-2"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Planning-Board-4"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Zoning-Board-of-Adjustment-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Planning-Board-4",
+     "n_recent": 6,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Board-of-Selectmen-2",
+     "n_recent": 12,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.hampsteadnh.us/AgendaCenter/Zoning-Board-of-Adjustment-5",
+     "n_recent": 2,
+     "latest": "2026-11-04"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:00+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Epping",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3324660",
+   "website": "https://www.eppingnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Board-of-Selectmen-4"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Planning-Board-Agenda-5"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-Agenda-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Planning-Board-Agenda-5",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Board-of-Selectmen-4",
+     "n_recent": 13,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.eppingnh.gov/AgendaCenter/Zoning-Board-of-Adjustment-Agenda-2",
+     "n_recent": 3,
+     "latest": "2026-10-28"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:01+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Stratham",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3374340",
+   "website": "https://www.strathamnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.strathamnh.gov/boards/planning_board/public_hearing_notices.php",
+     "platform": "agenda_page",
+     "board_exclude": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.strathamnh.gov/boards/planning_board/public_hearing_notices.php",
+     "n_recent": 9,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: select_board listing left out: the page found was the cemetery trustees' page.",
+    "2026-12-12: zoning_board_of_appeals listing left out: one notice, from October 2."
+   ],
+   "discovered_at": "2026-12-12T14:14:46+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Swanzey",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3375700",
+   "website": "https://www.swanzeynh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://www.swanzeynh.gov/government/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_pattern": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://www.swanzeynh.gov/government/agendas_minutes.php",
+     "n_recent": 29,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: last agenda August 17."
+   ],
+   "discovered_at": "2026-12-12T14:15:18+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Belmont",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3304740",
+   "website": "https://belmontnh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://belmontnh.gov/boards/archives/?b=planning-board",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://belmontnh.gov/boards/archives/?b=zoning-board-of-adjustment",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://belmontnh.gov/boards/archives/?b=planning-board",
+     "n_recent": 3,
+     "latest": "2026-11-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://belmontnh.gov/boards/archives/?b=zoning-board-of-adjustment",
+     "n_recent": 2,
+     "latest": "2026-11-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:59+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Wolfeboro",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3386420",
+   "website": "https://www.wolfeboronh.us/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Planning-Board-4"
+    },
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Select-Board-3"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Zoning-Board-of-Adjustment-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Planning-Board-4",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Select Board",
+     "source": "civicplus",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Select-Board-3",
+     "n_recent": 27,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.wolfeboronh.us/AgendaCenter/Zoning-Board-of-Adjustment-5",
+     "n_recent": 7,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:14+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Rindge",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3364580",
+   "website": "https://www.rindgenh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://www.rindgenh.gov/boards_commission/board_of_selectmen/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+board\\s+of\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://www.rindgenh.gov/boards_commission/board_of_selectmen/agendas_minutes.php",
+     "n_recent": 10,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:30+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Rye",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3366180",
+   "website": "https://www.ryenh.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://www.ryenh.gov/AgendaCenter/Planning-Board-10"
+    },
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "category_id": "12",
+     "url": "https://www.ryenh.gov/AgendaCenter/Select-Board-12"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "16",
+     "url": "https://www.ryenh.gov/AgendaCenter/Zoning-Board-of-Adjustment-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.ryenh.gov/AgendaCenter/Planning-Board-10",
+     "n_recent": 10,
+     "latest": "2026-12-30"
+    },
+    "select_board": {
+     "board": "Select Board",
+     "source": "civicplus",
+     "url": "https://www.ryenh.gov/AgendaCenter/Select-Board-12",
+     "n_recent": 17,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.ryenh.gov/AgendaCenter/Zoning-Board-of-Adjustment-16",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:15:44+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Barnstead",
+   "state": "NH",
+   "county": null,
+   "kind": "town",
+   "fips": "3303220",
+   "website": "https://www.barnstead.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (New Hampshire, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.barnstead.org/AgendaCenter/Board-of-Selectmen-2"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://www.barnstead.org/AgendaCenter/Planning-Board-5"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://www.barnstead.org/AgendaCenter/Zoning-Board-of-Adjustment-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.barnstead.org/AgendaCenter/Planning-Board-5",
+     "n_recent": 11,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.barnstead.org/AgendaCenter/Board-of-Selectmen-2",
+     "n_recent": 43,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.barnstead.org/AgendaCenter/Zoning-Board-of-Adjustment-6",
+     "n_recent": 5,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:16:21+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  }
+ ]
+}

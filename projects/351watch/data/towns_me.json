@@ -1,0 +1,434 @@
+{
+ "_about": "Agenda Ahead Maine rows: cities and towns read cleanly by the all-states reader (run allstates-2026-12, batch 4). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "ME",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Select Board / Town Council": "select_board",
+  "Planning Board": "planning_board",
+  "Board of Appeals / Zoning Board of Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Farmington": "the site found looks like another place's Town Board site",
+  "Winthrop": "the site found is Winthrop, Massachusetts",
+  "Warren": "the site found is Warren, Michigan"
+ },
+ "count": 6,
+ "automated": 6,
+ "towns": [
+  {
+   "town": "Standish",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2373670",
+   "website": "https://www.standishme.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "13",
+     "url": "https://www.standishme.gov/AgendaCenter/Planning-Board-13"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.standishme.gov/AgendaCenter/Town-Council-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.standishme.gov/AgendaCenter/Planning-Board-13",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.standishme.gov/AgendaCenter/Town-Council-7",
+     "n_recent": 7,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: one agenda, from September 21."
+   ],
+   "discovered_at": "2026-12-12T14:04:09+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Lisbon",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2340035",
+   "website": "https://www.lisbonmaine.gov",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://lisbonme.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://lisbonme.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://lisbonme.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicclerk",
+     "url": "https://lisbonme.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: one agenda, from October 15."
+   ],
+   "discovered_at": "2026-12-12T14:04:14+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "lisbonme"
+  },
+  {
+   "town": "Cape Elizabeth",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2310180",
+   "website": "https://www.capeelizabeth.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://capeelizabethme.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://capeelizabethme.portal.civicclerk.com"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://capeelizabethme.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicclerk",
+     "url": "https://capeelizabethme.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicclerk",
+     "url": "https://capeelizabethme.portal.civicclerk.com",
+     "n_recent": 18,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicclerk",
+     "url": "https://capeelizabethme.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:04:12+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "capeelizabethme"
+  },
+  {
+   "town": "Oakland",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2354560",
+   "website": "https://www.oaklandme.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.oaklandme.gov/government/town-council/town-council-meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://www.oaklandme.gov/government/planning-board",
+     "platform": "agenda_page",
+     "board_exclude": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://www.oaklandme.gov/government/planning-board",
+     "n_recent": 1,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.oaklandme.gov/government/town-council/town-council-meetings",
+     "n_recent": 6,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:03:59+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Rumford",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2364290",
+   "website": "https://rumfordme.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://rumfordme.org/boards/",
+     "platform": "agenda_page",
+     "board_pattern": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://rumfordme.org/boards/",
+     "n_recent": 11,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: planning_board listing left out: one meeting document's page."
+   ],
+   "discovered_at": "2026-12-12T14:04:09+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "North Berwick",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2350325",
+   "website": "https://www.townofnorthberwick.org/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the all-states reader (Maine, batch 4)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.townofnorthberwick.org/AgendaCenter/Planning-Board-4"
+    },
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.townofnorthberwick.org/AgendaCenter/Select-Board-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://www.townofnorthberwick.org/AgendaCenter/Planning-Board-4",
+     "n_recent": 5,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Select Board",
+     "source": "civicplus",
+     "url": "https://www.townofnorthberwick.org/AgendaCenter/Select-Board-3",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: one agenda, from September 14."
+   ],
+   "discovered_at": "2026-12-12T14:04:28+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  }
+ ]
+}

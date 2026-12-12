@@ -436,6 +436,12 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Zoning Appeals"},
     "LA": {"select_board": "Police Jury, Parish Council or city council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Board of Zoning Adjustment"},
+    "CT": {"select_board": "Board of Selectmen, Town Council or city council",
+           "planning_board": "Planning and Zoning Commission", "zoning_board_of_appeals": "Zoning Board of Appeals"},
+    "NH": {"select_board": "Select Board, Town Council or city council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
+    "ME": {"select_board": "Select Board or Town Council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Board of Appeals"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -511,6 +517,12 @@ def board_for_place(key, t):
                 return "City Council"
             gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
             return "County Court" if "County Court" in gov else "Board of Commissioners"
+        if st in ("CT", "NH", "ME"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            for name in ("Board of Mayor and Aldermen", "City Council", "Town Council", "Board of Selectmen", "Select Board"):
+                if name in gov:
+                    return name
+            return "City Council" if kind == "city" else ("Board of Selectmen" if st == "CT" else "Select Board")
     if key == "planning_board":
         if st == "MD" and kind == "county" and (t.get("county") or "") in MD_DISTRICT_COUNCIL:
             return "Planning Board"
@@ -533,6 +545,13 @@ def board_for_place(key, t):
             return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
         if st == "TX":
             return "Planning and Zoning Commission"
+        if st in ("NH", "ME"):
+            return "Planning Board"
+        if st == "CT":
+            pl = [l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board"]
+            if len(pl) > 1:
+                return "Planning Commission and Zoning Commission"
+            return "Planning and Zoning Commission" if any("Zoning" in b for b in pl) else "Planning Commission"
         if st == "WI":
             return "Planning and Zoning Committee" if kind == "county" else "Plan Commission"
         return "Planning Commission"
@@ -552,7 +571,10 @@ def board_for_place(key, t):
                 "IA": "Board of Adjustment", "KY": "Board of Adjustment", "NV": "Board of Adjustment",
                 "NM": "Board of Adjustment", "OR": "Board of Adjustment", "WA": "Board of Adjustment",
                 "CO": "Board of Adjustment", "SC": "Board of Zoning Appeals",
-                "LA": "Board of Zoning Adjustment"}[st]
+                "LA": "Board of Zoning Adjustment", "CT": "Zoning Board of Appeals",
+                "NH": "Zoning Board of Adjustment",
+                "ME": ("Zoning Board of Appeals" if any("Zoning" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                        if l.get("board_key") == key) else "Board of Appeals")}[st]
     return ""
 
 
@@ -1130,7 +1152,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/watch", "Follow"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
