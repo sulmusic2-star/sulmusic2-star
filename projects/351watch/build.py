@@ -996,6 +996,22 @@ class Ctx:
         self.hits_by_town = defaultdict(list)
         for h in self.hits:
             self.hits_by_town[f"{h['state']}:{h['town']}"].append(h)
+        # Items from meetings before the hits window (data/state/hits_archive), for a town page's last 12 months.
+        self.archive_by_town = defaultdict(list)
+        year_ago = (date.fromisoformat(self.today) - timedelta(days=365)).isoformat()
+        seen_ids = {h["id"] for h in self.hits}
+        for path in sorted((DATA / "state" / "hits_archive").glob("*.jsonl")):
+            for line in path.open():
+                if not line.strip():
+                    continue
+                h = json.loads(line)
+                d = (h.get("meeting_date") or "")[:10]
+                if (h["id"] in seen_ids or not d or d < year_ago or d >= self.today
+                        or h.get("state", "MA") not in self.states or off_subject(h)):
+                    continue
+                seen_ids.add(h["id"])
+                h["topics"] = item_topics(h)
+                self.archive_by_town[f"{h['state']}:{h['town']}"].append(h)
         self.tracker_by_town = defaultdict(list)
         for i in self.tracker.get("items", []):
             self.tracker_by_town[f"{i.get('state', 'MA')}:{i['town']}"].append(i)
@@ -6005,6 +6021,78 @@ def request_form_html(t):
 </div>"""
 
 
+def year_hits(ctx, tid):
+    """A place's items from meetings in the last 12 months (before today), newest first: the current data and the archive."""
+    year_ago = (date.fromisoformat(ctx.today) - timedelta(days=365)).isoformat()
+    hs = [h for h in ctx.hits_by_town.get(tid, []) + ctx.archive_by_town.get(tid, [])
+          if year_ago <= (h.get("meeting_date") or "")[:10] < ctx.today]
+    return sorted(hs, key=lambda h: (h["meeting_date"], h["id"]), reverse=True)
+
+
+def next_agenda(ctx, tid):
+    """The next meeting with an agenda posted, any board: (date, board), from every agenda we hold for the place."""
+    ahead = sorted(((d["meeting_date"][:10], d.get("board") or "") for d in ctx.docs_by_town.get(tid, [])
+                    if (d.get("meeting_date") or "")[:10] >= ctx.today), key=lambda x: x)
+    return ahead[0] if ahead else None
+
+
+def moratorium_status(ctx, t, year_m, coming):
+    """One line on moratoriums: the ledger's record of a data-center moratorium if there is one, else the latest
+    agenda that named one, else that none of the agendas we read did. Never says more than the record shows."""
+    rows = [r for r in ledger_rows(ctx) if r.get("state", "MA") == t["state"] and r.get("town") == t["town"]]
+    if rows:
+        r = rows[0]
+        label = dict(LEDGER_STATUS).get(r.get("status"), r.get("status") or "")
+        until = f" until {fmt_date(r['in_effect_to'])}" if r.get("status") == "in effect" and r.get("in_effect_to") else ""
+        what = "Data-center moratorium" if (r.get("measure") or "moratorium") == "moratorium" else "Data-center " + r["measure"]
+        return f'{e(what)}: {e(label.lower())}{e(until)}. <a href="/attorney-general/data-centers">The record</a>'
+    def with_mor(ms):
+        return [m for m in ms if any("moratorium" in (v.get("topics") or []) for v in m["lines"].values())]
+    ahead = with_mor(coming)
+    if ahead:
+        m = ahead[0]
+        return (f'On the {e(meeting_board(m))} agenda for {e(day_label(m["date"], ctx))}. '
+                f'<a href="/m/{m["id"][2:]}">The item</a>')
+    past = with_mor(year_m)
+    if past:
+        m = past[0]
+        return f'Last on an agenda {e(fmt_date(m["date"]))} ({e(meeting_board(m))}). We don’t yet track whether it passed.'
+    return "None on the agendas we read in the last 12 months."
+
+
+def town_glance_html(ctx, t, coming, year_m):
+    """The free lookup: next meeting, moratoriums, siting items in the last 12 months, the boards we read."""
+    tid = t["id"]
+    rows = []
+    nxt = next_agenda(ctx, tid)
+    first = coming[0] if coming else None
+    if first and (not nxt or first["date"] <= nxt[0]):
+        rows.append(("Next meeting", f'{e(meeting_board(first))}, {e(day_label(first["date"], ctx))}. '
+                                     f'<a href="/m/{first["id"][2:]}">On the agenda</a>'))
+    elif nxt:
+        later = f' The next one with a siting item: <a href="/m/{first["id"][2:]}">{e(short_day(first["date"]))}</a>.' if first else ""
+        rows.append(("Next meeting", f'{e(nxt[1] or "A board")}, {e(day_label(nxt[0], ctx))}. Nothing on solar, storage, data centers or zoning.{later}'))
+    else:
+        rows.append(("Next meeting", "No agenda posted yet for a meeting ahead."))
+    rows.append(("Moratoriums", moratorium_status(ctx, t, year_m, coming)))
+    counts = Counter(tp for m in year_m for v in m["lines"].values() for tp in (v.get("topics") or []) if tp in TOPIC_LABELS)
+    n_items = sum(len([v for v in m["lines"].values()]) for m in year_m)
+    if year_m:
+        low = lambda w: w if w[1:2].isupper() else w[:1].lower() + w[1:]  # "Cell towers" -> "cell towers", "40B" stays
+        top = ", ".join(f"{low(TOPIC_LABELS[k])} {n}" for k, n in counts.most_common(4))
+        rows.append(("Last 12 months", f'{plural(n_items, "item")} at {plural(len(year_m), "meeting")}' + (f": {e(top)}" if top else "")
+                                       + '. <a href="#year">See them</a>'))
+    else:
+        rows.append(("Last 12 months", "No items on solar, storage, data centers or zoning on the agendas we read."))
+    year_ago = (date.fromisoformat(ctx.today) - timedelta(days=365)).isoformat()
+    docs = [d for d in ctx.docs_by_town.get(tid, []) if (d.get("meeting_date") or d.get("first_seen") or "")[:10] >= year_ago]
+    boards = [b for b, _ in Counter(d.get("board") for d in docs if d.get("board")).most_common(5)]
+    if boards:
+        rows.append(("Boards we read", f'{e(join_and(boards))}: {plural(len(docs), "agenda")} read. We check every day.'))
+    return ('<dl class="summary-list glance">'
+            + "".join(f'<div class="summary-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows) + "</dl>")
+
+
 def build_town_page(ctx, t):
     """/ma/carver: the name, the follow button, Coming up, Recent, next door, the source. A place we can't read gets
     the one-line reason, the places next door and the request form; a township read through its county, that line
@@ -6030,10 +6118,17 @@ def build_town_page(ctx, t):
         kept, moved_only, _ = split_moved(ctx, up_m)
         coming = sorted(kept + [v for v in virtual_all(ctx) if v["state"] == state and v["town"] == town], key=lambda m: (m["date"], m["board"]))
         recent = moved_only + past_m
+        year_m = [m for m in group_meetings(ctx, year_hits(ctx, tid)) if m not in moved_only]
+        year_m = sorted(year_m, key=lambda m: m.get("date") or "", reverse=True)
+        parts.append(town_glance_html(ctx, t, coming, year_m))
         parts.append("<h2>Coming up</h2>")
         parts.append(rows_html(ctx, coming, show_town=False, empty="Nothing on the agendas posted so far."))
+        recent = moved_only + year_m
         if recent:
-            parts.append("<h2>Recent</h2>" + rows_html(ctx, recent[:2], show_town=False))
+            shown, rest = recent[:5], recent[5:]
+            more = (f'<details class="more-rows"><summary>{plural(len(rest), "more meeting")}</summary>'
+                    f'{rows_html(ctx, rest, show_town=False)}</details>') if rest else ""
+            parts.append('<h2 id="year">Last 12 months</h2>' + rows_html(ctx, shown, show_town=False) + more)
         parts.append(county_places_line(ctx, t))
         parts.append(next_door_line(ctx, t))
         parts.append(source_line(ctx, t, up_m + past_m))
@@ -6121,6 +6216,16 @@ def build_towns_index(ctx):
     body = f"""
 <div class="wrap wide places">
 <h1>Places</h1>
+<details class="coverage-check" id="check">
+<summary>Do you cover my places? Check a list</summary>
+<form data-coverage action="/towns#check" method="get">
+<label class="label" for="coverage-q">Your towns, cities or counties</label>
+<p class="hint" id="coverage-hint">One a line, or commas between, with the state if you know it: Carver, MA</p>
+<textarea class="input" id="coverage-q" name="list" rows="5" aria-describedby="coverage-hint" spellcheck="false"></textarea>
+<p><button class="button" type="submit">Check</button></p>
+</form>
+<div id="coverage-result" aria-live="polite"></div>
+</details>
 <form class="filter" data-list-filter data-noun="places" role="search" action="/towns" method="get">
 <label class="label" for="place-q">Town or county</label>
 <input class="input" id="place-q" type="search" name="q" data-search autocomplete="off" autocapitalize="words" spellcheck="false">
@@ -6132,7 +6237,7 @@ def build_towns_index(ctx):
 """
     return page(ctx, f"Places | {SITE_NAME}",
                 f"Every town, city and county in {join_and(STATE_NAMES.get(s, s) for s in states_in_order(ctx))} on the site, by state.",
-                body, "/towns")
+                body, "/towns", scripts=("/coverage.js",))
 
 
 # ---------------------------------------------------------------- topics

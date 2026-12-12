@@ -501,3 +501,10 @@ h2.flush { margin-top: 0; }
 
 .eyebrow + h1, .eyebrow + h2 { margin-top: 0; }
 .row-meta .proof { white-space: nowrap; }
+.glance { margin-top: 8px; }
+.more-rows { margin: 8px 0 24px; }
+.more-rows > summary { cursor: pointer; color: var(--link); }
+.coverage-check { margin: 0 0 24px; }
+.coverage-check > summary { cursor: pointer; color: var(--link); font-weight: 600; }
+.coverage-check textarea { width: 100%; max-width: 36em; }
+.coverage-list li[data-status="yes"]::before { content: "✓ "; }
