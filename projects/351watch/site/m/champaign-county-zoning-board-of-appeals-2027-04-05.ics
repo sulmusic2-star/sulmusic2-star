@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-champaign-county-zoning-board-of-appeals-2027-04-05@agendaahead
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=America/New_York:20270405T190000
+DTEND;TZID=America/New_York:20270405T210000
+SUMMARY:Champaign County Zoning Board of Appeals: Discusses a zoning change
+  (no vote listed).
+LOCATION:Meeting Room\, Champaign County\, IL
+DESCRIPTION:• Discusses a zoning change (no vote listed).\n\nAgenda: http
+ s://www.champaigncountyil.gov/CountyBoard/ZBA/2004/040527_Meeting/040527ag
+ enda.pdf\nPage: https://agendaahead.vercel.app/m/champaign-county-zoning-b
+ oard-of-appeals-2027-04-05\nConfirm the time and place with the town\; age
+ ndas can change.
+URL:https://agendaahead.vercel.app/m/champaign-county-zoning-board-of-appea
+ ls-2027-04-05
+END:VEVENT
+END:VCALENDAR

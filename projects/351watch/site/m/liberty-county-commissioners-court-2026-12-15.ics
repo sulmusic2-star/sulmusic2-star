@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-liberty-county-commissioners-court-2026-12-15@agendaahead
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T110000
+SUMMARY:Liberty County Commissioners Court: Discusses a contract for TRINIT
+ Y RIVER SOLAR (no vote listed).
+LOCATION:Liberty County\, TX
+DESCRIPTION:• Discusses a contract for TRINITY RIVER SOLAR (no vote liste
+ d).\n\nAgenda: https://www.libertycountytx.gov/upload/page/0085/2026/2026.
+ 1215 Agenda Reg  Mtg.pdf\nPage: https://agendaahead.vercel.app/m/liberty-c
+ ounty-commissioners-court-2026-12-15\nConfirm the time and place with the 
+ town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/liberty-county-commissioners-court-202
+ 6-12-15
+END:VEVENT
+END:VCALENDAR

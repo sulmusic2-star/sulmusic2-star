@@ -1,0 +1,1637 @@
+{
+ "by_state": {
+  "AZ": {
+   "new_documents": 36,
+   "new_hits": 7,
+   "towns_attempted": 6,
+   "towns_succeeded": 6
+  },
+  "CA": {
+   "new_documents": 118,
+   "new_hits": 18,
+   "towns_attempted": 27,
+   "towns_succeeded": 26
+  },
+  "CO": {
+   "new_documents": 32,
+   "new_hits": 7,
+   "towns_attempted": 10,
+   "towns_succeeded": 10
+  },
+  "FL": {
+   "new_documents": 44,
+   "new_hits": 4,
+   "towns_attempted": 9,
+   "towns_succeeded": 9
+  },
+  "GA": {
+   "new_documents": 152,
+   "new_hits": 18,
+   "towns_attempted": 40,
+   "towns_succeeded": 39
+  },
+  "IA": {
+   "new_documents": 162,
+   "new_hits": 25,
+   "towns_attempted": 29,
+   "towns_succeeded": 29
+  },
+  "IL": {
+   "new_documents": 86,
+   "new_hits": 62,
+   "towns_attempted": 23,
+   "towns_succeeded": 23
+  },
+  "IN": {
+   "new_documents": 56,
+   "new_hits": 37,
+   "towns_attempted": 21,
+   "towns_succeeded": 21
+  },
+  "KY": {
+   "new_documents": 36,
+   "new_hits": 9,
+   "towns_attempted": 6,
+   "towns_succeeded": 5
+  },
+  "LA": {
+   "new_documents": 32,
+   "new_hits": 6,
+   "towns_attempted": 9,
+   "towns_succeeded": 8
+  },
+  "MA": {
+   "new_documents": 140,
+   "new_hits": 117,
+   "towns_attempted": 243,
+   "towns_succeeded": 241
+  },
+  "MD": {
+   "new_documents": 18,
+   "new_hits": 8,
+   "towns_attempted": 29,
+   "towns_succeeded": 29
+  },
+  "MI": {
+   "new_documents": 57,
+   "new_hits": 37,
+   "towns_attempted": 119,
+   "towns_succeeded": 112
+  },
+  "MN": {
+   "new_documents": 89,
+   "new_hits": 12,
+   "towns_attempted": 13,
+   "towns_succeeded": 13
+  },
+  "NC": {
+   "new_documents": 98,
+   "new_hits": 74,
+   "towns_attempted": 37,
+   "towns_succeeded": 36
+  },
+  "NJ": {
+   "new_documents": 45,
+   "new_hits": 7,
+   "towns_attempted": 19,
+   "towns_succeeded": 18
+  },
+  "NM": {
+   "new_documents": 19,
+   "new_hits": 7,
+   "towns_attempted": 7,
+   "towns_succeeded": 7
+  },
+  "NV": {
+   "new_documents": 39,
+   "new_hits": 2,
+   "towns_attempted": 2,
+   "towns_succeeded": 2
+  },
+  "NY": {
+   "new_documents": 172,
+   "new_hits": 50,
+   "towns_attempted": 115,
+   "towns_succeeded": 111
+  },
+  "OH": {
+   "new_documents": 26,
+   "new_hits": 5,
+   "towns_attempted": 37,
+   "towns_succeeded": 36
+  },
+  "OR": {
+   "new_documents": 20,
+   "new_hits": 2,
+   "towns_attempted": 7,
+   "towns_succeeded": 7
+  },
+  "PA": {
+   "new_documents": 63,
+   "new_hits": 61,
+   "towns_attempted": 13,
+   "towns_succeeded": 13
+  },
+  "RI": {
+   "new_documents": 14,
+   "new_hits": 4,
+   "towns_attempted": 39,
+   "towns_succeeded": 39
+  },
+  "SC": {
+   "new_documents": 71,
+   "new_hits": 96,
+   "towns_attempted": 15,
+   "towns_succeeded": 15
+  },
+  "TX": {
+   "new_documents": 189,
+   "new_hits": 45,
+   "towns_attempted": 63,
+   "towns_succeeded": 63
+  },
+  "UT": {
+   "new_documents": 32,
+   "new_hits": 34,
+   "towns_attempted": 9,
+   "towns_succeeded": 9
+  },
+  "VA": {
+   "new_documents": 72,
+   "new_hits": 81,
+   "towns_attempted": 123,
+   "towns_succeeded": 122
+  },
+  "WA": {
+   "new_documents": 49,
+   "new_hits": 23,
+   "towns_attempted": 14,
+   "towns_succeeded": 13
+  },
+  "WI": {
+   "new_documents": 73,
+   "new_hits": 73,
+   "towns_attempted": 14,
+   "towns_succeeded": 14
+  }
+ },
+ "date": "2026-12-12",
+ "document_errors": 89,
+ "documents_already_indexed": 3687,
+ "documents_deferred": 0,
+ "documents_listed": 5818,
+ "documents_needing_ocr": 2,
+ "documents_rematched": 0,
+ "documents_retried": 2,
+ "documents_too_large": [
+  {
+   "error": "too large (60374219 > 41943040 bytes): https://www.mohave.gov/media/bi2nlvyq/12092026-pzc-agenda-book_revised.pdf",
+   "meeting_date": "2026-12-09",
+   "state": "AZ",
+   "town": "Mohave County",
+   "url": "https://www.mohave.gov/media/bi2nlvyq/12092026-pzc-agenda-book_revised.pdf"
+  },
+  {
+   "error": "too large (47932676 > 41943040 bytes): https://www.mohave.gov/media/g2jbbyq4/11122026-final-agenda-book.pdf",
+   "meeting_date": "2026-11-12",
+   "state": "AZ",
+   "town": "Mohave County",
+   "url": "https://www.mohave.gov/media/g2jbbyq4/11122026-final-agenda-book.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.cupertino.gov/files/assets/city/v/1/your-city/documents/cc-12-14-2026-searchab",
+   "meeting_date": "2026-12-14",
+   "state": "CA",
+   "town": "City of Cupertino",
+   "url": "https://www.cupertino.gov/files/assets/city/v/1/your-city/documents/cc-12-14-2026-searchable-packet.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.cupertino.gov/files/assets/city/v/2/your-city/documents/cc-12-15-2026-searchab",
+   "meeting_date": "2026-12-15",
+   "state": "CA",
+   "town": "City of Cupertino",
+   "url": "https://www.cupertino.gov/files/assets/city/v/2/your-city/documents/cc-12-15-2026-searchable-packet_amended.pdf"
+  },
+  {
+   "error": "too large (83467553 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/4efki1in/111826-final-l",
+   "meeting_date": "2026-11-18",
+   "state": "CA",
+   "town": "City of Madera",
+   "url": "https://media-001-us.cdn.govstack.com/madera-003-us/media/4efki1in/111826-final-links.pdf"
+  },
+  {
+   "error": "too large (110272520 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/4xdkjkku/12-08-26-pc-a",
+   "meeting_date": "2026-12-08",
+   "state": "CA",
+   "town": "City of Madera",
+   "url": "https://media-001-us.cdn.govstack.com/madera-003-us/media/4xdkjkku/12-08-26-pc-agenda-with-reports.pdf"
+  },
+  {
+   "error": "too large (65394449 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/o4pnhceh/121626-final-l",
+   "meeting_date": "2026-12-16",
+   "state": "CA",
+   "town": "City of Madera",
+   "url": "https://media-001-us.cdn.govstack.com/madera-003-us/media/o4pnhceh/121626-final-links.pdf"
+  },
+  {
+   "error": "too large (423108120 > 41943040 bytes): https://www.murrietaca.gov/DocumentCenter/View/17765/December-15-2026---Agenda-P",
+   "meeting_date": "2026-12-15",
+   "state": "CA",
+   "town": "City of Murrieta",
+   "url": "https://www.murrietaca.gov/DocumentCenter/View/17765"
+  },
+  {
+   "error": "too large (44309772 > 41943040 bytes): https://dekalbcountyga.gov/sites/default/files/2026-12/D5.%202054%20Harobi%20Dr.%",
+   "meeting_date": "2026-12-09",
+   "state": "GA",
+   "town": "DeKalb County",
+   "url": "https://dekalbcountyga.gov/sites/default/files/2026-12/D5.%202054%20Harobi%20Dr.%20A-26-1248288_12.26%20staff%20report_updated%2012.07.pdf"
+  },
+  {
+   "error": "too large (122808792 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261117/ap_16924_2026.11.17",
+   "meeting_date": "2026-11-17",
+   "state": "GA",
+   "town": "Gwinnett County",
+   "url": "https://www.gwinnettcounty.gov/static/upload/bac/52/20261117/ap_16924_2026.11.17___AMENDED_Public_Hearing_Agenda_Package.pdf"
+  },
+  {
+   "error": "too large (75370991 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261201/ap_24942_2026.12.01_",
+   "meeting_date": "2026-12-01",
+   "state": "GA",
+   "town": "Gwinnett County",
+   "url": "https://www.gwinnettcounty.gov/static/upload/bac/52/20261201/ap_24942_2026.12.01___REDACTED_Work_Session_Agenda_Package.pdf"
+  },
+  {
+   "error": "too large (105642016 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261215/ap_82480_2026.12.15",
+   "meeting_date": "2026-12-15",
+   "state": "GA",
+   "town": "Gwinnett County",
+   "url": "https://www.gwinnettcounty.gov/static/upload/bac/52/20261215/ap_82480_2026.12.15___Public_Hearing_Agenda_Package.pdf"
+  },
+  {
+   "error": "too large (46819457 > 41943040 bytes): https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_11122026-1987",
+   "meeting_date": "2026-11-12",
+   "state": "IL",
+   "town": "Peoria County",
+   "url": "https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_11122026-1987"
+  },
+  {
+   "error": "too large (112663283 > 41943040 bytes): https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_12102026-1988",
+   "meeting_date": "2026-12-10",
+   "state": "IL",
+   "town": "Peoria County",
+   "url": "https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_12102026-1988"
+  },
+  {
+   "error": "too large (44987076 > 41943040 bytes): https://www.bossierparishla.gov/docs/default-source/police-jury/meeting-documents",
+   "meeting_date": "2026-11-18",
+   "state": "LA",
+   "town": "Bossier Parish",
+   "url": "https://www.bossierparishla.gov/docs/default-source/police-jury/meeting-documents/meeting-agendas/11-18-2026-bppj-agenda-packet.pdf?sfvrsn=1ac98b07_1"
+  },
+  {
+   "error": "too large (53128537 > 41943040 bytes): https://www.bedfordma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2788",
+   "meeting_date": "2026-10-26",
+   "state": "MA",
+   "town": "Bedford",
+   "url": "https://www.bedfordma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2788"
+  },
+  {
+   "error": "too large (69979402 > 41943040 bytes): https://dighton-ma.gov/AgendaCenter/ViewFile/Agenda/_10282026-2839",
+   "meeting_date": "2026-10-28",
+   "state": "MA",
+   "town": "Dighton",
+   "url": "https://dighton-ma.gov/AgendaCenter/ViewFile/Agenda/_10282026-2839"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.franklinma.gov/AgendaCenter/ViewFile/Agenda/_10142026-2560",
+   "meeting_date": "2026-10-14",
+   "state": "MA",
+   "town": "Franklin",
+   "url": "https://www.franklinma.gov/AgendaCenter/ViewFile/Agenda/_10142026-2560"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.townofgbma.gov/AgendaCenter/ViewFile/Agenda/_09282026-2586",
+   "meeting_date": "2026-09-28",
+   "state": "MA",
+   "town": "Great Barrington",
+   "url": "https://www.townofgbma.gov/AgendaCenter/ViewFile/Agenda/_09282026-2586"
+  },
+  {
+   "error": "too large (43384324 > 41943040 bytes): https://www.townofgbma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2642",
+   "meeting_date": "2026-10-26",
+   "state": "MA",
+   "town": "Great Barrington",
+   "url": "https://www.townofgbma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2642"
+  },
+  {
+   "error": "too large (99465246 > 41943040 bytes): https://cms5.revize.com/revize/greenfield/Planning Board packet_12.03.2026 w comm",
+   "meeting_date": "2026-12-03",
+   "state": "MA",
+   "town": "Greenfield",
+   "url": "https://www.greenfield-ma.gov/Planning Board packet_12.03.2026 w comments & master plan.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_10062026-1577",
+   "meeting_date": "2026-10-06",
+   "state": "MA",
+   "town": "Wellfleet",
+   "url": "https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_10062026-1577"
+  },
+  {
+   "error": "too large (55940673 > 41943040 bytes): https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_10202026-1634",
+   "meeting_date": "2026-10-20",
+   "state": "MA",
+   "town": "Wellfleet",
+   "url": "https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_10202026-1634"
+  },
+  {
+   "error": "too large (46611012 > 41943040 bytes): https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_11042026-1662",
+   "meeting_date": "2026-11-04",
+   "state": "MA",
+   "town": "Wellfleet",
+   "url": "https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_11042026-1662"
+  },
+  {
+   "error": "too large (43758801 > 41943040 bytes): https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_12152026-1741",
+   "meeting_date": "2026-12-15",
+   "state": "MA",
+   "town": "Wellfleet",
+   "url": "https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_12152026-1741"
+  },
+  {
+   "error": "too large (42216812 > 41943040 bytes): https://cms2.revize.com/revize/westportma/Documents/Departments/Planning/Agendas ",
+   "meeting_date": "2026-10-20",
+   "state": "MA",
+   "town": "Westport",
+   "url": "https://www.westport-ma.com/Documents/Departments/Planning/Agendas And Minutes/2026/Packets/Packet 2026-10-20.pdf"
+  },
+  {
+   "error": "too large (46573223 > 41943040 bytes): https://www.yarmouth.ma.us/AgendaCenter/ViewFile/Agenda/_12162026-5159",
+   "meeting_date": "2026-12-16",
+   "state": "MA",
+   "town": "Yarmouth",
+   "url": "https://www.yarmouth.ma.us/AgendaCenter/ViewFile/Agenda/_12162026-5159"
+  },
+  {
+   "error": "too large (215650287 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_11102026-2355",
+   "meeting_date": "2026-11-10",
+   "state": "MD",
+   "town": "City of College Park",
+   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_11102026-2355"
+  },
+  {
+   "error": "too large (63441232 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2359",
+   "meeting_date": "2026-12-01",
+   "state": "MD",
+   "town": "City of College Park",
+   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2359"
+  },
+  {
+   "error": "too large (59302705 > 41943040 bytes): https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2365",
+   "meeting_date": "2026-12-01",
+   "state": "MD",
+   "town": "City of College Park",
+   "url": "https://www.collegeparkmd.gov/AgendaCenter/ViewFile/Agenda/_12012026-2365"
+  },
+  {
+   "error": "too large (156225594 > 41943040 bytes): https://cms2.revize.com/revize/bedford/NOV PC Packet.pdf",
+   "meeting_date": "2026-11-17",
+   "state": "MI",
+   "town": "Bedford Charter Township",
+   "url": "https://www.bedfordchartertwpmi.gov/NOV PC Packet.pdf"
+  },
+  {
+   "error": "too large (73079688 > 41943040 bytes): https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_11092026-2368",
+   "meeting_date": "2026-11-09",
+   "state": "MI",
+   "town": "Brighton Township",
+   "url": "https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_11092026-2368"
+  },
+  {
+   "error": "too large (49106904 > 41943040 bytes): https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_11182026-2370",
+   "meeting_date": "2026-11-18",
+   "state": "MI",
+   "town": "Brighton Township",
+   "url": "https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_11182026-2370"
+  },
+  {
+   "error": "too large (72483716 > 41943040 bytes): https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_12142026-2390",
+   "meeting_date": "2026-12-14",
+   "state": "MI",
+   "town": "Brighton Township",
+   "url": "https://www.brightontwp.com/AgendaCenter/ViewFile/Agenda/_12142026-2390"
+  },
+  {
+   "error": "too large (76578498 > 41943040 bytes): https://www.commercetwp.com/media/ss5lhutr/2026-11-16-sp-pln-agenda-7-pm-packet.p",
+   "meeting_date": "2026-11-16",
+   "state": "MI",
+   "town": "Commerce Charter Township",
+   "url": "https://www.commercetwp.com/media/ss5lhutr/2026-11-16-sp-pln-agenda-7-pm-packet.pdf"
+  },
+  {
+   "error": "too large (45524010 > 41943040 bytes): https://www.dextertownshipmi.gov/wp-content/uploads/FIRST-DRAFT-FY-28-Budget-Book",
+   "meeting_date": "2026-11-17",
+   "state": "MI",
+   "town": "Dexter Township",
+   "url": "https://www.dextertownshipmi.gov/wp-content/uploads/FIRST-DRAFT-FY-28-Budget-Book-November-2026.pdf"
+  },
+  {
+   "error": "too large (81348548 > 41943040 bytes): https://webgen1files1.revize.com/eastchinatwpmi/Documents/Departments/BOT agendas",
+   "meeting_date": "2026-10-19",
+   "state": "MI",
+   "town": "East China Charter Township",
+   "url": "https://www.eastchinatownship.org/Documents/Departments/BOT agendas & mins/10-19-2026z-AGENDA_PACKET_.pdf"
+  },
+  {
+   "error": "too large (72784729 > 41943040 bytes): https://webgen1files1.revize.com/eastchinatwpmi/Documents/Departments/BOT agendas",
+   "meeting_date": "2026-10-05",
+   "state": "MI",
+   "town": "East China Charter Township",
+   "url": "https://www.eastchinatownship.org/Documents/Departments/BOT agendas & mins/10-5-2026_AGENDA_PACKET_.pdf"
+  },
+  {
+   "error": "too large (68063800 > 41943040 bytes): https://webgen1files1.revize.com/eastchinatwpmi/Documents/Departments/BOT agendas",
+   "meeting_date": "2026-11-16",
+   "state": "MI",
+   "town": "East China Charter Township",
+   "url": "https://www.eastchinatownship.org/Documents/Departments/BOT agendas & mins/11-16-2026_AGENDA_PACKET_.pdf"
+  },
+  {
+   "error": "too large (65650622 > 41943040 bytes): https://webgen1files1.revize.com/eastchinatwpmi/Documents/Departments/BOT agendas",
+   "meeting_date": "2026-11-02",
+   "state": "MI",
+   "town": "East China Charter Township",
+   "url": "https://www.eastchinatownship.org/Documents/Departments/BOT agendas & mins/11-2-2026_AGENDA_PACKET_.pdf"
+  },
+  {
+   "error": "too large (55215882 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-7926d",
+   "meeting_date": "2026-12-01",
+   "state": "MI",
+   "town": "Hamburg Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-7926d904d389438c9421dc67a4d84166.pdf"
+  },
+  {
+   "error": "too large (60691250 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-7fb3d",
+   "meeting_date": "2026-11-18",
+   "state": "MI",
+   "town": "Hamburg Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-7fb3dc0fb99944dba8e383d393d63f5f.pdf"
+  },
+  {
+   "error": "too large (55651232 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-e1951",
+   "meeting_date": "2026-10-14",
+   "state": "MI",
+   "town": "Hamburg Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hamburgtmi-pubu/MEET-Packet-e1951b5ac9ed49708b1aee9bee3133e8.pdf"
+  },
+  {
+   "error": "too large (58142375 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/hartlandmi-pubu/MEET-Packet-457f1",
+   "meeting_date": "2026-10-06",
+   "state": "MI",
+   "town": "Hartland Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hartlandmi-pubu/MEET-Packet-457f140f78e749a9ba0ca922a0a35954.pdf"
+  },
+  {
+   "error": "too large (47342235 > 41943040 bytes): https://howelltownshipmi.org/wp-content/uploads/2026/10/2026.10.27-PC-Packet.pdf",
+   "meeting_date": "2026-10-27",
+   "state": "MI",
+   "town": "Howell Township",
+   "url": "https://howelltownshipmi.org/wp-content/uploads/2026/10/2026.10.27-PC-Packet.pdf"
+  },
+  {
+   "error": "too large (77012685 > 41943040 bytes): https://howelltownshipmi.org/wp-content/uploads/2026/10/Board-Packet-10.13.2026.p",
+   "meeting_date": "2026-10-13",
+   "state": "MI",
+   "town": "Howell Township",
+   "url": "https://howelltownshipmi.org/wp-content/uploads/2026/10/Board-Packet-10.13.2026.pdf"
+  },
+  {
+   "error": "too large (43312475 > 41943040 bytes): https://www.region2planning.com/wp-content/uploads/2026/11/November-12-JCPC-Packe",
+   "meeting_date": "2026-11-12",
+   "state": "MI",
+   "town": "Jackson County",
+   "url": "https://www.region2planning.com/wp-content/uploads/2026/11/November-12-JCPC-Packet.pdf"
+  },
+  {
+   "error": "too large (66897129 > 41943040 bytes): http://www.lenox-mi.gov/AgendaCenter/ViewFile/Agenda/_12212026-816",
+   "meeting_date": "2026-12-21",
+   "state": "MI",
+   "town": "Lenox Township",
+   "url": "http://www.lenox-mi.gov/AgendaCenter/ViewFile/Agenda/_12212026-816"
+  },
+  {
+   "error": "too large (58795076 > 41943040 bytes): https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_11242026-1412",
+   "meeting_date": "2026-11-24",
+   "state": "MI",
+   "town": "Otsego County",
+   "url": "https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_11242026-1412"
+  },
+  {
+   "error": "too large (44865703 > 41943040 bytes): https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_12152026-1422",
+   "meeting_date": "2026-12-15",
+   "state": "MI",
+   "town": "Otsego County",
+   "url": "https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_12152026-1422"
+  },
+  {
+   "error": "too large (51966229 > 41943040 bytes): https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_10282026-1026",
+   "meeting_date": "2026-10-28",
+   "state": "MI",
+   "town": "Pittsfield Charter Township",
+   "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_10282026-1026"
+  },
+  {
+   "error": "too large (51118952 > 41943040 bytes): https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_11052026-1027",
+   "meeting_date": "2026-11-05",
+   "state": "MI",
+   "town": "Pittsfield Charter Township",
+   "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_11052026-1027"
+  },
+  {
+   "error": "too large (57410870 > 41943040 bytes): https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_11192026-1031",
+   "meeting_date": "2026-11-19",
+   "state": "MI",
+   "town": "Pittsfield Charter Township",
+   "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_11192026-1031"
+  },
+  {
+   "error": "too large (94785548 > 41943040 bytes): https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_12172026-1037",
+   "meeting_date": "2026-12-17",
+   "state": "MI",
+   "town": "Pittsfield Charter Township",
+   "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_12172026-1037"
+  },
+  {
+   "error": "too large (94149703 > 41943040 bytes): https://superiortownship.org/wp-content/uploads/2026/10/10.-October-19-2026-Board",
+   "meeting_date": "2026-10-19",
+   "state": "MI",
+   "town": "Superior Township",
+   "url": "https://superiortownship.org/wp-content/uploads/2026/10/10.-October-19-2026-Board-Packet.pdf"
+  },
+  {
+   "error": "too large (68993633 > 41943040 bytes): https://www.tuscolacounty.org/boc/doc/commagenda/2026-12-14.pdf",
+   "meeting_date": "2026-12-14",
+   "state": "MI",
+   "town": "Tuscola County",
+   "url": "https://www.tuscolacounty.org/boc/doc/commagenda/2026-12-14.pdf"
+  },
+  {
+   "error": "too large (43349744 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-bdcec",
+   "meeting_date": "2026-11-17",
+   "state": "MI",
+   "town": "White Lake Charter Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-bdcec6d3fa0a441a826d17966c0b6bc2.pdf"
+  },
+  {
+   "error": "too large (66300314 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-c90a1",
+   "meeting_date": "2026-10-20",
+   "state": "MI",
+   "town": "White Lake Charter Township",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-c90a1ffe0602497e825ac47d9bdb8af4.pdf"
+  },
+  {
+   "error": "too large (43315453 > 41943040 bytes): https://files.ypsitownship.org/Documents/Government/Boards-Commissions/Board-of-T",
+   "meeting_date": "2026-12-01",
+   "state": "MI",
+   "town": "Ypsilanti Charter Township",
+   "url": "https://ypsitownship.org/Documents/Government/Boards-Commissions/Board-of-Trustees/2026/Packet/2026-12-01 Regular Board Meeting Packet.pdf"
+  },
+  {
+   "error": "too large (88080152 > 41943040 bytes): https://files.ypsitownship.org/Documents/Government/Boards-Commissions/Planning-C",
+   "meeting_date": "2026-10-27",
+   "state": "MI",
+   "town": "Ypsilanti Charter Township",
+   "url": "https://ypsitownship.org/Documents/Government/Boards-Commissions/Planning-Commission/2026/Agenda/2026-10-27-Planning-Commission-Agenda.pdf"
+  },
+  {
+   "error": "too large (141670572 > 41943040 bytes): https://files.ypsitownship.org/Documents/Government/Boards-Commissions/Planning-",
+   "meeting_date": "2026-10-13",
+   "state": "MI",
+   "town": "Ypsilanti Charter Township",
+   "url": "https://ypsitownship.org/Documents/Government/Boards-Commissions/Planning-Commission/2026/Packet/2026-10-13-Planning-Commission-Packet-Revised-2026-10-09.pdf"
+  },
+  {
+   "error": "too large (81549113 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/2C - Approve Emergency O",
+   "meeting_date": "2026-11-24",
+   "state": "MN",
+   "town": "Aitkin County",
+   "url": "https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/2C - Approve Emergency Operations Plan.pdf"
+  },
+  {
+   "error": "too large (201338714 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/Full Board Packet.pdf",
+   "meeting_date": "2026-11-24",
+   "state": "MN",
+   "town": "Aitkin County",
+   "url": "https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/Full Board Packet.pdf"
+  },
+  {
+   "error": "too large (47337126 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/12-15-2026/pdf/Full Board Packet.pdf",
+   "meeting_date": "2026-12-15",
+   "state": "MN",
+   "town": "Aitkin County",
+   "url": "https://www.aitkincountymn.gov/board/2026/12-15-2026/pdf/Full Board Packet.pdf"
+  },
+  {
+   "error": "too large (61466822 > 41943040 bytes): https://www.columbusco.org/sites/default/files/uploads/agendas/2026/1agenda-backu",
+   "meeting_date": "2026-12-14",
+   "state": "NC",
+   "town": "Columbus County",
+   "url": "https://www.columbusco.org/sites/default/files/uploads/agendas/2026/1agenda-backup-12.14.26.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.11.",
+   "meeting_date": "2026-11-12",
+   "state": "NM",
+   "town": "Torrance County",
+   "url": "https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.11.12 BCC PACKET.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.12.",
+   "meeting_date": "2026-12-09",
+   "state": "NM",
+   "town": "Torrance County",
+   "url": "https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.12.09 PACKET_261203_192807.pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.townofcortlandtny.gov/uppages/10_06_2026 PB Agenda Packet_Redacted(1).pdf",
+   "meeting_date": "2026-10-06",
+   "state": "NY",
+   "town": "Cortlandt",
+   "url": "https://www.townofcortlandtny.gov/uppages/10_06_2026 PB Agenda Packet_Redacted(1).pdf"
+  },
+  {
+   "error": "too large (47120246 > 41943040 bytes): https://www.townofcortlandtny.gov/uppages/12_01_2026 PB Agenda Packet_Redacted - ",
+   "meeting_date": "2026-12-01",
+   "state": "NY",
+   "town": "Cortlandt",
+   "url": "https://www.townofcortlandtny.gov/uppages/12_01_2026 PB Agenda Packet_Redacted - part 1 of 2(2).pdf"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_09142026-109",
+   "meeting_date": "2026-09-14",
+   "state": "NY",
+   "town": "Glenville",
+   "url": "https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_09142026-109"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_10192026-114",
+   "meeting_date": "2026-10-19",
+   "state": "NY",
+   "town": "Glenville",
+   "url": "https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_10192026-114"
+  },
+  {
+   "error": "too large (112326792 > 41943040 bytes): https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_11092026-122",
+   "meeting_date": "2026-11-09",
+   "state": "NY",
+   "town": "Glenville",
+   "url": "https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_11092026-122"
+  },
+  {
+   "error": "too large (64383084 > 41943040 bytes): https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_12142026-126",
+   "meeting_date": "2026-12-14",
+   "state": "NY",
+   "town": "Glenville",
+   "url": "https://www.townofglenville.gov/AgendaCenter/ViewFile/Agenda/_12142026-126"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://www.townofkentny.gov/AgendaCenter/ViewFile/Agenda/_10062026-166",
+   "meeting_date": "2026-10-06",
+   "state": "NY",
+   "town": "Kent",
+   "url": "https://www.townofkentny.gov/AgendaCenter/ViewFile/Agenda/_10062026-166"
+  },
+  {
+   "error": "too large (86013651 > 41943040 bytes): https://cms6.revize.com/revize/mountkisco/10.13.26 pb packet.pdf",
+   "meeting_date": "2026-10-13",
+   "state": "NY",
+   "town": "Mount Kisco",
+   "url": "https://www.mountkiscony.gov/10.13.26 pb packet.pdf"
+  },
+  {
+   "error": "too large (59231280 > 41943040 bytes): https://cms6.revize.com/revize/mountkisco/PB packet v2.pdf",
+   "meeting_date": "2026-12-08",
+   "state": "NY",
+   "town": "Mount Kisco",
+   "url": "https://www.mountkiscony.gov/PB packet v2.pdf"
+  },
+  {
+   "error": "too large (121396194 > 41943040 bytes): https://cms6.revize.com/revize/mountkisco/packet v2.pdf",
+   "meeting_date": "2026-11-24",
+   "state": "NY",
+   "town": "Mount Kisco",
+   "url": "https://www.mountkiscony.gov/packet v2.pdf"
+  },
+  {
+   "error": "too large (47608512 > 41943040 bytes): https://cms6.revize.com/revize/mountkisco/packet zba 12.15.26.pdf",
+   "meeting_date": "2026-12-15",
+   "state": "NY",
+   "town": "Mount Kisco",
+   "url": "https://www.mountkiscony.gov/packet zba 12.15.26.pdf"
+  },
+  {
+   "error": "too large (86818080 > 41943040 bytes): https://www.waynecountyny.gov/AgendaCenter/ViewFile/Agenda/_09232026-1559",
+   "meeting_date": "2026-09-23",
+   "state": "NY",
+   "town": "Wayne County",
+   "url": "https://www.waynecountyny.gov/AgendaCenter/ViewFile/Agenda/_09232026-1559"
+  },
+  {
+   "error": "too large (80715420 > 41943040 bytes): https://cms5.revize.com/revize/harlemtwp/HarlemCompPlan_2026-2nd-full-draft.pdf",
+   "meeting_date": "2026-12-14",
+   "state": "OH",
+   "town": "Harlem Township",
+   "url": "https://www.harlemtwp.com/HarlemCompPlan_2026-2nd-full-draft.pdf"
+  },
+  {
+   "error": "too large (51194952 > 41943040 bytes): https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2193",
+   "meeting_date": "2026-12-02",
+   "state": "PA",
+   "town": "Bucks County",
+   "url": "https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2193,plainText=false)"
+  },
+  {
+   "error": "too large (> 41943040 bytes): https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/12/Congaree-Riverfro",
+   "meeting_date": "2026-11-30",
+   "state": "SC",
+   "town": "City of Columbia",
+   "url": "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/12/Congaree-Riverfront-District-Master-Plan-Vision-Report_11302026_reduced.pdf"
+  },
+  {
+   "error": "too large (130076275 > 41943040 bytes): https://irp.cdn-website.com/016dd32e/files/uploaded/AA+Agenda+Packet+11.17.2026.",
+   "meeting_date": "2026-11-17",
+   "state": "UT",
+   "town": "Morgan County",
+   "url": "https://irp.cdn-website.com/016dd32e/files/uploaded/AA+Agenda+Packet+11.17.2026.pdf"
+  },
+  {
+   "error": "too large (47160736 > 41943040 bytes): https://irp.cdn-website.com/016dd32e/files/uploaded/December+15-+2026-+Updated+Co",
+   "meeting_date": "2026-12-15",
+   "state": "UT",
+   "town": "Morgan County",
+   "url": "https://irp.cdn-website.com/016dd32e/files/uploaded/December+15-+2026-+Updated+Commission+Meeting+Packet.pdf"
+  },
+  {
+   "error": "too large (62620388 > 41943040 bytes): https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10132026-761",
+   "meeting_date": "2026-10-13",
+   "state": "VA",
+   "town": "Botetourt County",
+   "url": "https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10132026-761"
+  },
+  {
+   "error": "too large (47850552 > 41943040 bytes): https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10132026-763",
+   "meeting_date": "2026-10-13",
+   "state": "VA",
+   "town": "Botetourt County",
+   "url": "https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10132026-763"
+  },
+  {
+   "error": "too large (55951595 > 41943040 bytes): https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10232026-766",
+   "meeting_date": "2026-10-23",
+   "state": "VA",
+   "town": "Botetourt County",
+   "url": "https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10232026-766"
+  },
+  {
+   "error": "too large (46088347 > 41943040 bytes): https://www.colonialheightsva.gov/AgendaCenter/ViewFile/Agenda/_11042026-812",
+   "meeting_date": "2026-11-04",
+   "state": "VA",
+   "town": "City of Colonial Heights",
+   "url": "https://www.colonialheightsva.gov/AgendaCenter/ViewFile/Agenda/_11042026-812"
+  },
+  {
+   "error": "too large (61224678 > 41943040 bytes): https://harrisonburgva.gov/sites/default/files/city-manager/files/Council%20-%20C",
+   "meeting_date": "2026-12-08",
+   "state": "VA",
+   "town": "City of Harrisonburg",
+   "url": "https://harrisonburgva.gov/sites/default/files/city-manager/files/Council%20-%20Clerk/Agenda%20Packet.pdf"
+  },
+  {
+   "error": "too large (43497480 > 41943040 bytes): https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/A",
+   "meeting_date": "2026-12-08",
+   "state": "VA",
+   "town": "Fairfax County",
+   "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/meeting-materials/2026/December8-Final-Board-Package.pdf"
+  },
+  {
+   "error": "too large (58877117 > 41943040 bytes): https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_10202026-822",
+   "meeting_date": "2026-10-20",
+   "state": "VA",
+   "town": "Franklin County",
+   "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_10202026-822"
+  },
+  {
+   "error": "too large (82960971 > 41943040 bytes): https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_11172026-829",
+   "meeting_date": "2026-11-17",
+   "state": "VA",
+   "town": "Franklin County",
+   "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_11172026-829"
+  },
+  {
+   "error": "too large (54439024 > 41943040 bytes): https://cms7files.revize.com/greensvillecountyva25/Board of Supervisors Agenda - ",
+   "meeting_date": "2026-12-07",
+   "state": "VA",
+   "town": "Greensville County",
+   "url": "https://www.greensvillecountyva.gov/Board of Supervisors Agenda - 12072026.pdf"
+  },
+  {
+   "error": "too large (46433239 > 41943040 bytes): https://cms7files.revize.com/greensvillecountyva25/Documents Center/Agenda & Minu",
+   "meeting_date": "2026-10-05",
+   "state": "VA",
+   "town": "Greensville County",
+   "url": "https://www.greensvillecountyva.gov/Documents Center/Agenda & Minutes/Board of Supervisors/2026/Agenda/Board of Supervisors Agenda - 10052026.pdf"
+  },
+  {
+   "error": "too large (241819661 > 41943040 bytes): https://www.halifaxcountyva.gov/AgendaCenter/ViewFile/Agenda/_10052026-790",
+   "meeting_date": "2026-10-05",
+   "state": "VA",
+   "town": "Halifax County",
+   "url": "https://www.halifaxcountyva.gov/AgendaCenter/ViewFile/Agenda/_10052026-790"
+  },
+  {
+   "error": "too large (292957981 > 41943040 bytes): https://www.halifaxcountyva.gov/AgendaCenter/ViewFile/Agenda/_11022026-799",
+   "meeting_date": "2026-11-02",
+   "state": "VA",
+   "town": "Halifax County",
+   "url": "https://www.halifaxcountyva.gov/AgendaCenter/ViewFile/Agenda/_11022026-799"
+  },
+  {
+   "error": "too large (49588386 > 41943040 bytes): https://kingandqueenco.net/wp-content/uploads/2026/12/2026-12-14-Board-of-Supervi",
+   "meeting_date": "2026-12-14",
+   "state": "VA",
+   "town": "King and Queen County",
+   "url": "https://kingandqueenco.net/wp-content/uploads/2026/12/2026-12-14-Board-of-Supervisors-Meeting-Packet.pdf"
+  },
+  {
+   "error": "too large (97462362 > 41943040 bytes): https://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_12172026-249",
+   "meeting_date": "2026-12-17",
+   "state": "VA",
+   "town": "Mecklenburg County",
+   "url": "https://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_12172026-249"
+  },
+  {
+   "error": "too large (54642772 > 41943040 bytes): https://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_12012026-783",
+   "meeting_date": "2026-12-01",
+   "state": "VA",
+   "town": "Middlesex County",
+   "url": "https://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_12012026-783"
+  },
+  {
+   "error": "too large (43900980 > 41943040 bytes): https://www.co.rockbridge.va.us/AgendaCenter/ViewFile/Agenda/_12092026-1117",
+   "meeting_date": "2026-12-09",
+   "state": "VA",
+   "town": "Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/AgendaCenter/ViewFile/Agenda/_12092026-1117"
+  },
+  {
+   "error": "too large (85135107 > 41943040 bytes): https://cms7files1.revize.com/southamptoncountyva/BOS Agendas 2026/October 2026/N",
+   "meeting_date": "2026-10-27",
+   "state": "VA",
+   "town": "Southampton County",
+   "url": "https://www.southamptoncounty.org/BOS Agendas 2026/October 2026/No. 11 B - Public Hearing - CUP 2026-02 - Cenergy Power - BAP Power LLC plus final updates and appl.pdf"
+  },
+  {
+   "error": "too large (69549427 > 41943040 bytes): https://louisava.gov/wp-content/uploads/2026/07/July-Planning-Commission-Agenda-2",
+   "meeting_date": "2026-10-26",
+   "state": "VA",
+   "town": "Town of Louisa",
+   "url": "https://louisava.gov/wp-content/uploads/2026/07/July-Planning-Commission-Agenda-2.pdf"
+  },
+  {
+   "error": "too large (64101491 > 41943040 bytes): https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_10132026-993",
+   "meeting_date": "2026-10-13",
+   "state": "VA",
+   "town": "Town of Smithfield",
+   "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_10132026-993"
+  },
+  {
+   "error": "too large (85519828 > 41943040 bytes): https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_11102026-996",
+   "meeting_date": "2026-11-10",
+   "state": "VA",
+   "town": "Town of Smithfield",
+   "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_11102026-996"
+  },
+  {
+   "error": "too large (49290695 > 41943040 bytes): https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_12082026-1000",
+   "meeting_date": "2026-12-08",
+   "state": "VA",
+   "town": "Town of Smithfield",
+   "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_12082026-1000"
+  },
+  {
+   "error": "too large (113222321 > 41943040 bytes): https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-9b5f",
+   "meeting_date": "2026-12-15",
+   "state": "VA",
+   "town": "Town of Warrenton",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-9b5fc19ddd514cfd8666232bf1efb4c6.pdf"
+  },
+  {
+   "error": "too large (1225855050 > 41943040 bytes): https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/O",
+   "meeting_date": "2026-12-16",
+   "state": "WA",
+   "town": "Skagit County",
+   "url": "https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/Overlook-Crest-Exhibit-79a.zip"
+  },
+  {
+   "error": "too large (705964787 > 41943040 bytes): https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/ov",
+   "meeting_date": "2026-12-16",
+   "state": "WA",
+   "town": "Skagit County",
+   "url": "https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/overlook-crest-exhibit-83a.zip"
+  },
+  {
+   "error": "too large (66101806 > 41943040 bytes): https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/1g4ee5vh/aldrid",
+   "meeting_date": "2026-12-18",
+   "state": "WA",
+   "town": "Skagit County",
+   "url": "https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/1g4ee5vh/aldridge-5-lot.zip"
+  },
+  {
+   "error": "too large (124836209 > 41943040 bytes): https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/25dmis5g/r-ser",
+   "meeting_date": "2026-12-07",
+   "state": "WA",
+   "town": "Skagit County",
+   "url": "https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/25dmis5g/r-series.zip"
+  },
+  {
+   "error": "too large (44010371 > 41943040 bytes): https://www.douglascountywi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1709",
+   "meeting_date": "2026-12-09",
+   "state": "WI",
+   "town": "Douglas County",
+   "url": "https://www.douglascountywi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1709"
+  }
+ ],
+ "duration_seconds": 1880.8,
+ "errors": [
+  {
+   "error": "document: too large (60374219 > 41943040 bytes): https://www.mohave.gov/media/bi2nlvyq/12092026-pzc-agenda-book_revised.pdf",
+   "town": "AZ:Mohave County"
+  },
+  {
+   "error": "document: too large (47932676 > 41943040 bytes): https://www.mohave.gov/media/g2jbbyq4/11122026-final-agenda-book.pdf",
+   "town": "AZ:Mohave County"
+  },
+  {
+   "error": "document: too large (> 41943040 bytes): https://www.cupertino.gov/files/assets/city/v/1/your-city/documents/cc-12-14-2026-searchable-packet.pdf",
+   "town": "CA:City of Cupertino"
+  },
+  {
+   "error": "document: too large (> 41943040 bytes): https://www.cupertino.gov/files/assets/city/v/2/your-city/documents/cc-12-15-2026-searchable-packet_amended.pdf",
+   "town": "CA:City of Cupertino"
+  },
+  {
+   "error": "listing civicplus: AgendaCenter search returned HTTP 403",
+   "town": "CA:City of Inglewood"
+  },
+  {
+   "error": "document: too large (65394449 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/o4pnhceh/121626-final-links.pdf",
+   "town": "CA:City of Madera"
+  },
+  {
+   "error": "document: too large (83467553 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/4efki1in/111826-final-links.pdf",
+   "town": "CA:City of Madera"
+  },
+  {
+   "error": "document: too large (110272520 > 41943040 bytes): https://media-001-us.cdn.govstack.com/madera-003-us/media/4xdkjkku/12-08-26-pc-agenda-with-reports.pdf",
+   "town": "CA:City of Madera"
+  },
+  {
+   "error": "document: too large (423108120 > 41943040 bytes): https://www.murrietaca.gov/DocumentCenter/View/17765/December-15-2026---Agenda-Packet?bidId=",
+   "town": "CA:City of Murrieta"
+  },
+  {
+   "error": "document: extract failed (content-type application/msword): https://lakecountyca.gov/AgendaCenter/ViewFile/Agenda/_12032026-1461",
+   "town": "CA:Lake County"
+  },
+  {
+   "error": "document: HTTP 403: https://charlottecountyfl.legistar1.com/charlottecountyfl/meetings/2026/12/1231_A_Board_of_County_Commissioners_26-12-08_Regular_Meeting.pdf?id=0c417bd1-795c-4a74-9067-807b3ee21c4b",
+   "town": "FL:Charlotte County"
+  },
+  {
+   "error": "document: HTTP 403: https://charlottecountyfl.legistar1.com/charlottecountyfl/meetings/2026/11/1224_A_Board_of_County_Commissioners_26-11-24_Regular_and_Land_Use_Meeting.pdf?id=d3d8bcca-cc1e-4c33-8926-fb513364caa1",
+   "town": "FL:Charlotte County"
+  },
+  {
+   "error": "listing agenda_page: https://baconcounty.org/minutes-agendas.php",
+   "town": "GA:Bacon County"
+  },
+  {
+   "error": "document: extract failed (content-type application/msword): https://www.bakercountyga.com/_files/ugd/551ef8_474e0f3c7d84498b86e2154983d0cfbe.doc?dn=Regular%20Meeting%20Agenda%20-%2012-01-2026.doc",
+   "town": "GA:Baker County"
+  },
+  {
+   "error": "document: too large (44309772 > 41943040 bytes): https://dekalbcountyga.gov/sites/default/files/2026-12/D5.%202054%20Harobi%20Dr.%20A-26-1248288_12.26%20staff%20report_updated%2012.07.pdf",
+   "town": "GA:DeKalb County"
+  },
+  {
+   "error": "document: too large (105642016 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261215/ap_82480_2026.12.15___Public_Hearing_Agenda_Package.pdf",
+   "town": "GA:Gwinnett County"
+  },
+  {
+   "error": "document: too large (75370991 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261201/ap_24942_2026.12.01___REDACTED_Work_Session_Agenda_Package.pdf",
+   "town": "GA:Gwinnett County"
+  },
+  {
+   "error": "document: too large (122808792 > 41943040 bytes): https://www.gwinnettcounty.gov/static/upload/bac/52/20261117/ap_16924_2026.11.17___AMENDED_Public_Hearing_Agenda_Package.pdf",
+   "town": "GA:Gwinnett County"
+  },
+  {
+   "error": "document: extract failed (content-type application/zip;charset=utf-8): https://www.haralsoncountyga.gov/download-package.cfm?id=5607",
+   "town": "GA:Haralson County"
+  },
+  {
+   "error": "document: extract failed (content-type application/zip;charset=utf-8): https://www.haralsoncountyga.gov/download-package.cfm?id=5602",
+   "town": "GA:Haralson County"
+  },
+  {
+   "error": "document: https://www.leecountyga.gov/uploads/files/f3/b0/f3b06265bf92eb87cf15c055247fef83.pdf",
+   "town": "GA:Lee County"
+  },
+  {
+   "error": "document: https://www.leecountyga.gov/uploads/files/25/1a/251a4beb255589ac8d777492a87bd063.pdf",
+   "town": "GA:Lee County"
+  },
+  {
+   "error": "document: too large (46819457 > 41943040 bytes): https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_11122026-1987",
+   "town": "IL:Peoria County"
+  },
+  {
+   "error": "document: too large (112663283 > 41943040 bytes): https://www.peoriacounty.gov/AgendaCenter/ViewFile/Agenda/_12102026-1988",
+   "town": "IL:Peoria County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1153,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1155,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1156,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1161,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1162,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): https://casscoin.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1154,plainText=false)",
+   "town": "IN:Cass County"
+  },
+  {
+   "error": "document: HTTP 404: https://www.in.gov/counties/floyd/department/county-council/2/e/2e900ba4-3c40-4ba4-931a-2ac31d11f040/fileAsset/12-8-2026%20Council Agenda.pdf",
+   "town": "IN:Floyd County"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.daviessky.org/county-government/fiscal-court-agendas/ returned HTTP 403",
+   "town": "KY:Daviess County"
+  },
+  {
+   "error": "document: too large (44987076 > 41943040 bytes): https://www.bossierparishla.gov/docs/default-source/police-jury/meeting-documents/meeting-agendas/11-18-2026-bppj-agenda-packet.pdf?sfvrsn=1ac98b07_1",
+   "town": "LA:Bossier Parish"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.conppj.org/agendas-and-minutes-2026.html returned HTTP 429",
+   "town": "LA:Concordia Parish"
+  },
+  {
+   "error": "listing generic: listing https://www.dunstable-ma.gov/planning-board returned HTTP 404",
+   "town": "MA:Dunstable"
+  },
+  {
+   "error": "listing generic: listing https://www.dunstable-ma.gov/conservation-commission returned HTTP 404",
+   "town": "MA:Dunstable"
+  },
+  {
+   "error": "document: extract failed (content-type image/jpeg): https://www.rutlandma.gov/AgendaCenter/ViewFile/Agenda/_12152026-1844",
+   "town": "MA:Rutland"
+  },
+  {
+   "error": "document: extract failed (content-type application/msword): https://townofshelburnema.gov/files/Planning_Board_2027-01-12_Agenda.doc",
+   "town": "MA:Shelburne"
+  },
+  {
+   "error": "listing generic: listing https://www.swanseama.gov/government/planning_board/agendas___minutes.php returned HTTP 404",
+   "town": "MA:Swansea"
+  },
+  {
+   "error": "listing generic: listing https://www.swanseama.gov/departments/zoning_board_of_appeals/meeting_minutes.php returned HTTP 404",
+   "town": "MA:Swansea"
+  },
+  {
+   "error": "listing generic: listing https://www.swanseama.gov/departments/conservation_commission/agendas___minutes.php returned HTTP 404",
+   "town": "MA:Swansea"
+  },
+  {
+   "error": "listing generic: listing https://www.swanseama.gov/government/board_of_selectmen/agendas___minutes.php returned HTTP 404",
+   "town": "MA:Swansea"
+  },
+  {
+   "error": "document: too large (43758801 > 41943040 bytes): https://www.wellfleet-ma.gov/AgendaCenter/ViewFile/Agenda/_12152026-1741",
+   "town": "MA:Wellfleet"
+  },
+  {
+   "error": "document: too large (46573223 > 41943040 bytes): https://www.yarmouth.ma.us/AgendaCenter/ViewFile/Agenda/_12162026-5159",
+   "town": "MA:Yarmouth"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.bueltownship.com/approved-minutes.html returned HTTP 429",
+   "town": "MI:Buel Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://cascostclair.gov/board-of-trustees/ returned HTTP 508",
+   "town": "MI:Casco Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://cascostclair.gov/planning-commission/ returned HTTP 508",
+   "town": "MI:Casco Township"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/12/12-8-2026-BOARD-PACKET-1.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/12/12-08-2026-Board-Appointment-and-Procedures.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/11/11-24-2026-Board-Packet.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/11/11-24-26-Board-Appointment-and-Procedures-Agenda-1.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/10/11.18.26-PC-Notice.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/11/11.18.26-PC-Packet-2.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2024/11/12.16.26-PC-Notice.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2024/11/12.16.26-PC-Packet.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/11/11.24.26-ZBA-Notice.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "document: https://www.cheboygancounty.net/wp-content/uploads/2026/11/11.24.26-ZBA-Packet.pdf",
+   "town": "MI:Cheboygan County"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.grasslaketownship.gov/agendas/ returned HTTP 403",
+   "town": "MI:Grass Lake Charter Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.grasslaketownship.gov/agendas/ returned HTTP 403",
+   "town": "MI:Grass Lake Charter Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.grasslaketownship.gov/agendas/ returned HTTP 403",
+   "town": "MI:Grass Lake Charter Township"
+  },
+  {
+   "error": "document: HTTP 403: https://meetings.municode.com/adaHtmlDocument/index?cc=HAMBURGTMI&me=3cea83f2fba3470b9401425e17455684&ip=False",
+   "town": "MI:Hamburg Township"
+  },
+  {
+   "error": "document: HTTP 403: https://meetings.municode.com/adaHtmlDocument/index?cc=HAMBURGTMI&me=3cea83f2fba3470b9401425e17455684&ip=True",
+   "town": "MI:Hamburg Township"
+  },
+  {
+   "error": "listing agenda_page: https://www.region2planning.com/jcpc/",
+   "town": "MI:Jackson County"
+  },
+  {
+   "error": "listing agenda_page: https://www.region2planning.com/lenawee-county-planning-commission/",
+   "town": "MI:Lenawee County"
+  },
+  {
+   "error": "listing agenda_page: listing https://macontwp.com/township-board-meetings/ returned HTTP 403",
+   "town": "MI:Macon Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://macontwp.com/planning-commission-meetings/ returned HTTP 403",
+   "town": "MI:Macon Township"
+  },
+  {
+   "error": "document: too large (44865703 > 41943040 bytes): https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_12152026-1422",
+   "town": "MI:Otsego County"
+  },
+  {
+   "error": "document: too large (58795076 > 41943040 bytes): https://www.otsegocountymi.gov/AgendaCenter/ViewFile/Agenda/_11242026-1412",
+   "town": "MI:Otsego County"
+  },
+  {
+   "error": "document: too large (94785548 > 41943040 bytes): https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_12172026-1037",
+   "town": "MI:Pittsfield Charter Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://summerfieldtwpmonroemi.gov/boar-of-trustees-meeting-agenda-september-21st/ returned HTTP 404",
+   "town": "MI:Summerfield Township"
+  },
+  {
+   "error": "document: https://cms4files1.revize.com/summitmi/DEC 8 2026 AGENDA.docx",
+   "town": "MI:Summit Township"
+  },
+  {
+   "error": "document: too large (68993633 > 41943040 bytes): https://www.tuscolacounty.org/boc/doc/commagenda/2026-12-14.pdf",
+   "town": "MI:Tuscola County"
+  },
+  {
+   "error": "document: too large (43315453 > 41943040 bytes): https://files.ypsitownship.org/Documents/Government/Boards-Commissions/Board-of-Trustees/2026/Packet/2026-12-01 Regular Board Meeting Packet.pdf",
+   "town": "MI:Ypsilanti Charter Township"
+  },
+  {
+   "error": "document: too large (201338714 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/Full Board Packet.pdf",
+   "town": "MN:Aitkin County"
+  },
+  {
+   "error": "document: too large (47337126 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/12-15-2026/pdf/Full Board Packet.pdf",
+   "town": "MN:Aitkin County"
+  },
+  {
+   "error": "document: too large (81549113 > 41943040 bytes): https://www.aitkincountymn.gov/board/2026/11-24-2026/pdf/2C - Approve Emergency Operations Plan.pdf",
+   "town": "MN:Aitkin County"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.clevelandcounty.com/main/government/board_of_county_commissioners/agendas___minutes.php returned HTTP 409",
+   "town": "NC:Cleveland County"
+  },
+  {
+   "error": "document: too large (61466822 > 41943040 bytes): https://www.columbusco.org/sites/default/files/uploads/agendas/2026/1agenda-backup-12.14.26.pdf",
+   "town": "NC:Columbus County"
+  },
+  {
+   "error": "listing agenda_page: listing https://cinnaminsonnj.org/agendas-resolutions-minutes/ returned HTTP 403",
+   "town": "NJ:Cinnaminson Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://cinnaminsonnj.org/public-notices-2/ returned HTTP 403",
+   "town": "NJ:Cinnaminson Township"
+  },
+  {
+   "error": "listing agenda_page: listing https://cinnaminsonnj.org/public-notices-2/ returned HTTP 403",
+   "town": "NJ:Cinnaminson Township"
+  },
+  {
+   "error": "document: too large (> 41943040 bytes): https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.12.09 PACKET_261203_192807.pdf",
+   "town": "NM:Torrance County"
+  },
+  {
+   "error": "document: too large (> 41943040 bytes): https://www.torrancecountynm.org/uploads/Downloads/County Commission/Packets/2026/2026.11.12 BCC PACKET.pdf",
+   "town": "NM:Torrance County"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
+   "town": "NY:Campbell"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
+   "town": "NY:Campbell"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.campbellny.gov/2026-board-minutesagenda.html returned HTTP 404",
+   "town": "NY:Campbell"
+  },
+  {
+   "error": "document: extract failed (content-type application/msword): https://www.chemungcountyny.gov/DocumentCenter/View/21151",
+   "town": "NY:Chemung County"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.townofmoreau.org/townboard_agenda.asp returned HTTP 404",
+   "town": "NY:Moreau"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.townofmoreau.org/planningboard_agenda.asp returned HTTP 404",
+   "town": "NY:Moreau"
+  },
+  {
+   "error": "listing agenda_page: listing https://www.townofmoreau.org/zoningboard_agenda.asp returned HTTP 404",
+   "town": "NY:Moreau"
+  },
+  {
+   "error": "document: too large (47608512 > 41943040 bytes): https://cms6.revize.com/revize/mountkisco/packet zba 12.15.26.pdf",
+   "town": "NY:Mount Kisco"
+  },
+  {
+   "error": "document: extract failed (pdftotext exit 1): http://www.orangetown.com/wp-content/uploads/2026/11/74.15-1-21.1-21.5-22-Orangeburg-Commons-Online-PB-Package.pdf",
+   "town": "NY:Orangetown"
+  },
+  {
+   "error": "listing generic_ny: listing https://stanfordny.gov/advisory-committees/town-laws/minsagenda/agenda-archives/ returned HTTP 404",
+   "town": "NY:Stanford"
+  },
+  {
+   "error": "listing civicplus: AgendaCenter search returned HTTP 403",
+   "town": "NY:Yonkers"
+  },
+  {
+   "error": "document: https://webgen1files1.revize.com/berlintwpoh/BZA Agenda 12-17-2026.docx",
+   "town": "OH:Berlin Township"
+  },
+  {
+   "error": "listing agenda_page: https://unioncountydarbytwp.com/ (crawl-delay 30.0s above the 20 s cap)",
+   "town": "OH:Darby Township"
+  },
+  {
+   "error": "document: extract failed (content-type application/msword): https://www.shermancountyor.gov/AgendaCenter/ViewFile/Agenda/_12162026-135",
+   "town": "OR:Sherman County"
+  },
+  {
+   "error": "document: too large (51194952 > 41943040 bytes): https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2193,plainText=false)",
+   "town": "PA:Bucks County"
+  },
+  {
+   "error": "document: too large (> 41943040 bytes): https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/12/Congaree-Riverfront-District-Master-Plan-Vision-Report_11302026_reduced.pdf",
+   "town": "SC:City of Columbia"
+  },
+  {
+   "error": "document: https://legacy.co.kerr.tx.us/commcrt/agenda/2026/2026-12-14%20Agenda.pdf",
+   "town": "TX:Kerr County"
+  },
+  {
+   "error": "document: https://legacy.co.kerr.tx.us/commcrt/agenda/2026/2026-12-14%20Agenda%20Addendum.pdf",
+   "town": "TX:Kerr County"
+  },
+  {
+   "error": "document: too large (130076275 > 41943040 bytes): https://irp.cdn-website.com/016dd32e/files/uploaded/AA+Agenda+Packet+11.17.2026.pdf",
+   "town": "UT:Morgan County"
+  },
+  {
+   "error": "document: too large (47160736 > 41943040 bytes): https://irp.cdn-website.com/016dd32e/files/uploaded/December+15-+2026-+Updated+Commission+Meeting+Packet.pdf",
+   "town": "UT:Morgan County"
+  },
+  {
+   "error": "document: https://cms9files.revize.com/buckinghamcounty/December 14, 2026 agenda.docx",
+   "town": "VA:Buckingham County"
+  },
+  {
+   "error": "document: too large (61224678 > 41943040 bytes): https://harrisonburgva.gov/sites/default/files/city-manager/files/Council%20-%20Clerk/Agenda%20Packet.pdf",
+   "town": "VA:City of Harrisonburg"
+  },
+  {
+   "error": "document: https://cms8.revize.com/revize/nottowaycountyva/Agenda BoS December 17, 2026.docx",
+   "town": "VA:Nottoway County"
+  },
+  {
+   "error": "document: https://www.townoffincastle.org/uploads/agenda_images/1796400924_TC_Packet_December_10_2026.pdf",
+   "town": "VA:Town of Fincastle"
+  },
+  {
+   "error": "document: https://www.townoffincastle.org/uploads/agenda_images/1793890087_TC_Packet_November_2026.pdf",
+   "town": "VA:Town of Fincastle"
+  },
+  {
+   "error": "listing agenda_page: listing https://meetings.municode.com/PublishPage/index?cid=WYTHEVILVA&ppid=dd3e12be-0db5-4371-8a7b-41369f93e324&p=1 returned HTTP 403",
+   "town": "VA:Town of Wytheville"
+  },
+  {
+   "error": "listing agenda_page: https://www.co.chelan.wa.us/board-of-commissioners/pages/weekly-commissioners-agenda (crawl-delay 30.0s above the 20 s cap)",
+   "town": "WA:Chelan County"
+  },
+  {
+   "error": "document: too large (66101806 > 41943040 bytes): https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/1g4ee5vh/aldridge-5-lot.zip",
+   "town": "WA:Skagit County"
+  },
+  {
+   "error": "document: too large (1225855050 > 41943040 bytes): https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/Overlook-Crest-Exhibit-79a.zip",
+   "town": "WA:Skagit County"
+  },
+  {
+   "error": "document: too large (705964787 > 41943040 bytes): https://classic.skagitcountywa.gov/OfficeOfLandUseHearings/Documents/12072026/overlook-crest-exhibit-83a.zip",
+   "town": "WA:Skagit County"
+  },
+  {
+   "error": "document: too large (124836209 > 41943040 bytes): https://media-002-us.cdn.govstack.com/skagitcountywa-002-us/media/25dmis5g/r-series.zip",
+   "town": "WA:Skagit County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36261",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36262",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36263",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36089",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/35886",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/35887",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36122",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36123",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/35936",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: https://www.thurstoncountywa.gov/media/36001",
+   "town": "WA:Thurston County"
+  },
+  {
+   "error": "document: too large (44010371 > 41943040 bytes): https://www.douglascountywi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1709",
+   "town": "WI:Douglas County"
+  }
+ ],
+ "errors_total": 125,
+ "finished": "2026-12-12T14:09:17+00:00",
+ "hits_current": 5553,
+ "index": {
+  "by_state": {
+   "AZ": 38,
+   "CA": 125,
+   "CO": 32,
+   "FL": 46,
+   "GA": 161,
+   "IA": 162,
+   "IL": 88,
+   "IN": 63,
+   "KY": 36,
+   "LA": 33,
+   "MA": 6725,
+   "MD": 314,
+   "MI": 803,
+   "MN": 92,
+   "NC": 99,
+   "NJ": 45,
+   "NM": 21,
+   "NV": 39,
+   "NY": 1183,
+   "OH": 291,
+   "OR": 21,
+   "PA": 64,
+   "RI": 840,
+   "SC": 72,
+   "TX": 191,
+   "UT": 34,
+   "VA": 941,
+   "WA": 63,
+   "WI": 74
+  },
+  "by_status": {
+   "error": 202,
+   "needs_ocr": 17,
+   "ok": 12175,
+   "replaced": 302
+  },
+  "by_text_source": {
+   "docx": 126,
+   "html": 632,
+   "none": 212,
+   "ocr": 2288,
+   "pdf": 9438
+  },
+  "documents": 12696,
+  "hits": 6234,
+  "pruned": 27,
+  "towns": 1045,
+  "with_hits": 2562
+ },
+ "network": {
+  "bytes_by_purpose": {
+   "document": 3152392107,
+   "listing": 334366722,
+   "robots": 5455711
+  },
+  "cache_hits": 402,
+  "errors": 42,
+  "requests": 5428,
+  "requests_by_purpose": {
+   "document": 2181,
+   "listing": 2141,
+   "robots": 1106
+  },
+  "robots_blocked": 33,
+  "slow_host_documents": {
+   "www.cheboygancounty.net": 10,
+   "www.co.sauk.wi.us": 2,
+   "www.hendersoncountync.gov": 3
+  }
+ },
+ "new_alert_items": 777,
+ "new_alert_items_by_topic": {
+  "40b_comprehensive_permit": 9,
+  "battery_storage": 93,
+  "clean_energy_siting": 18,
+  "data_center": 202,
+  "moratorium": 61,
+  "solar": 205,
+  "wireless_telecom": 93,
+  "zoning_amendment": 228
+ },
+ "new_documents": 2040,
+ "new_hits": 931,
+ "new_hits_by_topic": {
+  "40b_comprehensive_permit": 12,
+  "battery_storage": 118,
+  "clean_energy_siting": 21,
+  "data_center": 218,
+  "moratorium": 82,
+  "solar": 245,
+  "wireless_telecom": 99,
+  "zoning_amendment": 298
+ },
+ "options": {
+  "matcher_version": "ca9b9d486f",
+  "no_network_docs": false,
+  "ocr_max_pages": 6,
+  "pdftotext": true,
+  "tesseract": true,
+  "workers": 16
+ },
+ "started": "2026-12-12T13:37:56+00:00",
+ "states": [
+  "AZ",
+  "CA",
+  "CO",
+  "FL",
+  "GA",
+  "IA",
+  "IL",
+  "IN",
+  "KY",
+  "LA",
+  "MA",
+  "MD",
+  "MI",
+  "MN",
+  "NC",
+  "NJ",
+  "NM",
+  "NV",
+  "NY",
+  "OH",
+  "OR",
+  "PA",
+  "RI",
+  "SC",
+  "TX",
+  "UT",
+  "VA",
+  "WA",
+  "WI"
+ ],
+ "towns_attempted": 1098,
+ "towns_failed": [
+  "CA:City of Inglewood",
+  "GA:Bacon County",
+  "KY:Daviess County",
+  "LA:Concordia Parish",
+  "MA:Dunstable",
+  "MA:Swansea",
+  "MI:Buel Township",
+  "MI:Casco Township",
+  "MI:Grass Lake Charter Township",
+  "MI:Jackson County",
+  "MI:Lenawee County",
+  "MI:Macon Township",
+  "MI:Summerfield Township",
+  "NC:Cleveland County",
+  "NJ:Cinnaminson Township",
+  "NY:Campbell",
+  "NY:Moreau",
+  "NY:Stanford",
+  "NY:Yonkers",
+  "OH:Darby Township",
+  "VA:Town of Wytheville",
+  "WA:Chelan County"
+ ],
+ "towns_partial": [],
+ "towns_succeeded": 1076,
+ "window": {
+  "end": "2027-04-11",
+  "start": "2026-11-12"
+ }
+}

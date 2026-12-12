@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T19:29:48+00:00",
+ "generated": "2026-12-12T13:37:12+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-12-11"
+  "end": "2026-12-12"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5429,
+ "filings_total": 5439,
  "hits_count": 110,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
@@ -434,19 +434,19 @@
    "snippet": "NOI, New England Power Company: Maintenance work and upgrades to an existing substation. impacts to riverfront area proposed. 365 South Street.",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214011",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
-   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Marlborough",
+   "document_title": "MassDEP wetlands filing 212-1308 — Notice of Intent, Marlborough",
    "text_source": "api",
    "first_seen": "2026-11-20T12:00:03+00:00",
    "days_before_meeting": -15.5,
    "source": "massdep_wetlands",
    "details": {
     "noi_id": "214011",
-    "dep_file_number": null,
+    "dep_file_number": "212-1308",
     "filing_type": "Notice of Intent",
     "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-11-05",
     "issued_date": null,
-    "status": "received",
+    "status": "file_number_issued",
     "soc_requested": false,
     "meeting_date_basis": "filing_date",
     "applicant": "NEW ENGLAND POWER COMPANY",
