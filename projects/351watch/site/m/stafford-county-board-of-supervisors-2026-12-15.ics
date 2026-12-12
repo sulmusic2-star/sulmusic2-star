@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Agenda Ahead//Meeting//EN
+PRODID:-//AgendaPing//Meeting//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
@@ -28,10 +28,10 @@ DTEND;TZID=America/New_York:20261215T190000
 SUMMARY:Stafford County Board of Supervisors
 LOCATION:Stafford County\, VA
 DESCRIPTION:\nAgenda: https://staffordcova.api.civicclerk.com/v1/Meetings/G
- etMeetingFileStream(fileId=6520\,plainText=false)\nPage: https://agendaahe
- ad.vercel.app/m/stafford-county-board-of-supervisors-2026-12-15\nConfirm t
- he time and place with the town\; agendas can change.
-URL:https://agendaahead.vercel.app/m/stafford-county-board-of-supervisors-2
- 026-12-15
+ etMeetingFileStream(fileId=6520\,plainText=false)\nPage: https://agendapin
+ g.pulse-tracker.workers.dev/m/stafford-county-board-of-supervisors-2026-12
+ -15\nConfirm the time and place with the town\; agendas can change.
+URL:https://agendaping.pulse-tracker.workers.dev/m/stafford-county-board-of
+ -supervisors-2026-12-15
 END:VEVENT
 END:VCALENDAR

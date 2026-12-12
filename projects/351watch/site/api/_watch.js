@@ -8,7 +8,7 @@ export const CANONICAL_BASE = 'https://351watch-sulmusic2-4637s-projects.vercel.
 
 // The product name in messages, feeds and emails: one default here, or the SITE_NAME env var.
 // Templates use this constant, never a literal name.
-export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'Agenda Ahead';
+export const SITE_NAME = clean(process.env.SITE_NAME || '', 60) || 'AgendaPing';
 
 export const TOPICS = {
   battery_storage: 'Battery storage',
@@ -416,6 +416,16 @@ const slackEsc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&l
 const slackUrl = (u) => String(u).replace(/\|/g, '%7C').replace(/>/g, '%3E');
 const mdEsc = (s) => String(s ?? '').replace(/([\\`*_[\]<>])/g, '\\$1');
 const topicText = (h) => (h.topics || []).map((t) => TOPICS[t] || t).join(', ');
+const oneLine = (str, max = 240) => {
+  const flat = String(str ?? '').replace(/\s+/g, ' ').trim();
+  return flat.length > max ? `${flat.slice(0, max - 1).trimEnd()}…` : flat;
+};
+const matchLine = (wl) => {
+  const topics = (wl.topics || []).map((t) => TOPICS[t] || t);
+  const towns = (wl.towns || []).length;
+  const list = topics.length < 2 ? topics.join('') : `${topics.slice(0, -1).join(', ')} and ${topics.at(-1)}`;
+  return `Watching ${list || 'every topic'} in ${towns} town${towns === 1 ? '' : 's'}.`;
+};
 
 export function messageTitle(wl) {
   return `${SITE_NAME}: ${wl.name || 'your watchlist'}`;
@@ -427,22 +437,31 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
   const lead = intro || `${total} new agenda item${total === 1 ? '' : 's'} for your towns and topics.`;
 
   if (kind === 'slack') {
+    // Slack allows 50 blocks: header, summary, then two per item (what and where, then the links), then the footer.
+    const shown = items.slice(0, 22);
+    const extra = more + items.length - shown.length;
     const blocks = [
       { type: 'header', text: { type: 'plain_text', text: title.slice(0, 150) } },
-      { type: 'context', elements: [{ type: 'mrkdwn', text: slackEsc(lead) }] },
-      ...items.map((h) => ({
-        type: 'section',
-        text: {
-          type: 'mrkdwn',
-          text: `*${slackEsc(h.town)}* · ${slackEsc(h.board)} · ${slackEsc(fmtDate(h.meeting_date))}\n_${slackEsc(topicText(h))}_\n>${slackEsc(h.snippet)}\n<${slackUrl(h.source_url)}|Open agenda>`.slice(0, 2900),
+      { type: 'context', elements: [{ type: 'mrkdwn', text: `${slackEsc(lead)} ${slackEsc(matchLine(wl))}` }] },
+      ...shown.flatMap((h) => [
+        {
+          type: 'section',
+          text: {
+            type: 'mrkdwn',
+            text: `*${slackEsc(h.town)}, ${slackEsc(h.state)}: ${slackEsc(h.board)}*\nMeeting ${slackEsc(fmtDate(h.meeting_date))} · ${slackEsc(topicText(h))}\n>${slackEsc(oneLine(h.snippet))}`.slice(0, 2900),
+          },
         },
-      })),
+        {
+          type: 'context',
+          elements: [{ type: 'mrkdwn', text: `<${slackUrl(h.source_url)}|Open the agenda>  ·  Quote is the agenda’s own words` }],
+        },
+      ]),
       {
-        type: 'section',
-        text: {
+        type: 'context',
+        elements: [{
           type: 'mrkdwn',
-          text: more ? `…and ${more} more. <${slackUrl(link)}|See them all on ${slackEsc(SITE_NAME)}>` : `<${slackUrl(link)}|Open this watchlist on ${slackEsc(SITE_NAME)}>`,
-        },
+          text: extra ? `And ${extra} more. <${slackUrl(link)}|See them all on ${slackEsc(SITE_NAME)}>` : `<${slackUrl(link)}|Open this watchlist on ${slackEsc(SITE_NAME)}>`,
+        }],
       },
     ];
     return { text: `${title}: ${lead}`, blocks, unfurl_links: false, unfurl_media: false };
@@ -450,16 +469,16 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
 
   if (kind === 'teams') {
     const lines = items.map(
-      (h) => `**${mdEsc(h.town)}** · ${mdEsc(h.board)} · ${fmtDate(h.meeting_date)}  \n_${mdEsc(topicText(h))}_  \n${mdEsc(h.snippet)} [Open agenda](${h.source_url})`,
+      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[Open the agenda](${h.source_url})`,
     );
     if (more) lines.push(`…and ${more} more. [See them all on ${mdEsc(SITE_NAME)}](${link})`);
     return {
       '@type': 'MessageCard',
       '@context': 'https://schema.org/extensions',
       summary: title,
-      themeColor: '1F5F4A',
+      themeColor: '0B5D63',
       title,
-      text: lead,
+      text: `${lead} ${matchLine(wl)}`,
       sections: lines.length ? [{ text: lines.join('\n\n') }] : [],
       potentialAction: [{ '@type': 'OpenUri', name: 'Open watchlist', targets: [{ os: 'default', uri: link }] }],
     };
@@ -468,14 +487,15 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
   if (kind === 'teams_workflow') {
     const body = [
       { type: 'TextBlock', text: title, weight: 'Bolder', size: 'Medium', wrap: true },
-      { type: 'TextBlock', text: lead, isSubtle: true, wrap: true, spacing: 'Small' },
+      { type: 'TextBlock', text: `${lead} ${matchLine(wl)}`, isSubtle: true, wrap: true, spacing: 'Small' },
       ...items.map((h) => ({
         type: 'Container',
         separator: true,
         items: [
-          { type: 'TextBlock', text: `**${mdEsc(h.town)}** · ${mdEsc(h.board)} · ${fmtDate(h.meeting_date)}`, wrap: true },
-          { type: 'TextBlock', text: topicText(h), isSubtle: true, spacing: 'None', wrap: true },
-          { type: 'TextBlock', text: `${mdEsc(h.snippet)} [Open agenda](${h.source_url})`, wrap: true, spacing: 'Small' },
+          { type: 'TextBlock', text: `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**`, wrap: true },
+          { type: 'TextBlock', text: `Meeting ${fmtDate(h.meeting_date)} · ${topicText(h)}`, isSubtle: true, spacing: 'None', wrap: true },
+          { type: 'TextBlock', text: `“${mdEsc(oneLine(h.snippet))}”`, wrap: true, spacing: 'Small' },
+          { type: 'TextBlock', text: `[Open the agenda](${h.source_url})`, wrap: true, spacing: 'None' },
         ],
       })),
     ];
@@ -499,12 +519,12 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
   }
 
   if (kind === 'discord') {
-    const head = `**${title}**\n${lead}\n`;
+    const head = `**${title}**\n${lead} ${matchLine(wl)}\n`;
     const footer = (n) => (n ? `…and ${n} more: <${link}>` : `Watchlist: <${link}>`);
     let content = head;
     let shown = 0;
     for (const h of items) {
-      const line = `\n• **${mdEsc(h.town)}** · ${mdEsc(h.board)} · ${fmtDate(h.meeting_date)} (${topicText(h)})\n> ${mdEsc(h.snippet).slice(0, 220)}\n<${h.source_url}>\n`;
+      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\nOpen the agenda: <${h.source_url}>\n`;
       if ((content + line + footer(more + items.length - shown - 1)).length > 1950) break;
       content += line;
       shown += 1;

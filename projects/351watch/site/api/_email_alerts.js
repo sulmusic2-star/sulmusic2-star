@@ -243,6 +243,7 @@ function townList(wl, max = 15) {
   return parts.join('; ') + (rest > 0 ? ` and ${rest} more` : '');
 }
 
+const andList = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`);
 const topicList = (topics) => (topics || []).map((t) => TOPICS[t] || t).join(', ');
 
 function links(wl, base) {
@@ -258,24 +259,38 @@ function unsubscribeHeaders(url) {
   return { 'List-Unsubscribe': `<${url}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' };
 }
 
+// Inline styles only: mail apps drop <style> blocks. Colors match the site (styles.css tokens).
+const BRAND = '#0b5d63';
 const STYLE = {
-  body: 'margin:0;padding:24px 16px;background:#ffffff;color:#1a1a1a;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5',
-  box: 'max-width:600px;margin:0 auto',
+  body: 'margin:0;padding:0;background:#f6f8fa;color:#1f2a37;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5',
+  wrap: 'padding:24px 12px',
+  box: 'max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e2e6ec;border-radius:8px',
+  head: 'padding:18px 24px;border-bottom:1px solid #e2e6ec;font-size:16px;font-weight:600;color:#0e1726',
+  mark: `display:inline-block;width:18px;height:18px;border-radius:4px;background:${BRAND};vertical-align:-3px;margin-right:8px`,
+  inner: 'padding:20px 24px 8px',
   p: 'margin:0 0 12px',
-  small: 'margin:0 0 8px;font-size:14px;color:#555555',
-  meta: 'margin:0;font-size:14px;color:#555555',
-  link: 'color:#1b4f8a',
-  item: 'border-top:1px solid #dddddd;padding:12px 0',
-  quote: 'margin:6px 0 8px;padding:0 0 0 12px;border-left:3px solid #cccccc;color:#333333',
-  foot: 'border-top:1px solid #dddddd;margin-top:8px;padding-top:12px',
+  summary: 'margin:0 0 16px;padding:14px 16px;background:#e7f3f3;border-radius:6px;color:#08464b',
+  small: 'margin:0 0 8px;font-size:13px;line-height:1.5;color:#566173',
+  meta: 'margin:2px 0 0;font-size:14px;color:#566173',
+  link: `color:${BRAND}`,
+  tag: 'display:inline-block;margin:0 6px 6px 0;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600',
+  topic: 'background:#eef1f6;color:#33415c',
+  soon: 'background:#fdf0e3;color:#9a4a06',
+  item: 'border-top:1px solid #e2e6ec;padding:16px 0',
+  title: 'margin:0;font-size:17px;font-weight:600;color:#0e1726',
+  label: 'margin:10px 0 4px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7686',
+  quote: `margin:0 0 10px;padding:8px 12px;border-left:3px solid ${BRAND};background:#f6f8fa;color:#1f2a37`,
+  button: `display:inline-block;padding:10px 16px;border-radius:6px;background:${BRAND};color:#ffffff;font-weight:600;text-decoration:none`,
+  foot: 'padding:16px 24px 20px;border-top:1px solid #e2e6ec;background:#fbfcfd;border-radius:0 0 8px 8px',
 };
 
-function htmlDoc(subject, inner) {
+function htmlDoc(subject, inner, preheader = '') {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(subject)}</title></head>
-<body style="${STYLE.body}"><div style="${STYLE.box}">
+<body style="${STYLE.body}">${preheader ? `<div style="display:none;max-height:0;overflow:hidden">${esc(preheader)}</div>` : ''}<div style="${STYLE.wrap}"><div style="${STYLE.box}">
+<div style="${STYLE.head}"><span style="${STYLE.mark}"></span>${esc(SITE_NAME)}</div>
 ${inner}
-</div></body></html>
+</div></div></body></html>
 `;
 }
 
@@ -298,11 +313,13 @@ export function confirmationMessage(wl, base) {
     '',
   ].join('\n');
   const html = htmlDoc(subject, [
+    `<div style="${STYLE.inner}">`,
     `<p style="${STYLE.p}">This address was entered on ${esc(SITE_NAME)} to get a daily email when town agendas have something new for these towns and subjects:</p>`,
-    `<p style="${STYLE.p}"><b>${esc(label)}</b><br>Towns: ${esc(townList(wl))}<br>Topics: ${esc(topicList(wl.topics))}</p>`,
-    `<p style="${STYLE.p}"><a href="${esc(l.confirm)}" style="${STYLE.link};font-weight:bold">Start the daily emails</a></p>`,
-    `<p style="${STYLE.small}">No alerts are sent until the address is confirmed. If you did not ask for this, ignore this email, or <a href="${esc(l.unsubscribe)}" style="${STYLE.link}">remove the address now</a>.</p>`,
-  ].join('\n'));
+    `<p style="${STYLE.summary}"><b>${esc(label)}</b><br>Towns: ${esc(townList(wl))}<br>Topics: ${esc(topicList(wl.topics))}</p>`,
+    `<p style="margin:0 0 20px"><a href="${esc(l.confirm)}" style="${STYLE.button}">Start the daily emails</a></p>`,
+    '</div>',
+    `<div style="${STYLE.foot}"><p style="${STYLE.small}">No alerts are sent until the address is confirmed. If you did not ask for this, ignore this email, or <a href="${esc(l.unsubscribe)}" style="${STYLE.link}">remove the address now</a>.</p></div>`,
+  ].join('\n'), 'Confirm to start the daily emails. Nothing is sent until you do.');
   return { subject, text, html, headers: unsubscribeHeaders(l.unsubscribe) };
 }
 
@@ -315,27 +332,52 @@ const matchedTopics = (h, wl) => {
   return topicList((h.topics || []).filter((t) => wanted.has(t)));
 };
 
-export function digestMessage(wl, items, more, base) {
+const DAY_MS = 24 * 60 * 60 * 1000;
+function daysUntil(iso, now) {
+  if (!iso) return null;
+  const t = Date.parse(`${iso}T12:00:00Z`);
+  return Number.isNaN(t) ? null : Math.round((t - now) / DAY_MS);
+}
+const whenText = (n) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
+const shortDate = (iso) => fmtDate(iso).replace(/, \d{4}$/, '');
+
+// Summary first, then one block per item: what matched, when it meets, the agenda's exact words, the source.
+export function digestMessage(wl, items, more, base, now = Date.now()) {
   const l = links(wl, base);
   const label = watchlistLabel(wl);
   const total = items.length + more;
-  const subject = `${SITE_NAME}: ${plural(total, 'new item')} for ${label}`;
+  const towns = new Set(items.map((h) => `${h.state}:${h.town}`)).size;
+  const upcoming = items.map((h) => h.meeting_date).filter((d) => d && daysUntil(d, now) >= 0).sort();
+  const next = upcoming[0] || null;
+  const subject = `${SITE_NAME}: ${plural(total, 'new item')} for ${label}${next ? ` · next meeting ${shortDate(next)}` : ''}`;
   const since = wl.email.last_email?.ok ? 'since the last email' : 'since you signed up';
   const lead = `${plural(total, 'new item')} on town agendas for ${label} ${since}.`;
+  const summary = [
+    `${plural(total, 'new item')} in ${plural(towns, 'town')}`,
+    next ? `next meeting ${fmtDate(next)} (${whenText(daysUntil(next, now))})` : null,
+  ].filter(Boolean).join(', ');
+  const watched = (wl.towns || []).length;
+  const matching = `Watching ${andList((wl.topics || []).map((t) => TOPICS[t] || t)) || 'every topic'} in ${plural(watched, 'town')}.`;
   const why = `You get this email because ${maskEmail(wl.email.address)} confirmed daily alerts for these towns. Days without new items get no email. Agendas can change: confirm the time and place with the town.`;
 
-  const textItems = items.map((h) => [
-    `${h.town}, ${h.state}: ${h.board}`,
-    `Meeting: ${fmtDate(h.meeting_date)}`,
-    `Topics: ${matchedTopics(h, wl)}`,
-    `“${oneLine(h.snippet)}”`,
-    `Agenda: ${h.source_url}`,
-  ].join('\n'));
+  const textItems = items.map((h) => {
+    const n = daysUntil(h.meeting_date, now);
+    return [
+      `${h.town}, ${h.state}: ${h.board}`,
+      `Meeting: ${fmtDate(h.meeting_date)}${n != null && n >= 0 ? ` (${whenText(n)})` : ''}`,
+      `Topics: ${matchedTopics(h, wl)}`,
+      `“${oneLine(h.snippet)}”`,
+      `Agenda: ${h.source_url}`,
+    ].join('\n');
+  });
   const text = [
     lead,
+    `${summary}. ${matching}`,
     '',
     textItems.join('\n\n'),
     ...(more ? ['', `And ${more} more on your alerts page: ${l.share}`] : []),
+    '',
+    'The quotes are the agenda’s own words. Check the agenda before you act.',
     '',
     '--',
     `Alerts page (safe to share): ${l.share}`,
@@ -346,23 +388,32 @@ export function digestMessage(wl, items, more, base) {
     '',
   ].join('\n');
 
-  const htmlItems = items.map((h) => `<div style="${STYLE.item}">
-<p style="margin:0;font-weight:bold">${esc(h.town)}, ${esc(h.state)}: ${esc(h.board)}</p>
-<p style="${STYLE.meta}">Meeting ${esc(fmtDate(h.meeting_date))}. Topics: ${esc(matchedTopics(h, wl))}</p>
-<blockquote style="${STYLE.quote}">${esc(oneLine(h.snippet))}</blockquote>
-<p style="margin:0"><a href="${esc(h.source_url)}" style="${STYLE.link}">Open the agenda</a></p>
-</div>`);
+  const htmlItems = items.map((h) => {
+    const n = daysUntil(h.meeting_date, now);
+    const soon = n != null && n >= 0 && n <= 14 ? `<span style="${STYLE.tag};${STYLE.soon}">Meets ${esc(whenText(n))}</span>` : '';
+    const tags = (h.topics || []).filter((t) => (wl.topics || []).includes(t))
+      .map((t) => `<span style="${STYLE.tag};${STYLE.topic}">${esc(TOPICS[t] || t)}</span>`).join('');
+    return `<div style="${STYLE.item}">
+<div>${soon}${tags}</div>
+<p style="${STYLE.title}">${esc(h.town)}, ${esc(h.state)}: ${esc(h.board)}</p>
+<p style="${STYLE.meta}">Meeting ${esc(fmtDate(h.meeting_date))}</p>
+<p style="${STYLE.label}">From the agenda, word for word</p>
+<blockquote style="${STYLE.quote}">${esc(oneLine(h.snippet, 280))}</blockquote>
+<p style="margin:0;font-size:15px"><a href="${esc(h.source_url)}" style="${STYLE.link};font-weight:600">Open the agenda</a></p>
+</div>`;
+  });
   const html = htmlDoc(subject, [
-    `<p style="${STYLE.p}">${esc(lead)}</p>`,
+    `<div style="${STYLE.inner}">`,
+    `<p style="${STYLE.summary}"><b>${esc(summary.charAt(0).toUpperCase() + summary.slice(1))}.</b><br>${esc(matching)}</p>`,
     ...htmlItems,
     ...(more ? [`<p style="${STYLE.item}">And ${more} more on the <a href="${esc(l.share)}" style="${STYLE.link}">alerts page</a>.</p>`] : []),
+    '</div>',
     `<div style="${STYLE.foot}">`,
-    `<p style="${STYLE.small}"><a href="${esc(l.share)}" style="${STYLE.link}">Alerts page</a> (safe to share)</p>`,
-    `<p style="${STYLE.small}"><a href="${esc(l.manage)}" style="${STYLE.link}">Change towns, topics or email</a> (private link, do not forward this email)</p>`,
-    `<p style="${STYLE.small}"><a href="${esc(l.unsubscribe)}" style="${STYLE.link}">Unsubscribe</a> from these emails</p>`,
+    `<p style="${STYLE.small}">The quotes are the agenda’s own words. Check the agenda before you act.</p>`,
+    `<p style="${STYLE.small}"><a href="${esc(l.manage)}" style="${STYLE.link}">Change towns, topics or email</a> (private link, do not forward this email) · <a href="${esc(l.share)}" style="${STYLE.link}">Alerts page</a> (safe to share) · <a href="${esc(l.unsubscribe)}" style="${STYLE.link}">Unsubscribe</a></p>`,
     `<p style="${STYLE.small}">${esc(why)}</p>`,
     '</div>',
-  ].join('\n'));
+  ].join('\n'), `${summary}. ${matching}`);
   return { subject, text, html, headers: unsubscribeHeaders(l.unsubscribe) };
 }
 

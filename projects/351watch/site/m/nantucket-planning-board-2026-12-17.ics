@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Agenda Ahead//Meeting//EN
+PRODID:-//AgendaPing//Meeting//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
@@ -30,9 +30,10 @@ SUMMARY:Nantucket Planning Board: Discusses a request to rezone 27 Fairgrou
 LOCATION:Online meeting\, Nantucket\, MA
 DESCRIPTION:• Discusses a request to rezone 27 Fairgrounds Road (no vote 
  listed).\n\nAgenda: https://nantucketma.api.civicclerk.com/v1/Meetings/Get
- MeetingFileStream(fileId=37919\,plainText=false)\nPage: https://agendaahea
- d.vercel.app/m/nantucket-planning-board-2026-12-17\nConfirm the time and p
- lace with the town\; agendas can change.
-URL:https://agendaahead.vercel.app/m/nantucket-planning-board-2026-12-17
+ MeetingFileStream(fileId=37919\,plainText=false)\nPage: https://agendaping
+ .pulse-tracker.workers.dev/m/nantucket-planning-board-2026-12-17\nConfirm 
+ the time and place with the town\; agendas can change.
+URL:https://agendaping.pulse-tracker.workers.dev/m/nantucket-planning-board
+ -2026-12-17
 END:VEVENT
 END:VCALENDAR
