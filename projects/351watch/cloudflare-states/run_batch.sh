@@ -8,30 +8,7 @@ set -u
 cd /app/projects/351watch/crawler
 cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containers-ca.crt > /tmp/ca.pem 2>/dev/null \
   || cp /etc/ssl/certs/ca-certificates.crt /tmp/ca.pem
-RESULTS="https://results.state-reader.internal"
-UA="AgendaAheadBot/0.1 (+https://agendaahead.vercel.app/bot)"
-send() {  # send <file> <name>
-  [ -f "$1" ] && curl -sS --cacert /tmp/ca.pem -X PUT --data-binary "@$1" "$RESULTS/$2" > /dev/null || true
-}
-fetch() {  # fetch <name> <file>: a file stored earlier in this run, if any
-  curl -sSf --cacert /tmp/ca.pem "$RESULTS/$1" -o "$2.part" 2>/dev/null && mv "$2.part" "$2" || { rm -f "$2.part"; return 1; }
-}
-log() { echo "$(date -u +%FT%TZ) $*" | tee -a /tmp/run.log; send /tmp/run.log run.log; }
-lower() { echo "$1" | tr 'A-Z' 'a-z'; }
-# Each state's discovery gets STATE_LIMIT seconds; places not reached by then stay unchecked, so one slow state
-# can't hold up the rest. While it runs, the state's file and the batch report are sent every PROGRESS_EVERY
-# seconds, so /status shows progress and a restarted container resumes from there.
-STATE_LIMIT=${STATE_LIMIT:-2700}
-RESOLVE_LIMIT=${RESOLVE_LIMIT:-3600}
-PROGRESS_EVERY=${PROGRESS_EVERY:-600}
-progress() {  # progress <batch> <state>
-  while sleep "$PROGRESS_EVERY"; do
-    pl=$(lower "$2")
-    send "../data/test/batch$1/towns_$pl.json" "batch$1/towns_$pl.json"
-    python3 experiments/state_wave.py report --batch "$1" > /dev/null 2>&1 && send "../data/test/batch$1/report.json" "batch$1/report.json"
-    log "batch $1: $2 progress sent"
-  done
-}
+. /app/common.sh
 fetch run.log /tmp/run.log
 
 log "start ${RUN_ID:-run} batches ${BATCHES:-1}"
@@ -69,30 +46,21 @@ for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
     else $W targets --batch "$b" >> /tmp/run.log 2>&1; fi
     STS=$(python3 -c "import sys; sys.path.insert(0, 'experiments'); import state_wave as s; print(','.join(s.BATCHES[$b]))")
   fi
-  for st in $(echo "$STS" | tr ',' ' '); do
-    l=$(lower "$st")
-    fetch "batch$b/towns_$l.json" "$OUT/towns_$l.json" || true
-    if [ "$b" = 1 ]; then
+  if [ "$b" = 1 ]; then
+    for st in $(echo "$STS" | tr ',' ' '); do
+      l=$(lower "$st")
+      fetch "batch$b/towns_$l.json" "$OUT/towns_$l.json" || true
       log "batch 1: discover $st"
       $W discover --state "$st" --workers 8 >> /tmp/run.log 2>&1
       $W report > /tmp/report.txt 2>&1
-    else
-      log "batch $b: websites and discover $st"
-      fetch "batch$b/targets_$l.json" "$OUT/targets_$l.json" || true
-      # resolve saves as it goes and stops itself at RESOLVE_LIMIT; rows it didn't reach are tried on a restart
-      timeout "$((RESOLVE_LIMIT + 300))" $W resolve --batch "$b" --state "$st" --workers 16 \
-        --time-limit "$RESOLVE_LIMIT" >> /tmp/run.log 2>&1
-      send "$OUT/targets_$l.json" "batch$b/targets_$l.json"
-      progress "$b" "$st" &
-      PROG=$!
-      timeout "$((STATE_LIMIT + 300))" $W discover --batch "$b" --state "$st" --workers 8 \
-        --time-limit "$STATE_LIMIT" >> /tmp/run.log 2>&1
-      kill "$PROG" 2>/dev/null; wait "$PROG" 2>/dev/null
-      $W report --batch "$b" > /tmp/report.txt 2>&1
-    fi
-    send "$OUT/towns_$l.json" "batch$b/towns_$l.json"
-    send "$OUT/report.json" "batch$b/report.json"
-  done
+      send "$OUT/towns_$l.json" "batch$b/towns_$l.json"
+      send "$OUT/report.json" "batch$b/report.json"
+    done
+  else
+    # PARALLEL states at a time (run_state.sh does one state); each keeps its own time limits and saves as it goes
+    log "batch $b: reading ${PARALLEL:-3} states at a time"
+    echo "$STS" | tr ',' '\n' | xargs -P "${PARALLEL:-3}" -I{} sh /app/run_state.sh "$b" {}
+  fi
   log "batch $b: crawl"
   if [ "$b" = 1 ]; then
     $W crawl --label "${RUN_ID:-run}" --workers 8 >> /tmp/run.log 2>&1

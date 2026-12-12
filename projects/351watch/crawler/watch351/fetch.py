@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import logging
 import threading
@@ -199,12 +200,19 @@ class PoliteFetcher:
     def _write_cache(self, resp: Response) -> None:
         body_p, meta_p = self._cache_paths(resp.url)
         body_p.parent.mkdir(parents=True, exist_ok=True)
-        body_p.write_bytes(resp.body)
-        meta_p.write_text(json.dumps({
+        # written to a temporary name, then renamed: with several runs sharing the cache (the state reader reads
+        # states in parallel), another process never reads half a body
+        tag = f".{os.getpid()}.{threading.get_ident()}.tmp"
+        tmp = body_p.with_name(body_p.name + tag)
+        tmp.write_bytes(resp.body)
+        os.replace(tmp, body_p)
+        tmp = meta_p.with_name(meta_p.name + tag)
+        tmp.write_text(json.dumps({
             "url": redact(resp.url), "final_url": redact(resp.final_url), "status": resp.status,
             "content_type": resp.content_type, "fetched_at": time.time(),
             **({"last_modified": resp.last_modified} if resp.last_modified else {}),
         }))
+        os.replace(tmp, meta_p)
 
     # ----------------------------------------------------------------- robots
     def _lock(self, table: dict[str, threading.Lock], key: str) -> threading.Lock:

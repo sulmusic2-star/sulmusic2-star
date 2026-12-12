@@ -10,6 +10,6 @@ COPY data/reference ./data/reference
 COPY data/towns_oh.json data/towns_mi.json data/towns_va.json data/towns_md.json data/towns_ny.json \
      data/towns_ct.json data/towns_vt.json data/towns_ma_all.json data/towns_ri.json data/neighbors.json ./data/
 COPY cloudflare-states/census.csv /app/census.csv
-COPY cloudflare-states/run_batch.sh /app/run_batch.sh
+COPY cloudflare-states/run_batch.sh cloudflare-states/run_state.sh cloudflare-states/common.sh /app/
 ENV BATCH1_CENSUS_CSV=/app/census.csv PYTHONUNBUFFERED=1
 CMD ["sh", "/app/run_batch.sh"]

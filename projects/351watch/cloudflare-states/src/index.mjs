@@ -77,6 +77,7 @@ export class StateReader extends DurableObject {
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
       // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
       env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
+             PARALLEL: String(this.env.PARALLEL || "3"),
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
     });
     await container.setInactivityTimeout(INACTIVITY_TIMEOUT_MS);

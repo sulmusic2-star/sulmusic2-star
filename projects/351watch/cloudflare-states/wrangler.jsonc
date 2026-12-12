@@ -23,7 +23,7 @@
     "MAX_ATTEMPTS": "10",
     // raise this when the container's code changes: the next hourly check stops a container still running older
     // code and starts the new one, which resumes from the files already in R2
-    "READER_CODE": "3"
+    "READER_CODE": "4", "PARALLEL": "3"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "containers": [
