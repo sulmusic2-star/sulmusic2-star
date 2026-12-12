@@ -17,21 +17,36 @@ const MAX_BYTES = 50 * 1024 * 1024;
 // wakes the object again, and the constructor sets the timeout again, so a timeout longer than an hour covers the run.
 const INACTIVITY_TIMEOUT_MS = 90 * 60 * 1000;
 
+const REFRESH_ID = /^refresh-\d{4}-\d{2}$/;
+
+// Where a container's file lives in R2. "<name>" is the full pass's (states/<RUN_ID>/<name>); "refresh-YYYY-MM/<name>"
+// a monthly refresh's own folder; "base/<run>/<name>" reads (never writes) the full pass's or an earlier refresh's file.
+export function storeKey(env, name, method) {
+  const [first, ...rest] = name.split("/");
+  if (first === "base") {
+    const run = rest[0] || "";
+    if (method !== "GET" || rest.length < 2 || !(run === env.RUN_ID || REFRESH_ID.test(run))) return null;
+    return `states/${rest.join("/")}`;
+  }
+  if (REFRESH_ID.test(first)) return rest.length ? `states/${name}` : null;
+  return `states/${env.RUN_ID}/${name}`;
+}
+
 export class ResultsGateway extends WorkerEntrypoint {
   async fetch(request) {
     const url = new URL(request.url);
     const name = url.pathname.replace(/^\/+/, "");
-    if (!["PUT", "GET"].includes(request.method) || url.hostname !== RESULTS_HOST || !NAME_OK.test(name)
-        || name.includes("..")) {
+    const key = NAME_OK.test(name) && !name.includes("..") ? storeKey(this.env, name, request.method) : null;
+    if (!["PUT", "GET"].includes(request.method) || url.hostname !== RESULTS_HOST || !key) {
       return new Response("not allowed", { status: 403 });
     }
     if (request.method === "GET") {
-      const obj = await this.env.STORE.get(`states/${this.env.RUN_ID}/${name}`);
+      const obj = await this.env.STORE.get(key);
       return obj ? new Response(obj.body, { status: 200 }) : new Response("not found", { status: 404 });
     }
     const body = await request.arrayBuffer();
     if (body.byteLength > MAX_BYTES) return new Response("too large", { status: 413 });
-    await this.env.STORE.put(`states/${this.env.RUN_ID}/${name}`, body);
+    await this.env.STORE.put(key, body);
     return new Response("stored", { status: 201 });
   }
 }
@@ -45,16 +60,20 @@ export class StateReader extends DurableObject {
     }
   }
 
-  async state() {
-    return (await this.ctx.storage.get("run:" + this.env.RUN_ID)) || { status: "not_started", attempts: 0 };
+  // job: { id, mode, base } -- the full pass (id RUN_ID, mode "full") or a monthly refresh (id refresh-YYYY-MM,
+  // mode "refresh", base the last finished refresh or "" for the full pass). Each job has its own object and container.
+  async state(id = this.env.RUN_ID) {
+    return (await this.ctx.storage.get("run:" + id)) || { status: "not_started", attempts: 0 };
   }
 
-  async save(s) {
-    await this.ctx.storage.put("run:" + this.env.RUN_ID, s);
+  async save(s, id = this.env.RUN_ID) {
+    await this.ctx.storage.put("run:" + id, s);
   }
 
-  async run(trigger) {
-    const s = await this.state();
+  async run(trigger, job = { id: this.env.RUN_ID, mode: "full" }) {
+    const id = job.id;
+    const save = (x) => this.save(x, id);
+    const s = await this.state(id);
     const container = this.ctx.container;
     if (s.status === "finished") return s;
     const code = String(this.env.READER_CODE || "1");
@@ -64,9 +83,9 @@ export class StateReader extends DurableObject {
       await container.destroy("replaced by reader code " + code);
     }
     // the container writes "finished" when every batch is done; the monitor() call may not be around to see it
-    if (await this.env.STORE.head(`states/${this.env.RUN_ID}/finished`)) {
+    if (await this.env.STORE.head(`states/${id}/finished`)) {
       const done = { ...s, status: "finished", finished_at: s.finished_at || new Date().toISOString() };
-      await this.save(done);
+      await save(done);
       return done;
     }
     if (s.attempts >= Number(this.env.MAX_ATTEMPTS || 2)) return { ...s, status: "gave_up" };
@@ -76,30 +95,58 @@ export class StateReader extends DurableObject {
       instance: "standard-1",
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
       // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
-      env: { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
+      env: job.mode === "refresh"
+        ? { MODE: "refresh", RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
+        : { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
              PARALLEL: String(this.env.PARALLEL || "3"),
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
     });
     await container.setInactivityTimeout(INACTIVITY_TIMEOUT_MS);
-    const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger, code };
-    await this.save(next);
+    const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger, code,
+                   mode: job.mode, ...(job.mode === "refresh" ? { base: job.base || this.env.RUN_ID } : {}) };
+    await save(next);
     this.ctx.waitUntil(
       container.monitor().then(
-        () => this.save({ ...next, status: "finished", finished_at: new Date().toISOString() }),
-        (err) => this.save({ ...next, status: "failed", error: String(err).slice(0, 300), failed_at: new Date().toISOString() }),
+        () => save({ ...next, status: "finished", finished_at: new Date().toISOString() }),
+        (err) => save({ ...next, status: "failed", error: String(err).slice(0, 300), failed_at: new Date().toISOString() }),
       ),
     );
     return next;
   }
 }
 
-function reader(env) {
-  return env.READER.get(env.READER.idFromName(env.RUN_ID));
+function reader(env, id = env.RUN_ID) {
+  return env.READER.get(env.READER.idFromName(id));
+}
+
+// The month's refresh id, or null before REFRESH_FROM (YYYY-MM) or while the full pass hasn't finished.
+export function refreshId(env, when) {
+  const month = new Date(when).toISOString().slice(0, 7);
+  return env.REFRESH_FROM && month >= env.REFRESH_FROM ? `refresh-${month}` : null;
+}
+
+// The newest earlier refresh that finished: the next one starts from its towns files.
+async function lastRefresh(env, id) {
+  const listed = await env.STORE.list({ prefix: "states/refresh-", delimiter: "/" });
+  const ids = (listed.delimitedPrefixes || []).map((p) => p.slice(7, -1)).filter((x) => REFRESH_ID.test(x) && x < id)
+    .sort().reverse();
+  for (const x of ids) if (await env.STORE.head(`states/${x}/finished`)) return x;
+  return "";
 }
 
 export default {
+  // Hourly. Until the full pass has finished, this only keeps it going. After that, the first check of each month
+  // (from REFRESH_FROM on) starts that month's light refresh, later checks resume it if its container stopped, and
+  // once it has finished they do nothing until the next month.
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(reader(env).run("cron " + new Date(controller.scheduledTime).toISOString()));
+    const trigger = "cron " + new Date(controller.scheduledTime).toISOString();
+    ctx.waitUntil((async () => {
+      const full = await reader(env).run(trigger);
+      if (full.status !== "finished") return;
+      const id = refreshId(env, controller.scheduledTime);
+      if (!id) return;
+      await reader(env, id).run(trigger, { id, mode: "refresh", base: await lastRefresh(env, id) });
+    })());
   },
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -110,7 +157,15 @@ export default {
         const obj = await env.STORE.get(`states/${env.RUN_ID}/batch${b.trim()}/report.json`);
         reports[`batch${b.trim()}`] = obj ? await obj.json() : null;
       }
-      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports });
+      const rid = refreshId(env, Date.now());
+      const refresh = { schedule: `monthly: the first hourly check of each month from ${env.REFRESH_FROM || "(not set)"}`,
+                        current: rid };
+      if (rid) {
+        refresh.run = await reader(env, rid).state(rid);
+        const rep = await env.STORE.get(`states/${rid}/report.json`);
+        refresh.report = rep ? await rep.json() : null;
+      }
+      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh });
     }
     return new Response("AgendaPing state reader. GET /status for the current run.\n", { status: 200 });
   },

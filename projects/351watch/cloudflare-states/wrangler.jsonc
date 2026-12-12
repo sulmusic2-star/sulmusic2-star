@@ -13,7 +13,8 @@
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true },
-  // hourly check: the first one after deploy starts the run; later ones do nothing once it has finished
+  // hourly check: keeps the full pass going until it has finished; after that it starts each month's light
+  // refresh on the first check of the month and resumes it if needed
   "triggers": { "crons": ["17 * * * *"] },
   "vars": {
     "RUN_ID": "allstates-2026-12",
@@ -23,7 +24,9 @@
     "MAX_ATTEMPTS": "10",
     // raise this when the container's code changes: the next hourly check stops a container still running older
     // code and starts the new one, which resumes from the files already in R2
-    "READER_CODE": "4", "PARALLEL": "3"
+    "READER_CODE": "4", "PARALLEL": "3",
+    // monthly light refresh (refresh.sh): the first hourly check of each month from this month on starts it
+    "REFRESH_FROM": "2027-01"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "containers": [

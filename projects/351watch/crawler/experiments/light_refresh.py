@@ -1,0 +1,225 @@
+"""Monthly light refresh of one state's towns file: no full re-read.
+
+For each place in the towns file from the last full pass (or the last refresh):
+  read places      fetch each agenda listing once; only if one fails (gone, moved, error) is the place discovered
+                   again, and the result is recorded as moved (read again at a new page) or broke (no longer read)
+  no website       look for its official website again (Wikidata, then the usual government domains); when one is
+                   found, discover the place, and record it as new if it now reads cleanly
+  failed to load   places that were unreachable or answered with a server error last time are discovered once more,
+                   since those failures are often temporary
+Every other place (blocked on purpose, needs a new reader, no recent agendas) is left exactly as it was: nothing here
+gets around a block. No alerts are sent and nothing is crawled for agenda items; this only keeps the towns list
+current. Rows already checked by this refresh (refresh_label) are skipped, so a restart carries on where it stopped.
+
+    python3 experiments/light_refresh.py --in DIR --out DIR --state OH --label refresh-2027-01 [--time-limit 2700]
+Writes OUT/towns_<st>.json (same shape as the input) and OUT/changes_<st>.json (new, moved, broke, websites found).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeout, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent))
+
+RETRY = {"unreachable", "http_error", "tls_error", "undecodable_response", "discovery_error"}
+NO_SITE = {"no_website"}
+TRACKED = ["select_board", "planning_board", "zoning_board_of_appeals"]
+
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def load(path: Path):
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def save(path: Path, doc) -> None:
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(doc, indent=1) + "\n")
+    os.replace(tmp, path)
+
+
+def plan(row: dict) -> str | None:
+    """What this refresh does with a row: 'check', 'website', 'retry' or None (left as it is)."""
+    if row.get("automated"):
+        return "check" if row.get("listings") else None
+    code = (row.get("reason_code") or "").lower()
+    if code in NO_SITE or (not row.get("website") and not code):
+        return "website"
+    if code in RETRY:
+        return "retry"
+    return None
+
+
+def listings_ok(fetcher, row: dict) -> tuple[bool, str]:
+    """One request per listing. A robots refusal counts as broken here too: the place is then discovered again,
+    and discovery itself decides what is allowed."""
+    from watch351.fetch import FetchError
+    for li in row.get("listings") or []:
+        url = li.get("url")
+        if not url:
+            continue
+        try:
+            resp = fetcher.get(url, max_age=6 * 3600)
+        except FetchError as e:
+            return False, f"{url}: {str(e)[:80]}"
+        if not resp.ok:
+            return False, f"{url}: HTTP {resp.status}"
+    return True, ""
+
+
+def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, discover, resolve, label: str) -> tuple[dict, dict | None]:
+    """(new row, change or None)."""
+    what = plan(row)
+    base = {"town": row["town"], "state": state}
+    if what == "check":
+        ok, why = listings_ok(fetcher, row)
+        if ok:
+            return {**row, "refresh_label": label}, None
+        new = discover(fetcher, {**row, "listings": []}, state, TRACKED)
+        new.pop("_posted_rows", None)
+        if new.get("automated"):
+            old = sorted(li.get("url", "") for li in row.get("listings") or [])
+            cur = sorted(li.get("url", "") for li in new.get("listings") or [])
+            kind = "unchanged" if old == cur else "moved"
+            change = None if kind == "unchanged" else {**base, "change": "moved", "was": why}
+            return {**new, "refresh_label": label}, change
+        return {**new, "refresh_label": label}, {**base, "change": "broke", "was": why,
+                                                 "reason_code": new.get("reason_code")}
+    if what == "website":
+        found = resolve(fetcher, {k: v for k, v in row.items() if k != "no_website_note"}, state_name, wd)
+        if not found.get("website"):
+            return {**row, "refresh_label": label}, None
+        new = discover(fetcher, found, state, TRACKED)
+        new.pop("_posted_rows", None)
+        change = {**base, "change": "new" if new.get("automated") else "website_found",
+                  "website": found["website"], "reason_code": new.get("reason_code")}
+        return {**new, "refresh_label": label}, change
+    if what == "retry":
+        new = discover(fetcher, row, state, TRACKED)
+        new.pop("_posted_rows", None)
+        if new.get("automated"):
+            return {**new, "refresh_label": label}, {**base, "change": "new", "was": row.get("reason_code")}
+        return {**new, "refresh_label": label}, None
+    return row, None
+
+
+def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
+    st = args.state.upper()
+    src = Path(getattr(args, "in")) / f"towns_{st.lower()}.json"
+    out_dir = Path(args.out)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out = out_dir / f"towns_{st.lower()}.json"
+    ch_path = out_dir / f"changes_{st.lower()}.json"
+    doc = load(out) or load(src)
+    if not doc:
+        sys.exit(f"no towns file for {st}: {src}")
+    rows = doc.get("towns", []) if isinstance(doc, dict) else doc
+    changes = (load(ch_path) or {}).get("changes", [])
+    if fetcher is None:
+        from watch351.fetch import PoliteFetcher
+        fetcher = PoliteFetcher()
+    if discover is None:
+        from watch351.discover_sites import discover_place as discover
+    import state_wave as sw
+    if resolve is None:
+        resolve = sw.resolve_row
+    state_name = sw.state_names().get(st, st)
+    todo = [i for i, r in enumerate(rows) if r.get("refresh_label") != args.label and plan(r)]
+    if wd is None:
+        wd = {}
+        if any(plan(rows[i]) == "website" for i in todo):
+            wd.update(sw.wikidata_sites(fetcher, "county"))
+            wd.update(sw.wikidata_sites(fetcher, "place"))
+
+    def write() -> None:
+        if isinstance(doc, dict):
+            doc["towns"] = rows
+            doc["refreshed"] = now_iso()
+            doc["refresh_label"] = args.label
+            save(out, doc)
+        else:
+            save(out, rows)
+        save(ch_path, {"state": st, "label": args.label, "generated": now_iso(), "changes": changes})
+
+    def one(i):
+        try:
+            return i, *refresh_row(rows[i], fetcher=fetcher, state=st, state_name=state_name, wd=wd,
+                                   discover=discover, resolve=resolve, label=args.label)
+        except Exception as e:  # noqa: BLE001 - one site must not stop the state
+            logging.exception("refresh crashed for %s", rows[i].get("town"))
+            return i, {**rows[i], "refresh_label": args.label, "refresh_error": f"{type(e).__name__}: {str(e)[:120]}"}, None
+
+    t0 = time.monotonic()
+    deadline = t0 + args.time_limit if args.time_limit else None
+    pool = ThreadPoolExecutor(max_workers=args.workers)
+    futures = [pool.submit(one, i) for i in todo]
+    done = 0
+    try:
+        for f in as_completed(futures, timeout=(deadline - time.monotonic()) if deadline else None):
+            i, row, change = f.result()
+            rows[i] = row
+            if change:
+                changes.append({**change, "at": now_iso()})
+            done += 1
+            if done % 10 == 0:
+                write()
+    except FuturesTimeout:
+        write()
+        print(f"{st}: time limit reached; {done} of {len(todo)} checked, the rest wait for the next start", flush=True)
+        sys.stdout.flush()
+        os._exit(0)
+    pool.shutdown()
+    write()
+    summary = {k: sum(1 for c in changes if c["change"] == k) for k in ("new", "moved", "broke", "website_found")}
+    print(f"{st}: {len(todo)} checked; {summary}")
+    return summary
+
+
+def report(out_dir: Path, label: str) -> dict:
+    """Counts across every state's changes file: what the refresh found."""
+    rep = {"label": label, "generated": now_iso(), "states": {}}
+    for p in sorted(out_dir.glob("changes_*.json")):
+        d = load(p) or {}
+        cs = d.get("changes", [])
+        rep["states"][d.get("state") or p.stem.split("_")[1].upper()] = {
+            k: sum(1 for c in cs if c["change"] == k) for k in ("new", "moved", "broke", "website_found")}
+    rep["totals"] = {k: sum(s[k] for s in rep["states"].values()) for k in ("new", "moved", "broke", "website_found")}
+    save(out_dir / "report.json", rep)
+    return rep
+
+
+def main(argv=None) -> int:
+    logging.basicConfig(level=logging.WARNING)
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = p.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("state")
+    r.add_argument("--in", required=True)
+    r.add_argument("--out", required=True)
+    r.add_argument("--state", required=True)
+    r.add_argument("--label", required=True)
+    r.add_argument("--workers", type=int, default=8)
+    r.add_argument("--time-limit", type=int, default=0)
+    q = sub.add_parser("report")
+    q.add_argument("--out", required=True)
+    q.add_argument("--label", required=True)
+    a = p.parse_args(argv)
+    if a.cmd == "state":
+        run(a)
+    else:
+        print(json.dumps(report(Path(a.out), a.label)["totals"]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
