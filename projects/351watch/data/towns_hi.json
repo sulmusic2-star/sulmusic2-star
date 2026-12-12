@@ -1,0 +1,73 @@
+{
+ "_about": "Agenda Ahead Hawaii rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 4). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "HI",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "County Council": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Variances and Appeals": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {},
+ "count": 1,
+ "automated": 1,
+ "towns": [
+  {
+   "town": "Maui County",
+   "state": "HI",
+   "county": "Maui",
+   "kind": "county",
+   "fips": "15009",
+   "website": "https://mauicounty.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Hawaii, batch 4)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://mauicounty.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "civicclerk",
+     "url": "https://mauicounty.portal.civicclerk.com",
+     "n_recent": 12,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 4); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T14:35:53+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "mauicounty"
+  }
+ ]
+}

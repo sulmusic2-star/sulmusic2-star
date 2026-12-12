@@ -76,6 +76,7 @@ STATE_NAMES = {
     "MO": "Missouri", "NE": "Nebraska", "KS": "Kansas",
     "MT": "Montana", "AL": "Alabama", "ID": "Idaho", "AR": "Arkansas", "WV": "West Virginia",
     "MS": "Mississippi", "DE": "Delaware", "ND": "North Dakota", "WY": "Wyoming",
+    "SD": "South Dakota", "HI": "Hawaii",
 }
 
 STATUS_GROUPS = {
@@ -279,7 +280,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "SD", "HI")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -474,6 +475,12 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Adjustment"},
     "WY": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Board of Adjustment"},
+    "VT": {"select_board": "Selectboard", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Development Review Board or Zoning Board of Adjustment"},
+    "SD": {"select_board": "Board of County Commissioners or County Commission", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "HI": {"select_board": "County Council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Variances and Appeals"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -556,6 +563,16 @@ def board_for_place(key, t):
             if kind == "county":
                 return "Board of County Commissioners" if "Board of County Commissioners" in gov else "County Commission"
             return "Town Council" if kind == "town" else "City Council"
+        if st == "VT":
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            return "Select Board" if "Select Board" in gov else "Selectboard"
+        if st in ("SD", "HI"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if st == "HI":
+                return "County Council"
+            if kind != "county":
+                return "City Council"
+            return "County Commission" if gov.strip() == "County Commission" else "Board of County Commissioners"
         if st in ("MS", "DE", "ND", "WY"):
             gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
             if kind == "county":
@@ -618,6 +635,9 @@ def board_for_place(key, t):
         if st == "TN":
             pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
             return "Regional Planning Commission" if "Regional" in pl else "Planning Commission"
+        if st == "SD":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
         if st in ("ND", "WY"):
             pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
             return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
@@ -664,6 +684,10 @@ def board_for_place(key, t):
                 "NE": "Board of Adjustment", "KS": "Board of Zoning Appeals",
                 "AL": "Board of Zoning Adjustment", "AR": "Board of Zoning Adjustment", "WV": "Board of Zoning Appeals",
                 "MS": "Board of Adjustment", "DE": "Board of Adjustment", "ND": "Board of Adjustment", "WY": "Board of Adjustment",
+                "SD": "Board of Adjustment", "HI": "Board of Variances and Appeals",
+                "VT": next((n for n in ("Development Review Board", "Zoning Board of Adjustment", "Board of Adjustment")
+                            if any(n in (l.get("board") or "") for l in (t.get("listings") or []) if l.get("board_key") == key)),
+                           "Development Review Board"),
                 "MT": ("Zoning Board of Adjustment" if any("Zoning Board of Adjustment" in (l.get("board") or "") for l in (t.get("listings") or [])
                                                        if l.get("board_key") == key) else "Board of Adjustment"),
                 "ID": ("Hearing Examiner" if any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
@@ -1251,7 +1275,7 @@ NAV = [  # the service menu under the black bar (the GOV.UK service navigation p
     ("/watch", "Follow"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "VT", "SD", "HI"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
