@@ -1,0 +1,436 @@
+{
+ "_about": "Agenda Ahead Arizona rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 3). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "AZ",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Supervisors / City Council": "select_board",
+  "Planning and Zoning Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Maricopa": "the reader matched the City of Maricopa to Maricopa County's website, so its listings are the county's"
+ },
+ "count": 6,
+ "automated": 6,
+ "towns": [
+  {
+   "town": "Greenlee County",
+   "state": "AZ",
+   "county": "Greenlee",
+   "kind": "county",
+   "fips": "04011",
+   "website": "https://greenlee.az.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://greenlee.az.gov/cat_doc/bos-agenda/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://greenlee.az.gov/cat_doc/bos-agenda/",
+     "n_recent": 4,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl.",
+    "2026-12-12: planning_board listing left out: the listing was one meeting's agenda page.",
+    "2026-12-12: zoning_board_of_appeals listing left out: the listing was one meeting's agenda page."
+   ],
+   "discovered_at": "2026-12-12T12:08:13+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Maricopa County",
+   "state": "AZ",
+   "county": "Maricopa",
+   "kind": "county",
+   "fips": "04013",
+   "website": "https://www.maricopa.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment/Drainage Review Board",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.maricopa.gov/AgendaCenter/Board-of-Adjustment-Drainage-Review-Board-3"
+    },
+    {
+     "board": "Board of Supervisors (planning and development items)",
+     "board_key": "select_board",
+     "category_id": "35",
+     "url": "https://www.maricopa.gov/AgendaCenter/Planning-Development-items-for-the-Board-of-Supervisors-agenda-35"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "9",
+     "url": "https://www.maricopa.gov/AgendaCenter/Planning-Zoning-Commission-9"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.maricopa.gov/AgendaCenter/Planning-Zoning-Commission-9",
+     "n_recent": 8,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Supervisors (planning and development items)",
+     "source": "civicplus",
+     "url": "https://www.maricopa.gov/AgendaCenter/Planning-Development-items-for-the-Board-of-Supervisors-agenda-35",
+     "n_recent": 6,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment/Drainage Review Board",
+     "source": "civicplus",
+     "url": "https://www.maricopa.gov/AgendaCenter/Board-of-Adjustment-Drainage-Review-Board-3",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:08:52+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Mohave County",
+   "state": "AZ",
+   "county": "Mohave",
+   "kind": "county",
+   "fips": "04015",
+   "website": "https://www.mohave.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.mohave.gov/departments/development-services/planning-zoning-division/planning-and-zoning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.mohave.gov/departments/development-services/planning-zoning-division/board-of-adjustments/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "agenda_page",
+     "url": "https://www.mohave.gov/departments/development-services/planning-zoning-division/planning-and-zoning-commission/",
+     "n_recent": 15,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.mohave.gov/departments/development-services/planning-zoning-division/board-of-adjustments/",
+     "n_recent": 1,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:08:16+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Mesa",
+   "state": "AZ",
+   "county": "Maricopa",
+   "kind": "city",
+   "fips": "0446000",
+   "website": "https://www.mesaaz.gov/Home",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council Meetings",
+     "board_key": "select_board",
+     "url": "https://www.mesaaz.gov/Government/City-Council-Meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning & Zoning Board",
+     "board_key": "planning_board",
+     "url": "https://www.mesaaz.gov/Government/Advisory-Boards-Committees/Planning-Zoning-Board",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Board",
+     "source": "agenda_page",
+     "url": "https://www.mesaaz.gov/Government/Advisory-Boards-Committees/Planning-Zoning-Board",
+     "n_recent": 2,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "City Council Meetings",
+     "source": "agenda_page",
+     "url": "https://www.mesaaz.gov/Government/City-Council-Meetings",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:09:02+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Scottsdale",
+   "state": "AZ",
+   "county": "Maricopa",
+   "kind": "city",
+   "fips": "0465000",
+   "website": "https://www.scottsdaleaz.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://ww2.scottsdaleaz.gov/council/meeting-information/agendas-minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://ww2.scottsdaleaz.gov/boards/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://ww2.scottsdaleaz.gov/boards/planning-commission",
+     "n_recent": 5,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://ww2.scottsdaleaz.gov/council/meeting-information/agendas-minutes",
+     "n_recent": 38,
+     "latest": "2026-12-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl.",
+    "2026-12-12: zoning_board_of_appeals listing left out: the listing was the Building Advisory Board of Appeals, which hears building code appeals, not zoning."
+   ],
+   "discovered_at": "2026-12-12T12:08:47+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Surprise",
+   "state": "AZ",
+   "county": "Maricopa",
+   "kind": "city",
+   "fips": "0471510",
+   "website": "https://surpriseaz.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (Arizona, batch 3)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://surpriseaz.portal.civicclerk.com"
+    },
+    {
+     "board": "Regular City Council Meeting",
+     "board_key": "select_board",
+     "url": "https://surpriseaz.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicclerk",
+     "url": "https://surpriseaz.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Regular City Council Meeting",
+     "source": "civicclerk",
+     "url": "https://surpriseaz.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:16:40+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "surpriseaz"
+  }
+ ]
+}
