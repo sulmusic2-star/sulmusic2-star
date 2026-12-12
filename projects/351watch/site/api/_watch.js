@@ -165,12 +165,15 @@ export function agendaLinkText(h) {
 }
 
 // Days from first seen to the meeting: the contract's days_before_meeting, else worked out from the dates.
+// Whole calendar days from the day we first saw the item to the meeting day, as the site counts them
+// (build.py proof_facts). The data's days_before_meeting is in fractions of a day, so it is only the fallback.
 export function daysBefore(h) {
-  if (typeof h.days_before_meeting === 'number') return h.days_before_meeting;
-  if (!h.first_seen || !h.meeting_date) return null;
-  const a = Date.parse(`${String(h.first_seen).slice(0, 10)}T12:00:00Z`);
-  const b = Date.parse(`${h.meeting_date}T12:00:00Z`);
-  return Number.isNaN(a) || Number.isNaN(b) ? null : Math.round((b - a) / (24 * 60 * 60 * 1000));
+  if (h.first_seen && h.meeting_date) {
+    const a = Date.parse(`${String(h.first_seen).slice(0, 10)}T12:00:00Z`);
+    const b = Date.parse(`${String(h.meeting_date).slice(0, 10)}T12:00:00Z`);
+    if (!Number.isNaN(a) && !Number.isNaN(b)) return Math.round((b - a) / (24 * 60 * 60 * 1000));
+  }
+  return typeof h.days_before_meeting === 'number' ? Math.round(h.days_before_meeting) : null;
 }
 
 // "First seen Dec 3, 9 days before the meeting": when the item was on the town's site, so the alert is its own

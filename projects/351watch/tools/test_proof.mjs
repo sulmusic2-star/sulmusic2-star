@@ -31,11 +31,13 @@ t('agendaUrl opens at the page, never twice', () => {
 });
 t('proofLine says when it was first seen and how far ahead', () => {
   assert.equal(proofLine(base), 'First seen Dec 12, 2026, 9 days before the meeting');
-  assert.equal(proofLine({ ...base, days_before_meeting: 1 }), 'First seen Dec 12, 2026, the day before the meeting');
-  assert.equal(proofLine({ ...base, days_before_meeting: 0 }), 'First seen Dec 12, 2026, on the day of the meeting');
+  assert.equal(proofLine({ ...base, meeting_date: '2026-12-13' }), 'First seen Dec 12, 2026, the day before the meeting');
+  assert.equal(proofLine({ ...base, days_before_meeting: 4.5 }), 'First seen Dec 12, 2026, 9 days before the meeting'); // whole days, from the dates
+  assert.equal(proofLine({ ...base, meeting_date: '2026-12-12' }), 'First seen Dec 12, 2026, on the day of the meeting');
   assert.equal(proofLine({ ...base, days_before_meeting: undefined, meeting_date: null }), 'First seen Dec 12, 2026');
   assert.equal(proofLine({ ...base, first_seen: '' }), '');
   assert.equal(daysBefore({ ...base, days_before_meeting: undefined }), 9);
+  assert.equal(daysBefore({ ...base, meeting_date: null, days_before_meeting: 4.4 }), 4);
 });
 t('webhook JSON carries page, agenda_url and proof', () => {
   const item = publicItem(paged, 'https://agendaping.example');
