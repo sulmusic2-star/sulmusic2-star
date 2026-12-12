@@ -14,8 +14,8 @@
   "Board of Zoning Appeals (BZA)": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 192,
- "automated": 123,
+ "count": 193,
+ "automated": 126,
  "towns": [
   {
    "town": "Accomack County",
@@ -688,41 +688,59 @@
    "state": "VA",
    "county": "Bath",
    "kind": "county",
-   "website": "https://www.bathcountyva.org/",
+   "fips": null,
+   "website": "https://www.bathcountyva.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "shenandoah_valley",
    "selection_reason": "statewide county list (all 95); no specific 2025-26 fight in our notes",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "October county census (Wikidata) corrected by hand, 2026-11",
-   "census_oct_2026": {
-    "bucket": "unreachable",
-    "platform_or_block": "robots_unreachable(5xx/timeout)",
-    "vendors": ""
-   },
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.bathcountyva.gov/public_information/agendas_and_public_notices",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
-    "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.bathcountyva.gov/public_information/agendas_and_public_notices",
+     "n_recent": 1,
+     "latest": "2027-01-12"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T18:51:45+00:00",
-   "sandbox_note": "unreachable from the test sandbox (the egress proxy answered 502 to CONNECT, or robots.txt timed out, on three tries, 2026-11-02); not a block by the site. Retry from the production host before treating it as down.",
-   "curated": true
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T18:18:28+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Bedford County",
@@ -11781,36 +11799,58 @@
    "state": "VA",
    "county": "Frederick",
    "kind": "town",
-   "website": "https://www.stephenscity.us/",
+   "fips": null,
+   "website": "https://www.stephenscity.org/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "town",
    "selection_reason": "Frederick County data-center corridor",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "hand list, 2026-11; verified by discovery (the site must name the place)",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.stephenscity.org/minutes",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b|\\bplanning\\b|\\bzoning\\s+(?:board|appeals)|\\bZBA\\b|\\bBZA\\b|\\bappeals\\b",
+     "board_default": true
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
-    "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.stephenscity.org/minutes",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:05:51+00:00",
-   "sandbox_note": "unreachable from the test sandbox (the egress proxy answered 502 to CONNECT, or robots.txt timed out, on three tries, 2026-11-02); not a block by the site. Retry from the production host before treating it as down.",
-   "curated": true
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T18:25:04+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Town of Orange",
@@ -14854,6 +14894,64 @@
     "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 2); added to the daily crawl."
    ],
    "discovered_at": "2026-12-11T22:15:33+00:00"
+  },
+  {
+   "town": "Town of Pound",
+   "state": "VA",
+   "county": "Wise",
+   "kind": "town",
+   "fips": "5164272",
+   "website": "https://poundva.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://poundva.gov/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://poundva.gov/",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: the agenda links were found on the home page; recheck that they keep appearing there."
+   ],
+   "discovered_at": "2026-12-12T18:38:51+00:00"
   }
  ]
 }
