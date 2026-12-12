@@ -20,7 +20,10 @@
     "STATES": "OH,MI,PA,GA,NC,IN",
     "BATCHES": "1,2,3,4",
     // a restarted run resumes from the files already in R2
-    "MAX_ATTEMPTS": "10"
+    "MAX_ATTEMPTS": "10",
+    // raise this when the container's code changes: the next hourly check stops a container still running older
+    // code and starts the new one, which resumes from the files already in R2
+    "READER_CODE": "2"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "containers": [

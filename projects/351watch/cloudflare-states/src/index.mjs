@@ -57,7 +57,12 @@ export class StateReader extends DurableObject {
     const s = await this.state();
     const container = this.ctx.container;
     if (s.status === "finished") return s;
-    if (container.running) return { ...s, status: "running" };
+    const code = String(this.env.READER_CODE || "1");
+    if (container.running && (s.code || "1") === code) return { ...s, status: "running" };
+    if (container.running) {
+      // still running code from before the last deploy: stop it; the new container resumes from R2
+      await container.destroy("replaced by reader code " + code);
+    }
     // the container writes "finished" when every batch is done; the monitor() call may not be around to see it
     if (await this.env.STORE.head(`states/${this.env.RUN_ID}/finished`)) {
       const done = { ...s, status: "finished", finished_at: s.finished_at || new Date().toISOString() };
@@ -75,7 +80,7 @@ export class StateReader extends DurableObject {
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
     });
     await container.setInactivityTimeout(INACTIVITY_TIMEOUT_MS);
-    const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger };
+    const next = { status: "running", attempts: s.attempts + 1, started_at: new Date().toISOString(), trigger, code };
     await this.save(next);
     this.ctx.waitUntil(
       container.monitor().then(

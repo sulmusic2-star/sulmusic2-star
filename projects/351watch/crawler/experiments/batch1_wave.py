@@ -106,8 +106,11 @@ def now_iso() -> str:
 
 
 def save(path: Path, obj) -> None:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
+    tmp = path.with_name(path.name + ".tmp")   # written whole, then renamed: a reader never sees half a file
+    tmp.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
+    os.replace(tmp, path)
 
 
 def load(path: Path, default=None):

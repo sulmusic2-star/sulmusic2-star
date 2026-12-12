@@ -226,3 +226,41 @@ class Gating(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DiscoverTimeLimit(unittest.TestCase):
+    """One hung site must not hold back the others, and --time-limit moves the batch on."""
+
+    SCRIPT = r'''
+import json, sys, time
+from pathlib import Path
+sys.path.insert(0, sys.argv[1]); sys.path.insert(0, sys.argv[1] + "/experiments")
+import state_wave as W
+import batch1_wave as b1
+from watch351 import discover_sites as D
+W.DATA = Path(sys.argv[2])
+d = W.test_dir(2); d.mkdir(parents=True)
+rows = [{"town": n, "state": "TX", "kind": "county"} for n in ("A County", "Slow County", "C County")]
+b1.save(d / "targets_tx.json", {"rows": rows, "to_discover": [r["town"] for r in rows]})
+def fake(fetcher, t, st, boards):
+    if t["town"] == "Slow County":
+        time.sleep(60)
+    return {**t, "status": "automated", "automated": True, "listings": []}
+D.discover_place = fake
+W.main(["discover", "--batch", "2", "--state", "TX", "--workers", "3", "--time-limit", "2"])
+'''
+
+    def test_time_limit(self):
+        import subprocess, json, time
+        with tempfile.TemporaryDirectory() as tmp:
+            t0 = time.monotonic()
+            out = subprocess.run([sys.executable, "-c", self.SCRIPT, str(CRAWLER), tmp], capture_output=True,
+                                 text=True, timeout=30)
+            self.assertLess(time.monotonic() - t0, 20)
+            self.assertEqual(out.returncode, 0, out.stderr)
+            self.assertIn("time limit", out.stdout)
+            doc = json.loads((Path(tmp) / "test" / "batch2" / "towns_tx.json").read_text())
+            status = {t["town"]: t.get("status") for t in doc["towns"]}
+            self.assertEqual(status["A County"], "automated")
+            self.assertEqual(status["C County"], "automated")   # finished after the hung one was submitted
+            self.assertIsNone(status["Slow County"])            # left unchecked

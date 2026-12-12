@@ -43,7 +43,7 @@ import subprocess
 import sys
 import time
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeout, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -427,11 +427,26 @@ def cmd_discover(args) -> None:
 
     order = [r["town"] for r in tgt["rows"]]
     b1.save(towns_file, towns_doc(st, args.batch, [rows[n] for n in order]))
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for r in pool.map(one, todo):
+    # Results are saved as each place finishes (not in submission order), so one slow or hung site can't hold back
+    # the rest. With --time-limit, places still unfinished at the deadline stay unchecked: the file is saved and
+    # the process exits at once (worker threads can't be stopped), so the batch moves on to the next state.
+    deadline = t0 + args.time_limit if args.time_limit else None
+    done = 0
+    pool = ThreadPoolExecutor(max_workers=args.workers)
+    futures = [pool.submit(one, t) for t in todo]
+    try:
+        for f in as_completed(futures, timeout=(deadline - time.monotonic()) if deadline else None):
+            r = f.result()
             r.pop("_posted_rows", None)
             rows[r["town"]] = r
+            done += 1
             b1.save(towns_file, towns_doc(st, args.batch, [rows[n] for n in order]))
+    except FuturesTimeout:
+        print(f"{st}: time limit of {args.time_limit}s reached; {done} of {len(todo)} discovered, "
+              f"{len(todo) - done} left unchecked; fetcher {fetcher.stats}", flush=True)
+        sys.stdout.flush()
+        os._exit(0)
+    pool.shutdown()
     print(f"{st}: {len(todo)} discovered in {time.monotonic() - t0:.0f}s; fetcher {fetcher.stats}")
 
 
@@ -482,6 +497,7 @@ def main(argv=None) -> int:
             s.add_argument("--workers", type=int, default=8)
         if name == "discover":
             s.add_argument("--redo", action="store_true")
+            s.add_argument("--time-limit", type=int, default=0, help="seconds; unfinished places stay unchecked")
         if name in ("targets", "crawl"):
             s.add_argument("--states")
         if name == "targets":
