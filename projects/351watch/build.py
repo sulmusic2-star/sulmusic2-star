@@ -6473,11 +6473,12 @@ def build_watch(ctx, groups=False):
     <label class="field" id="name-details">Name for these alerts <small>(optional)</small><input name="name" maxlength="80" autocomplete="off" placeholder="Carver and neighbors"></label>""" if groups else ""
     if groups:
         title, lead = "Post to Slack, Teams or Discord", "New agendas on your topics, posted to your team’s chat, at most once a day."
-        more = '<p class="hint">Watching many towns? <a href="/contact">Say what you need</a>.</p>'
+        more = '<p class="hint">Watching project sites? <a href="/sites">Watch by address or upload a KMZ</a>. Watching many towns? <a href="/contact">Say what you need</a>.</p>'
         switch = ""
     else:
         title, lead, more = "Follow a town", "A page and a calendar feed of the meetings in your town and the towns next to it. Free.", ""
-        switch = 'Want them in Slack, Teams or Discord? <a href="/alerts-for-groups">Post to a chat app</a>.'
+        switch = ('Want them in Slack, Teams or Discord? <a href="/alerts-for-groups">Post to a chat app</a>. '
+                  'Only care about what’s near your street? <a href="/sites">Watch an address</a>.')
 
     body = f"""
 <div class="wrap watch">
@@ -7950,6 +7951,67 @@ def write(rel, text):
     check_sentences(rel, text)
 
 
+def build_sites(ctx):
+    """/sites: the address watch. Type addresses or upload project sites (KML, KMZ or CSV), set a distance, and get the
+    agenda items whose own street address is that close. Items whose agenda names no address count for the whole town.
+    Saves a watchlist with sites and no email or chat: sending for site watches stays off until it is switched on."""
+    topic_count = Counter(t for h in ctx.hits for t in h.get("topics", []))
+    topics = [k for k in TOPIC_LABELS if topic_count.get(k) or k not in GATED_TOPICS | {"wetlands_filing"}]
+    topics += sorted(k for k in topic_count if k not in TOPIC_LABELS)
+    topic_boxes = "".join(
+        f'<li><label class="check"><input type="checkbox" name="topics" value="{e(k)}" checked>'
+        f'<span>{e(TOPIC_LABELS.get(k, k))}</span></label></li>'
+        for k in topics)
+    miles = "".join(f'<option value="{m}"{" selected" if m == "2" else ""}>{m} mile{"" if m in ("0.5", "1") else "s"}</option>'
+                    for m in ("0.5", "1", "2", "5", "10"))
+    body = f"""
+<div class="wrap watch sites">
+<p class="notice err" id="sites-error" role="alert" hidden></p>
+<h1>Watch an address or a project site</h1>
+<p>Get the agenda items near your home or your project sites, not everything in town. We place each item by the street
+address its agenda names. When an agenda names no address, the item counts for the whole town, and we say so.</p>
+<noscript><p class="notice">This page needs JavaScript. You can still <a href="/towns">follow whole towns</a>.</p></noscript>
+<form id="sites-form" class="watch-form" novalidate>
+  <fieldset class="group-box">
+    <legend>Your sites</legend>
+    <label class="field" for="sites-text">Addresses, one per line</label>
+    <p class="form-note" id="sites-help">Add a name before a colon if you like, for example <code>Home: 12 Main Street, Carver, MA</code>. A latitude and longitude works too.</p>
+    <textarea id="sites-text" rows="5" aria-describedby="sites-help" spellcheck="false" autocomplete="off"></textarea>
+    <label class="field">Or upload a file <small>(KML, KMZ or CSV, up to 50 sites)</small>
+      <input type="file" id="sites-file" accept=".kml,.kmz,.csv,.txt,application/vnd.google-earth.kml+xml,application/vnd.google-earth.kmz,text/csv">
+    </label>
+    <label class="field">Distance
+      <select id="sites-miles">{miles}</select>
+    </label>
+    <div class="actions"><button type="button" class="btn" id="sites-find">Find these places</button></div>
+    <p class="form-status" id="find-status" role="status" aria-live="polite"></p>
+    <ol class="site-list" id="site-list"></ol>
+  </fieldset>
+  <fieldset class="near" id="sites-topics">
+    <legend class="big-legend">Topics</legend>
+    <ul class="check-cols topic-list">{topic_boxes}</ul>
+  </fieldset>
+  <section id="sites-preview" aria-live="polite" hidden>
+    <h2>What these sites would have shown</h2>
+    <p id="preview-count"></p>
+    <ul class="plain preview-items" id="preview-items"></ul>
+  </section>
+  <label class="field">Name for this watch <small>(optional)</small><input id="sites-name" maxlength="80" autocomplete="off" placeholder="Our project sites"></label>
+  <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true"></label></div>
+  <p class="form-note">You get a private page that updates every morning and a feed for your calendar. Your addresses stay with your private link; a shared link shows how many sites you watch, not where they are.</p>
+  <div class="submit-row">
+    <button class="btn" type="submit" id="sites-save" disabled>Make my page and calendar feed</button>
+    <p class="form-status" id="save-status" role="status" aria-live="polite"></p>
+  </div>
+</form>
+</div>
+"""
+    return page(ctx, f"Watch an address or a project site | {SITE_NAME}",
+                "Agenda items on solar, battery storage, data centers and zoning near your home or your project sites, "
+                "placed by the street address on the agenda.",
+                body, "/sites", scripts=("/sites.js",))
+
+
 def main():
     CLERKS.update(load_clerks())
     ctx = Ctx()
@@ -7965,6 +8027,7 @@ def main():
         "search.html": (build_search(ctx), "/search"),
         "watch.html": (build_watch(ctx), "/watch"),
         "alerts-for-groups.html": (build_watch(ctx, groups=True), "/alerts-for-groups"),
+        "sites.html": (build_sites(ctx), "/sites"),
         "w.html": (build_viewer(ctx), None),
         "towns.html": (build_towns_index(ctx), "/towns"),
         "topics.html": (build_topics_index(ctx), "/topics"),
@@ -8016,6 +8079,11 @@ def main():
     write("data/towns.json", town_index_json(ctx))
     # the alert API reads this beside hits_current.json, so emails and webhooks link to the item's page too
     write("data/hit_pages.json", json.dumps({"pages": ctx.hit_pages}, separators=(",", ":")) + "\n")
+    # Map points for items that name a street address (tools/geocode_items.py), for the address watch.
+    ids = {h["id"] for h in ctx.hits}
+    points = load("item_points.json", {}).get("points", {})
+    write("data/item_points.json", json.dumps({"points": {k: v for k, v in points.items() if k in ids}},
+                                              separators=(",", ":")) + "\n")
     search_dir = DATA / "search" if SITE == ROOT / "site" else SITE / "data" / "search"  # a preview build leaves data/ alone
     search_dir.mkdir(parents=True, exist_ok=True)
     (search_dir / "titles.json").write_text(json.dumps(search_titles(ctx), ensure_ascii=False, sort_keys=True, indent=0) + "\n")

@@ -8,6 +8,7 @@
 //   PORT                   default 8351
 //   HITS_FILE              file served as /data/hits_current.json (default ../data/hits_current.json)
 //   NEIGHBORS_FILE         file served as /data/neighbors.json (default ../data/neighbors.json)
+//   POINTS_FILE            file served as /data/item_points.json (default: the built site/data/item_points.json)
 //   BLOB_READ_WRITE_TOKEN  unset -> an in-memory Blob store replaces @vercel/blob (lost on restart)
 //   MOCK_WEBHOOK_URL       if set, outbound requests to webhook hosts, api.stripe.com and api.resend.com
 //                          are sent here instead, with the original URL in an x-original-url header
@@ -25,6 +26,7 @@ const PORT = Number(process.env.PORT || 8351);
 const ORIGIN = `http://127.0.0.1:${PORT}`;
 const HITS_FILE = resolve(process.env.HITS_FILE || join(SITE, '..', 'data', 'hits_current.json'));
 const NEIGHBORS_FILE = resolve(process.env.NEIGHBORS_FILE || join(SITE, '..', 'data', 'neighbors.json'));
+const POINTS_FILE = process.env.POINTS_FILE ? resolve(process.env.POINTS_FILE) : null;
 const config = JSON.parse(await readFile(join(SITE, 'vercel.json'), 'utf8'));
 
 process.env.DATA_ORIGIN ||= ORIGIN;
@@ -139,6 +141,7 @@ async function fileAt(pathname) {
 async function resolveStatic(pathname) {
   if (pathname === '/data/hits_current.json') return HITS_FILE;
   if (pathname === '/data/neighbors.json') return NEIGHBORS_FILE;
+  if (pathname === '/data/item_points.json' && POINTS_FILE) return POINTS_FILE;
   if (pathname === '/') return fileAt('/index.html');
   if (pathname.endsWith('/')) return (await fileAt(`${pathname}index.html`)) || null;
   return (await fileAt(pathname)) || (await fileAt(`${pathname}.html`));

@@ -508,3 +508,10 @@ h2.flush { margin-top: 0; }
 .coverage-check > summary { cursor: pointer; color: var(--link); font-weight: 600; }
 .coverage-check textarea { width: 100%; max-width: 36em; }
 .coverage-list li[data-status="yes"]::before { content: "✓ "; }
+
+/* Address watch (/sites) */
+.site-list { padding-left: 1.2em; }
+.site-list li { margin: .4em 0; }
+.site-list li[data-status="missing"], .site-list li[data-status="error"] { color: var(--muted, #6b6b6b); }
+.preview-items li { margin: .8em 0; }
+.meet-near { font-weight: 600; }

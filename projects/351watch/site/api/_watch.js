@@ -3,6 +3,9 @@
 // item matching and webhook message formats.
 import { randomBytes } from 'node:crypto';
 import { clean, readJSON, writeJSON } from './_store.js';
+import { nearLine, siteMatch, validateSites, withPoints } from './_geo.js';
+
+export { nearLine };
 
 export const CANONICAL_BASE = 'https://351watch-sulmusic2-4637s-projects.vercel.app';
 
@@ -23,7 +26,7 @@ export const TOPICS = {
 };
 
 export const MAX_TOWNS = 200;
-export const MAX_BODY_BYTES = 16 * 1024;
+export const MAX_BODY_BYTES = 32 * 1024; // room for 50 sites
 const ID_RE = /^[A-Za-z0-9_-]{24,64}$/;
 
 export const newId = () => randomBytes(18).toString('base64url'); // 24 URL-safe chars, 144 bits
@@ -113,9 +116,21 @@ async function fetchStatic(req, path) {
 }
 
 export async function loadHits(req) {
-  const [doc, pages] = await Promise.all([fetchStatic(req, '/data/hits_current.json'), loadPages(req)]);
+  const [doc, pages, points] = await Promise.all([
+    fetchStatic(req, '/data/hits_current.json'), loadPages(req), loadPoints(req)]);
   const hits = Array.isArray(doc.hits) ? doc.hits : [];
-  return { ...doc, hits: withPages(hits, pages) };
+  return { ...doc, hits: withPoints(withPages(hits, pages), points) };
+}
+
+// /data/item_points.json ({points: {hit id: [lat, lon, address]}}, from tools/geocode_items.py): where an item's
+// street address is, for the address watch. Missing: site watches fall back to whole towns.
+async function loadPoints(req) {
+  try {
+    const doc = await fetchStatic(req, '/data/item_points.json');
+    return doc && typeof doc.points === 'object' && doc.points ? doc.points : {};
+  } catch {
+    return {};
+  }
 }
 
 // /data/hit_pages.json ({pages: {hit id: page}}, from tools/hit_pages.py): the PDF page that holds each item, so an
@@ -169,6 +184,11 @@ export function proofLine(h) {
   return `First seen ${day}${ahead}`;
 }
 
+// What a message says under each item: how near it is to a watched site, then when it was first public.
+export function factsLine(h) {
+  return [nearLine(h), proofLine(h)].filter(Boolean).join('. ');
+}
+
 // /data/lines.json: the site's own sentence for each item, and each agenda's time, place and cancellation
 // ({at: {url: [time, place, cancelled]}}), so a feed says what the page says. Missing: the feed falls back to raw text.
 export async function loadLines(req) {
@@ -182,6 +202,17 @@ export async function loadLines(req) {
 }
 
 // Valid towns: the site's town index plus any town present in the current data.
+// The town index itself ([{id, state, town, county, monitored}]), for the address lookup.
+export async function loadTownIndexList(req) {
+  try {
+    const doc = await fetchStatic(req, '/data/towns.json');
+    return Array.isArray(doc.towns) ? doc.towns : [];
+  } catch (err) {
+    console.error('town index unavailable', err.message);
+    return [];
+  }
+}
+
 export async function loadTownIndex(req, hitsDoc) {
   let towns = [];
   try {
@@ -221,11 +252,20 @@ export function topicSet(hitsDoc) {
 
 // ---------- matching ----------
 
+// A watchlist with sites matches by distance (an item's own address within a site's distance, in any town) and,
+// for items with no address on the map, by the sites' towns; each match carries `near` for the message.
 export function matchItems(hits, wl) {
   const towns = new Set(wl.towns || []);
   const topics = new Set(wl.topics || []);
-  return hits
-    .filter((h) => towns.has(`${h.state}:${h.town}`) && (h.topics || []).some((t) => topics.has(t)))
+  const sites = Array.isArray(wl.sites) ? wl.sites : [];
+  const onTopic = (h) => (h.topics || []).some((t) => topics.has(t));
+  const found = sites.length
+    ? hits.filter(onTopic).map((h) => {
+      const near = siteMatch(h, sites);
+      return near ? { ...h, near } : null;
+    }).filter(Boolean)
+    : hits.filter((h) => towns.has(`${h.state}:${h.town}`) && onTopic(h));
+  return found
     .sort((a, b) =>
       (b.first_seen || '').localeCompare(a.first_seen || '') ||
       (b.meeting_date || '').localeCompare(a.meeting_date || '') ||
@@ -252,6 +292,7 @@ export function publicItem(h, base) {
     page: h.page || null,
     agenda_url: agendaUrl(h),
     proof: proofLine(h) || null,
+    near: h.near ? { label: h.near.label, miles: h.near.town ? null : h.near.miles, by_town: Boolean(h.near.town), text: nearLine(h) } : null,
     source: h.source || 'agenda',
     town_url: `${base}/${String(h.state).toLowerCase()}/${townSlug(h.town)}`,
   };
@@ -330,6 +371,20 @@ export function validateConfig(body, { towns, topics, neighbors }, { partial = f
   let code = null;
 
   if (!partial || 'name' in body) value.name = clean(body.name, 80);
+
+  // Sites (the address watch): their towns become the list's towns, and the first one its home town.
+  if (!partial || 'sites' in body) {
+    const parsed = validateSites(body.sites, towns);
+    if (parsed.error) errors.sites = parsed.error;
+    else {
+      value.sites = parsed.value;
+      const siteTowns = [...new Set(parsed.value.map((x) => x.town).filter(Boolean))];
+      if (parsed.value.length) {
+        if (!siteTowns.length) errors.sites = 'None of these sites is in a town we read yet.';
+        body = { ...body, towns: siteTowns, home_town: clean(body.home_town, 80) || siteTowns[0] };
+      }
+    }
+  }
 
   // home_town: required on new watchlists; on an update an empty value means "unchanged".
   const home = clean(body.home_town, 80);
@@ -424,6 +479,7 @@ export function publicView(wl, base, { email } = {}) {
     grandfathered: !wl.home_town, // made before the one-area limit; can drop towns, not add outside one area
     towns: wl.towns,
     topics: wl.topics,
+    sites: wl.sites || [],
     webhook: wl.webhook?.url
       ? { configured: true, kind, format: wl.webhook.format || 'auto', host: new URL(wl.webhook.url).hostname, masked: maskUrl(wl.webhook.url) }
       : { configured: false },
@@ -459,6 +515,7 @@ export function readonlyView(wl, base) {
     home_town: wl.home_town || null,
     towns: wl.towns,
     topics: wl.topics,
+    sites_count: (wl.sites || []).length, // a shared link never shows where the sites are
     created_at: wl.created_at,
     updated_at: wl.updated_at,
     links: feedLinks(wl, base),
@@ -508,7 +565,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
         },
         {
           type: 'context',
-          elements: [{ type: 'mrkdwn', text: `<${slackUrl(agendaUrl(h))}|${agendaLinkText(h)}>  ·  ${proofLine(h) ? `${slackEsc(proofLine(h))}  ·  ` : ''}Quote is the agenda’s own words` }],
+          elements: [{ type: 'mrkdwn', text: `<${slackUrl(agendaUrl(h))}|${agendaLinkText(h)}>  ·  ${factsLine(h) ? `${slackEsc(factsLine(h))}  ·  ` : ''}Quote is the agenda’s own words` }],
         },
       ]),
       {
@@ -524,7 +581,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
 
   if (kind === 'teams') {
     const lines = items.map(
-      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[${agendaLinkText(h)}](${agendaUrl(h)})${proofLine(h) ? ` · ${mdEsc(proofLine(h))}` : ''}`,
+      (h) => `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**  \nMeeting ${fmtDate(h.meeting_date)} · ${mdEsc(topicText(h))}  \n> ${mdEsc(oneLine(h.snippet))}  \n[${agendaLinkText(h)}](${agendaUrl(h)})${factsLine(h) ? ` · ${mdEsc(factsLine(h))}` : ''}`,
     );
     if (more) lines.push(`…and ${more} more. [See them all on ${mdEsc(SITE_NAME)}](${link})`);
     return {
@@ -550,7 +607,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
           { type: 'TextBlock', text: `**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**`, wrap: true },
           { type: 'TextBlock', text: `Meeting ${fmtDate(h.meeting_date)} · ${topicText(h)}`, isSubtle: true, spacing: 'None', wrap: true },
           { type: 'TextBlock', text: `“${mdEsc(oneLine(h.snippet))}”`, wrap: true, spacing: 'Small' },
-          { type: 'TextBlock', text: `[${agendaLinkText(h)}](${agendaUrl(h)})${proofLine(h) ? ` · ${mdEsc(proofLine(h))}` : ''}`, wrap: true, spacing: 'None' },
+          { type: 'TextBlock', text: `[${agendaLinkText(h)}](${agendaUrl(h)})${factsLine(h) ? ` · ${mdEsc(factsLine(h))}` : ''}`, wrap: true, spacing: 'None' },
         ],
       })),
     ];
@@ -579,7 +636,7 @@ export function buildPayload(kind, { wl, items, more = 0, link, intro, test = fa
     let content = head;
     let shown = 0;
     for (const h of items) {
-      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\n${agendaLinkText(h)}: <${agendaUrl(h)}>${proofLine(h) ? `\n${mdEsc(proofLine(h))}` : ''}\n`;
+      const line = `\n**${mdEsc(h.town)}, ${mdEsc(h.state)}: ${mdEsc(h.board)}**\nMeeting ${fmtDate(h.meeting_date)} · ${topicText(h)}\n> ${mdEsc(oneLine(h.snippet, 220))}\n${agendaLinkText(h)}: <${agendaUrl(h)}>${factsLine(h) ? `\n${mdEsc(factsLine(h))}` : ''}\n`;
       if ((content + line + footer(more + items.length - shown - 1)).length > 1950) break;
       content += line;
       shown += 1;

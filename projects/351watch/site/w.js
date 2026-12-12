@@ -151,6 +151,8 @@ function stageWord(s) {
         m.docs.push({ url: it.source_url, page: it.page || null, pdf: /\.pdf$/i.test(String(it.source_url).split('?')[0]) || /\(pdf\)/i.test(it.document_title || '') });
       }
       if (it.first_seen && (!m.found || it.first_seen < m.found)) m.found = it.first_seen;
+      // The address watch: the nearest this meeting's items come to a watched site (feed item.near)
+      if (it.near && (!m.near || (it.near.miles ?? 1e9) < (m.near.miles ?? 1e9))) m.near = it.near;
     }
     for (const m of meetings.values()) m.lines = tidy(m.lines);
     return [...meetings.values()];
@@ -254,6 +256,7 @@ function stageWord(s) {
       m.date ? el('span', { class: 'meet-day' }, el('time', { datetime: m.date, text: when }))
         : (m.board_key === 'town_meeting' ? el('span', { class: 'meet-day', text: 'Date not found on the warrant' }) : null),
       place ? el('span', { class: 'meet-place', text: place }) : null,
+      m.near && m.near.text ? el('span', { class: 'meet-near', text: m.near.text }) : null,
       m.cancelled ? el('span', { class: 'meet-canceled', text: 'Canceled by the town' }) : null);
     const lineNode = ([text, e]) => {
       const b = e.brief;

@@ -82,6 +82,7 @@ async function create(req, res, body) {
     home_town: value.home_town,
     towns: value.towns,
     topics: value.topics,
+    sites: value.sites || [],
     webhook: value.webhook_url ? { url: value.webhook_url, format: value.webhook_format } : null,
     email: null,
     plan: 'beta',
@@ -130,6 +131,7 @@ async function update(req, res, wl, body) {
   if (value.home_town) wl.home_town = value.home_town;
   if (value.towns) wl.towns = value.towns;
   if (value.topics) wl.topics = value.topics;
+  if (value.sites) wl.sites = value.sites;
   if ('webhook_url' in value) {
     wl.webhook = value.webhook_url ? { url: value.webhook_url, format: value.webhook_format || wl.webhook?.format || 'auto' } : null;
     wl.last_delivery = null;

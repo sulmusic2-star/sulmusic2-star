@@ -11,6 +11,7 @@ import checkout from '../site/api/checkout.js';
 import contact from '../site/api/contact.js';
 import email from '../site/api/email.js';
 import feed from '../site/api/feed.js';
+import geocode from '../site/api/geocode.js';
 import keyDirectory from '../site/api/key-directory.js';
 import status from '../site/api/status.js';
 import * as stripeWebhook from '../site/api/stripe-webhook.js';
@@ -19,7 +20,7 @@ import adminSubmissions from '../site/api/admin/submissions.js';
 import dispatch from '../site/api/cron/dispatch.js';
 
 const ROUTES = {
-  checkout, contact, email, feed, 'key-directory': keyDirectory, status, 'stripe-webhook': stripeWebhook,
+  checkout, contact, email, feed, geocode, 'key-directory': keyDirectory, status, 'stripe-webhook': stripeWebhook,
   watchlists, 'admin/submissions': adminSubmissions, 'cron/dispatch': dispatch,
 };
 

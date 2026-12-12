@@ -14,7 +14,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { readJSON, removeJSON, writeJSON } from './_store.js';
 import { emailEnabled, sendEmail } from './_email.js';
-import { SITE_NAME, TOPICS, agendaLinkText, agendaUrl, blobPath, feedIndexPath, fmtDate, newId, proofLine, saveWatchlist, shareId, validId } from './_watch.js';
+import { SITE_NAME, TOPICS, agendaLinkText, agendaUrl, blobPath, feedIndexPath, fmtDate, newId, factsLine, saveWatchlist, shareId, validId } from './_watch.js';
 
 export const MAX_LISTS_PER_ADDRESS = 3;
 export const DIGEST_MAX_ITEMS = 50;
@@ -368,7 +368,7 @@ export function digestMessage(wl, items, more, base, now = Date.now()) {
       `Topics: ${matchedTopics(h, wl)}`,
       `“${oneLine(h.snippet)}”`,
       `Agenda${h.page ? ` (page ${h.page})` : ''}: ${agendaUrl(h)}`,
-      ...(proofLine(h) ? [`${proofLine(h)}.`] : []),
+      ...(factsLine(h) ? [`${factsLine(h)}.`] : []),
     ].join('\n');
   });
   const text = [
@@ -401,7 +401,7 @@ export function digestMessage(wl, items, more, base, now = Date.now()) {
 <p style="${STYLE.label}">From the agenda, word for word</p>
 <blockquote style="${STYLE.quote}">${esc(oneLine(h.snippet, 280))}</blockquote>
 <p style="margin:0;font-size:15px"><a href="${esc(agendaUrl(h))}" style="${STYLE.link};font-weight:600">${esc(agendaLinkText(h))}</a></p>
-${proofLine(h) ? `<p style="${STYLE.meta};margin:4px 0 0">${esc(proofLine(h))}.</p>` : ''}
+${factsLine(h) ? `<p style="${STYLE.meta};margin:4px 0 0">${esc(factsLine(h))}.</p>` : ''}
 </div>`;
   });
   const html = htmlDoc(subject, [
