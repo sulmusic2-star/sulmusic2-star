@@ -264,3 +264,97 @@ W.main(["discover", "--batch", "2", "--state", "TX", "--workers", "3", "--time-l
             self.assertEqual(status["A County"], "automated")
             self.assertEqual(status["C County"], "automated")   # finished after the hung one was submitted
             self.assertIsNone(status["Slow County"])            # left unchecked
+
+
+class ResolveTimeLimit(unittest.TestCase):
+    """A time limit on resolve keeps what was found, and a re-run skips rows already tried (California, Dec 2026)."""
+
+    SCRIPT = r'''
+import json, sys, time
+from pathlib import Path
+sys.path.insert(0, sys.argv[1]); sys.path.insert(0, sys.argv[1] + "/experiments")
+import state_wave as W
+import batch1_wave as b1
+W.DATA = Path(sys.argv[2])
+d = W.test_dir(2); d.mkdir(parents=True, exist_ok=True)
+p = d / "targets_tx.json"
+if not p.exists():
+    rows = [{"town": n, "state": "TX", "kind": "county"} for n in ("A County", "Slow County", "C County")]
+    b1.save(p, {"rows": rows, "to_discover": [r["town"] for r in rows]})
+W.wikidata_sites = lambda fetcher, kind: {}
+seen = []
+def fake(fetcher, r, name, wd):
+    seen.append(r["town"])
+    if r["town"] == "Slow County" and sys.argv[3] == "slow":
+        time.sleep(60)
+    return {**r, "website": "https://" + r["town"].split()[0].lower() + ".example.gov"}
+W.resolve_row = fake
+try:
+    W.main(["resolve", "--batch", "2", "--state", "TX", "--workers", "3", "--time-limit", "2"])
+finally:
+    print("SEEN", sorted(seen), flush=True)
+'''
+
+    def test_time_limit_keeps_results_and_rerun_skips_them(self):
+        import subprocess, json, time
+        with tempfile.TemporaryDirectory() as tmp:
+            t0 = time.monotonic()
+            out = subprocess.run([sys.executable, "-c", self.SCRIPT, str(CRAWLER), tmp, "slow"], capture_output=True,
+                                 text=True, timeout=30)
+            self.assertLess(time.monotonic() - t0, 20)
+            self.assertEqual(out.returncode, 0, out.stderr)
+            self.assertIn("time limit", out.stdout)
+            p = Path(tmp) / "test" / "batch2" / "targets_tx.json"
+            sites = {r["town"]: r.get("website") for r in json.loads(p.read_text())["rows"]}
+            self.assertTrue(sites["A County"])
+            self.assertTrue(sites["C County"])
+            self.assertIsNone(sites["Slow County"])
+            out = subprocess.run([sys.executable, "-c", self.SCRIPT, str(CRAWLER), tmp, "fast"], capture_output=True,
+                                 text=True, timeout=30)
+            self.assertEqual(out.returncode, 0, out.stderr)
+            self.assertIn("SEEN ['Slow County']", out.stdout)
+            sites = {r["town"]: r.get("website") for r in json.loads(p.read_text())["rows"]}
+            self.assertTrue(all(sites.values()))
+
+
+class DiscoverAfterLateWebsite(unittest.TestCase):
+    """A place checked with no website is checked again once `resolve` finds one; others are left alone."""
+
+    SCRIPT = r'''
+import json, sys
+from pathlib import Path
+sys.path.insert(0, sys.argv[1]); sys.path.insert(0, sys.argv[1] + "/experiments")
+import state_wave as W
+import batch1_wave as b1
+from watch351 import discover_sites as D
+W.DATA = Path(sys.argv[2])
+d = W.test_dir(2); d.mkdir(parents=True)
+rows = [{"town": "A County", "state": "TX", "kind": "county", "website": "https://a.example.gov"},
+        {"town": "B County", "state": "TX", "kind": "county"},
+        {"town": "C County", "state": "TX", "kind": "county", "website": "https://c.example.gov"}]
+b1.save(d / "targets_tx.json", {"rows": rows, "to_discover": [r["town"] for r in rows]})
+old = [{"town": "A County", "state": "TX", "kind": "county", "status": "not_automated", "reason_code": "no_website"},
+       {"town": "B County", "state": "TX", "kind": "county", "status": "not_automated", "reason_code": "no_website"},
+       {"town": "C County", "state": "TX", "kind": "county", "website": "https://c.example.gov",
+        "status": "automated", "automated": True, "listings": []}]
+b1.save(d / "towns_tx.json", {"towns": old})
+seen = []
+def fake(fetcher, t, st, boards):
+    seen.append(t["town"])
+    return {**t, "status": "automated", "automated": True, "listings": []}
+D.discover_place = fake
+W.main(["discover", "--batch", "2", "--state", "TX", "--workers", "2"])
+print("SEEN", sorted(seen))
+'''
+
+    def test_rechecks_only_places_with_a_new_website(self):
+        import subprocess, json
+        with tempfile.TemporaryDirectory() as tmp:
+            out = subprocess.run([sys.executable, "-c", self.SCRIPT, str(CRAWLER), tmp], capture_output=True,
+                                 text=True, timeout=30)
+            self.assertEqual(out.returncode, 0, out.stderr)
+            self.assertIn("SEEN ['A County']", out.stdout)
+            doc = json.loads((Path(tmp) / "test" / "batch2" / "towns_tx.json").read_text())
+            st = {t["town"]: t.get("status") for t in doc["towns"]}
+            self.assertEqual(st["A County"], "automated")
+            self.assertEqual(st["B County"], "not_automated")

@@ -22,7 +22,7 @@ lower() { echo "$1" | tr 'A-Z' 'a-z'; }
 # can't hold up the rest. While it runs, the state's file and the batch report are sent every PROGRESS_EVERY
 # seconds, so /status shows progress and a restarted container resumes from there.
 STATE_LIMIT=${STATE_LIMIT:-2700}
-RESOLVE_LIMIT=${RESOLVE_LIMIT:-1800}
+RESOLVE_LIMIT=${RESOLVE_LIMIT:-3600}
 PROGRESS_EVERY=${PROGRESS_EVERY:-600}
 progress() {  # progress <batch> <state>
   while sleep "$PROGRESS_EVERY"; do
@@ -79,7 +79,9 @@ for b in $(echo "${BATCHES:-1}" | tr ',' ' '); do
     else
       log "batch $b: websites and discover $st"
       fetch "batch$b/targets_$l.json" "$OUT/targets_$l.json" || true
-      timeout "$RESOLVE_LIMIT" $W resolve --batch "$b" --state "$st" --workers 8 >> /tmp/run.log 2>&1
+      # resolve saves as it goes and stops itself at RESOLVE_LIMIT; rows it didn't reach are tried on a restart
+      timeout "$((RESOLVE_LIMIT + 300))" $W resolve --batch "$b" --state "$st" --workers 16 \
+        --time-limit "$RESOLVE_LIMIT" >> /tmp/run.log 2>&1
       send "$OUT/targets_$l.json" "batch$b/targets_$l.json"
       progress "$b" "$st" &
       PROG=$!

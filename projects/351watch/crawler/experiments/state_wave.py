@@ -368,10 +368,13 @@ def cmd_resolve(args) -> None:
     tgt = b1.load(path)
     if not tgt:
         sys.exit(f"run `targets` first: {path} is missing")
+    t0 = time.monotonic()
     fetcher = PoliteFetcher()
-    want = [r for r in tgt["rows"] if r["town"] in set(tgt["to_discover"]) and not r.get("website")]
+    # Rows already tried (no_website_note) are not tried again, so a restart picks up where the last run stopped.
+    want = [r for r in tgt["rows"] if r["town"] in set(tgt["to_discover"]) and not r.get("website")
+            and not r.get("no_website_note")]
     if not want:
-        print(f"{st}: every row to discover has a website")
+        print(f"{st}: every row to discover has a website or was already tried")
         return
     wd = {}
     if any(r.get("kind") == "county" for r in want):
@@ -379,10 +382,33 @@ def cmd_resolve(args) -> None:
     if any(r.get("kind") != "county" for r in want):
         wd.update(wikidata_sites(fetcher, "place"))
     name = state_names()[st]
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        done = {r["town"]: r for r in pool.map(lambda r: resolve_row(fetcher, r, name, wd), want)}
-    tgt["rows"] = [done.get(r["town"], r) for r in tgt["rows"]]
-    b1.save(path, tgt)
+    done: dict[str, dict] = {}
+
+    def save() -> None:
+        tgt["rows"] = [done.get(r["town"], r) for r in tgt["rows"]]
+        b1.save(path, tgt)
+
+    # Saved as rows finish (every 10, and at the end), so a time limit or a killed run keeps what was found: a
+    # 30-minute limit once threw away every California website (2026-12-12). With --time-limit the file is saved
+    # and the process exits at once (worker threads can't be stopped); discover then runs on what was found.
+    deadline = t0 + args.time_limit if args.time_limit else None
+    pool = ThreadPoolExecutor(max_workers=args.workers)
+    futures = [pool.submit(resolve_row, fetcher, r, name, wd) for r in want]
+    try:
+        for f in as_completed(futures, timeout=(deadline - time.monotonic()) if deadline else None):
+            r = f.result()
+            done[r["town"]] = r
+            if len(done) % 10 == 0:
+                save()
+    except FuturesTimeout:
+        save()
+        found = sum(1 for r in done.values() if r.get("website"))
+        print(f"{st}: time limit of {args.time_limit}s reached; websites for {found} of {len(done)} rows tried, "
+              f"{len(want) - len(done)} left for the next run", flush=True)
+        sys.stdout.flush()
+        os._exit(0)
+    pool.shutdown()
+    save()
     found = sum(1 for r in done.values() if r.get("website"))
     print(f"{st}: websites for {found} of {len(want)} rows without one")
 
@@ -412,8 +438,14 @@ def cmd_discover(args) -> None:
         sys.exit(f"run `targets` first for {st}")
     towns_file = d / f"towns_{st.lower()}.json"
     prev = {t["town"]: t for t in (b1.load(towns_file) or {}).get("towns", [])}
-    rows = {r["town"]: prev.get(r["town"], r) for r in tgt["rows"]}
-    todo = [rows[n] for n in tgt["to_discover"] if args.redo or n not in prev or "status" not in prev[n]]
+    tmap = {r["town"]: r for r in tgt["rows"]}
+
+    def found_since(n: str) -> bool:  # checked before without a website, and `resolve` has found one since
+        return n in prev and not prev[n].get("website") and bool(tmap.get(n, {}).get("website"))
+
+    rows = {r["town"]: (r if found_since(r["town"]) else prev.get(r["town"], r)) for r in tgt["rows"]}
+    todo = [rows[n] for n in tgt["to_discover"]
+            if args.redo or n not in prev or "status" not in prev[n] or found_since(n)]
     fetcher = PoliteFetcher()
     t0 = time.monotonic()
 
@@ -497,7 +529,8 @@ def main(argv=None) -> int:
             s.add_argument("--workers", type=int, default=8)
         if name == "discover":
             s.add_argument("--redo", action="store_true")
-            s.add_argument("--time-limit", type=int, default=0, help="seconds; unfinished places stay unchecked")
+        if name in ("resolve", "discover"):
+            s.add_argument("--time-limit", type=int, default=0, help="seconds; unfinished rows are left for later")
         if name in ("targets", "crawl"):
             s.add_argument("--states")
         if name == "targets":
