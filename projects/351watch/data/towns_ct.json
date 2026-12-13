@@ -1166,16 +1166,89 @@
    "town": "East Lyme",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 18693,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://www.eastlyme.org/",
+   "website_source": "town's own website, read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "url": "https://www.eastlyme.org/records/board-of-selectmen/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "East Lyme Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.eastlyme.org/records/zoning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "East Lyme Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.eastlyme.org/records/zoning-board-of-appeals/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "East Lyme Zoning Commission",
+     "source": "agenda_page",
+     "url": "https://www.eastlyme.org/records/zoning-commission/",
+     "n_recent": 60,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "agenda_page",
+     "url": "https://www.eastlyme.org/records/board-of-selectmen/",
+     "n_recent": 29,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "East Lyme Zoning Board of Appeals",
+     "source": "agenda_page",
+     "url": "https://www.eastlyme.org/records/zoning-board-of-appeals/",
+     "n_recent": 3,
+     "latest": "2026-11-25"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the gap fill (gapfill-1) at the town's own website; added to the daily crawl.",
+    "2026-12-12: the reader labelled the selectmen's page Town Council; renamed to Board of Selectmen to match the town's own page.",
+    "2026-12-12: this town was covered only through the Connecticut Siting Council feed before; its own agendas are now read too."
+   ],
+   "discovered_at": "2026-12-12T23:50:13+00:00",
+   "planning_region": "Southeastern Connecticut",
+   "pop_2020": 18693
   },
   {
    "town": "East Windsor",
@@ -4904,7 +4977,7 @@
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   }
  ],
- "automated": 38,
+ "automated": 39,
  "left_out": {
   "Colchester": "the listing was one meeting's page, not a list of agendas",
   "Goshen": "the listings were single documents",
