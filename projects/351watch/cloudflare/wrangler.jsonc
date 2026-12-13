@@ -14,7 +14,7 @@
     "binding": "ASSETS",
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/.well-known/*", "/w", "/w/*"]
+    "run_worker_first": true
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],
   "triggers": { "crons": ["30 13 * * *"] },

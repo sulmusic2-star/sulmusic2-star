@@ -2,11 +2,12 @@
 // and this worker runs the existing site/api handlers unchanged (Vercel-style req/res), with
 // private storage on R2 instead of Vercel Blob and the daily alert job on a cron trigger.
 //
-// Bindings (wrangler.jsonc): ASSETS (static files), STORE (R2 bucket).
+// Bindings (wrangler.jsonc): ASSETS (static files), STORE (R2 bucket; also holds the day's fresh pages, live.mjs).
 // Secrets and vars are the same names as on Vercel (CRON_SECRET, RESEND_API_KEY, EMAIL_FROM,
 // STRIPE_*, ADMIN_TOKEN, WBA_PRIVATE_KEY, PUBLIC_BASE_URL). DISPATCH_ENABLED=yes turns the daily
 // alert job on; until then the cron trigger does nothing.
 import { r2Blob } from './r2-blob.mjs';
+import { livePage } from './live.mjs';
 import checkout from '../site/api/checkout.js';
 import contact from '../site/api/contact.js';
 import email from '../site/api/email.js';
@@ -27,15 +28,25 @@ const ROUTES = {
 // DATA_ORIGIN. On Cloudflare those reads go straight to the static assets binding.
 const ASSET_ORIGIN = 'https://assets.internal';
 let assets;
+let store;
 const realFetch = globalThis.fetch;
-globalThis.fetch = (input, init) => {
+globalThis.fetch = async (input, init) => {
   const url = new URL(typeof input === 'string' || input instanceof URL ? input : input.url);
-  if (assets && url.origin === ASSET_ORIGIN) return assets.fetch(new Request(url, init));
+  if (assets && url.origin === ASSET_ORIGIN) {
+    const req = new Request(url, init);
+    return (await livePage(store, req, url.pathname)) || assets.fetch(req);  // the day's data files first
+  }
   return realFetch(input, init);
 };
 
+// The day's build from R2 (live.mjs) when it has the path, else the static files deployed with the Worker.
+async function page(env, request, path) {
+  return (await livePage(env.STORE, request, path)) || env.ASSETS.fetch(request);
+}
+
 function setup(env) {
   assets = env.ASSETS;
+  store = env.STORE;
   globalThis.__351watchBlobShim ||= r2Blob(env.STORE);
   process.env.DATA_ORIGIN = ASSET_ORIGIN;
 }
@@ -135,10 +146,12 @@ export default {
       }
       if (path === '/w' || path.startsWith('/w/')) {
         // every watchlist address (/w/<id>) is the same page; the script reads the id from the URL
-        const page = await env.ASSETS.fetch(new Request(new URL('/w', url), request));
-        return withHeaders(page, { 'x-robots-tag': 'noindex' });
+        const w = await page(env, new Request(new URL('/w', url), request), '/w');
+        return withHeaders(w, { 'x-robots-tag': 'noindex' });
       }
-      return env.ASSETS.fetch(request);
+      if (path === '/index.html') return Response.redirect(new URL('/', url), 301);
+      const live = await livePage(env.STORE, request, path);
+      return live ? withHeaders(live) : env.ASSETS.fetch(request);
     } catch (err) {
       console.error('worker error', path, err);
       return withHeaders(Response.json({ ok: false, error: 'Server error' }, { status: 500 }));

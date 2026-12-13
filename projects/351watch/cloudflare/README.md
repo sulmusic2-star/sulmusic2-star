@@ -3,6 +3,9 @@
 The same site, API and daily alert job as on Vercel, on one Cloudflare Worker:
 
 - Static pages, data files and the search index come from Workers Static Assets (`dist/`, built by `build.sh`).
+- Each day's fresh pages and data files come from R2 ahead of those (`live.mjs`): the state reader builds the site
+  from the day's crawl and publishes it there (`cloudflare-states/publish.sh`). Paths it doesn't list, like the search
+  index, come from the deployed files. Deleting `site-live/manifest.json` in R2 goes back to the deployed pages.
 - `worker.mjs` runs the existing `site/api/*.js` handlers unchanged, with storage on the R2 bucket
   `agenda-ahead-store` in place of Vercel Blob (`r2-blob.mjs`).
 - The daily alert job runs on a cron trigger at 13:30 UTC. It does nothing until the variable
