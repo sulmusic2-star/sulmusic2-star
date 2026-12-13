@@ -6,7 +6,7 @@
  "gate_note": "Ungated 2026-12-12: 54 towns read cleanly by the all-states reader (run allstates-2026-12, batch 4) now have automated: true and are in the production daily run. The other 202 rows stay as the Act 250 roster (automated: false); the Act 250 feed itself is still a test source and writes only under data/test/wave1.",
  "source_url": "https://en.wikipedia.org/wiki/List_of_municipalities_in_Vermont",
  "count": 256,
- "automated": 54,
+ "automated": 58,
  "board_key_mapping": {
   "Selectboard / Select Board / Town Council": "select_board",
   "Planning Commission": "planning_board",
@@ -1446,14 +1446,59 @@
    "state": "VT",
    "county": "Bennington",
    "kind": "town",
-   "pop_2020": 2133,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "vt_act250"
+   "fips": null,
+   "website": "https://dorsetvt.org/index.html",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "coverage_note": "Act 250 land-use permits for projects in this town reach us through the state's daily Act 250 agenda; the town's own agendas are not read."
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://dorsetvt.org/agendas--minutes.html",
+     "platform": "agenda_page",
+     "board_pattern": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|development\\s+review\\s+board|\\bDRB\\b|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://dorsetvt.org/agendas--minutes.html",
+     "n_recent": 1,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T02:22:03+00:00",
+   "pop_2020": 2133
   },
   {
    "town": "Dover",
@@ -2051,14 +2096,58 @@
    "state": "VT",
    "county": "Essex",
    "kind": "town",
-   "pop_2020": 81,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "vt_act250"
+   "fips": null,
+   "website": "https://granbyvt.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "coverage_note": "Act 250 land-use permits for projects in this town reach us through the state's daily Act 250 agenda; the town's own agendas are not read."
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://www.granbyvt.gov/",
+     "platform": "agenda_page",
+     "board_pattern": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|development\\s+review\\s+board|\\bDRB\\b|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://www.granbyvt.gov/",
+     "n_recent": 4,
+     "latest": "2026-11-24"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T02:27:01+00:00",
+   "pop_2020": 81
   },
   {
    "town": "Grand Isle",
@@ -2874,14 +2963,58 @@
    "state": "VT",
    "county": "Essex",
    "kind": "town",
-   "pop_2020": 1246,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "vt_act250"
+   "fips": null,
+   "website": "https://lunenburg-gilmanvt.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "coverage_note": "Act 250 land-use permits for projects in this town reach us through the state's daily Act 250 agenda; the town's own agendas are not read."
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "url": "https://www.lunenburg-gilmanvt.gov/Minutes-and-Agendas",
+     "platform": "agenda_page",
+     "board_pattern": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|development\\s+review\\s+board|\\bDRB\\b|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board",
+     "source": "agenda_page",
+     "url": "https://www.lunenburg-gilmanvt.gov/Minutes-and-Agendas",
+     "n_recent": 3,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T02:33:29+00:00",
+   "pop_2020": 1246
   },
   {
    "town": "Lyndon",
@@ -2970,14 +3103,59 @@
    "state": "VT",
    "county": "Bennington",
    "kind": "town",
-   "pop_2020": 4484,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "vt_act250"
+   "fips": null,
+   "website": "https://manchester-vt.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "coverage_note": "Act 250 land-use permits for projects in this town reach us through the state's daily Act 250 agenda; the town's own agendas are not read."
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://manchester-vt.gov/index.asp?SEC=92FED763-74E1-445A-B95B-C19F1147F622&DE=B363F513-4030-4F21-A2B5-E910709FD1C1",
+     "platform": "agenda_page",
+     "board_exclude": "select\\s*board|board\\s+of\\s+selectmen|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|development\\s+review\\s+board|\\bDRB\\b|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://manchester-vt.gov/index.asp?SEC=92FED763-74E1-445A-B95B-C19F1147F622&DE=B363F513-4030-4F21-A2B5-E910709FD1C1",
+     "n_recent": 1,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl.",
+    "2026-12-12: the reader's select board page held a different board's agenda, so it was left out; only the planning commission is read.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T02:33:44+00:00",
+   "pop_2020": 4484
   },
   {
    "town": "Marlboro",
