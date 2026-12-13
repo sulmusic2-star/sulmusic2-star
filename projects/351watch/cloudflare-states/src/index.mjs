@@ -22,11 +22,17 @@ const REFRESH_ID = /^refresh-\d{4}-\d{2}$/;
 const GAPFILL_ID = /^gapfill-[a-z0-9-]{1,40}$/;
 // a day of the daily-crawl stand-in (DAILY_FROM..DAILY_UNTIL): daily-YYYY-MM-DD
 const DAILY_ID = /^daily-\d{4}-\d{2}-\d{2}$/;
-const JOB_ID = (x) => REFRESH_ID.test(x) || GAPFILL_ID.test(x) || DAILY_ID.test(x);
+// a day's site publish on its own (PUBLISH_FROM..PUBLISH_UNTIL, outside the daily window): publish-YYYY-MM-DD
+const PUBLISH_ID = /^publish-\d{4}-\d{2}-\d{2}$/;
+const JOB_ID = (x) => REFRESH_ID.test(x) || GAPFILL_ID.test(x) || DAILY_ID.test(x) || PUBLISH_ID.test(x);
+// The AgendaPing site built from the day's data (publish.sh): live/files/<sha256> and live/manifest.json, kept in R2
+// under site-live/, where the site Worker reads them (cloudflare/live.mjs on the site branch).
+const LIVE_NAME = /^live\/(manifest\.json|files\/[0-9a-f]{64})$/;
 
 // Where a container's file lives in R2. "<name>" is the full pass's (states/<RUN_ID>/<name>); "refresh-YYYY-MM/<name>"
 // a monthly refresh's own folder; "base/<run>/<name>" reads (never writes) the full pass's or an earlier refresh's file.
 export function storeKey(env, name, method) {
+  if (name.startsWith("live/")) return LIVE_NAME.test(name) ? `site-${name}` : null;
   const [first, ...rest] = name.split("/");
   if (first === "base") {
     const run = rest[0] || "";
@@ -101,9 +107,10 @@ export class StateReader extends DurableObject {
       enableInternet: true,   // the crawler reads public town and county sites under its own robots.txt rules
       // LEGISTAR_TOKEN: a secret the owner adds in Cloudflare; passed only when set, used only on Legistar Web API calls
       // GITHUB_TOKEN: a secret the owner may add in Cloudflare; passed only to the daily stand-in, used only to push
-      env: job.mode === "daily"
-        ? { MODE: "daily", RUN_ID: id, DAILY_REPO: this.env.DAILY_REPO, DAILY_BRANCH: this.env.DAILY_BRANCH,
-            ...(this.env.GITHUB_TOKEN ? { GITHUB_TOKEN: this.env.GITHUB_TOKEN } : {}) }
+      env: job.mode === "daily" || job.mode === "publish"
+        ? { MODE: job.mode, RUN_ID: id, DAILY_REPO: this.env.DAILY_REPO, DAILY_BRANCH: this.env.DAILY_BRANCH,
+            ...(this.env.SITE_BRANCH ? { SITE_BRANCH: this.env.SITE_BRANCH } : {}),
+            ...(job.mode === "daily" && this.env.GITHUB_TOKEN ? { GITHUB_TOKEN: this.env.GITHUB_TOKEN } : {}) }
         : job.mode === "refresh" || job.mode === "gapfill"
         ? { MODE: job.mode, RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
         : { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
@@ -156,6 +163,20 @@ export function dailyId(env, when) {
   return `daily-${day}`;
 }
 
+// Today's site publish on its own: from the first hourly check at or after PUBLISH_HOUR (UTC) on each day from
+// PUBLISH_FROM through PUBLISH_UNTIL that the daily stand-in doesn't cover (it publishes after its own crawl).
+export function publishId(env, when) {
+  const t = new Date(when);
+  const day = t.toISOString().slice(0, 10);
+  const ok = /^\d{4}-\d{2}-\d{2}$/;
+  if (!env.SITE_BRANCH || !ok.test(env.PUBLISH_FROM || "") || !ok.test(env.PUBLISH_UNTIL || "") || !env.DAILY_REPO
+      || !env.DAILY_BRANCH) return null;
+  if (day < env.PUBLISH_FROM || day > env.PUBLISH_UNTIL || t.getUTCHours() < Number(env.PUBLISH_HOUR || 15)) return null;
+  if (dailyId(env, when) || (ok.test(env.DAILY_FROM || "") && ok.test(env.DAILY_UNTIL || "")
+      && day >= env.DAILY_FROM && day <= env.DAILY_UNTIL)) return null;
+  return `publish-${day}`;
+}
+
 export function gapfillId(env) {
   return env.GAPFILL && GAPFILL_ID.test(env.GAPFILL) ? env.GAPFILL : null;
 }
@@ -170,6 +191,8 @@ export default {
       // the daily stand-in runs on its own, whatever the full pass is doing
       const did = dailyId(env, controller.scheduledTime);
       if (did) await reader(env, did).run(trigger, { id: did, mode: "daily" }).catch(() => null);
+      const pid = publishId(env, controller.scheduledTime);
+      if (pid) await reader(env, pid).run(trigger, { id: pid, mode: "publish" }).catch(() => null);
       const full = await reader(env).run(trigger);
       if (full.status !== "finished") return;
       const gid = gapfillId(env);
@@ -205,7 +228,13 @@ export default {
       const did = dailyId(env, Date.now());
       const daily = { window: `${env.DAILY_FROM || "(not set)"} to ${env.DAILY_UNTIL || "(not set)"}`, current: did,
                       run: did ? await reader(env, did).state(did) : null };
-      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh, gapfill, daily });
+      const pid = publishId(env, Date.now());
+      const live = await env.STORE.get("site-live/manifest.json");
+      const site = { publish_window: `${env.PUBLISH_FROM || "(not set)"} to ${env.PUBLISH_UNTIL || "(not set)"}`,
+                     current: pid, run: pid ? await reader(env, pid).state(pid) : null,
+                     live: live ? (({ built, source, files }) => ({ built, source, files: Object.keys(files || {}).length }))(
+                       await live.json()) : null };
+      return Response.json({ run_id: env.RUN_ID, batches: env.BATCHES, run, reports, refresh, gapfill, daily, site });
     }
     return new Response("AgendaPing state reader. GET /status for the current run.\n", { status: 200 });
   },

@@ -8,7 +8,8 @@
 #      same AgendaAheadBot name. With the GITHUB_TOKEN secret set (added by the owner in Cloudflare, never printed or
 #      stored) it commits "Daily refresh YYYY-MM-DD" and pushes like the usual crawl; without it, --no-commit;
 #   4. send the changed data files (never the towns files or the site) to R2 as outputs.tgz, with the run summary
-#      and the log, under states/daily-YYYY-MM-DD/.
+#      and the log, under states/daily-YYYY-MM-DD/;
+#   5. build the AgendaPing site from the day's data and put it in R2 for the site Worker to serve (publish.sh).
 # No alerts: the crawl writes files only, and nothing here calls the site's dispatch or any email or Slack service.
 set -u
 cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containers-ca.crt > /tmp/ca.pem 2>/dev/null \
@@ -65,6 +66,8 @@ else
   log "outputs: nothing left uncommitted"
 fi
 [ -f "$P/data/state/runs/$DAY.json" ] && send "$P/data/state/runs/$DAY.json" summary.json
+# 5. the AgendaPing site built from today's data, to R2 for the site Worker to serve (publish.sh)
+if [ "$rc" -eq 0 ]; then sh /app/publish.sh "$W/repo" || true; else log "publish: skipped, runbook exit $rc"; fi
 log "done"
 # one complete attempt per day: a failed runbook is not retried (the log says why); a stopped container is
 date -u +%FT%TZ > /tmp/finished && send /tmp/finished finished

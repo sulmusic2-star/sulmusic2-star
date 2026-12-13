@@ -51,3 +51,17 @@ daily crawl except the sites Cloudflare's network can't reach (most Massachusett
 One complete attempt a day; a stopped container is restarted by the next hourly check. `GET /status` shows it under
 `daily`. It ends on Dec 17 so it never runs on the same day as the usual crawl. Alerts stay off. Test of the Worker
 side: `sh cloudflare-states/test_worker.sh`.
+
+## AgendaPing site from the day's data (no token)
+
+After its crawl, the daily stand-in runs `publish.sh`: it clones `SITE_BRANCH` (the AgendaPing site's code), lays
+the day's `data/` over it, runs `build.py`, and puts the result in R2 through the Worker's results address:
+each file under `site-live/files/<sha256>` (only files not already there), then `site-live/manifest.json`, last.
+The site Worker (`cloudflare/live.mjs` on `SITE_BRANCH`) serves a path from that manifest when it lists it and falls
+back to its deployed files otherwise, so the site shows the day's pages without a push, a token or a redeploy.
+The search index is not rebuilt here (it needs Node): it stays as deployed until the next deploy of the site.
+
+From `PUBLISH_FROM` through `PUBLISH_UNTIL`, on days the stand-in doesn't run, the first hourly check at or after
+`PUBLISH_HOUR` UTC runs `publish.sh` on its own (`MODE=publish`): it builds the site from the live daily branch (the
+usual crawl's commits) without crawling anything. `GET /status` shows the published build under `site`.
+To go back to the deployed pages, delete `site-live/manifest.json` in R2.
