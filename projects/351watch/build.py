@@ -76,7 +76,7 @@ STATE_NAMES = {
     "MO": "Missouri", "NE": "Nebraska", "KS": "Kansas",
     "MT": "Montana", "AL": "Alabama", "ID": "Idaho", "AR": "Arkansas", "WV": "West Virginia",
     "MS": "Mississippi", "DE": "Delaware", "ND": "North Dakota", "WY": "Wyoming",
-    "SD": "South Dakota", "HI": "Hawaii",
+    "SD": "South Dakota", "HI": "Hawaii", "AK": "Alaska",
 }
 
 STATUS_GROUPS = {
@@ -280,7 +280,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "SD", "HI")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "SD", "HI", "AK")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -481,6 +481,8 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Board of Adjustment"},
     "HI": {"select_board": "County Council", "planning_board": "Planning Commission",
            "zoning_board_of_appeals": "Board of Variances and Appeals"},
+    "AK": {"select_board": "Borough Assembly or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
 }
 
 # Pennsylvania's home-rule counties with an elected council in place of three commissioners.
@@ -566,6 +568,8 @@ def board_for_place(key, t):
         if st == "VT":
             gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
             return "Select Board" if "Select Board" in gov else "Selectboard"
+        if st == "AK":
+            return "Borough Assembly" if kind in ("county", "borough") else "City Council"
         if st in ("SD", "HI"):
             gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
             if st == "HI":
@@ -684,7 +688,7 @@ def board_for_place(key, t):
                 "NE": "Board of Adjustment", "KS": "Board of Zoning Appeals",
                 "AL": "Board of Zoning Adjustment", "AR": "Board of Zoning Adjustment", "WV": "Board of Zoning Appeals",
                 "MS": "Board of Adjustment", "DE": "Board of Adjustment", "ND": "Board of Adjustment", "WY": "Board of Adjustment",
-                "SD": "Board of Adjustment", "HI": "Board of Variances and Appeals",
+                "SD": "Board of Adjustment", "HI": "Board of Variances and Appeals", "AK": "Board of Adjustment",
                 "VT": next((n for n in ("Development Review Board", "Zoning Board of Adjustment", "Board of Adjustment")
                             if any(n in (l.get("board") or "") for l in (t.get("listings") or []) if l.get("board_key") == key)),
                            "Development Review Board"),
@@ -1276,7 +1280,7 @@ NAV = [  # the menu under the header
     ("/teams", "For teams"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "VT", "SD", "HI"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "VT", "SD", "HI", "AK"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 # The mark: three agenda lines and an amber arrow (ahead), on the brand teal. site/favicon.ico and
