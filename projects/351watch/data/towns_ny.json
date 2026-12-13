@@ -15,8 +15,8 @@
   "Conservation Advisory Council / Conservation Board": "conservation_commission"
  },
  "evidence_rule": "discovery: board automated only if its listing shows >=1 agenda dated in [today-120d, today+120d]; curated listings were checked by hand",
- "count": 134,
- "automated": 117,
+ "count": 144,
+ "automated": 127,
  "towns": [
   {
    "town": "Southold",
@@ -12322,6 +12322,742 @@
     "2026-12-12: the census place code and the .gov site are the Village of Pittsford; the Town of Pittsford is a separate government and is still not read."
    ],
    "discovered_at": "2026-12-12T19:50:26+00:00"
+  },
+  {
+   "town": "Wyoming County",
+   "state": "NY",
+   "county": "Wyoming",
+   "kind": "county",
+   "fips": "36121",
+   "website": "https://wyomingcountyny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors - Regular Monthly Meetings",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "http://www.wyomingcountyny.gov/AgendaCenter/Board-of-Supervisors-Regular-Monthly-Meetings-2"
+    },
+    {
+     "board": "Wyoming County Planning Board",
+     "board_key": "planning_board",
+     "category_id": "21",
+     "url": "http://www.wyomingcountyny.gov/AgendaCenter/Wyoming-County-Planning-Board-21"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Wyoming County Planning Board",
+     "source": "civicplus",
+     "url": "http://www.wyomingcountyny.gov/AgendaCenter/Wyoming-County-Planning-Board-21",
+     "n_recent": 1,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Board of Supervisors - Regular Monthly Meetings",
+     "source": "civicplus",
+     "url": "http://www.wyomingcountyny.gov/AgendaCenter/Board-of-Supervisors-Regular-Monthly-Meetings-2",
+     "n_recent": 7,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:06:27+00:00"
+  },
+  {
+   "town": "Mount Vernon",
+   "state": "NY",
+   "county": null,
+   "kind": "city",
+   "fips": "3649121",
+   "website": "https://mountvernonny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://mountvernonny.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://mountvernonny.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "8",
+     "url": "https://mountvernonny.gov/AgendaCenter/Zoning-Board-of-Appeals-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://mountvernonny.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://mountvernonny.gov/AgendaCenter/City-Council-2",
+     "n_recent": 9,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://mountvernonny.gov/AgendaCenter/Zoning-Board-of-Appeals-8",
+     "n_recent": 2,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:07:36+00:00"
+  },
+  {
+   "town": "Schenectady",
+   "state": "NY",
+   "county": null,
+   "kind": "city",
+   "fips": "3665508",
+   "website": "https://cityofschenectady.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://cityofschenectady.gov/AgendaCenter/City-Council-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://cityofschenectady.gov/AgendaCenter/Planning-Commission-7"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "8",
+     "url": "https://cityofschenectady.gov/AgendaCenter/Zoning-Board-of-Appeals-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://cityofschenectady.gov/AgendaCenter/Planning-Commission-7",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://cityofschenectady.gov/AgendaCenter/City-Council-5",
+     "n_recent": 9,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://cityofschenectady.gov/AgendaCenter/Zoning-Board-of-Appeals-8",
+     "n_recent": 3,
+     "latest": "2026-11-12"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:07:42+00:00"
+  },
+  {
+   "town": "Webster",
+   "state": "NY",
+   "county": null,
+   "kind": "town",
+   "fips": "3678971",
+   "website": "https://websterny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Board Agendas & Minutes",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://websterny.gov/AgendaCenter/Town-Board-Agendas-Minutes-4"
+    },
+    {
+     "board": "Planning Board Agendas & Minutes",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://websterny.gov/AgendaCenter/Planning-Board-Agendas-Minutes-6"
+    },
+    {
+     "board": "Zoning Board Agendas & Minutes",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "7",
+     "url": "https://websterny.gov/AgendaCenter/Zoning-Board-Agendas-Minutes-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board Agendas & Minutes",
+     "source": "civicplus",
+     "url": "https://websterny.gov/AgendaCenter/Planning-Board-Agendas-Minutes-6",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Town Board Agendas & Minutes",
+     "source": "civicplus",
+     "url": "https://websterny.gov/AgendaCenter/Town-Board-Agendas-Minutes-4",
+     "n_recent": 17,
+     "latest": "2026-12-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board Agendas & Minutes",
+     "source": "civicplus",
+     "url": "https://websterny.gov/AgendaCenter/Zoning-Board-Agendas-Minutes-7",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:09:31+00:00"
+  },
+  {
+   "town": "Guilderland",
+   "state": "NY",
+   "county": null,
+   "kind": "town",
+   "fips": "3631104",
+   "website": "https://townofguilderland.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://townofguilderland.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Town Board",
+     "board_key": "select_board",
+     "category_id": "8",
+     "url": "https://townofguilderland.gov/AgendaCenter/Town-Board-8"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "10",
+     "url": "https://townofguilderland.gov/AgendaCenter/Zoning-Board-of-Appeals-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://townofguilderland.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Town Board",
+     "source": "civicplus",
+     "url": "https://townofguilderland.gov/AgendaCenter/Town-Board-8",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://townofguilderland.gov/AgendaCenter/Zoning-Board-of-Appeals-10",
+     "n_recent": 7,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:10:43+00:00"
+  },
+  {
+   "town": "Village of Freeport",
+   "state": "NY",
+   "county": null,
+   "kind": "village",
+   "fips": "3627485",
+   "website": "https://freeportny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Trustees",
+     "board_key": "select_board",
+     "url": "https://www.freeportny.gov/1000/Board-Of-Trustees-AgendasMinutes-2026",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Trustees",
+     "source": "agenda_page",
+     "url": "https://www.freeportny.gov/1000/Board-Of-Trustees-AgendasMinutes-2026",
+     "n_recent": 19,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:11:06+00:00"
+  },
+  {
+   "town": "Ithaca",
+   "state": "NY",
+   "county": null,
+   "kind": "city",
+   "fips": "3638077",
+   "website": "https://cityofithacany.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "21",
+     "url": "https://cityofithacany.gov/AgendaCenter/Board-of-Zoning-Appeals-21"
+    },
+    {
+     "board": "Common Council",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://cityofithacany.gov/AgendaCenter/Common-Council-4"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "url": "https://cityofithacany.gov/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+board|planning\\s+commission|\\bPB\\b|planning\\b",
+     "board_exclude": "county\\s+planning|regional|committee|comprehensive\\s+plan|town\\s+board|board\\s+of\\s+trustees|village\\s+board|city\\s+council|common\\s+council|\\bTB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "agenda_page",
+     "url": "https://cityofithacany.gov/agendacenter",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Common Council",
+     "source": "civicplus",
+     "url": "https://cityofithacany.gov/AgendaCenter/Common-Council-4",
+     "n_recent": 12,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicplus",
+     "url": "https://cityofithacany.gov/AgendaCenter/Board-of-Zoning-Appeals-21",
+     "n_recent": 1,
+     "latest": "2026-10-06"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:11:18+00:00"
+  },
+  {
+   "town": "Elmira",
+   "state": "NY",
+   "county": null,
+   "kind": "city",
+   "fips": "3624229",
+   "website": "https://cityofelmirany.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://cityofelmirany.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://cityofelmirany.gov/AgendaCenter/Zoning-Board-of-Appeals-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://cityofelmirany.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://cityofelmirany.gov/AgendaCenter/Zoning-Board-of-Appeals-6",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:13:11+00:00"
+  },
+  {
+   "town": "Saratoga Springs",
+   "state": "NY",
+   "county": null,
+   "kind": "city",
+   "fips": "3665255",
+   "website": "https://saratogaspringsny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "9",
+     "url": "https://saratogaspringsny.gov/AgendaCenter/Planning-Board-9"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "10",
+     "url": "https://saratogaspringsny.gov/AgendaCenter/Zoning-Board-of-Appeals-10"
+    },
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://saratogaspringsny.gov/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://saratogaspringsny.gov/AgendaCenter/Planning-Board-9",
+     "n_recent": 14,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://saratogaspringsny.gov/agendacenter",
+     "n_recent": 7,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://saratogaspringsny.gov/AgendaCenter/Zoning-Board-of-Appeals-10",
+     "n_recent": 10,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:13:19+00:00"
+  },
+  {
+   "town": "Brighton",
+   "state": "NY",
+   "county": null,
+   "kind": "town",
+   "fips": "3608246",
+   "website": "https://brightonny.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://brightonny.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "town\\s+board|\\bTB\\b|board\\s+of\\s+trustees|village\\s+board|\\btrustees\\b|city\\s+council|common\\s+council|town\\s+council|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+(?:town\\s+)?board|\\bboard\\s+agenda|^\\s*TB\\b|work(?:shop)?\\s+session",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+assessment|assessment\\s+review|school\\s+board|board\\s+of\\s+education|ethics|committee|housing\\s+authority|\\bIDA\\b|fire\\s+district|planning\\s+board|planning\\s+commission|\\bPB\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://brightonny.gov/AgendaCenter",
+     "n_recent": 9,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:14:03+00:00"
   }
  ],
  "left_out_2026_12": {

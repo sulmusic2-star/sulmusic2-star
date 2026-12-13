@@ -14,8 +14,8 @@
   "Chico": "the reader's listings were the wrong pages (a review board's page and the Zoning Administrator's page for the council), one old agenda each",
   "Tracy": "only two City Council agendas found, the newest from September"
  },
- "count": 32,
- "automated": 32,
+ "count": 48,
+ "automated": 48,
  "towns": [
   {
    "town": "Inyo County",
@@ -2081,6 +2081,1005 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T20:48:32+00:00"
+  },
+  {
+   "town": "Humboldt County",
+   "state": "CA",
+   "county": "Humboldt",
+   "kind": "county",
+   "fips": "06023",
+   "website": "https://humboldtgov.org/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://humboldtgov.org/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://humboldtgov.org/AgendaCenter",
+     "n_recent": 9,
+     "latest": "2026-11-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:38:19+00:00"
+  },
+  {
+   "town": "City of Roseville",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0662938",
+   "website": "https://www.roseville.ca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "About Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.roseville.ca.gov/administration/boards_commissions/planning_commission.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "About Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.roseville.ca.gov/administration/boards_commissions/planning_commission.php",
+     "n_recent": 2,
+     "latest": "2026-10-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:41:45+00:00"
+  },
+  {
+   "town": "City of Modesto",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0648354",
+   "website": "https://modestogov.com/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Zoning Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "25",
+     "url": "https://modestogov.com/AgendaCenter/Board-of-Zoning-Adjustment-25"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "11",
+     "url": "https://modestogov.com/AgendaCenter/Planning-Commission-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://modestogov.com/AgendaCenter/Planning-Commission-11",
+     "n_recent": 10,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Adjustment",
+     "source": "civicplus",
+     "url": "https://modestogov.com/AgendaCenter/Board-of-Zoning-Adjustment-25",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:42:23+00:00"
+  },
+  {
+   "town": "City of Escondido",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0622804",
+   "website": "https://escondido.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://escondido-ca.municodemeetings.com/",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b",
+     "vendor": "municode_meetings"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://escondido-ca.municodemeetings.com/",
+     "n_recent": 6,
+     "latest": "2026-12-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:42:57+00:00"
+  },
+  {
+   "town": "City of Pasadena",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0656000",
+   "website": "https://www.cityofpasadena.net/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.cityofpasadena.net/commissions/planning-commission/past-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.cityofpasadena.net/commissions/board-of-zoning-appeals/past-agendas/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.cityofpasadena.net/commissions/planning-commission/past-agendas/",
+     "n_recent": 32,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.cityofpasadena.net/commissions/board-of-zoning-appeals/past-agendas/",
+     "n_recent": 24,
+     "latest": "2026-09-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:44:10+00:00"
+  },
+  {
+   "town": "City of Jurupa Valley",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0637692",
+   "website": "https://jurupavalley.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://jurupavalley.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://jurupavalley.gov/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://jurupavalley.gov/AgendaCenter/Planning-Commission-4",
+     "n_recent": 9,
+     "latest": "2026-12-23"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://jurupavalley.gov/AgendaCenter/City-Council-2",
+     "n_recent": 10,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:44:22+00:00"
+  },
+  {
+   "town": "City of Rialto",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0660466",
+   "website": "https://rialtoca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council Meetings",
+     "board_key": "select_board",
+     "url": "https://www.rialtoca.gov/635/City-Council-Meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council Meetings",
+     "source": "agenda_page",
+     "url": "https://www.rialtoca.gov/635/City-Council-Meetings",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:44:38+00:00"
+  },
+  {
+   "town": "City of El Monte",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0622230",
+   "website": "https://elmonteca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://elmonteca.gov/AgendaCenter/City-Council-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://elmonteca.gov/AgendaCenter/Planning-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://elmonteca.gov/AgendaCenter/Planning-Commission-2",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://elmonteca.gov/AgendaCenter/City-Council-3",
+     "n_recent": 11,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:45:09+00:00"
+  },
+  {
+   "town": "City of Hesperia",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0633434",
+   "website": "https://hesperiaca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://hesperiaca.gov/135/Agendas-Minutes",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|zoning\\s+administrator|board\\s+of\\s+zoning\\s+adjustments?|hearing\\s+officer|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://hesperiaca.gov/135/Agendas-Minutes",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:46:48+00:00"
+  },
+  {
+   "town": "City of Alhambra",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0600884",
+   "website": "https://alhambraca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://alhambraca.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://alhambraca.gov/AgendaCenter/Planning-Commission-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://alhambraca.gov/AgendaCenter/Planning-Commission-10",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://alhambraca.gov/AgendaCenter/City-Council-2",
+     "n_recent": 14,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:47:17+00:00"
+  },
+  {
+   "town": "City of Laguna Niguel",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0639248",
+   "website": "https://cityoflagunaniguel.org/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://cityoflagunaniguel.org/AgendaCenter/City-Council-9"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "8",
+     "url": "https://cityoflagunaniguel.org/AgendaCenter/Planning-Commission-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://cityoflagunaniguel.org/AgendaCenter/Planning-Commission-8",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://cityoflagunaniguel.org/AgendaCenter/City-Council-9",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:48:59+00:00"
+  },
+  {
+   "town": "City of Lynwood",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0644574",
+   "website": "https://lynwoodca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://lynwoodca.gov/AgendaCenter/City-Council-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://lynwoodca.gov/AgendaCenter/City-Council-2",
+     "n_recent": 14,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:49:23+00:00"
+  },
+  {
+   "town": "City of La Habra",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0639290",
+   "website": "https://lahabraca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://lahabraca.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://lahabraca.gov/AgendaCenter/Planning-Commission-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://lahabraca.gov/AgendaCenter/Planning-Commission-10",
+     "n_recent": 1,
+     "latest": "2027-01-11"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://lahabraca.gov/AgendaCenter/City-Council-2",
+     "n_recent": 8,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:50:45+00:00"
+  },
+  {
+   "town": "City of Beaumont",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0604758",
+   "website": "https://beaumontca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "escribe",
+   "platforms": [
+    "escribe"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council Closed and Regular Session",
+     "board_key": "select_board",
+     "platform": "escribe",
+     "url": "https://pub-beaumont.escribemeetings.com/",
+     "meeting_type": "^City\\ Council\\ Closed\\ and\\ Regular\\ Session$",
+     "format": "html"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council Closed and Regular Session",
+     "source": "escribe",
+     "url": "https://pub-beaumont.escribemeetings.com/",
+     "n_recent": 1,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:51:05+00:00"
+  },
+  {
+   "town": "City of Fountain Valley",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0625380",
+   "website": "https://fountainvalley.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://fountainvalley.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://fountainvalley.gov/AgendaCenter/Planning-Commission-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://fountainvalley.gov/AgendaCenter/Planning-Commission-5",
+     "n_recent": 3,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://fountainvalley.gov/AgendaCenter/City-Council-2",
+     "n_recent": 12,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:51:35+00:00"
+  },
+  {
+   "town": "City of Colton",
+   "state": "CA",
+   "county": null,
+   "kind": "city",
+   "fips": "0614890",
+   "website": "https://coltonca.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://coltonca.gov/AgendaCenter/Planning-Commission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://coltonca.gov/AgendaCenter/Planning-Commission-6",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:54:12+00:00"
   }
  ]
 }

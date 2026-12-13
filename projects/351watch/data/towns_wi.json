@@ -11,8 +11,8 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "left_out": {},
- "count": 16,
- "automated": 16,
+ "count": 25,
+ "automated": 25,
  "towns": [
   {
    "town": "Brown County",
@@ -1159,6 +1159,599 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T19:56:56+00:00"
+  },
+  {
+   "town": "Calumet County",
+   "state": "WI",
+   "county": "Calumet",
+   "kind": "county",
+   "fips": "55015",
+   "website": "https://www.co.calumet.wi.us/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Calumet County Board",
+     "board_key": "select_board",
+     "category_id": "12",
+     "url": "https://www.co.calumet.wi.us/AgendaCenter/Calumet-County-Board-12"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "23",
+     "url": "https://www.co.calumet.wi.us/AgendaCenter/Zoning-Board-of-Adjustment-23"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Calumet County Board",
+     "source": "civicplus",
+     "url": "https://www.co.calumet.wi.us/AgendaCenter/Calumet-County-Board-12",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.co.calumet.wi.us/AgendaCenter/Zoning-Board-of-Adjustment-23",
+     "n_recent": 1,
+     "latest": "2026-10-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:14:48+00:00"
+  },
+  {
+   "town": "Bayfield County",
+   "state": "WI",
+   "county": "Bayfield",
+   "kind": "county",
+   "fips": "55007",
+   "website": "https://www.bayfieldcounty.wi.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/Board-of-Adjustment-5"
+    },
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/County-Board-of-Supervisors-1"
+    },
+    {
+     "board": "Planning & Zoning Committee (Minutes are included when Final has been added to the heading)",
+     "board_key": "planning_board",
+     "category_id": "19",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/Planning-Zoning-Committee-Minutes-are-included-when-Final-has-been-added-to-the-heading-19"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Committee (Minutes are included when Final has been added to the heading)",
+     "source": "civicplus",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/Planning-Zoning-Committee-Minutes-are-included-when-Final-has-been-added-to-the-heading-19",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/County-Board-of-Supervisors-1",
+     "n_recent": 5,
+     "latest": "2026-11-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.bayfieldcounty.wi.gov/AgendaCenter/Board-of-Adjustment-5",
+     "n_recent": 6,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:15:08+00:00"
+  },
+  {
+   "town": "Door County",
+   "state": "WI",
+   "county": "Door",
+   "kind": "county",
+   "fips": "55029",
+   "website": "https://www.co.door.wi.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "35",
+     "url": "https://www.co.door.wi.gov/AgendaCenter/County-Board-35"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "34",
+     "url": "https://www.co.door.wi.gov/AgendaCenter/Zoning-Board-of-Adjustment-34"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.co.door.wi.gov/AgendaCenter/County-Board-35",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.co.door.wi.gov/AgendaCenter/Zoning-Board-of-Adjustment-34",
+     "n_recent": 4,
+     "latest": "2026-11-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:16:00+00:00"
+  },
+  {
+   "town": "Grant County",
+   "state": "WI",
+   "county": "Grant",
+   "kind": "county",
+   "fips": "55043",
+   "website": "https://gcinternetwebsite.co.grant.wi.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.co.grant.wi.gov/meetings-minutes-and-agendas/?eeFolder=Conservation-Sanitation-and-Zoning-Department&eeListID=4&ee=1",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board",
+    "planning_board"
+   ],
+   "board_evidence": {
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.co.grant.wi.gov/meetings-minutes-and-agendas/?eeFolder=Conservation-Sanitation-and-Zoning-Department&eeListID=4&ee=1",
+     "n_recent": 1,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs.",
+    "2026-12-13: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:17:05+00:00"
+  },
+  {
+   "town": "Kewaunee County",
+   "state": "WI",
+   "county": "Kewaunee",
+   "kind": "county",
+   "fips": "55061",
+   "website": "https://www.kewauneeco.org/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.kewauneeco.org/government/agendas_and_minutes/agendas/?committees=county-board",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.kewauneeco.org/government/agendas_and_minutes/agendas/?committees=county-board",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:17:14+00:00"
+  },
+  {
+   "town": "Langlade County",
+   "state": "WI",
+   "county": "Langlade",
+   "kind": "county",
+   "fips": "55067",
+   "website": "https://www.co.langlade.wi.us/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "url": "https://www.co.langlade.wi.us/government/minutes_and_agendas/agendas/?committee=county-board",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+(?:&|and)\\s+(?:zoning|development)\\s+committee|land\\s+(?:use|conservation)\\s+(?:and\\s+zoning\\s+)?committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "agenda_page",
+     "url": "https://www.co.langlade.wi.us/government/minutes_and_agendas/agendas/?committee=county-board",
+     "n_recent": 7,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T14:19:21+00:00"
+  },
+  {
+   "town": "Price County",
+   "state": "WI",
+   "county": "Price",
+   "kind": "county",
+   "fips": "55099",
+   "website": "https://www.co.price.wi.us",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "25",
+     "url": "https://www.co.price.wi.us/AgendaCenter/Board-of-Adjustment-25"
+    },
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "18",
+     "url": "https://www.co.price.wi.us/AgendaCenter/Board-of-Supervisors-18"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.co.price.wi.us/AgendaCenter/Board-of-Supervisors-18",
+     "n_recent": 4,
+     "latest": "2026-11-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.co.price.wi.us/AgendaCenter/Board-of-Adjustment-25",
+     "n_recent": 1,
+     "latest": "2026-09-29"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:19:41+00:00"
+  },
+  {
+   "town": "Oconto County",
+   "state": "WI",
+   "county": "Oconto",
+   "kind": "county",
+   "fips": "55083",
+   "website": "https://www.ocontocountywi.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://www.ocontocountywi.gov/AgendaCenter/Board-of-Adjustments-5"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.ocontocountywi.gov/AgendaCenter/County-Board-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.ocontocountywi.gov/AgendaCenter/County-Board-2",
+     "n_recent": 8,
+     "latest": "2026-12-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "civicplus",
+     "url": "https://www.ocontocountywi.gov/AgendaCenter/Board-of-Adjustments-5",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:19:53+00:00"
+  },
+  {
+   "town": "Walworth County",
+   "state": "WI",
+   "county": "Walworth",
+   "kind": "county",
+   "fips": "55127",
+   "website": "https://www.co.walworth.wi.us/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment (BOA)",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.co.walworth.wi.us/AgendaCenter/Board-of-Adjustment-BOA-3"
+    },
+    {
+     "board": "County Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "18",
+     "url": "https://www.co.walworth.wi.us/AgendaCenter/County-Board-of-Supervisors-18"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.co.walworth.wi.us/AgendaCenter/County-Board-of-Supervisors-18",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment (BOA)",
+     "source": "civicplus",
+     "url": "https://www.co.walworth.wi.us/AgendaCenter/Board-of-Adjustment-BOA-3",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:21:14+00:00"
   }
  ]
 }

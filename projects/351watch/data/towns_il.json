@@ -15,8 +15,8 @@
   "Saline County": "only one agenda found, more than 60 days old",
   "Sangamon County": "the county's robots rules disallow reading its agenda files"
  },
- "count": 30,
- "automated": 30,
+ "count": 35,
+ "automated": 35,
  "towns": [
   {
    "town": "Champaign County",
@@ -1914,6 +1914,348 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T19:23:50+00:00"
+  },
+  {
+   "town": "Massac County",
+   "state": "IL",
+   "county": "Massac",
+   "kind": "county",
+   "fips": "17127",
+   "website": "https://www.massaccountyil.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "county commissioner",
+     "board_key": "select_board",
+     "url": "https://massaccountyil.gov/county-commissioner/",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "county commissioner",
+     "source": "agenda_page",
+     "url": "https://massaccountyil.gov/county-commissioner/",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T13:56:36+00:00"
+  },
+  {
+   "town": "Whiteside County",
+   "state": "IL",
+   "county": "Whiteside",
+   "kind": "county",
+   "fips": "17195",
+   "website": "https://www.whitesidecountyil.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.whitesidecountyil.gov/AgendaCenter/County-Board-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.whitesidecountyil.gov/AgendaCenter/County-Board-3",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:58:09+00:00"
+  },
+  {
+   "town": "Woodford County",
+   "state": "IL",
+   "county": "Woodford",
+   "kind": "county",
+   "fips": "17203",
+   "website": "https://www.woodford-county.org/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Conservation, Planning & Zoning Committee",
+     "board_key": "planning_board",
+     "category_id": "5",
+     "url": "https://www.woodford-county.org/AgendaCenter/Conservation-Planning-Zoning-Committee-5"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.woodford-county.org/AgendaCenter/County-Board-2"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "11",
+     "url": "https://www.woodford-county.org/AgendaCenter/Zoning-Board-of-Appeals-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Conservation, Planning & Zoning Committee",
+     "source": "civicplus",
+     "url": "https://www.woodford-county.org/AgendaCenter/Conservation-Planning-Zoning-Committee-5",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.woodford-county.org/AgendaCenter/County-Board-2",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.woodford-county.org/AgendaCenter/Zoning-Board-of-Appeals-11",
+     "n_recent": 2,
+     "latest": "2026-10-27"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:58:20+00:00"
+  },
+  {
+   "town": "Rock Island County",
+   "state": "IL",
+   "county": "Rock Island",
+   "kind": "county",
+   "fips": "17161",
+   "website": "https://rockislandcountyil.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://rockislandcountyil.gov/AgendaCenter/County-Board-3"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "13",
+     "url": "https://rockislandcountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-13"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://rockislandcountyil.gov/AgendaCenter/County-Board-3",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://rockislandcountyil.gov/AgendaCenter/Zoning-Board-of-Appeals-13",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:00:11+00:00"
+  },
+  {
+   "town": "Village of Skokie",
+   "state": "IL",
+   "county": null,
+   "kind": "village",
+   "fips": "1770122",
+   "website": "https://skokie.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "village",
+   "selection_reason": "Village read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus",
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Plan Commission",
+     "board_key": "planning_board",
+     "category_id": "8",
+     "url": "https://skokie.gov/AgendaCenter/Plan-Commission-8"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "7",
+     "url": "https://skokie.gov/AgendaCenter/Zoning-Board-of-Appeals-7"
+    },
+    {
+     "board": "Select Board / Council",
+     "board_key": "select_board",
+     "url": "https://skokie.gov/AgendaCenter/Board-of-Trustees-10",
+     "platform": "agenda_page",
+     "board_exclude": "regional\\s+planning\\s+commission|land\\s+use\\s+committee|zoning\\s+committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan Commission",
+     "source": "civicplus",
+     "url": "https://skokie.gov/AgendaCenter/Plan-Commission-8",
+     "n_recent": 8,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Select Board / Council",
+     "source": "agenda_page",
+     "url": "https://skokie.gov/AgendaCenter/Board-of-Trustees-10",
+     "n_recent": 17,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://skokie.gov/AgendaCenter/Zoning-Board-of-Appeals-7",
+     "n_recent": 1,
+     "latest": "2026-10-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T14:02:03+00:00"
   }
  ]
 }

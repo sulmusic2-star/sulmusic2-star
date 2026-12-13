@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 40,
- "automated": 29,
+ "automated": 30,
  "towns": [
   {
    "town": "Allegany County",
@@ -826,72 +826,74 @@
    "state": "MD",
    "county": "Harford",
    "kind": "county",
+   "fips": null,
    "website": "https://www.harfordcountymd.gov/",
+   "website_source": "October county census (Wikidata), checked by hand 2026-11, read by the second gap fill gapfill-2",
    "selection_group": "baltimore_metro",
    "selection_reason": "data-center ordinance / ban Jun 10, 2026",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "October county census (Wikidata), checked by hand 2026-11",
-   "final_url": "https://www.harfordcountymd.gov/",
-   "cms": [
-    "civicplus"
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "platform": "granicus",
-   "status": "not_automated",
-   "reason_code": "vendor_blocked",
-   "reason": "agendas on granicus: robots.txt on harfordcountymd.granicus.com disallows AgendaAheadBot",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://www.harfordcountymd.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "county\\s+council|\\bcouncil\\b|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC\\b|\\bBCC\\b|mayor\\s+(?:and|&)\\s+(?:city\\s+|town\\s+)?council|board\\s+of\\s+alder(?:men|s)|district\\s+council|legislative\\s+(?:session|day|meeting)",
+     "board_exclude": "school\\s+board|board\\s+of\\s+education|library\\s+board|liquor|ethics|committee|advisory|housing\\s+authority|board\\s+of\\s+(?:health|elections|estimates|license)|youth\\s+council|planning\\s+commission|planning\\s+board|\\bPC\\b|board\\s+of\\s+(?:zoning\\s+|municipal\\s+and\\s+zoning\\s+)?appeals|\\bBZA\\b|\\bBMZA\\b|zoning\\s+appeals|board\\s+of\\s+adjustment|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.harfordcountymd.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|\\bPC\\b|planning\\b",
+     "board_exclude": "regional|metropolitan|committee|agricultural|transportation\\s+planning|comprehensive\\s+plan|county\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bBOCC\\b|city\\s+council|town\\s+council|mayor\\s+(?:and|&)\\s+council|board\\s+of\\s+alder(?:men|s)|district\\s+council|board\\s+of\\s+(?:zoning\\s+|municipal\\s+and\\s+zoning\\s+)?appeals|\\bBZA\\b|\\bBMZA\\b|zoning\\s+appeals|board\\s+of\\s+adjustment|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "select_board",
+   "boards_found": [
     "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
-   "board_stale": {
-    "select_board": {
-     "board": "Council Worksessions with Municipalities",
-     "source": "civicplus",
-     "url": "https://www.harfordcountymd.gov/AgendaCenter/Council-Worksessions-with-Municipalities-69",
-     "n_recent": 0,
-     "latest": null
-    },
-    "zoning_board_of_appeals": {
-     "board": "Zoning Board of Appeals",
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
      "source": "agenda_page",
-     "url": "https://www.harfordcountymd.gov/1567/Zoning-Board-of-Appeals",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agendas in window"
-    }
-   },
-   "vendors": {
-    "laserfiche": {
-     "urls": [
-      "http://hcgweb01.harfordcountymd.gov/weblink/Browse.aspx?startid=10004",
-      "http://hcgweb01.harfordcountymd.gov/weblink/Browse.aspx?startid=73&amp;dbid=0"
-     ],
-     "status": "document_store"
+     "url": "https://www.harfordcountymd.gov/AgendaCenter",
+     "n_recent": 4,
+     "latest": "2026-12-09"
     },
-    "granicus": {
-     "urls": [
-      "https://harfordcountymd.granicus.com/boards/forms/782/apply/"
-     ],
-     "status": "vendor_blocked",
-     "detail": "robots.txt on harfordcountymd.granicus.com disallows AgendaAheadBot"
+    "select_board": {
+     "board": "County Council",
+     "source": "agenda_page",
+     "url": "https://www.harfordcountymd.gov/AgendaCenter",
+     "n_recent": 1,
+     "latest": "2026-12-02"
     }
    },
+   "board_stale": {},
+   "vendors": {},
    "robots_blocked": [],
    "notes": [
-    "AgendaCenter: 51 categories, 1 tracked"
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
    ],
-   "pages_fetched": 34,
-   "discovered_at": "2026-11-02T19:12:51+00:00"
+   "discovered_at": "2026-12-13T15:10:05+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Howard County",

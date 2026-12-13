@@ -14,8 +14,8 @@
   "Board of Zoning Appeals (BZA)": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 193,
- "automated": 126,
+ "count": 195,
+ "automated": 132,
  "towns": [
   {
    "town": "Accomack County",
@@ -2838,44 +2838,69 @@
    "state": "VA",
    "county": "Grayson",
    "kind": "county",
-   "website": "https://www.graysoncountyva.com/",
+   "fips": null,
+   "website": "https://graysoncountyva.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
    "selection_group": "southwest",
    "selection_reason": "statewide county list (all 95); no specific 2025-26 fight in our notes",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "October county census (Wikidata)",
-   "census_oct_2026": {
-    "bucket": "no_agenda_found",
-    "platform_or_block": "no agenda listing found in 7 pages",
-    "vendors": ""
-   },
-   "final_url": "https://www.graysoncountyva.com/",
-   "cms": [
-    "wordpress"
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://graysoncountyva.gov/AgendaCenter/Board-of-Supervisors-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://graysoncountyva.gov/AgendaCenter/Planning-Commission-3"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "select_board",
+   "boards_found": [
     "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://graysoncountyva.gov/AgendaCenter/Planning-Commission-3",
+     "n_recent": 2,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://graysoncountyva.gov/AgendaCenter/Board-of-Supervisors-5",
+     "n_recent": 6,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 3,
-   "discovered_at": "2026-11-02T18:53:56+00:00"
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:20:10+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Greene County",
@@ -6357,41 +6382,81 @@
    "state": "VA",
    "county": "Rockingham",
    "kind": "county",
+   "fips": null,
    "website": "https://www.rockinghamcountyva.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
    "selection_group": "shenandoah_valley",
    "selection_reason": "solar and data-center rezonings; hotspot area 9",
-   "selection_source": "research_notes/Meeting monitor national expansion/energy_siting_hotspots.md",
-   "website_source": "October county census (Wikidata)",
-   "census_oct_2026": {
-    "bucket": "stock_adapter",
-    "platform_or_block": "civicplus_agendacenter",
-    "vendors": ""
-   },
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "homepage unreachable: https://www.rockinghamcountyva.gov/: HTTPSConnectionPool(host='www.rockinghamcountyva.gov', port=443): Read timed out. (read timeout=10)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Board-of-Supervisors-1"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "15",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Board-of-Zoning-Appeals-15"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Planning-Commission-2"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "select_board",
+   "boards_found": [
     "planning_board",
+    "select_board",
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Planning-Commission-2",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Board-of-Supervisors-1",
+     "n_recent": 7,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicplus",
+     "url": "https://www.rockinghamcountyva.gov/AgendaCenter/Board-of-Zoning-Appeals-15",
+     "n_recent": 1,
+     "latest": "2026-09-15"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T18:58:30+00:00",
-   "sandbox_note": "unreachable from the test sandbox (the egress proxy answered 502 to CONNECT, or robots.txt timed out, on three tries, 2026-11-02); not a block by the site. Retry from the production host before treating it as down.",
-   "curated": true
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:19:56+00:00",
+   "selection_source": "research_notes/Meeting monitor national expansion/energy_siting_hotspots.md"
   },
   {
    "town": "Russell County",
@@ -11611,36 +11676,69 @@
    "state": "VA",
    "county": "Shenandoah",
    "kind": "town",
-   "website": "https://www.townofwoodstockva.gov/",
+   "fips": null,
+   "website": "https://woodstockva.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
    "selection_group": "town",
    "selection_reason": "Shenandoah County seat",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "hand list, 2026-11; verified by discovery (the site must name the place)",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission Meetings",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://woodstockva.gov/AgendaCenter/Planning-Commission-Meetings-2"
+    },
+    {
+     "board": "Town Council Agendas",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://woodstockva.gov/AgendaCenter/Town-Council-Agendas-1"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "select_board",
+   "boards_found": [
     "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission Meetings",
+     "source": "civicplus",
+     "url": "https://woodstockva.gov/AgendaCenter/Planning-Commission-Meetings-2",
+     "n_recent": 2,
+     "latest": "2026-09-28"
+    },
+    "select_board": {
+     "board": "Town Council Agendas",
+     "source": "civicplus",
+     "url": "https://woodstockva.gov/AgendaCenter/Town-Council-Agendas-1",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:05:36+00:00",
-   "sandbox_note": "unreachable from the test sandbox (the egress proxy answered 502 to CONNECT, or robots.txt timed out, on three tries, 2026-11-02); not a block by the site. Retry from the production host before treating it as down.",
-   "curated": true
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:21:45+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Town of Berryville",
@@ -11857,74 +11955,58 @@
    "state": "VA",
    "county": "Orange",
    "kind": "town",
-   "website": "https://www.townoforangeva.org/",
+   "fips": null,
+   "website": "https://www.townoforangeva.gov/",
+   "website_source": "hand list, 2026-11; verified by discovery (the site must name the place), read by the second gap fill gapfill-2",
    "selection_group": "town",
    "selection_reason": "solar (Grassland Solar SUP in the county)",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md",
-   "website_source": "hand list, 2026-11; verified by discovery (the site must name the place)",
-   "final_url": "https://www.townoforangeva.gov/",
-   "cms": [
-    "civicplus"
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "tenant": "orangeva",
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_recent_agendas",
-   "reason": "board pages found (e.g. https://www.townoforangeva.gov/55/Town-Council) but no agenda dated within the last 120 or next 120 days could be read from them",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission Package",
+     "board_key": "planning_board",
+     "url": "https://www.townoforangeva.gov/Archive.aspx?AMID=32",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+supervisors|\\bBOS\\b|town\\s+council|city\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "planning_board"
+   ],
    "boards_missing": [
     "select_board",
-    "planning_board",
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
-   "board_stale": {
-    "select_board": {
-     "board": "Town Council Contact us Questions/Feedback.",
-     "source": "agenda_page",
-     "url": "https://www.townoforangeva.gov/55/Town-Council",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agendas in window"
-    },
+   "board_evidence": {
     "planning_board": {
-     "board": "Planning Commission",
+     "board": "Planning Commission Package",
      "source": "agenda_page",
-     "url": "https://www.townoforangeva.gov/58/Planning-Commission",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agendas in window"
-    },
-    "zoning_board_of_appeals": {
-     "board": "Board of Zoning Appeals",
-     "source": "agenda_page",
-     "url": "https://www.townoforangeva.gov/110/Board-of-Zoning-Appeals",
-     "n_recent": 0,
-     "latest": null,
-     "note": "board page found, no dated agendas in window"
+     "url": "https://www.townoforangeva.gov/Archive.aspx?AMID=32",
+     "n_recent": 5,
+     "latest": "2026-10-26"
     }
    },
-   "vendors": {
-    "civicclerk": {
-     "urls": [
-      "https://orangeva.portal.civicclerk.com"
-     ],
-     "tenant": "orangeva",
-     "found_by": "tenant probe",
-     "status": "supported"
-    }
-   },
+   "board_stale": {},
+   "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 18,
-   "discovered_at": "2026-11-02T19:08:06+00:00"
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T13:24:37+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md"
   },
   {
    "town": "Town of Louisa",
@@ -14952,6 +15034,144 @@
     "2026-12-12: the agenda links were found on the home page; recheck that they keep appearing there."
    ],
    "discovered_at": "2026-12-12T18:38:51+00:00"
+  },
+  {
+   "town": "Town of Colonial Beach",
+   "state": "VA",
+   "county": null,
+   "kind": "town",
+   "fips": "5118400",
+   "website": "https://colonialbeachva.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Town-Council-4"
+    },
+    {
+     "board": "Board of Zoning Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Board-of-Zoning-Appeals-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Planning-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Planning-Commission-2",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Town-Council-4",
+     "n_recent": 6,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Zoning Appeals",
+     "source": "civicplus",
+     "url": "https://colonialbeachva.gov/AgendaCenter/Board-of-Zoning-Appeals-5",
+     "n_recent": 1,
+     "latest": "2026-08-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T13:23:04+00:00"
+  },
+  {
+   "town": "Town of Appomattox",
+   "state": "VA",
+   "county": null,
+   "kind": "town",
+   "fips": "5102072",
+   "website": "https://www.townofappomattox.com",
+   "website_source": "usual government domain, checked: the homepage names the place and state, read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "url": "https://www.townofappomattox.com/meetings",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+supervisors|\\bBOS\\b|supervisors|town\\s+council|city\\s+council|council\\s+meeting",
+     "board_exclude": "school\\s+board|social\\s+services|electoral|committee|\\bEDA\\b|economic\\s+development\\s+authority|industrial\\s+development\\s+authority|planning\\s+commission|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+appeals|board\\s+of\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Town Council",
+     "source": "agenda_page",
+     "url": "https://www.townofappomattox.com/meetings",
+     "n_recent": 2,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T13:23:57+00:00"
   }
  ]
 }
