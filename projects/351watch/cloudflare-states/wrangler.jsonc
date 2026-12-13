@@ -36,7 +36,7 @@
     // DAILY_BRANCH and runs ops/daily.sh. It pushes only when the owner has added the GITHUB_TOKEN secret; otherwise
     // the day's data files go to R2 states/daily-YYYY-MM-DD/ and the next day carries on from them. Ends before the
     // usual crawl is back, so the two never read the same places on the same day.
-    "DAILY_FROM": "2026-12-13", "DAILY_UNTIL": "2026-12-17", "DAILY_HOUR": "12",
+    "DAILY_FROM": "2026-12-13", "DAILY_UNTIL": "2026-12-17", "DAILY_HOUR": "1",
     "DAILY_REPO": "sulmusic2-star/sulmusic2-star", "DAILY_BRANCH": "claude/massachusetts-market-service-ead9ho"
   },
   "r2_buckets": [{ "binding": "STORE", "bucket_name": "agenda-ahead-store" }],

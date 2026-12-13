@@ -38,7 +38,7 @@ monthly refresh starts from its towns files. Alerts stay off.
 ## Daily crawl stand-in (Dec 13 to 17, 2026)
 
 While the usual daily crawl is paused (its session's weekly limit, back on Dec 18), the first hourly check at or after
-12:00 UTC (about 7 AM Eastern) on each day from `DAILY_FROM` through `DAILY_UNTIL` starts `daily.sh` (`MODE=daily`)
+`DAILY_HOUR` UTC (01:00 UTC, about 8 PM Eastern the evening before; Dec 13 started right away) on each day from `DAILY_FROM` through `DAILY_UNTIL` starts `daily.sh` (`MODE=daily`)
 in its own container: it clones `DAILY_BRANCH` (the live daily branch) and runs the usual runbook,
 `ops/daily.sh`, with the same crawler, robots.txt rules, rate limits and bot name. It reads every place in the
 daily crawl except the sites Cloudflare's network can't reach (most Massachusetts towns on Dec 12).
