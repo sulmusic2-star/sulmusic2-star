@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 219,
- "automated": 37,
+ "automated": 41,
  "towns": [
   {
    "town": "Adams Township",
@@ -8809,32 +8809,59 @@
    "state": "OH",
    "county": "Hardin",
    "kind": "county",
-   "website": "http://www.co.hardin.oh.us/",
-   "website_source": "county site (coverage_county_census.csv, wikidata P856)",
+   "fips": null,
+   "website": "https://hardincountyohio.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Commissioners",
+     "board_key": "select_board",
+     "url": "https://hardincountyohio.gov/commissioners/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|regional\\s+planning|zoning\\s+commission|\\bRZC\\b|\\bRPC\\b|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
-    "planning_board"
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
-    "planning_board"
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Commissioners",
+     "source": "agenda_page",
+     "url": "https://hardincountyohio.gov/commissioners/",
+     "n_recent": 32,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:19:43+00:00",
-   "attribute_townships": true,
-   "attribute_known_only": true
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T04:42:49+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
+   "attribute_known_only": true,
+   "attribute_townships": true
   },
   {
    "town": "Harrison County",
@@ -10473,37 +10500,61 @@
    "state": "OH",
    "county": "Sandusky",
    "kind": "county",
-   "website": "https://www.sanduskycounty.org/",
-   "website_source": "county site (coverage_county_census.csv, wikidata P856)",
+   "fips": null,
+   "website": "https://sanduskycountyoh.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "final_url": "https://www.sanduskycounty.org/",
-   "cms": [
-    "wix"
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://sanduskycountyoh.gov/index.php?page=commissioner-s-office",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+trustees|\\btrustees\\b|township\\s+board|\\bBOT\\b|city\\s+council|village\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|\\bcommissioners\\b|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+board|\\bboard\\s+agenda",
+     "board_exclude": "park\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+health|school\\s+board|board\\s+of\\s+education|fire\\s+board|records\\s+commission|committee|\\bJEDD\\b|\\bCIC\\b|land\\s+bank|planning\\s+commission|regional\\s+planning|zoning\\s+commission|\\bRZC\\b|\\bRPC\\b|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
-    "planning_board"
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
-    "planning_board"
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://sanduskycountyoh.gov/index.php?page=commissioner-s-office",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 1,
-   "discovered_at": "2026-11-02T19:19:53+00:00",
-   "attribute_townships": true,
-   "attribute_known_only": true
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl.",
+    "2026-12-13: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T04:42:47+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
+   "attribute_known_only": true,
+   "attribute_townships": true
   },
   {
    "town": "Scioto County",
@@ -10619,32 +10670,60 @@
    "state": "OH",
    "county": "Stark",
    "kind": "county",
-   "website": "http://www.co.stark.oh.us",
-   "website_source": "county site (coverage_county_census.csv, wikidata P856)",
+   "fips": null,
+   "website": "https://starkcountyohio.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://starkcountyohio.gov/government/offices/commissioners/agendas_minutes.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+trustees|\\btrustees\\b|township\\s+board|\\bBOT\\b|city\\s+council|village\\s+council|board\\s+of\\s+(?:county\\s+)?commissioners|\\bcommissioners\\b|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+board|\\bboard\\s+agenda",
+     "board_exclude": "park\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|cemetery|board\\s+of\\s+health|school\\s+board|board\\s+of\\s+education|fire\\s+board|records\\s+commission|committee|\\bJEDD\\b|\\bCIC\\b|land\\s+bank|planning\\s+commission|regional\\s+planning|zoning\\s+commission|\\bRZC\\b|\\bRPC\\b|\\bPC\\b|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
-    "planning_board"
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "select_board"
+   ],
    "boards_missing": [
-    "planning_board"
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://starkcountyohio.gov/government/offices/commissioners/agendas_minutes.php",
+     "n_recent": 14,
+     "latest": "2026-12-09"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:20:59+00:00",
-   "attribute_townships": true,
-   "attribute_known_only": true
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T04:44:39+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
+   "attribute_known_only": true,
+   "attribute_townships": true
   },
   {
    "town": "Summit County",
@@ -11076,35 +11155,71 @@
    "state": "OH",
    "county": "Wood",
    "kind": "county",
-   "website": "https://www.co.wood.oh.us/",
-   "website_source": "county site (coverage_county_census.csv, wikidata P856)",
+   "fips": null,
+   "website": "https://woodcountyohio.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "final_url": "https://www.co.wood.oh.us/",
-   "cms": [],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "site reachable, but no agenda listing for the tracked boards was found (agendas may be posted only on paper, only as minutes, or on pages the heuristics missed)",
-   "automated": false,
-   "listings": [],
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://woodcountyohio.gov/AgendaCenter/Board-of-County-Commissioners-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://woodcountyohio.gov/AgendaCenter/Planning-Commission-6"
+    }
+   ],
    "boards_tracked": [
-    "planning_board"
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
    ],
-   "boards_found": [],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
    "boards_missing": [
-    "planning_board"
+    "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://woodcountyohio.gov/AgendaCenter/Planning-Commission-6",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://woodcountyohio.gov/AgendaCenter/Board-of-County-Commissioners-3",
+     "n_recent": 34,
+     "latest": "2026-12-10"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 1,
-   "discovered_at": "2026-11-02T19:20:16+00:00",
-   "attribute_townships": true,
-   "attribute_known_only": true
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T04:44:04+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
+   "attribute_known_only": true,
+   "attribute_townships": true
   },
   {
    "town": "Wyandot County",

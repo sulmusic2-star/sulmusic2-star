@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 318,
- "automated": 119,
+ "automated": 120,
  "towns": [
   {
    "town": "Bedford Township",
@@ -18383,37 +18383,74 @@
    "state": "MI",
    "county": "Lenawee",
    "kind": "township",
+   "fips": null,
    "website": "https://raisinchartertownship.com/",
-   "website_source": "web search 2026-11-02 (the search digest names the official site)",
-   "no_website_note": null,
-   "pop_2020": 7900,
+   "website_source": "web search 2026-11-02 (the search digest names the official site), read by the gap fill gapfill-1",
    "selection_group": "se_michigan",
    "selection_reason": "southeast Michigan township, Lenawee County (data-center and solar fights; county route MCL 125.3307)",
-   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "selection_source_url": "https://en.wikipedia.org/wiki/Raisin_Charter_Township,_Michigan",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://raisinchartertownship.com/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "township\\s+board|board\\s+of\\s+trustees|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Township Board",
+     "board_key": "select_board",
+     "url": "https://raisinchartertownship.com/minutes-and-agendas",
+     "platform": "agenda_page",
+     "board_pattern": "township\\s+board|board\\s+of\\s+trustees|\\btrustees\\b|city\\s+council|city\\s+commission|village\\s+council|\\bTB\\b|\\bBOT\\b|board\\s+of\\s+(?:county\\s+)?commissioners|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bregular\\s+board|\\bboard\\s+agenda|^\\s*TB\\b",
+     "board_exclude": "library\\s+board|parks?\\s+(?:and|&)\\s+rec|recreation\\s+(?:board|commission)|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|board\\s+of\\s+review|school\\s+board|committee|planning\\s+commission|planning\\s+board|\\bPC\\b|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|board\\s+of\\s+(?:zoning\\s+)?appeals|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
     "zoning_board_of_appeals"
    ],
-   "boards_found": [],
-   "boards_missing": [
-    "select_board",
+   "boards_found": [
     "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
     "zoning_board_of_appeals"
    ],
-   "board_evidence": {},
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://raisinchartertownship.com/planning-commission",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Township Board",
+     "source": "agenda_page",
+     "url": "https://raisinchartertownship.com/minutes-and-agendas",
+     "n_recent": 7,
+     "latest": "2026-12-14"
+    }
+   },
    "board_stale": {},
    "vendors": {},
    "robots_blocked": [],
-   "notes": [],
-   "pages_fetched": 0,
-   "discovered_at": "2026-11-02T19:20:30+00:00",
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T04:57:43+00:00",
+   "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
+   "selection_source_url": "https://en.wikipedia.org/wiki/Raisin_Charter_Township,_Michigan",
+   "pop_2020": 7900,
    "coverage": "via_county",
    "coverage_county_body": "Lenawee County Planning Commission",
    "coverage_note": "Zoning changes reach us through the Lenawee County Planning Commission; project permits may not."

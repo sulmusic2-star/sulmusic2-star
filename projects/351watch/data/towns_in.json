@@ -10,8 +10,8 @@
   "Board of Zoning Appeals / Board of Appeals": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 21,
- "automated": 21,
+ "count": 22,
+ "automated": 22,
  "towns": [
   {
    "town": "Cass County",
@@ -1428,6 +1428,62 @@
    "platforms": [
     "agenda_page"
    ]
+  },
+  {
+   "town": "Posey County",
+   "state": "IN",
+   "county": "Posey",
+   "kind": "county",
+   "fips": null,
+   "website": "https://poseycountyin.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Area Plan Commission",
+     "board_key": "planning_board",
+     "url": "https://www.poseycountyin.gov/county-offices/area-plan-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|town\\s+council|city\\s+council|common\\s+council|board\\s+of\\s+zoning\\s+appeals|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Area Plan Commission",
+     "source": "agenda_page",
+     "url": "https://www.poseycountyin.gov/county-offices/area-plan-commission/",
+     "n_recent": 4,
+     "latest": "2026-11-30"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T05:22:35+00:00"
   }
  ]
 }

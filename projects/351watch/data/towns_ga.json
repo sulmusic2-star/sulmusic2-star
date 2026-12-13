@@ -10,8 +10,8 @@
   "Board of Zoning Appeals / Board of Appeals": "zoning_board_of_appeals"
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
- "count": 40,
- "automated": 40,
+ "count": 42,
+ "automated": 42,
  "towns": [
   {
    "town": "Bacon County",
@@ -2445,6 +2445,119 @@
    "platforms": [
     "agenda_page"
    ]
+  },
+  {
+   "town": "Ben Hill County",
+   "state": "GA",
+   "county": "Ben Hill",
+   "kind": "county",
+   "fips": null,
+   "website": "https://benhillcounty-ga.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioner Meetings",
+     "board_key": "select_board",
+     "url": "https://www.benhillcounty-ga.gov/county-commissioner-meetings/",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioner Meetings",
+     "source": "agenda_page",
+     "url": "https://www.benhillcounty-ga.gov/county-commissioner-meetings/",
+     "n_recent": 5,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T05:06:33+00:00"
+  },
+  {
+   "town": "Miller County",
+   "state": "GA",
+   "county": "Miller",
+   "kind": "county",
+   "fips": null,
+   "website": "https://millercountyga.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the gap fill gapfill-1",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the .gov gap fill (gapfill-1)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://meetings.millercountyga.gov/agendas",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commission|\\bcommissioners\\b|\\bBOC\\b|sole\\s+commissioner|city\\s+council|mayor\\s+(?:and|&)\\s+council|\\bregular\\s+(?:business\\s+)?meeting|\\bwork\\s+session|\\bvoting\\s+session",
+     "board_exclude": "board\\s+of\\s+(?:education|elections?|health|assessors|tax\\s+assessors)|school\\s+board|development\\s+authority|water\\s+(?:and\\s+sewer\\s+)?authority|library\\s+board|hospital\\s+authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+(?:&|and)\\s+zoning|\\bP\\s*&\\s*Z\\b|planning\\s+board|zoning\\s+board\\s+of\\s+appeals|board\\s+of\\s+zoning\\s+appeals|\\bZBA\\b|\\bBZA\\b|zoning\\s+appeals|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://meetings.millercountyga.gov/agendas",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the gap fill (gapfill-1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T05:08:58+00:00"
   }
  ]
 }
