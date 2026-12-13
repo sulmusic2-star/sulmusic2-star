@@ -1,0 +1,452 @@
+{
+ "_about": "Agenda Ahead New Mexico rows: county bodies and municipalities read cleanly by the all-states reader (run allstates-2026-12, batch 3). Same row shape as towns_pa.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-12T09:00:00+00:00",
+ "state": "NM",
+ "promotion_note": "Added 2026-12-12 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of County Commissioners / City Council": "select_board",
+  "Planning Commission": "planning_board",
+  "Board of Adjustment": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "left_out": {
+  "Chaves County": "the only agenda found was from October 12",
+  "Hidalgo County": "one agenda on a general documents page"
+ },
+ "count": 7,
+ "automated": 7,
+ "towns": [
+  {
+   "town": "Harding County",
+   "state": "NM",
+   "county": "Harding",
+   "kind": "county",
+   "fips": "35021",
+   "website": "https://www.hardingcounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.hardingcounty.org/government/commissioners/agendas.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|county\\s+development\\s+review|\\bCDRC\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.hardingcounty.org/government/commissioners/agendas.php",
+     "n_recent": 3,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:39:41+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Mora County",
+   "state": "NM",
+   "county": "Mora",
+   "kind": "county",
+   "fips": "35033",
+   "website": "https://www.countyofmora.com",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commission",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.countyofmora.com/AgendaCenter/County-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commission",
+     "source": "civicplus",
+     "url": "https://www.countyofmora.com/AgendaCenter/County-Commission-2",
+     "n_recent": 5,
+     "latest": "2026-09-29"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:40:41+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Rio Arriba County",
+   "state": "NM",
+   "county": "Rio Arriba",
+   "kind": "county",
+   "fips": "35039",
+   "website": "https://www.rio-arriba.org/Home",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning",
+     "board_key": "planning_board",
+     "url": "https://www.rio-arriba.org/Departments/Departments-Divisions/Planning-and-Zoning",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning",
+     "source": "agenda_page",
+     "url": "https://www.rio-arriba.org/Departments/Departments-Divisions/Planning-and-Zoning",
+     "n_recent": 1,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl.",
+    "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-12T12:40:11+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Roosevelt County",
+   "state": "NM",
+   "county": "Roosevelt",
+   "kind": "county",
+   "fips": "35041",
+   "website": "https://www.rooseveltcounty.com/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.rooseveltcounty.com/AgendaCenter/Board-of-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.rooseveltcounty.com/AgendaCenter/Board-of-Commissioners-2",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:40:59+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Santa Fe County",
+   "state": "NM",
+   "county": "Santa Fe",
+   "kind": "county",
+   "fips": "35049",
+   "website": "https://www.santafecountynm.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.santafecountynm.gov/committees/board-of-county-commissioners-bcc",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+development\\s+review|\\bCDRC\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.santafecountynm.gov/committees/cpc",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.santafecountynm.gov/committees/cpc",
+     "n_recent": 3,
+     "latest": "2026-11-19"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.santafecountynm.gov/committees/board-of-county-commissioners-bcc",
+     "n_recent": 28,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:40:31+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Torrance County",
+   "state": "NM",
+   "county": "Torrance",
+   "kind": "county",
+   "fips": "35057",
+   "website": "http://www.torrancecountynm.org",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commission",
+     "board_key": "select_board",
+     "url": "https://www.torrancecountynm.org/departments/county-commission",
+     "platform": "agenda_page",
+     "board_exclude": "county\\s+development\\s+review|\\bCDRC\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.torrancecountynm.org/departments/planning-zoning",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "agenda_page",
+     "url": "https://www.torrancecountynm.org/departments/planning-zoning",
+     "n_recent": 4,
+     "latest": "2026-11-04"
+    },
+    "select_board": {
+     "board": "County Commission",
+     "source": "agenda_page",
+     "url": "https://www.torrancecountynm.org/departments/county-commission",
+     "n_recent": 13,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:40:58+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "City of Santa Fe",
+   "state": "NM",
+   "county": null,
+   "kind": "city",
+   "fips": "3570500",
+   "website": "https://santafenm.gov/",
+   "website_source": "found by the all-states reader (the site must name the place)",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the all-states reader (New Mexico, batch 3)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://santafenm.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://santafenm.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://santafenm.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicclerk",
+     "url": "https://santafenm.portal.civicclerk.com",
+     "n_recent": 2,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-12: read cleanly by the all-states reader (run allstates-2026-12, batch 3); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-12T12:41:31+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "santafenm"
+  }
+ ]
+}

@@ -1,0 +1,821 @@
+{
+ "_about": "Agenda Ahead Pennsylvania rows: county boards read cleanly by the all-states reader (run allstates-2026-12, batch 1, counties only). Same row shape as towns_mi.json. Places the reader could not read are not listed yet.",
+ "generated": "2026-12-11T23:40:00+00:00",
+ "state": "PA",
+ "promotion_note": "Added 2026-12-11 to the production daily run (Timothy said yes to adding places that read cleanly).",
+ "boards_tracked": 3,
+ "board_key_mapping": {
+  "Board of Commissioners / County Council": "select_board",
+  "Planning Commission": "planning_board",
+  "Zoning Hearing Board": "zoning_board_of_appeals"
+ },
+ "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
+ "count": 13,
+ "automated": 13,
+ "towns": [
+  {
+   "town": "Beaver County",
+   "state": "PA",
+   "county": "Beaver",
+   "kind": "county",
+   "website": "https://www.beavercountypa.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://beavercountypa.gov/departments/board-of-commissioners/agendas",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+agency|\\bPC\\b|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.beavercountypa.gov/departments/planning-commission/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.beavercountypa.gov/departments/planning-commission/planning-commission",
+     "n_recent": 1,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://beavercountypa.gov/departments/board-of-commissioners/agendas",
+     "n_recent": 29,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:30:07+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Bradford County",
+   "state": "PA",
+   "county": "Bradford",
+   "kind": "county",
+   "website": "https://www.bradfordcountypa.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.bradfordcountypa.gov/AgendaCenter/Planning-Commission-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.bradfordcountypa.gov/AgendaCenter/Planning-Commission-3",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:30:55+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Bucks County",
+   "state": "PA",
+   "county": "Bucks",
+   "kind": "county",
+   "website": "https://www.buckscounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "url": "https://buckscopa.portal.civicclerk.com"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://buckscopa.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicclerk",
+     "url": "https://buckscopa.portal.civicclerk.com",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicclerk",
+     "url": "https://buckscopa.portal.civicclerk.com",
+     "n_recent": 8,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:33:02+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "buckscopa"
+  },
+  {
+   "town": "Chester County",
+   "state": "PA",
+   "county": "Chester",
+   "kind": "county",
+   "website": "https://www.chesco.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "url": "https://chestercopa.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicclerk",
+     "url": "https://chestercopa.portal.civicclerk.com",
+     "n_recent": 7,
+     "latest": "2026-11-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:20+00:00",
+   "platforms": [
+    "civicclerk"
+   ],
+   "tenant": "chestercopa"
+  },
+  {
+   "town": "Delaware County",
+   "state": "PA",
+   "county": "Delaware",
+   "kind": "county",
+   "website": "http://www.co.delaware.pa.us",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://delawarecopa.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Council",
+     "source": "civicclerk",
+     "url": "https://delawarecopa.portal.civicclerk.com",
+     "n_recent": 16,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:04+00:00",
+   "tenant": "delawarecopa"
+  },
+  {
+   "town": "Erie County",
+   "state": "PA",
+   "county": "Erie",
+   "kind": "county",
+   "website": "https://eriecountypa.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicclerk",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "url": "https://eriecopa.portal.civicclerk.com"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+     "n_recent": 3,
+     "latest": "2026-10-08"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "civicclerk",
+     "url": "https://eriecopa.portal.civicclerk.com",
+     "n_recent": 11,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:08+00:00",
+   "platforms": [
+    "civicclerk",
+    "agenda_page"
+   ],
+   "tenant": "eriecopa"
+  },
+  {
+   "town": "Fulton County",
+   "state": "PA",
+   "county": "Fulton",
+   "kind": "county",
+   "website": "https://www.co.fulton.pa.us/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.co.fulton.pa.us/commissioner-minutes-agendas.php",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|county\\s+council|board\\s+of\\s+supervisors|\\bsupervisors\\b|borough\\s+council|city\\s+council|\\bBOC\\b|\\bBOS\\b|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "prison\\s+board|retirement\\s+board|board\\s+of\\s+elections?|election\\s+board|salary\\s+board|school\\s+board|board\\s+of\\s+(?:assessment|health)|assessment\\s+appeals|library\\s+board|conservation\\s+district|authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+agency|\\bPC\\b|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.co.fulton.pa.us/commissioner-minutes-agendas.php",
+     "n_recent": 18,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:27+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Huntingdon County",
+   "state": "PA",
+   "county": "Huntingdon",
+   "kind": "county",
+   "website": "https://www.huntingdoncountypa.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.huntingdoncountypa.gov/departments/planning-and-development/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.huntingdoncountypa.gov/departments/planning-and-development/planning-commission",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:17+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Jefferson County",
+   "state": "PA",
+   "county": "Jefferson",
+   "kind": "county",
+   "website": "http://www.jeffersoncountypa.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.jeffersoncountypa.gov/departments/department-of-development/planning/",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.jeffersoncountypa.gov/departments/department-of-development/planning/",
+     "n_recent": 2,
+     "latest": "2026-11-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl.",
+    "2026-12-11: select_board listing left out: the listing found is a single jail board meeting post, not the commissioners' agendas."
+   ],
+   "discovered_at": "2026-12-11T19:31:32+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Lawrence County",
+   "state": "PA",
+   "county": "Lawrence",
+   "kind": "county",
+   "website": "https://lawrencecountypa.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://lawrencecountypa.gov/departments/planning-community-development/planning-commission",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "url": "https://lawrencecountypa.gov/departments/commissioners/meeting-archives",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|\\bcommissioners\\b|county\\s+council|board\\s+of\\s+supervisors|\\bsupervisors\\b|borough\\s+council|city\\s+council|\\bBOC\\b|\\bBOS\\b|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "prison\\s+board|retirement\\s+board|board\\s+of\\s+elections?|election\\s+board|salary\\s+board|school\\s+board|board\\s+of\\s+(?:assessment|health)|assessment\\s+appeals|library\\s+board|conservation\\s+district|authority|committee|parks?\\s+(?:and|&)\\s+rec|planning\\s+commission|planning\\s+agency|\\bPC\\b|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://lawrencecountypa.gov/departments/planning-community-development/planning-commission",
+     "n_recent": 2,
+     "latest": "2026-11-12"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "agenda_page",
+     "url": "https://lawrencecountypa.gov/departments/commissioners/meeting-archives",
+     "n_recent": 5,
+     "latest": "2026-10-13"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:41+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Luzerne County",
+   "state": "PA",
+   "county": "Luzerne",
+   "kind": "county",
+   "website": "https://www.luzernecounty.org/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "civicplus",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.luzernecounty.org/AgendaCenter/County-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.luzernecounty.org/AgendaCenter/Planning-Commission-3"
+    },
+    {
+     "board": "Zoning Hearing Board",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "4",
+     "url": "https://www.luzernecounty.org/AgendaCenter/Zoning-Hearing-Board-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.luzernecounty.org/AgendaCenter/Planning-Commission-3",
+     "n_recent": 6,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "County Council",
+     "source": "civicplus",
+     "url": "https://www.luzernecounty.org/AgendaCenter/County-Council-2",
+     "n_recent": 88,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Hearing Board",
+     "source": "civicplus",
+     "url": "https://www.luzernecounty.org/AgendaCenter/Zoning-Hearing-Board-4",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:32:31+00:00",
+   "platforms": [
+    "civicplus"
+   ]
+  },
+  {
+   "town": "Lycoming County",
+   "state": "PA",
+   "county": "Lycoming",
+   "kind": "county",
+   "website": "https://lycomingcountypa.gov",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Lycoming County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://lycomingcountypa.gov/government/departments/planning_community_development/planning_commission_board.php",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Zoning Hearing Board",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://lycomingcountypa.gov/government/departments/planning_community_development/zoning.php",
+     "platform": "agenda_page",
+     "board_pattern": "zoning\\s+hearing\\s+board|\\bZHB\\b|zoning\\s+board|board\\s+of\\s+(?:zoning\\s+)?appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|\\bUCC\\b|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|planning\\s+commission|planning\\s+agency|\\bPC\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Lycoming County Planning Commission",
+     "source": "agenda_page",
+     "url": "https://lycomingcountypa.gov/government/departments/planning_community_development/planning_commission_board.php",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Hearing Board",
+     "source": "agenda_page",
+     "url": "https://lycomingcountypa.gov/government/departments/planning_community_development/zoning.php",
+     "n_recent": 1,
+     "latest": "2026-11-18"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:31:55+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  },
+  {
+   "town": "Montour County",
+   "state": "PA",
+   "county": "Montour",
+   "kind": "county",
+   "website": "https://montourcounty.gov/",
+   "website_source": "October county census (all-states reader, run allstates-2026-12)",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read by the all-states reader (Pennsylvania, batch 1)",
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://montourcounty.gov/departments/planning-commission/meeting-agendas",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+council|board\\s+of\\s+supervisors|borough\\s+council|city\\s+council|zoning\\s+hearing\\s+board|\\bZHB\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Planning Commission",
+     "source": "agenda_page",
+     "url": "https://montourcounty.gov/departments/planning-commission/meeting-agendas",
+     "n_recent": 4,
+     "latest": "2026-11-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-11: read cleanly by the all-states reader (run allstates-2026-12, batch 1); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-11T19:32:10+00:00",
+   "platforms": [
+    "agenda_page"
+   ]
+  }
+ ]
+}

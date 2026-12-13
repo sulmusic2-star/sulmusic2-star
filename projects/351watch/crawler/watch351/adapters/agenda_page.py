@@ -160,6 +160,28 @@ def slug_date(url: str) -> date | None:
     return None
 
 
+_RANGE = re.compile(r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*(?:-|\u2013|\u2014|to|through)\s*"
+                    r"(?:([A-Za-z]{3,9})\.?\s+)?(\d{1,2}),?\s+(20\d\d)\b", re.I)
+
+
+def range_start(text: str) -> date | None:
+    """First day of a date range written as a link ("December 10 - December 31, 2026", "Dec 28 - Jan 18, 2027"),
+    for listing option `range_start`: a long-range agenda covering several meetings is dated by its first week,
+    not by the end of the range. A range that crosses New Year starts in the year before."""
+    m = _RANGE.search(text or "")
+    if not m:
+        return None
+    m1 = MONTHS.get(m.group(1)[:3].lower())
+    m2 = MONTHS.get(m.group(3)[:3].lower()) if m.group(3) else m1
+    if not m1 or not m2:
+        return None
+    year = int(m.group(5)) - (1 if m1 > m2 else 0)
+    try:
+        return date(year, m1, int(m.group(2)))
+    except ValueError:
+        return None
+
+
 _MONTH_YEAR = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?[\s_\-]+"
                          r"(?:[A-Za-z]+[\s_\-]+){0,2}?(20\d\d)\b", re.I)
 
@@ -462,7 +484,7 @@ class AgendaPageAdapter(Adapter):
             if board_ex and board_ex.search(f"{text} {fwords} {row if len(row) <= 250 else ''}"):
                 continue
             raw_name = unquote(urlsplit(abs_url).path.rstrip("/").rsplit("/", 1)[-1])   # "Agenda_5_20_26.pdf"
-            when = date_hint or (first_date(text) or first_date(fname) or first_date(raw_name)
+            when = date_hint or (listing.get("range_start") and range_start(text)) or (first_date(text) or first_date(fname) or first_date(raw_name)
                                  or first_date(fwords) or compact_date(fname)
                                  or (first_date(row) if len(row) <= 400 else None) or first_date(head))
             if when is None:

@@ -3381,27 +3381,35 @@
     "drupal"
    ],
    "platforms": [
-    "legistar"
+    "agenda_page"
    ],
-   "platform": "legistar",
+   "platform": "agenda_page",
    "warrants_found": false,
-   "client": "boston",
    "status": "automated",
    "reason_code": null,
    "reason": null,
    "automated": true,
    "listings": [
     {
-     "board": "City Council",
-     "board_key": "select_board",
-     "url": "https://boston.legistar.com/Calendar.aspx",
-     "client": "boston"
-    },
-    {
      "board": "Zoning Board of Appeal",
      "board_key": "zoning_board_of_appeals",
-     "url": "https://boston.legistar.com/Calendar.aspx",
-     "client": "boston"
+     "platform": "agenda_page",
+     "url": "https://www.boston.gov/public-notices",
+     "board_pattern": "zoning board of appeal",
+     "doc_href_extra": "/public-notices/\\d+",
+     "unlabeled": true,
+     "follow": false
+    },
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "platform": "agenda_page",
+     "url": "https://www.boston.gov/public-notices",
+     "board_pattern": "city council",
+     "board_exclude": "school|sub-?committee",
+     "doc_href_extra": "/public-notices/\\d+",
+     "unlabeled": true,
+     "follow": false
     }
    ],
    "boards_found": [
@@ -3438,11 +3446,14 @@
       "https://boston.legistar.com/DepartmentDetail.aspx?ID=44794&amp;GUID=AC0883A6-D193-46BC-9FBF-55DA664FCA32&amp;Mode=MainBody"
      ],
      "client": "boston",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Switched to own site: boston.gov public notices (official meeting and hearing postings)."
+   ],
    "pages_fetched": 7,
    "discovered_at": "2026-10-10T17:33:35+00:00"
   },
@@ -27143,10 +27154,9 @@
     "drupal"
    ],
    "platforms": [
-    "legistar",
     "generic"
    ],
-   "platform": "legistar",
+   "platform": "generic",
    "warrants_found": false,
    "secondary_listings": [
     {
@@ -27168,7 +27178,6 @@
      "conservation_commission"
     ]
    },
-   "client": "somervillema",
    "status": "automated",
    "reason_code": null,
    "reason": null,
@@ -27177,8 +27186,35 @@
     {
      "board": "City Council",
      "board_key": "select_board",
-     "url": "https://somervillema.legistar.com/Calendar.aspx",
-     "client": "somervillema"
+     "platform": "generic",
+     "url": "https://www.somervillema.gov/meetingdocs",
+     "link_pattern": "agenda|notice|posting",
+     "board_pattern": "city council",
+     "board_exclude": "school|sub-?committee|school committee",
+     "context": "block",
+     "date_only_docs": true
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "platform": "generic",
+     "url": "https://www.somervillema.gov/meetingdocs",
+     "link_pattern": "agenda|notice|posting",
+     "board_pattern": "planning board",
+     "board_exclude": "school|sub-?committee|zoning",
+     "context": "block",
+     "date_only_docs": true
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "platform": "generic",
+     "url": "https://www.somervillema.gov/meetingdocs",
+     "link_pattern": "agenda|notice|posting",
+     "board_pattern": "zoning board",
+     "board_exclude": "school|sub-?committee|planning board",
+     "context": "block",
+     "date_only_docs": true
     }
    ],
    "boards_found": [
@@ -27229,11 +27265,14 @@
       "https://somervillema.legistar.com/"
      ],
      "client": "somervillema",
-     "status": "supported"
+     "status": "vendor_blocked",
+     "detail": "webapi.legistar.com answers HTTP 403"
     }
    },
    "robots_blocked": [],
-   "notes": [],
+   "notes": [
+    "2026-12-11: Legistar web API answers HTTP 403 since Dec 7 (Somerville and Baltimore City since Dec 11); treated as a deliberate block. Switched to own site: somervillema.gov/meetingdocs (same page already read for the Conservation Commission)."
+   ],
    "pages_fetched": 7,
    "discovered_at": "2026-10-10T18:33:25+00:00"
   },

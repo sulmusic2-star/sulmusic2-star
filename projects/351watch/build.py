@@ -68,6 +68,15 @@ STATE_NAMES = {
     "MA": "Massachusetts", "NY": "New York", "RI": "Rhode Island", "CT": "Connecticut", "NH": "New Hampshire",
     "VT": "Vermont", "ME": "Maine", "NJ": "New Jersey", "PA": "Pennsylvania",
     "VA": "Virginia", "MD": "Maryland", "MI": "Michigan", "OH": "Ohio",
+    "GA": "Georgia", "NC": "North Carolina", "IN": "Indiana", "TX": "Texas",
+    "IL": "Illinois", "WI": "Wisconsin", "UT": "Utah", "CA": "California",
+    "FL": "Florida", "MN": "Minnesota", "AZ": "Arizona", "IA": "Iowa", "KY": "Kentucky",
+    "NV": "Nevada", "NM": "New Mexico", "OR": "Oregon", "WA": "Washington", "CO": "Colorado", "SC": "South Carolina", "LA": "Louisiana",
+    "OK": "Oklahoma", "TN": "Tennessee",
+    "MO": "Missouri", "NE": "Nebraska", "KS": "Kansas",
+    "MT": "Montana", "AL": "Alabama", "ID": "Idaho", "AR": "Arkansas", "WV": "West Virginia",
+    "MS": "Mississippi", "DE": "Delaware", "ND": "North Dakota", "WY": "Wyoming",
+    "SD": "South Dakota", "HI": "Hawaii",
 }
 
 STATUS_GROUPS = {
@@ -263,6 +272,7 @@ PLACES = {}  # "VA:Loudoun County": the place's row (kind, county, coverage, zon
 # where the kind is unknown and the kind's own noun where a row is known; a county is "Loudoun County", a
 # township "Pittsfield Township", a chartered place "the City of Manassas".
 KIND_NOUN = {"county": "county", "city": "city", "town": "town", "township": "township", "village": "village",
+             "borough": "borough",
              "municipality": "municipality"}
 # Maryland counties governed by a board of county commissioners; the others have a county council.
 MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Garrett", "Kent", "Queen Anne's",
@@ -270,7 +280,7 @@ MD_COMMISSIONERS = {"Allegany", "Calvert", "Caroline", "Carroll", "Charles", "Ga
 # Montgomery and Prince George's: the Planning Board recommends and the Council sits as the District Council.
 MD_DISTRICT_COUNCIL = {"Montgomery", "Prince George's", "Prince George’s"}
 # The states whose rows carry kinds beyond town and city; their shared wording is picked by kind.
-KIND_STATES = ("VA", "MD", "MI", "OH")
+KIND_STATES = ("VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "SD", "HI")
 COUNTY_BODY = re.compile(r"\b(?:County|Regional|Metropolitan)\b")
 
 
@@ -297,7 +307,7 @@ def place_paren(t):
 def the_place(t, cap=False):
     """"Loudoun County", "Pittsfield Township", "the City of Manassas", "Carver": the place inside a sentence."""
     name = place_name(t)
-    if re.match(r"^(?:City|Town|Village) of ", name) or re.search(r"\b(?:Commission|Board|Council|Authority)$", name):
+    if re.match(r"^(?:City|Town|Village|Borough) of ", name) or re.search(r"\b(?:Commission|Board|Council|Authority)$", name):
         return ("The " if cap else "the ") + name
     return name
 
@@ -305,7 +315,7 @@ def the_place(t, cap=False):
 def bare_name(t):
     """"Culpeper" for both Culpeper County and the Town of Culpeper; "Pittsfield" for Pittsfield Charter Township."""
     n = place_name(t)
-    n = re.sub(r"^(?:City|Town|Village) of ", "", n)
+    n = re.sub(r"^(?:City|Town|Village|Borough) of ", "", n)
     n = re.sub(r"\s+(?:Charter Township|Township|County|City)$", "", n)
     return n
 
@@ -349,6 +359,8 @@ def hall_phrase(t):
         return "City Hall"
     if kind == "village":
         return "the Village Hall"
+    if kind == "borough":
+        return "Borough Hall"
     return "Town Hall"
 
 
@@ -385,7 +397,94 @@ STATE_BOARD_NAMES = {
            "zoning_board_of_appeals": "Zoning Board of Appeals"},
     "OH": {"select_board": "Board of Trustees, council or County Commissioners",
            "planning_board": "Zoning Commission or Planning Commission", "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "GA": {"select_board": "Board of Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "NC": {"select_board": "Board of Commissioners or town council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "IN": {"select_board": "Board of Commissioners, County Council or town council", "planning_board": "Plan Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "PA": {"select_board": "Board of Commissioners, County Council or borough council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Zoning Hearing Board"},
+    "TX": {"select_board": "Commissioners Court or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
+    "IL": {"select_board": "County Board or village board", "planning_board": "Planning Commission or Plan Commission",
+           "zoning_board_of_appeals": "Zoning Board of Appeals"},
+    "WI": {"select_board": "County Board or city council", "planning_board": "Planning and Zoning Committee or Plan Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "UT": {"select_board": "County Commission, County Council or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "CA": {"select_board": "Board of Supervisors or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Zoning Administrator"},
+    "NJ": {"select_board": "Board of County Commissioners, township committee or council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
+    "FL": {"select_board": "Board of County Commissioners or city council",
+           "planning_board": "Planning and Zoning Board or Local Planning Agency", "zoning_board_of_appeals": "Board of Adjustment"},
+    "MN": {"select_board": "County Board of Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "AZ": {"select_board": "Board of Supervisors or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "IA": {"select_board": "Board of Supervisors or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "KY": {"select_board": "Fiscal Court or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "NV": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "NM": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "OR": {"select_board": "Board of Commissioners, County Court or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "WA": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Hearing Examiner or Board of Adjustment"},
+    "CO": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "SC": {"select_board": "County Council or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "LA": {"select_board": "Police Jury, Parish Council or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Adjustment"},
+    "CT": {"select_board": "Board of Selectmen, Town Council or city council",
+           "planning_board": "Planning and Zoning Commission", "zoning_board_of_appeals": "Zoning Board of Appeals"},
+    "NH": {"select_board": "Select Board, Town Council or city council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Zoning Board of Adjustment"},
+    "ME": {"select_board": "Select Board or Town Council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Board of Appeals"},
+    "OK": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "TN": {"select_board": "County Commission or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "MO": {"select_board": "County Commission or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "NE": {"select_board": "Board of Commissioners or County Board", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "KS": {"select_board": "Board of County Commissioners or County Commission", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "MT": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Board",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "AL": {"select_board": "County Commission or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Adjustment"},
+    "ID": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment or Hearing Examiner"},
+    "AR": {"select_board": "Quorum Court or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Adjustment"},
+    "WV": {"select_board": "County Commission or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Zoning Appeals"},
+    "MS": {"select_board": "Board of Supervisors or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "DE": {"select_board": "Levy Court, County Council or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "ND": {"select_board": "Board of County Commissioners or City Commission", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "WY": {"select_board": "Board of County Commissioners or city council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "VT": {"select_board": "Selectboard", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Development Review Board or Zoning Board of Adjustment"},
+    "SD": {"select_board": "Board of County Commissioners or County Commission", "planning_board": "Planning and Zoning Commission",
+           "zoning_board_of_appeals": "Board of Adjustment"},
+    "HI": {"select_board": "County Council", "planning_board": "Planning Commission",
+           "zoning_board_of_appeals": "Board of Variances and Appeals"},
 }
+
+# Pennsylvania's home-rule counties with an elected council in place of three commissioners.
+PA_COUNTY_COUNCIL = {"Allegheny", "Delaware", "Erie", "Lackawanna", "Lehigh", "Luzerne", "Northampton"}
 
 
 def board_for_place(key, t):
@@ -405,15 +504,200 @@ def board_for_place(key, t):
             return {"city": "City Council", "county": "Board of Commissioners"}.get(kind, "Township Board")
         if st == "OH":
             return {"city": "City Council", "village": "Village Council", "county": "Board of County Commissioners"}.get(kind, "Board of Trustees")
+        if st == "GA":
+            return {"county": "Board of Commissioners"}.get(kind, "City Council")
+        if st == "NC":
+            return {"county": "Board of Commissioners"}.get(kind, "Town Council")
+        if st == "IN":
+            return {"county": "Board of Commissioners", "city": "City Council"}.get(kind, "Town Council")
+        if st == "PA":
+            if kind == "county":
+                return "County Council" if (t.get("county") or "") in PA_COUNTY_COUNCIL else "Board of Commissioners"
+            return {"city": "City Council", "township": "Board of Supervisors"}.get(kind, "Borough Council")
+        if st == "TX":
+            return "Commissioners Court" if kind == "county" else "City Council"
+        if st == "IL":
+            return {"county": "County Board", "village": "Village Board"}.get(kind, "City Council")
+        if st == "WI":
+            return {"county": "County Board"}.get(kind, "City Council")
+        if st == "UT":
+            if kind == "county":
+                gov = [l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board"]
+                return "County Council" if any("Council" in b for b in gov) else "County Commission"
+            return "City Council"
+        if st == "CA":
+            return "Board of Supervisors" if kind == "county" else "City Council"
+        if st == "NJ":
+            if kind == "county":
+                return "Board of County Commissioners"
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if "Committee" in gov:
+                return "Township Committee"
+            return {"city": "City Council", "borough": "Borough Council", "township": "Township Council"}.get(kind, "Town Council")
+        if st == "FL":
+            return "Board of County Commissioners" if kind == "county" else "City Council"
+        if st == "MN":
+            return "County Board of Commissioners" if kind == "county" else "City Council"
+        if st in ("AZ", "IA"):
+            return "Board of Supervisors" if kind == "county" else "City Council"
+        if st == "KY":
+            return "Fiscal Court" if kind == "county" else "City Council"
+        if st in ("NV", "NM", "WA", "CO"):
+            return "Board of County Commissioners" if kind == "county" else "City Council"
+        if st == "SC":
+            return "County Council" if kind == "county" else "City Council"
+        if st == "LA":
+            if kind != "county":
+                return "City Council"
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            return "Police Jury" if "Police Jury" in gov else "Parish Council"
+        if st == "OR":
+            if kind != "county":
+                return "City Council"
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            return "County Court" if "County Court" in gov else "Board of Commissioners"
+        if st == "OK":
+            return "Board of County Commissioners" if kind == "county" else "City Council"
+        if st == "TN":
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if kind == "county":
+                return "Board of County Commissioners" if "Board of County Commissioners" in gov else "County Commission"
+            return "Town Council" if kind == "town" else "City Council"
+        if st == "VT":
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            return "Select Board" if "Select Board" in gov else "Selectboard"
+        if st in ("SD", "HI"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if st == "HI":
+                return "County Council"
+            if kind != "county":
+                return "City Council"
+            return "County Commission" if gov.strip() == "County Commission" else "Board of County Commissioners"
+        if st in ("MS", "DE", "ND", "WY"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if kind == "county":
+                if st == "MS":
+                    return "Board of Supervisors"
+                if st == "DE":
+                    return "Levy Court" if "Levy Court" in gov else "County Council"
+                if st == "ND" and gov.strip() == "County Commission":
+                    return "County Commission"
+                return "Board of County Commissioners"
+            if st == "ND":
+                return "Board of City Commissioners" if "Board of City Commissioners" in gov else "City Commission"
+            return "City Council"
+        if st in ("MT", "AL", "ID", "AR", "WV"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if kind != "county":
+                return "Board of Directors" if "Board of Directors" in gov else "City Council"
+            return {"MT": "County Commission" if gov.strip() == "County Commission" else "Board of County Commissioners",
+                    "AL": "County Commission", "ID": "Board of County Commissioners",
+                    "AR": "Quorum Court", "WV": "County Commission"}[st]
+        if st == "MO":
+            return "County Commission" if kind == "county" else "City Council"
+        if st in ("NE", "KS"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            if st == "NE":
+                return "County Board" if "County Board" in gov else "Board of Commissioners"
+            if kind != "county":
+                return "City Council"
+            return "Board of County Commissioners" if "Board of County Commissioners" in gov else "County Commission"
+        if st in ("CT", "NH", "ME"):
+            gov = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "select_board")
+            for name in ("Board of Mayor and Aldermen", "City Council", "Town Council", "Board of Selectmen", "Select Board"):
+                if name in gov:
+                    return name
+            return "City Council" if kind == "city" else ("Board of Selectmen" if st == "CT" else "Select Board")
     if key == "planning_board":
         if st == "MD" and kind == "county" and (t.get("county") or "") in MD_DISTRICT_COUNCIL:
             return "Planning Board"
         if st == "OH":
             return "Zoning Commission" if kind == "township" else "Planning Commission"
+        if st in ("NC", "NJ"):
+            return "Planning Board"
+        if st == "FL":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning Commission" if "Commission" in pl else "Planning and Zoning Board"
+        if st in ("AZ", "IA"):
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            if st == "IA" and kind == "county" and pl.startswith("Zoning Commission"):
+                return "Zoning Commission"
+            return "Planning Commission" if pl == "Planning Commission" else "Planning and Zoning Commission"
+        if st == "IN":
+            return "Plan Commission"
+        if st in ("NM", "LA"):
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
+        if st == "TX":
+            return "Planning and Zoning Commission"
+        if st in ("NH", "ME"):
+            return "Planning Board"
+        if st == "TN":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Regional Planning Commission" if "Regional" in pl else "Planning Commission"
+        if st == "SD":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
+        if st in ("ND", "WY"):
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
+        if st in ("MT", "AR", "ID"):
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            if "Land Use Board" in pl:
+                return "Consolidated Land Use Board"
+            if st == "MT" or "Planning Board" in pl:
+                return "Planning Board"
+            if st == "ID" and "Zoning" in pl:
+                return "Planning and Zoning Commission"
+            return "Planning Commission"
+        if st == "MO":
+            pl = " ".join(l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board")
+            if "Plan Commission" in pl:
+                return "Plan Commission"
+            return "Planning and Zoning Commission" if "Zoning" in pl else "Planning Commission"
+        if st == "CT":
+            pl = [l.get("board") or "" for l in (t.get("listings") or []) if l.get("board_key") == "planning_board"]
+            if len(pl) > 1:
+                return "Planning Commission and Zoning Commission"
+            return "Planning and Zoning Commission" if any("Zoning" in b for b in pl) else "Planning Commission"
+        if st == "WI":
+            return "Planning and Zoning Committee" if kind == "county" else "Plan Commission"
         return "Planning Commission"
     if key == "zoning_board_of_appeals":
+        if st == "FL" and any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
+                               if l.get("board_key") == key):
+            return "Hearing Examiner"
+        if st == "WA" and any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
+                               if l.get("board_key") == key):
+            return "Hearing Examiner"
         return {"VA": "Board of Zoning Appeals", "MD": "Board of Appeals", "MI": "Zoning Board of Appeals",
-                "OH": "Board of Zoning Appeals"}[st]
+                "OH": "Board of Zoning Appeals", "GA": "Board of Zoning Appeals",
+                "NC": "Board of Adjustment", "IN": "Board of Zoning Appeals", "PA": "Zoning Hearing Board",
+                "TX": "Zoning Board of Adjustment", "IL": "Zoning Board of Appeals", "WI": "Board of Adjustment",
+                "UT": "Board of Adjustment", "CA": "Zoning Administrator", "NJ": "Zoning Board of Adjustment",
+                "FL": "Board of Adjustment", "MN": "Board of Adjustment", "AZ": "Board of Adjustment",
+                "IA": "Board of Adjustment", "KY": "Board of Adjustment", "NV": "Board of Adjustment",
+                "NM": "Board of Adjustment", "OR": "Board of Adjustment", "WA": "Board of Adjustment",
+                "CO": "Board of Adjustment", "SC": "Board of Zoning Appeals",
+                "LA": "Board of Zoning Adjustment", "CT": "Zoning Board of Appeals",
+                "NH": "Zoning Board of Adjustment", "OK": "Board of Adjustment",
+                "NE": "Board of Adjustment", "KS": "Board of Zoning Appeals",
+                "AL": "Board of Zoning Adjustment", "AR": "Board of Zoning Adjustment", "WV": "Board of Zoning Appeals",
+                "MS": "Board of Adjustment", "DE": "Board of Adjustment", "ND": "Board of Adjustment", "WY": "Board of Adjustment",
+                "SD": "Board of Adjustment", "HI": "Board of Variances and Appeals",
+                "VT": next((n for n in ("Development Review Board", "Zoning Board of Adjustment", "Board of Adjustment")
+                            if any(n in (l.get("board") or "") for l in (t.get("listings") or []) if l.get("board_key") == key)),
+                           "Development Review Board"),
+                "MT": ("Zoning Board of Adjustment" if any("Zoning Board of Adjustment" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                       if l.get("board_key") == key) else "Board of Adjustment"),
+                "ID": ("Hearing Examiner" if any("Hearing Examiner" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                 if l.get("board_key") == key) else "Board of Adjustment"),
+                "MO": ("Board of Zoning Adjustment" if any("Zoning Adjustment" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                       if l.get("board_key") == key) else "Board of Adjustment"),
+                "TN": ("Board of Adjustment" if any("Board of Adjustment" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                    if l.get("board_key") == key) else "Board of Zoning Appeals"),
+                "ME": ("Zoning Board of Appeals" if any("Zoning" in (l.get("board") or "") for l in (t.get("listings") or [])
+                                                        if l.get("board_key") == key) else "Board of Appeals")}[st]
     return ""
 
 
@@ -992,7 +1276,7 @@ NAV = [  # the menu under the header
     ("/teams", "For teams"),
 ]
 # The states in the order the site names them: the first three, then the Nov 2026 wave.
-STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH"]
+STATE_ORDER = ["MA", "NY", "RI", "VA", "MD", "MI", "OH", "GA", "NC", "IN", "PA", "TX", "IL", "WI", "UT", "CA", "NJ", "FL", "MN", "AZ", "IA", "KY", "NV", "NM", "OR", "WA", "CO", "SC", "LA", "CT", "NH", "ME", "OK", "TN", "MO", "NE", "KS", "MT", "AL", "ID", "AR", "WV", "MS", "DE", "ND", "WY", "VT", "SD", "HI"]
 # The favicon: a black square with a white A. site/favicon.ico and site/apple-touch-icon.png draw the same
 # (tools/icons.py), and tools/og_image.py uses the same type and colours for the share image.
 # The mark: three agenda lines and an amber arrow (ahead), on the brand teal. site/favicon.ico and
