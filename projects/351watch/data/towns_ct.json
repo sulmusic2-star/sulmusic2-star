@@ -161,15 +161,84 @@
    "town": "Bloomfield",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 21535,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://bloomfieldct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Plan & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "18",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Plan-Zoning-Commission-18"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Town-Council-2"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "22",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-22"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Plan & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Plan-Zoning-Commission-18",
+     "n_recent": 8,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Town-Council-2",
+     "n_recent": 15,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://bloomfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-22",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:02:23+00:00",
+   "pop_2020": 21535,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -263,15 +332,72 @@
    "town": "Bozrah",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 2429,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://bozrahct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://townofbozrah.org/AgendaCenter/Planning-Zoning-Commission-10"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://townofbozrah.org/AgendaCenter/Zoning-Board-of-Appeals-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://townofbozrah.org/AgendaCenter/Planning-Zoning-Commission-10",
+     "n_recent": 4,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://townofbozrah.org/AgendaCenter/Zoning-Board-of-Appeals-5",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:03:24+00:00",
+   "pop_2020": 2429,
+   "planning_region": "Southeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -293,15 +419,61 @@
    "town": "Bridgeport",
    "state": "CT",
    "county": "Fairfield",
-   "planning_region": "Greater Bridgeport",
    "kind": "city",
-   "pop_2020": 148654,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://www.bridgeportct.gov/",
+   "website_source": "usual government domain, checked: the homepage names the place and state, read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "zoning board appeals meeting minutes agendas and notices",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.bridgeportct.gov/government/boards-and-commissions/zoning-board-appeals/zoning-board-appeals-meeting-minutes-agendas-and-notices",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board",
+    "planning_board"
+   ],
+   "board_evidence": {
+    "zoning_board_of_appeals": {
+     "board": "zoning board appeals meeting minutes agendas and notices",
+     "source": "agenda_page",
+     "url": "https://www.bridgeportct.gov/government/boards-and-commissions/zoning-board-appeals/zoning-board-appeals-meeting-minutes-agendas-and-notices",
+     "n_recent": 3,
+     "latest": "2026-11-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T17:02:21+00:00",
+   "pop_2020": 148654,
+   "planning_region": "Greater Bridgeport",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -368,15 +540,84 @@
    "town": "Burlington",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Northwest Hills",
    "kind": "town",
-   "pop_2020": 9519,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://burlingtonct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://burlingtonct.gov/AgendaCenter/Board-of-Selectmen-3"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://burlingtonct.gov/AgendaCenter/Planning-Zoning-Commission-7"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "22",
+     "url": "https://burlingtonct.gov/AgendaCenter/Zoning-Board-of-Appeals-22"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://burlingtonct.gov/AgendaCenter/Planning-Zoning-Commission-7",
+     "n_recent": 7,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://burlingtonct.gov/AgendaCenter/Board-of-Selectmen-3",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://burlingtonct.gov/AgendaCenter/Zoning-Board-of-Appeals-22",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:03:11+00:00",
+   "pop_2020": 9519,
+   "planning_region": "Northwest Hills",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -882,45 +1123,258 @@
    "town": "Coventry",
    "state": "CT",
    "county": "Tolland",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 12235,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://coventry-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "20",
+     "url": "https://coventry-ct.gov/AgendaCenter/Town-Council-20"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "16",
+     "url": "https://coventry-ct.gov/AgendaCenter/Planning-Zoning-Commission-16"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "19",
+     "url": "https://coventry-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-19"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://coventry-ct.gov/AgendaCenter/Planning-Zoning-Commission-16",
+     "n_recent": 8,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://coventry-ct.gov/AgendaCenter/Town-Council-20",
+     "n_recent": 19,
+     "latest": "2026-12-28"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://coventry-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-19",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:03:53+00:00",
+   "pop_2020": 12235,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
    "town": "Cromwell",
    "state": "CT",
    "county": "Middlesex",
-   "planning_region": "Lower Connecticut River Valley",
    "kind": "town",
-   "pop_2020": 14225,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://cromwellct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "14",
+     "url": "https://cromwellct.gov/AgendaCenter/Planning-Zoning-Commission-14"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "20",
+     "url": "https://cromwellct.gov/AgendaCenter/Town-Council-20"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "23",
+     "url": "https://cromwellct.gov/AgendaCenter/Zoning-Board-of-Appeals-23"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://cromwellct.gov/AgendaCenter/Planning-Zoning-Commission-14",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://cromwellct.gov/AgendaCenter/Town-Council-20",
+     "n_recent": 12,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://cromwellct.gov/AgendaCenter/Zoning-Board-of-Appeals-23",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:03:49+00:00",
+   "pop_2020": 14225,
+   "planning_region": "Lower Connecticut River Valley",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
    "town": "Danbury",
    "state": "CT",
    "county": "Fairfield",
-   "planning_region": "Western Connecticut",
    "kind": "city",
-   "pop_2020": 86518,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://danbury-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "20",
+     "url": "https://danbury-ct.gov/AgendaCenter/City-Council-20"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "12",
+     "url": "https://danbury-ct.gov/AgendaCenter/Planning-Commission-12"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "13",
+     "url": "https://danbury-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-13"
+    },
+    {
+     "board": "Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "17",
+     "url": "https://danbury-ct.gov/AgendaCenter/Zoning-Commission-17"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://danbury-ct.gov/AgendaCenter/Planning-Commission-12",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://danbury-ct.gov/AgendaCenter/City-Council-20",
+     "n_recent": 15,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://danbury-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-13",
+     "n_recent": 7,
+     "latest": "2026-12-10"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:04:15+00:00",
+   "pop_2020": 86518,
+   "planning_region": "Western Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -1121,15 +1575,84 @@
    "town": "East Hampton",
    "state": "CT",
    "county": "Middlesex",
-   "planning_region": "Lower Connecticut River Valley",
    "kind": "town",
-   "pop_2020": 12717,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://easthamptonct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "24",
+     "url": "https://easthamptonct.gov/AgendaCenter/Planning-Zoning-Commission-24"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "15",
+     "url": "https://easthamptonct.gov/AgendaCenter/Town-Council-15"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://easthamptonct.gov/AgendaCenter/Zoning-Board-of-Appeals-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://easthamptonct.gov/AgendaCenter/Planning-Zoning-Commission-24",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://easthamptonct.gov/AgendaCenter/Town-Council-15",
+     "n_recent": 10,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://easthamptonct.gov/AgendaCenter/Zoning-Board-of-Appeals-6",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:04:44+00:00",
+   "pop_2020": 12717,
+   "planning_region": "Lower Connecticut River Valley",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -1151,15 +1674,84 @@
    "town": "East Haven",
    "state": "CT",
    "county": "New Haven",
-   "planning_region": "South Central",
    "kind": "town",
-   "pop_2020": 27923,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://easthaven-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "14",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-14"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "20",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Town-Council-20"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "22",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-22"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-14",
+     "n_recent": 4,
+     "latest": "2026-11-17"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Town-Council-20",
+     "n_recent": 5,
+     "latest": "2026-12-01"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://easthaven-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-22",
+     "n_recent": 8,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:05:07+00:00",
+   "pop_2020": 27923,
+   "planning_region": "South Central",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -1254,15 +1846,84 @@
    "town": "East Windsor",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 11190,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://eastwindsor-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "11",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Board-of-Selectmen-11"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "26",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Planning-Zoning-Commission-26"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "31",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-31"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Planning-Zoning-Commission-26",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Board-of-Selectmen-11",
+     "n_recent": 8,
+     "latest": "2026-12-03"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://eastwindsor-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-31",
+     "n_recent": 3,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:05:21+00:00",
+   "pop_2020": 11190,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -1532,15 +2193,72 @@
    "town": "Granby",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 10903,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://granby-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "10",
+     "url": "https://granby-ct.gov/AgendaCenter/Board-of-Selectmen-10"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "16",
+     "url": "https://granby-ct.gov/AgendaCenter/Planning-Zoning-Commission-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://granby-ct.gov/AgendaCenter/Planning-Zoning-Commission-16",
+     "n_recent": 17,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://granby-ct.gov/AgendaCenter/Board-of-Selectmen-10",
+     "n_recent": 9,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:06:05+00:00",
+   "pop_2020": 10903,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -2253,15 +2971,90 @@
    "town": "Mansfield",
    "state": "CT",
    "county": "Tolland",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 25892,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://mansfieldct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "35",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Planning-and-Zoning-Commission-35"
+    },
+    {
+     "board": "Planning and Zoning Commission: Regulatory Review",
+     "board_key": "planning_board",
+     "category_id": "196",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Planning-and-Zoning-Commission-Regulatory-Review-196"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Town-Council-4"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "51",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-51"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Planning-and-Zoning-Commission-35",
+     "n_recent": 17,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Town-Council-4",
+     "n_recent": 15,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.mansfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-51",
+     "n_recent": 6,
+     "latest": "2026-11-24"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:06:28+00:00",
+   "pop_2020": 25892,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -2396,15 +3189,84 @@
    "town": "Middletown",
    "state": "CT",
    "county": "Middlesex",
-   "planning_region": "Lower Connecticut River Valley",
    "kind": "city",
-   "pop_2020": 47717,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://middletownct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Common Council",
+     "board_key": "select_board",
+     "category_id": "14",
+     "url": "https://middletownct.gov/AgendaCenter/Common-Council-14"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "42",
+     "url": "https://middletownct.gov/AgendaCenter/Planning-Zoning-Commission-42"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "12",
+     "url": "https://middletownct.gov/AgendaCenter/Zoning-Board-of-Appeals-12"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://middletownct.gov/AgendaCenter/Planning-Zoning-Commission-42",
+     "n_recent": 7,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Common Council",
+     "source": "civicplus",
+     "url": "https://middletownct.gov/AgendaCenter/Common-Council-14",
+     "n_recent": 13,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://middletownct.gov/AgendaCenter/Zoning-Board-of-Appeals-12",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:06:39+00:00",
+   "pop_2020": 47717,
+   "planning_region": "Lower Connecticut River Valley",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -2665,15 +3527,84 @@
    "town": "Newington",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 30536,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://newingtonct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://newingtonct.gov/AgendaCenter/Town-Council-2"
+    },
+    {
+     "board": "Town Plan & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "27",
+     "url": "https://newingtonct.gov/AgendaCenter/Town-Plan-Zoning-Commission-27"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "29",
+     "url": "https://newingtonct.gov/AgendaCenter/Zoning-Board-of-Appeals-29"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Town Plan & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://newingtonct.gov/AgendaCenter/Town-Plan-Zoning-Commission-27",
+     "n_recent": 17,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://newingtonct.gov/AgendaCenter/Town-Council-2",
+     "n_recent": 15,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://newingtonct.gov/AgendaCenter/Zoning-Board-of-Appeals-29",
+     "n_recent": 6,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:07:55+00:00",
+   "pop_2020": 30536,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -2782,15 +3713,84 @@
    "town": "North Branford",
    "state": "CT",
    "county": "New Haven",
-   "planning_region": "South Central",
    "kind": "town",
-   "pop_2020": 13544,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://northbranfordct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://northbranfordct.gov/AgendaCenter/Planning-Zoning-Commission-10"
+    },
+    {
+     "board": "Town Council Meetings",
+     "board_key": "select_board",
+     "category_id": "15",
+     "url": "https://northbranfordct.gov/AgendaCenter/Town-Council-Meetings-15"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "11",
+     "url": "https://northbranfordct.gov/AgendaCenter/Zoning-Board-of-Appeals-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://northbranfordct.gov/AgendaCenter/Planning-Zoning-Commission-10",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Town Council Meetings",
+     "source": "civicplus",
+     "url": "https://northbranfordct.gov/AgendaCenter/Town-Council-Meetings-15",
+     "n_recent": 8,
+     "latest": "2026-11-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://northbranfordct.gov/AgendaCenter/Zoning-Board-of-Appeals-11",
+     "n_recent": 5,
+     "latest": "2026-11-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:08:06+00:00",
+   "pop_2020": 13544,
+   "planning_region": "South Central",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3056,15 +4056,90 @@
    "town": "Old Lyme",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Lower Connecticut River Valley",
    "kind": "town",
-   "pop_2020": 7628,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://oldlyme-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Board-of-Selectmen-4"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "45",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Planning-Commission-45"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "33",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33"
+    },
+    {
+     "board": "Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "34",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Zoning-Commission-34"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Planning-Commission-45",
+     "n_recent": 8,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Board-of-Selectmen-4",
+     "n_recent": 14,
+     "latest": "2026-12-11"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://oldlyme-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33",
+     "n_recent": 3,
+     "latest": "2026-11-19"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:08:39+00:00",
+   "pop_2020": 7628,
+   "planning_region": "Lower Connecticut River Valley",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3162,15 +4237,84 @@
    "town": "Orange",
    "state": "CT",
    "county": "New Haven",
-   "planning_region": "South Central",
    "kind": "town",
-   "pop_2020": 14280,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://orange-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "8",
+     "url": "https://orange-ct.gov/AgendaCenter/Board-of-Selectmen-8"
+    },
+    {
+     "board": "Town Plan & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://orange-ct.gov/AgendaCenter/Town-Plan-Zoning-Commission-6"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "7",
+     "url": "https://orange-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Town Plan & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://orange-ct.gov/AgendaCenter/Town-Plan-Zoning-Commission-6",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://orange-ct.gov/AgendaCenter/Board-of-Selectmen-8",
+     "n_recent": 4,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://orange-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-7",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:08:57+00:00",
+   "pop_2020": 14280,
+   "planning_region": "South Central",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3207,15 +4351,84 @@
    "town": "Plainville",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 17525,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://plainville-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "18",
+     "url": "https://plainville-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-18"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "9",
+     "url": "https://plainville-ct.gov/AgendaCenter/Town-Council-9"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "10",
+     "url": "https://plainville-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://plainville-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-18",
+     "n_recent": 9,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://plainville-ct.gov/AgendaCenter/Town-Council-9",
+     "n_recent": 16,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://plainville-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-10",
+     "n_recent": 4,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:09:11+00:00",
+   "pop_2020": 17525,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3325,15 +4538,84 @@
    "town": "Preston",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 4788,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://prestonct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://prestonct.gov/AgendaCenter/Board-of-Selectmen-4"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://prestonct.gov/AgendaCenter/Planning-Zoning-Commission-3"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "17",
+     "url": "https://prestonct.gov/AgendaCenter/Zoning-Board-of-Appeals-17"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://prestonct.gov/AgendaCenter/Planning-Zoning-Commission-3",
+     "n_recent": 7,
+     "latest": "2026-11-24"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://prestonct.gov/AgendaCenter/Board-of-Selectmen-4",
+     "n_recent": 9,
+     "latest": "2026-12-09"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://prestonct.gov/AgendaCenter/Zoning-Board-of-Appeals-17",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:09:44+00:00",
+   "pop_2020": 4788,
+   "planning_region": "Southeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3708,15 +4990,84 @@
    "town": "Sharon",
    "state": "CT",
    "county": "Litchfield",
-   "planning_region": "Northwest Hills",
    "kind": "town",
-   "pop_2020": 2680,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://sharonct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://sharonct.gov/AgendaCenter/Board-of-Selectmen-4"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "12",
+     "url": "https://sharonct.gov/AgendaCenter/Planning-Zoning-Commission-12"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "20",
+     "url": "https://sharonct.gov/AgendaCenter/Zoning-Board-of-Appeals-20"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://sharonct.gov/AgendaCenter/Planning-Zoning-Commission-12",
+     "n_recent": 9,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://sharonct.gov/AgendaCenter/Board-of-Selectmen-4",
+     "n_recent": 9,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://sharonct.gov/AgendaCenter/Zoning-Board-of-Appeals-20",
+     "n_recent": 3,
+     "latest": "2026-11-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:10:48+00:00",
+   "pop_2020": 2680,
+   "planning_region": "Northwest Hills",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -3812,15 +5163,90 @@
    "town": "Simsbury",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 24517,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://simsbury-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Board-of-Selectmen-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "32",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Planning-Commission-32"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "25",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-25"
+    },
+    {
+     "board": "Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "26",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Zoning-Commission-26"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Planning-Commission-32",
+     "n_recent": 10,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Board-of-Selectmen-5",
+     "n_recent": 6,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://simsbury-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-25",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:10:15+00:00",
+   "pop_2020": 24517,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4015,15 +5441,84 @@
    "town": "Stonington",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 18335,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://stonington-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "6",
+     "url": "https://stonington-ct.gov/AgendaCenter/Board-of-Selectmen-6"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "22",
+     "url": "https://stonington-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-22"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "33",
+     "url": "https://stonington-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://stonington-ct.gov/AgendaCenter/Planning-and-Zoning-Commission-22",
+     "n_recent": 8,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://stonington-ct.gov/AgendaCenter/Board-of-Selectmen-6",
+     "n_recent": 11,
+     "latest": "2026-12-23"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://stonington-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:11:18+00:00",
+   "pop_2020": 18335,
+   "planning_region": "Southeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4222,15 +5717,84 @@
    "town": "Trumbull",
    "state": "CT",
    "county": "Fairfield",
-   "planning_region": "Greater Bridgeport",
    "kind": "town",
-   "pop_2020": 36827,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://trumbull-ct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "22",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Planning-Zoning-Commission-22"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "23",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Town-Council-23"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "33",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Planning-Zoning-Commission-22",
+     "n_recent": 5,
+     "latest": "2026-12-16"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Town-Council-23",
+     "n_recent": 14,
+     "latest": "2026-12-07"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://trumbull-ct.gov/AgendaCenter/Zoning-Board-of-Appeals-33",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:11:47+00:00",
+   "pop_2020": 36827,
+   "planning_region": "Greater Bridgeport",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4267,15 +5831,84 @@
    "town": "Voluntown",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Northeastern Connecticut",
    "kind": "town",
-   "pop_2020": 2570,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://voluntown.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://voluntown.gov/AgendaCenter/Board-of-Selectmen-5"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "12",
+     "url": "https://voluntown.gov/AgendaCenter/Planning-and-Zoning-Commission-12"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "16",
+     "url": "https://voluntown.gov/AgendaCenter/Zoning-Board-of-Appeals-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://voluntown.gov/AgendaCenter/Planning-and-Zoning-Commission-12",
+     "n_recent": 4,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://voluntown.gov/AgendaCenter/Board-of-Selectmen-5",
+     "n_recent": 7,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://voluntown.gov/AgendaCenter/Zoning-Board-of-Appeals-16",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:12:00+00:00",
+   "pop_2020": 2570,
+   "planning_region": "Northeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4387,15 +6020,84 @@
    "town": "Waterford",
    "state": "CT",
    "county": "New London",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 19571,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://waterfordct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "29",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Board-of-Selectmen-29"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "33",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Planning-Zoning-Commission-33"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "36",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Zoning-Board-of-Appeals-36"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Planning-Zoning-Commission-33",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Board-of-Selectmen-29",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://www.waterfordct.gov/AgendaCenter/Zoning-Board-of-Appeals-36",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:12:23+00:00",
+   "pop_2020": 19571,
+   "planning_region": "Southeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4563,15 +6265,72 @@
    "town": "Wethersfield",
    "state": "CT",
    "county": "Hartford",
-   "planning_region": "Capitol",
    "kind": "town",
-   "pop_2020": 27298,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://wethersfieldct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://wethersfieldct.gov/AgendaCenter/Planning-Zoning-Commission-3"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "28",
+     "url": "https://wethersfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-28"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://wethersfieldct.gov/AgendaCenter/Planning-Zoning-Commission-3",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://wethersfieldct.gov/AgendaCenter/Zoning-Board-of-Appeals-28",
+     "n_recent": 4,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:12:57+00:00",
+   "pop_2020": 27298,
+   "planning_region": "Capitol",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4763,15 +6522,84 @@
    "town": "Windham",
    "state": "CT",
    "county": "Windham",
-   "planning_region": "Southeastern Connecticut",
    "kind": "town",
-   "pop_2020": 24425,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://windhamct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "9",
+     "url": "https://windhamct.gov/AgendaCenter/Planning-Zoning-Commission-9"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://windhamct.gov/AgendaCenter/Town-Council-5"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "8",
+     "url": "https://windhamct.gov/AgendaCenter/Zoning-Board-of-Appeals-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://windhamct.gov/AgendaCenter/Planning-Zoning-Commission-9",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://windhamct.gov/AgendaCenter/Town-Council-5",
+     "n_recent": 21,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://windhamct.gov/AgendaCenter/Zoning-Board-of-Appeals-8",
+     "n_recent": 4,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:13:00+00:00",
+   "pop_2020": 24425,
+   "planning_region": "Southeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   },
   {
@@ -4965,19 +6793,88 @@
    "town": "Woodstock",
    "state": "CT",
    "county": "Windham",
-   "planning_region": "Northeastern Connecticut",
    "kind": "town",
-   "pop_2020": 8221,
-   "aliases": [],
-   "automated": false,
-   "coverage": "state_feed",
-   "coverage_sources": [
-    "ct_siting_council"
+   "fips": null,
+   "website": "https://woodstockct.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
    ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Selectmen",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://woodstockct.gov/AgendaCenter/Board-of-Selectmen-3"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "21",
+     "url": "https://woodstockct.gov/AgendaCenter/Planning-and-Zoning-Commission-21"
+    },
+    {
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "15",
+     "url": "https://woodstockct.gov/AgendaCenter/Zoning-Board-of-Appeals-15"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://woodstockct.gov/AgendaCenter/Planning-and-Zoning-Commission-21",
+     "n_recent": 6,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Board of Selectmen",
+     "source": "civicplus",
+     "url": "https://woodstockct.gov/AgendaCenter/Board-of-Selectmen-3",
+     "n_recent": 12,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals",
+     "source": "civicplus",
+     "url": "https://woodstockct.gov/AgendaCenter/Zoning-Board-of-Appeals-15",
+     "n_recent": 4,
+     "latest": "2026-11-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:13:03+00:00",
+   "pop_2020": 8221,
+   "planning_region": "Northeastern Connecticut",
+   "coverage": "state_feed",
    "coverage_note": "Energy and telecommunications facilities here are decided by the Connecticut Siting Council; its petitions, dockets and hearings for this town reach us through the Council's listings. The town's own agendas are not read."
   }
  ],
- "automated": 39,
+ "automated": 67,
  "left_out": {
   "Colchester": "the listing was one meeting's page, not a list of agendas",
   "Goshen": "the listings were single documents",

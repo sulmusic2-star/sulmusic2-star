@@ -14,8 +14,8 @@
   "Colorado Springs": "the only listing was the Fire Board of Appeals",
   "Pueblo": "the reader used Pueblo County's site"
  },
- "count": 10,
- "automated": 10,
+ "count": 19,
+ "automated": 19,
  "towns": [
   {
    "town": "Baca County",
@@ -641,6 +641,612 @@
     "civicclerk"
    ],
    "tenant": "greeleyco"
+  },
+  {
+   "town": "Alamosa County",
+   "state": "CO",
+   "county": "Alamosa",
+   "kind": "county",
+   "fips": "08003",
+   "website": "https://www.alamosacounty.org/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Alamosa County Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.alamosacounty.org/AgendaCenter/Alamosa-County-Board-of-County-Commissioners-3"
+    },
+    {
+     "board": "Alamosa County Commissioner Worksessions",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.alamosacounty.org/AgendaCenter/Alamosa-County-Commissioner-Worksessions-7"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.alamosacounty.org/AgendaCenter/Planning-Commission-4"
+    },
+    {
+     "board": "San Luis Valley Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.alamosacounty.org/AgendaCenter/San-Luis-Valley-Board-of-County-Commissioners-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.alamosacounty.org/AgendaCenter/Planning-Commission-4",
+     "n_recent": 1,
+     "latest": "2026-10-14"
+    },
+    "select_board": {
+     "board": "Alamosa County Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.alamosacounty.org/AgendaCenter/Alamosa-County-Board-of-County-Commissioners-3",
+     "n_recent": 8,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:48:35+00:00"
+  },
+  {
+   "town": "Broomfield County",
+   "state": "CO",
+   "county": "Broomfield",
+   "kind": "county",
+   "fips": "08014",
+   "website": "https://broomfield.org/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Neighborhood Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "24",
+     "url": "https://broomfield.org/AgendaCenter/Neighborhood-Board-of-Adjustment-24"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board",
+    "planning_board"
+   ],
+   "board_evidence": {
+    "zoning_board_of_appeals": {
+     "board": "Neighborhood Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://broomfield.org/AgendaCenter/Neighborhood-Board-of-Adjustment-24",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:49:56+00:00"
+  },
+  {
+   "town": "Grand County",
+   "state": "CO",
+   "county": "Grand",
+   "kind": "county",
+   "fips": "08049",
+   "website": "https://www.co.grand.co.us/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.co.grand.co.us/AgendaCenter/Board-of-Adjustment-2"
+    },
+    {
+     "board": "Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "20",
+     "url": "https://www.co.grand.co.us/AgendaCenter/Board-of-Appeals-20"
+    },
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.co.grand.co.us/AgendaCenter/County-Commissioners-4"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.co.grand.co.us/AgendaCenter/Planning-Commission-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.co.grand.co.us/AgendaCenter/Planning-Commission-3",
+     "n_recent": 3,
+     "latest": "2026-11-12"
+    },
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.co.grand.co.us/AgendaCenter/County-Commissioners-4",
+     "n_recent": 19,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.co.grand.co.us/AgendaCenter/Board-of-Adjustment-2",
+     "n_recent": 4,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:48:58+00:00"
+  },
+  {
+   "town": "Gunnison County",
+   "state": "CO",
+   "county": "Gunnison",
+   "kind": "county",
+   "fips": "08051",
+   "website": "https://www.gunnisoncounty.org",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "7",
+     "url": "https://www.gunnisoncounty.org/AgendaCenter/Board-of-County-Commissioners-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.gunnisoncounty.org/AgendaCenter/Board-of-County-Commissioners-7",
+     "n_recent": 15,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:49:21+00:00"
+  },
+  {
+   "town": "Lake County",
+   "state": "CO",
+   "county": "Lake",
+   "kind": "county",
+   "fips": "08065",
+   "website": "https://www.lakecountyco.gov",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners Regular and Special Meetings",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.lakecountyco.gov/AgendaCenter/Board-of-County-Commissioners-Regular-and-Special-Meetings-2"
+    },
+    {
+     "board": "Board of County Commissioners Work Sessions",
+     "board_key": "select_board",
+     "category_id": "11",
+     "url": "https://www.lakecountyco.gov/AgendaCenter/Board-of-County-Commissioners-Work-Sessions-11"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.lakecountyco.gov/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.lakecountyco.gov/AgendaCenter/Planning-Commission-4",
+     "n_recent": 8,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners Regular and Special Meetings",
+     "source": "civicplus",
+     "url": "https://www.lakecountyco.gov/AgendaCenter/Board-of-County-Commissioners-Regular-and-Special-Meetings-2",
+     "n_recent": 13,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:49:41+00:00"
+  },
+  {
+   "town": "Ouray County",
+   "state": "CO",
+   "county": "Ouray",
+   "kind": "county",
+   "fips": "08091",
+   "website": "https://ouraycountyco.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://ouraycountyco.gov/AgendaCenter/Planning-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://ouraycountyco.gov/AgendaCenter/Planning-Commission-2",
+     "n_recent": 6,
+     "latest": "2026-12-02"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:51:37+00:00"
+  },
+  {
+   "town": "Park County",
+   "state": "CO",
+   "county": "Park",
+   "kind": "county",
+   "fips": "08093",
+   "website": "https://www.parkcountyco.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners (Agendas)",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.parkcountyco.gov/AgendaCenter/Board-of-County-Commissioners-Agendas-1"
+    },
+    {
+     "board": "Board of County Commissioners (Work Session)",
+     "board_key": "select_board",
+     "category_id": "10",
+     "url": "https://www.parkcountyco.gov/AgendaCenter/Board-of-County-Commissioners-Work-Session-10"
+    },
+    {
+     "board": "Planning Commission and Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.parkcountyco.gov/AgendaCenter/Planning-Commission-and-Board-of-Adjustments-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "planning_board"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners (Agendas)",
+     "source": "civicplus",
+     "url": "https://www.parkcountyco.gov/AgendaCenter/Board-of-County-Commissioners-Agendas-1",
+     "n_recent": 19,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Planning Commission and Board of Adjustments",
+     "source": "civicplus",
+     "url": "https://www.parkcountyco.gov/AgendaCenter/Planning-Commission-and-Board-of-Adjustments-3",
+     "n_recent": 7,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:50:29+00:00"
+  },
+  {
+   "town": "Teller County",
+   "state": "CO",
+   "county": "Teller",
+   "kind": "county",
+   "fips": "08119",
+   "website": "https://www.tellercounty.gov",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://www.tellercounty.gov/AgendaCenter/Planning-Commission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.tellercounty.gov/AgendaCenter/Planning-Commission-6",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:51:57+00:00"
+  },
+  {
+   "town": "Routt County",
+   "state": "CO",
+   "county": "Routt",
+   "kind": "county",
+   "fips": "08107",
+   "website": "https://www.co.routt.co.us/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "url": "https://www.co.routt.co.us/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|committee|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.co.routt.co.us/agendacenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "agenda_page",
+     "url": "https://www.co.routt.co.us/agendacenter",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "agenda_page",
+     "url": "https://www.co.routt.co.us/agendacenter",
+     "n_recent": 1,
+     "latest": "2026-09-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:52:59+00:00"
   }
  ]
 }
