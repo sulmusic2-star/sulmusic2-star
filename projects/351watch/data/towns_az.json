@@ -13,8 +13,8 @@
  "left_out": {
   "Maricopa": "the reader matched the City of Maricopa to Maricopa County's website, so its listings are the county's"
  },
- "count": 6,
- "automated": 6,
+ "count": 7,
+ "automated": 7,
  "towns": [
   {
    "town": "Greenlee County",
@@ -431,6 +431,61 @@
     "civicclerk"
    ],
    "tenant": "surpriseaz"
+  },
+  {
+   "town": "La Paz County",
+   "state": "AZ",
+   "county": "La Paz",
+   "kind": "county",
+   "fips": "04012",
+   "website": "https://www.lapaz.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.lapaz.gov/AgendaCenter/Board-of-Supervisors-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.lapaz.gov/AgendaCenter/Board-of-Supervisors-2",
+     "n_recent": 12,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:01:28+00:00"
   }
  ]
 }

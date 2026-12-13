@@ -13,8 +13,8 @@
  "left_out": {
   "Laurel County": "the listing was one City of London planning agenda from October, not the county"
  },
- "count": 7,
- "automated": 7,
+ "count": 12,
+ "automated": 12,
  "towns": [
   {
    "town": "Campbell County",
@@ -448,6 +448,306 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T22:49:07+00:00"
+  },
+  {
+   "town": "Boyle County",
+   "state": "KY",
+   "county": "Boyle",
+   "kind": "county",
+   "fips": "21021",
+   "website": "https://www.boylecountyky.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Fiscal Court",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.boylecountyky.gov/AgendaCenter/A-Fiscal-Court-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Fiscal Court",
+     "source": "civicplus",
+     "url": "https://www.boylecountyky.gov/AgendaCenter/A-Fiscal-Court-2",
+     "n_recent": 11,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:11:02+00:00"
+  },
+  {
+   "town": "Clark County",
+   "state": "KY",
+   "county": "Clark",
+   "kind": "county",
+   "fips": "21049",
+   "website": "https://www.clarkcoky.com/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Fiscal Court",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.clarkcoky.com/AgendaCenter/Fiscal-Court-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Fiscal Court",
+     "source": "civicplus",
+     "url": "https://www.clarkcoky.com/AgendaCenter/Fiscal-Court-2",
+     "n_recent": 8,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:11:59+00:00"
+  },
+  {
+   "town": "Hardin County",
+   "state": "KY",
+   "county": "Hardin",
+   "kind": "county",
+   "fips": "21093",
+   "website": "https://www.hardincountyky.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Fiscal Court",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.hardincountyky.gov/AgendaCenter/Fiscal-Court-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Fiscal Court",
+     "source": "civicplus",
+     "url": "https://www.hardincountyky.gov/AgendaCenter/Fiscal-Court-2",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:13:53+00:00"
+  },
+  {
+   "town": "Henderson County",
+   "state": "KY",
+   "county": "Henderson",
+   "kind": "county",
+   "fips": "21101",
+   "website": "http://www.hendersoncountyky.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Zoning Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/County-Board-of-Zoning-Adjustments-CBOZA-6"
+    },
+    {
+     "board": "Fiscal Court",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/Fiscal-Court-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/Planning-Commission-4",
+     "n_recent": 2,
+     "latest": "2027-03-17"
+    },
+    "select_board": {
+     "board": "Fiscal Court",
+     "source": "civicplus",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/Fiscal-Court-2",
+     "n_recent": 10,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "County Board of Zoning Adjustments",
+     "source": "civicplus",
+     "url": "https://www.hendersoncountyky.gov/AgendaCenter/County-Board-of-Zoning-Adjustments-CBOZA-6",
+     "n_recent": 2,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:13:10+00:00"
+  },
+  {
+   "town": "Kenton County",
+   "state": "KY",
+   "county": "Kenton",
+   "kind": "county",
+   "fips": "21117",
+   "website": "https://www.kentoncountyky.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Fiscal Court",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://www.kentoncountyky.gov/AgendaCenter/Fiscal-Court-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Fiscal Court",
+     "source": "civicplus",
+     "url": "https://www.kentoncountyky.gov/AgendaCenter/Fiscal-Court-4",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:15:06+00:00"
   }
  ]
 }

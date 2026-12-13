@@ -13,8 +13,8 @@
  "left_out": {
   "Reno": "the listing was the page of staff memos to the council, not the council agendas"
  },
- "count": 2,
- "automated": 2,
+ "count": 6,
+ "automated": 6,
  "towns": [
   {
    "town": "Mineral County",
@@ -157,6 +157,267 @@
    "platforms": [
     "agenda_page"
    ]
+  },
+  {
+   "town": "Lyon County",
+   "state": "NV",
+   "county": "Lyon",
+   "kind": "county",
+   "fips": "32019",
+   "website": "https://www.lyon-county.org",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.lyon-county.org/AgendaCenter/Board-of-County-Commissioners-5"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "16",
+     "url": "https://www.lyon-county.org/AgendaCenter/Planning-Commission-16"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.lyon-county.org/AgendaCenter/Planning-Commission-16",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.lyon-county.org/AgendaCenter/Board-of-County-Commissioners-5",
+     "n_recent": 10,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:21:59+00:00"
+  },
+  {
+   "town": "Nye County",
+   "state": "NV",
+   "county": "Nye",
+   "kind": "county",
+   "fips": "32023",
+   "website": "https://www.nyecountynv.gov",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of County Commissioners",
+     "board_key": "select_board",
+     "url": "https://www.nyecountynv.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|regional\\s+planning|town\\s+advisory\\s+board|\\bTAB\\b|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of County Commissioners",
+     "source": "agenda_page",
+     "url": "https://www.nyecountynv.gov/AgendaCenter",
+     "n_recent": 29,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:23:01+00:00"
+  },
+  {
+   "town": "Storey County",
+   "state": "NV",
+   "county": "Storey",
+   "kind": "county",
+   "fips": "32029",
+   "website": "https://www.storeycounty.org",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.storeycounty.org/AgendaCenter/Board-of-Commissioners-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.storeycounty.org/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.storeycounty.org/AgendaCenter/Planning-Commission-4",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.storeycounty.org/AgendaCenter/Board-of-Commissioners-2",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:22:28+00:00"
+  },
+  {
+   "town": "White Pine County",
+   "state": "NV",
+   "county": "White Pine",
+   "kind": "county",
+   "fips": "32033",
+   "website": "https://www.whitepinecounty.net",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.whitepinecounty.net/AgendaCenter/Board-of-Commissioners-1"
+    },
+    {
+     "board": "Regional Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "30",
+     "url": "https://www.whitepinecounty.net/AgendaCenter/Regional-Planning-Commission-30"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Regional Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.whitepinecounty.net/AgendaCenter/Regional-Planning-Commission-30",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.whitepinecounty.net/AgendaCenter/Board-of-Commissioners-1",
+     "n_recent": 8,
+     "latest": "2026-12-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:21:49+00:00"
   }
  ]
 }

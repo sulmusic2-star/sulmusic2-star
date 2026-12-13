@@ -15,8 +15,8 @@
   "Delaware County": "only one zoning commission agenda found, from September",
   "Sac County": "the only listing was one meeting's page"
  },
- "count": 33,
- "automated": 33,
+ "count": 38,
+ "automated": 38,
  "towns": [
   {
    "town": "Appanoose County",
@@ -2075,6 +2075,369 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T22:42:36+00:00"
+  },
+  {
+   "town": "Black Hawk County",
+   "state": "IA",
+   "county": "Black Hawk",
+   "kind": "county",
+   "fips": "19013",
+   "website": "https://www.blackhawkcounty.iowa.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/Board-of-Supervisors-2"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "10",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/Board-of-Adjustment-10"
+    },
+    {
+     "board": "County Planning and Zoning",
+     "board_key": "planning_board",
+     "category_id": "11",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/County-Planning-and-Zoning-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "County Planning and Zoning",
+     "source": "civicplus",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/County-Planning-and-Zoning-11",
+     "n_recent": 4,
+     "latest": "2026-11-17"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/Board-of-Supervisors-2",
+     "n_recent": 25,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.blackhawkcounty.iowa.gov/AgendaCenter/Board-of-Adjustment-10",
+     "n_recent": 5,
+     "latest": "2026-12-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:06:04+00:00"
+  },
+  {
+   "town": "Dallas County",
+   "state": "IA",
+   "county": "Dallas",
+   "kind": "county",
+   "fips": "19049",
+   "website": "https://www.dallascountyiowa.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Board-of-Supervisors-Agenda-and-Minutes-5"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "9",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Board-of-Adjustment-Agenda-and-Minutes-9"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Planning-Zoning-Commission-Agenda-and-Minutes-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Planning-Zoning-Commission-Agenda-and-Minutes-2",
+     "n_recent": 5,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Board-of-Supervisors-Agenda-and-Minutes-5",
+     "n_recent": 20,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.dallascountyiowa.gov/AgendaCenter/Board-of-Adjustment-Agenda-and-Minutes-9",
+     "n_recent": 1,
+     "latest": "2027-01-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:05:34+00:00"
+  },
+  {
+   "town": "Floyd County",
+   "state": "IA",
+   "county": "Floyd",
+   "kind": "county",
+   "fips": "19067",
+   "website": "https://www.floydco.iowa.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.floydco.iowa.gov/AgendaCenter/Board-of-Supervisors-5"
+    },
+    {
+     "board": "Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.floydco.iowa.gov/AgendaCenter/Zoning-Commission-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.floydco.iowa.gov/AgendaCenter/Zoning-Commission-3",
+     "n_recent": 5,
+     "latest": "2026-12-09"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.floydco.iowa.gov/AgendaCenter/Board-of-Supervisors-5",
+     "n_recent": 16,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:06:07+00:00"
+  },
+  {
+   "town": "Mills County",
+   "state": "IA",
+   "county": "Mills",
+   "kind": "county",
+   "fips": "19129",
+   "website": "https://www.millscountyiowa.gov",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "6",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Board-of-Supervisors-6"
+    },
+    {
+     "board": "Planning & Zoning",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Planning-Zoning-2"
+    },
+    {
+     "board": "Zoning Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Zoning-Board-of-Adjustment-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning",
+     "source": "civicplus",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Planning-Zoning-2",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Board-of-Supervisors-6",
+     "n_recent": 32,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.millscountyiowa.gov/AgendaCenter/Zoning-Board-of-Adjustment-3",
+     "n_recent": 6,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:08:02+00:00"
+  },
+  {
+   "town": "Washington County",
+   "state": "IA",
+   "county": "Washington",
+   "kind": "county",
+   "fips": "19183",
+   "website": "https://washingtoncounty.iowa.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "8",
+     "url": "https://washingtoncounty.iowa.gov/AgendaCenter/Board-of-Supervisors-8"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://washingtoncounty.iowa.gov/AgendaCenter/Board-of-Supervisors-8",
+     "n_recent": 22,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T16:08:42+00:00"
   }
  ]
 }

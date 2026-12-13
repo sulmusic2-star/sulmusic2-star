@@ -11,8 +11,8 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "left_out": {},
- "count": 16,
- "automated": 16,
+ "count": 32,
+ "automated": 32,
  "towns": [
   {
    "town": "Aitkin County",
@@ -1030,6 +1030,1081 @@
     "2026-12-12: read cleanly by the .gov gap fill (gapfill-1) at its official .gov address; added to the daily crawl."
    ],
    "discovered_at": "2026-12-12T22:24:09+00:00"
+  },
+  {
+   "town": "Anoka County",
+   "state": "MN",
+   "county": "Anoka",
+   "kind": "county",
+   "fips": "27003",
+   "website": "https://www.anokacountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.anokacountymn.gov/AgendaCenter/Anoka-County-Board-of-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.anokacountymn.gov/AgendaCenter/Anoka-County-Board-of-Commissioners-2",
+     "n_recent": 13,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:43:53+00:00"
+  },
+  {
+   "town": "Benton County",
+   "state": "MN",
+   "county": "Benton",
+   "kind": "county",
+   "fips": "27009",
+   "website": "https://www.bentoncountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "8",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/Board-of-Adjustments-8"
+    },
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/County-Board-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/Planning-Commission-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/Planning-Commission-7",
+     "n_recent": 4,
+     "latest": "2026-10-28"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/County-Board-3",
+     "n_recent": 5,
+     "latest": "2026-10-06"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "civicplus",
+     "url": "https://www.bentoncountymn.gov/AgendaCenter/Board-of-Adjustments-8",
+     "n_recent": 4,
+     "latest": "2026-10-28"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:43:52+00:00"
+  },
+  {
+   "town": "Chippewa County",
+   "state": "MN",
+   "county": "Chippewa",
+   "kind": "county",
+   "fips": "27023",
+   "website": "https://www.chippewacountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.chippewacountymn.gov/AgendaCenter/County-Commissioners-3"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.chippewacountymn.gov/AgendaCenter/County-Commissioners-3",
+     "n_recent": 10,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:43:52+00:00"
+  },
+  {
+   "town": "Grant County",
+   "state": "MN",
+   "county": "Grant",
+   "kind": "county",
+   "fips": "27051",
+   "website": "https://www.grantcountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "5",
+     "url": "https://www.grantcountymn.gov/AgendaCenter/County-Board-of-Commissioners-5"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.grantcountymn.gov/AgendaCenter/County-Board-of-Commissioners-5",
+     "n_recent": 12,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:46:16+00:00"
+  },
+  {
+   "town": "Koochiching County",
+   "state": "MN",
+   "county": "Koochiching",
+   "kind": "county",
+   "fips": "27071",
+   "website": "https://www.koochiching.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.koochiching.gov/AgendaCenter/County-Board-of-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.koochiching.gov/AgendaCenter/County-Board-of-Commissioners-2",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:46:14+00:00"
+  },
+  {
+   "town": "Le Sueur County",
+   "state": "MN",
+   "county": "Le Sueur",
+   "kind": "county",
+   "fips": "27079",
+   "website": "https://www.lesueurcounty.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Board-of-Adjustments-5"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "3",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Board-of-Commissioners-3"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Planning-and-Zoning-Comission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Planning-and-Zoning-Comission-6",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Board-of-Commissioners-3",
+     "n_recent": 13,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "civicplus",
+     "url": "https://www.lesueurcounty.gov/AgendaCenter/Board-of-Adjustments-5",
+     "n_recent": 5,
+     "latest": "2026-12-03"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:47:37+00:00"
+  },
+  {
+   "town": "Meeker County",
+   "state": "MN",
+   "county": "Meeker",
+   "kind": "county",
+   "fips": "27093",
+   "website": "https://www.meekercountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustments",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.meekercountymn.gov/AgendaCenter/Board-of-Adjustments-2"
+    },
+    {
+     "board": "Planning & Zoning",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://www.meekercountymn.gov/AgendaCenter/Planning-Zoning-7"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning",
+     "source": "civicplus",
+     "url": "https://www.meekercountymn.gov/AgendaCenter/Planning-Zoning-7",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustments",
+     "source": "civicplus",
+     "url": "https://www.meekercountymn.gov/AgendaCenter/Board-of-Adjustments-2",
+     "n_recent": 8,
+     "latest": "2026-12-01"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:47:16+00:00"
+  },
+  {
+   "town": "Morrison County",
+   "state": "MN",
+   "county": "Morrison",
+   "kind": "county",
+   "fips": "27097",
+   "website": "https://morrisoncountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/Board-of-Adjustment-5"
+    },
+    {
+     "board": "County Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "4",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/County-Board-of-Commissioners-4"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/Planning-Commission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/Planning-Commission-6",
+     "n_recent": 9,
+     "latest": "2026-12-22"
+    },
+    "select_board": {
+     "board": "County Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/County-Board-of-Commissioners-4",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://morrisoncountymn.gov/AgendaCenter/Board-of-Adjustment-5",
+     "n_recent": 10,
+     "latest": "2026-12-22"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:48:06+00:00"
+  },
+  {
+   "town": "Nicollet County",
+   "state": "MN",
+   "county": "Nicollet",
+   "kind": "county",
+   "fips": "27103",
+   "website": "https://www.nicolletcountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment & Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.nicolletcountymn.gov/AgendaCenter/Board-of-Adjustment-Appeals-2"
+    },
+    {
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "category_id": "1",
+     "url": "https://www.nicolletcountymn.gov/AgendaCenter/Planning-Zoning-Commission-1"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning & Zoning Commission",
+     "source": "civicplus",
+     "url": "https://www.nicolletcountymn.gov/AgendaCenter/Planning-Zoning-Commission-1",
+     "n_recent": 4,
+     "latest": "2026-12-21"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment & Appeals",
+     "source": "civicplus",
+     "url": "https://www.nicolletcountymn.gov/AgendaCenter/Board-of-Adjustment-Appeals-2",
+     "n_recent": 5,
+     "latest": "2026-12-21"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:50:11+00:00"
+  },
+  {
+   "town": "Stevens County",
+   "state": "MN",
+   "county": "Stevens",
+   "kind": "county",
+   "fips": "27149",
+   "website": "http://www.stevenscountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "3",
+     "url": "https://www.stevenscountymn.gov/AgendaCenter/Planning-Commission-3"
+    },
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.stevenscountymn.gov/AgendaCenter/Stevens-County-Board-of-Commissioners-1"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.stevenscountymn.gov/AgendaCenter/Planning-Commission-3",
+     "n_recent": 2,
+     "latest": "2026-09-28"
+    },
+    "select_board": {
+     "board": "Board of Commissioners",
+     "source": "civicplus",
+     "url": "https://www.stevenscountymn.gov/AgendaCenter/Stevens-County-Board-of-Commissioners-1",
+     "n_recent": 14,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:49:29+00:00"
+  },
+  {
+   "town": "Wadena County",
+   "state": "MN",
+   "county": "Wadena",
+   "kind": "county",
+   "fips": "27159",
+   "website": "https://www.wadenacounty.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Commissioners",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.wadenacounty.gov/AgendaCenter/County-Commissioners-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Commissioners",
+     "source": "civicplus",
+     "url": "https://www.wadenacounty.gov/AgendaCenter/County-Commissioners-2",
+     "n_recent": 30,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:51:06+00:00"
+  },
+  {
+   "town": "Washington County",
+   "state": "MN",
+   "county": "Washington",
+   "kind": "county",
+   "fips": "27163",
+   "website": "https://www.washingtoncountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Advisory Commission",
+     "board_key": "planning_board",
+     "url": "https://www.washingtoncountymn.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|\\bP\\s?&\\s?Z\\b|zoning\\s+commission|plan\\s+commission|\\bPC\\b|planning\\b",
+     "board_exclude": "regional\\s+transportation|\\bMPO\\b|metropolitan\\s+planning\\s+organi[sz]ation|transportation\\s+planning|emergency\\s+planning|\\bLEPC\\b|workforce|zoning\\s+hearing|board\\s+of\\s+(?:zoning\\s+)?adjustment|zoning\\s+appeals|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Board of Adjustment and Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://www.washingtoncountymn.gov/AgendaCenter",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|\\bBOA\\b|board\\s+of\\s+appeals|zoning\\s+appeals",
+     "board_exclude": "building|construction|code\\s+appeals|assessment|tax\\s+appeals|property\\s+valuation|\\bUCC\\b|fire\\s+code|electrical|plumbing|county\\s+board|board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [
+    "select_board"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Advisory Commission",
+     "source": "agenda_page",
+     "url": "https://www.washingtoncountymn.gov/AgendaCenter",
+     "n_recent": 2,
+     "latest": "2026-12-08"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment and Appeals",
+     "source": "agenda_page",
+     "url": "https://www.washingtoncountymn.gov/AgendaCenter",
+     "n_recent": 3,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl.",
+    "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
+   ],
+   "discovered_at": "2026-12-13T15:53:32+00:00"
+  },
+  {
+   "town": "Watonwan County",
+   "state": "MN",
+   "county": "Watonwan",
+   "kind": "county",
+   "fips": "27165",
+   "website": "https://www.watonwancountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.watonwancountymn.gov/AgendaCenter/County-Board-Agendas-Minutes-1"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.watonwancountymn.gov/AgendaCenter/County-Board-Agendas-Minutes-1",
+     "n_recent": 9,
+     "latest": "2026-12-15"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:51:24+00:00"
+  },
+  {
+   "town": "Winona County",
+   "state": "MN",
+   "county": "Winona",
+   "kind": "county",
+   "fips": "27169",
+   "website": "https://www.winonacounty.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Winona County Board",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Winona-County-Board-2"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "3",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Board-of-Adjustment-3"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "10",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Planning-Commission-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Planning-Commission-10",
+     "n_recent": 4,
+     "latest": "2026-11-19"
+    },
+    "select_board": {
+     "board": "Winona County Board",
+     "source": "civicplus",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Winona-County-Board-2",
+     "n_recent": 8,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.winonacounty.gov/AgendaCenter/Board-of-Adjustment-3",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:52:02+00:00"
+  },
+  {
+   "town": "Wright County",
+   "state": "MN",
+   "county": "Wright",
+   "kind": "county",
+   "fips": "27171",
+   "website": "https://www.wrightcountymn.gov/",
+   "website_source": "October county census (Wikidata), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "County Board",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/County-Board-Meetings-1"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "2",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/Board-of-Adjustment-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/Planning-Commission-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/Planning-Commission-4",
+     "n_recent": 5,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "County Board",
+     "source": "civicplus",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/County-Board-Meetings-1",
+     "n_recent": 5,
+     "latest": "2026-09-29"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://www.wrightcountymn.gov/AgendaCenter/Board-of-Adjustment-2",
+     "n_recent": 5,
+     "latest": "2026-12-04"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:52:27+00:00"
+  },
+  {
+   "town": "City of Maple Grove",
+   "state": "MN",
+   "county": null,
+   "kind": "city",
+   "fips": "2740166",
+   "website": "https://maplegrovemn.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://maplegrovemn.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://maplegrovemn.gov/AgendaCenter/Planning-Commission-6"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://maplegrovemn.gov/AgendaCenter/Planning-Commission-6",
+     "n_recent": 4,
+     "latest": "2026-12-14"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://maplegrovemn.gov/AgendaCenter/City-Council-2",
+     "n_recent": 18,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T15:52:38+00:00"
   }
  ]
 }
