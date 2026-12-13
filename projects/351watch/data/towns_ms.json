@@ -12,8 +12,8 @@
  "left_out": {
   "Jackson": "the page found is an older page of the council's agenda list"
  },
- "count": 2,
- "automated": 2,
+ "count": 3,
+ "automated": 3,
  "towns": [
   {
    "town": "Lamar County",
@@ -139,6 +139,86 @@
     "civicclerk"
    ],
    "tenant": "scottcoms"
+  },
+  {
+   "town": "DeSoto County",
+   "state": "MS",
+   "county": "DeSoto",
+   "kind": "county",
+   "fips": "28033",
+   "website": "https://desotocountyms.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "county_planning",
+   "selection_reason": "County body read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "4",
+     "url": "https://desotocountyms.gov/AgendaCenter/Board-of-Adjustment-4"
+    },
+    {
+     "board": "Board of Supervisors",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://desotocountyms.gov/AgendaCenter/Board-of-Supervisors-1"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://desotocountyms.gov/AgendaCenter/Planning-Commission-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Commission",
+     "source": "civicplus",
+     "url": "https://desotocountyms.gov/AgendaCenter/Planning-Commission-2",
+     "n_recent": 4,
+     "latest": "2026-12-03"
+    },
+    "select_board": {
+     "board": "Board of Supervisors",
+     "source": "civicplus",
+     "url": "https://desotocountyms.gov/AgendaCenter/Board-of-Supervisors-1",
+     "n_recent": 12,
+     "latest": "2026-12-15"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "civicplus",
+     "url": "https://desotocountyms.gov/AgendaCenter/Board-of-Adjustment-4",
+     "n_recent": 3,
+     "latest": "2026-11-09"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T17:59:48+00:00"
   }
  ]
 }

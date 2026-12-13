@@ -13,8 +13,8 @@
  "left_out": {
   "St. Clair County": "the agenda site found is St. Clair County, Michigan's"
  },
- "count": 6,
- "automated": 6,
+ "count": 8,
+ "automated": 8,
  "towns": [
   {
    "town": "Baldwin County",
@@ -369,6 +369,147 @@
     "2026-12-12: only planning and zoning adjustment were found; the city council is not read yet."
    ],
    "discovered_at": "2026-12-13T03:05:58+00:00"
+  },
+  {
+   "town": "City of Hoover",
+   "state": "AL",
+   "county": null,
+   "kind": "city",
+   "fips": "0135896",
+   "website": "https://hooveralabama.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council Meetings",
+     "board_key": "select_board",
+     "url": "https://hooveralabama.gov/1468/City-Council-Meetings",
+     "platform": "agenda_page",
+     "board_exclude": "planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+zoning\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "Planning and Zoning",
+     "board_key": "planning_board",
+     "url": "https://hooveralabama.gov/1336/Planning-and-Zoning",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|board\\s+of\\s+zoning\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    },
+    {
+     "board": "BZA and P&Z Agendas & Minutes",
+     "board_key": "zoning_board_of_appeals",
+     "url": "https://hooveralabama.gov/1300/BZA-and-PZ-Agendas-Minutes",
+     "platform": "agenda_page",
+     "board_exclude": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|county\\s+council|board\\s+of\\s+supervisors|city\\s+council|town\\s+council|village\\s+board|city\\s+commission|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning and Zoning",
+     "source": "agenda_page",
+     "url": "https://hooveralabama.gov/1336/Planning-and-Zoning",
+     "n_recent": 4,
+     "latest": "2026-12-07"
+    },
+    "select_board": {
+     "board": "City Council Meetings",
+     "source": "agenda_page",
+     "url": "https://hooveralabama.gov/1468/City-Council-Meetings",
+     "n_recent": 8,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "BZA and P&Z Agendas & Minutes",
+     "source": "agenda_page",
+     "url": "https://hooveralabama.gov/1300/BZA-and-PZ-Agendas-Minutes",
+     "n_recent": 7,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:25:46+00:00"
+  },
+  {
+   "town": "City of Madison",
+   "state": "AL",
+   "county": null,
+   "kind": "city",
+   "fips": "0145784",
+   "website": "https://madisonal.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "url": "https://madison-al.municodemeetings.com/",
+     "platform": "agenda_page",
+     "board_pattern": "board\\s+of\\s+(?:county\\s+)?commissioners|county\\s+commissioners|county\\s+commission|\\bBOCC?\\b|county\\s+council|board\\s+of\\s+supervisors|\\bBOS\\b|city\\s+council|town\\s+council|village\\s+board|board\\s+of\\s+(?:village\\s+)?trustees|city\\s+commission|\\bboard\\s+(?:regular\\s+|special\\s+)?meeting|\\bboard\\s+agenda",
+     "board_exclude": "board\\s+of\\s+(?:elections?|health|equalization|review|assessment|education)|school\\s+board|library\\s+board|retirement\\s+board|salary\\s+board|jail|detention|housing\\s+authority|authority|parks?\\s+(?:and|&)\\s+rec|conservation\\s+district|soil\\s+(?:and|&)\\s+water|drainage|cemetery|airport|hospital|tourism|committee|planning\\s+commission|planning\\s+board|planning\\s+(?:&|and)\\s+zoning|zoning\\s+commission|plan\\s+commission|board\\s+of\\s+zoning\\s+adjustment|board\\s+of\\s+(?:zoning\\s+)?adjustments?|board\\s+of\\s+zoning\\s+appeals|zoning\\s+board\\s+of\\s+appeals|\\bZBA\\b|\\bBZA\\b|electoral\\s+board|\\bEB\\b|school\\s+board|social\\s+services|economic\\s+development|\\bEDA\\b|\\bIDA\\b|industrial\\s+development\\s+authority|library\\s+board|emergency\\s+planning|\\bLEPC\\b|board\\s+of\\s+equalization|board\\s+of\\s+review|building\\s+code\\s+appeals|wetlands\\s+board|recreation\\s+(?:board|commission|advisory)|parks\\s+(?:and|&)\\s+rec|tourism|airport\\s+(?:commission|authority)|broadband|\\bDDA\\b|downtown\\s+development|brownfield|cemetery|personnel\\s+committee|finance\\s+committee|audit\\s+committee|transportation\\s+safety|historic\\s+(?:district|commission)|youth\\s+council|beautification|community\\s+policy|\\bCPMT\\b|\\bFAPT\\b",
+     "vendor": "municode_meetings"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board"
+   ],
+   "boards_missing": [
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council",
+     "source": "agenda_page",
+     "url": "https://madison-al.municodemeetings.com/",
+     "n_recent": 25,
+     "latest": "2026-12-14"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:24:21+00:00"
   }
  ]
 }

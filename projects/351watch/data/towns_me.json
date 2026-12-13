@@ -15,8 +15,8 @@
   "Winthrop": "the site found is Winthrop, Massachusetts",
   "Warren": "the site found is Warren, Michigan"
  },
- "count": 8,
- "automated": 8,
+ "count": 14,
+ "automated": 14,
  "towns": [
   {
    "town": "Standish",
@@ -543,6 +543,443 @@
     "2026-12-12: thin evidence: one recent agenda found; recheck after a few daily runs."
    ],
    "discovered_at": "2026-12-13T02:04:29+00:00"
+  },
+  {
+   "town": "Bangor",
+   "state": "ME",
+   "county": null,
+   "kind": "city",
+   "fips": "2302795",
+   "website": "https://bangormaine.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "6",
+     "url": "https://bangormaine.gov/AgendaCenter/Board-of-Appeals-6"
+    },
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://bangormaine.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "City Council Workshop",
+     "board_key": "select_board",
+     "category_id": "22",
+     "url": "https://bangormaine.gov/AgendaCenter/City-Council-Workshop-22"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "15",
+     "url": "https://bangormaine.gov/AgendaCenter/Planning-Board-15"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://bangormaine.gov/AgendaCenter/Planning-Board-15",
+     "n_recent": 7,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://bangormaine.gov/AgendaCenter/City-Council-2",
+     "n_recent": 18,
+     "latest": "2026-12-16"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Appeals",
+     "source": "civicplus",
+     "url": "https://bangormaine.gov/AgendaCenter/Board-of-Appeals-6",
+     "n_recent": 1,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:13:23+00:00"
+  },
+  {
+   "town": "Brunswick",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2308430",
+   "website": "https://brunswickme.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "13",
+     "url": "https://brunswickme.gov/AgendaCenter/Town-Council-13"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "6",
+     "url": "https://brunswickme.gov/AgendaCenter/Planning-Board-6"
+    },
+    {
+     "board": "Zoning Board of Appeals (ZBA)",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "11",
+     "url": "https://brunswickme.gov/AgendaCenter/Zoning-Board-of-Appeals-ZBA-11"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://brunswickme.gov/AgendaCenter/Planning-Board-6",
+     "n_recent": 8,
+     "latest": "2026-12-08"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://brunswickme.gov/AgendaCenter/Town-Council-13",
+     "n_recent": 16,
+     "latest": "2026-12-14"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Zoning Board of Appeals (ZBA)",
+     "source": "civicplus",
+     "url": "https://brunswickme.gov/AgendaCenter/Zoning-Board-of-Appeals-ZBA-11",
+     "n_recent": 2,
+     "latest": "2026-11-23"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:13:21+00:00"
+  },
+  {
+   "town": "Westbrook",
+   "state": "ME",
+   "county": null,
+   "kind": "city",
+   "fips": "2382105",
+   "website": "https://westbrookmaine.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "category_id": "2",
+     "url": "https://westbrookmaine.gov/AgendaCenter/City-Council-2"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "4",
+     "url": "https://westbrookmaine.gov/AgendaCenter/Planning-Board-4"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://westbrookmaine.gov/AgendaCenter/Planning-Board-4",
+     "n_recent": 4,
+     "latest": "2026-12-01"
+    },
+    "select_board": {
+     "board": "City Council",
+     "source": "civicplus",
+     "url": "https://westbrookmaine.gov/AgendaCenter/City-Council-2",
+     "n_recent": 10,
+     "latest": "2026-12-07"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:13:43+00:00"
+  },
+  {
+   "town": "Waterville",
+   "state": "ME",
+   "county": null,
+   "kind": "city",
+   "fips": "2380740",
+   "website": "https://waterville-me.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "city",
+   "selection_reason": "City read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "2",
+     "url": "https://waterville-me.gov/AgendaCenter/Planning-Board-2"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board"
+   ],
+   "boards_missing": [
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://waterville-me.gov/AgendaCenter/Planning-Board-2",
+     "n_recent": 4,
+     "latest": "2026-12-08"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:14:36+00:00"
+  },
+  {
+   "town": "Eliot",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2322955",
+   "website": "https://eliotme.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "category_id": "5",
+     "url": "https://eliotme.gov/AgendaCenter/Board-of-Appeals-5"
+    },
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "7",
+     "url": "https://eliotme.gov/AgendaCenter/Planning-Board-7"
+    },
+    {
+     "board": "Select Board",
+     "board_key": "select_board",
+     "category_id": "10",
+     "url": "https://eliotme.gov/AgendaCenter/Select-Board-10"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://eliotme.gov/AgendaCenter/Planning-Board-7",
+     "n_recent": 11,
+     "latest": "2026-12-15"
+    },
+    "select_board": {
+     "board": "Select Board",
+     "source": "civicplus",
+     "url": "https://eliotme.gov/AgendaCenter/Select-Board-10",
+     "n_recent": 7,
+     "latest": "2026-12-10"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Appeals",
+     "source": "civicplus",
+     "url": "https://eliotme.gov/AgendaCenter/Board-of-Appeals-5",
+     "n_recent": 2,
+     "latest": "2026-12-17"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:13:39+00:00"
+  },
+  {
+   "town": "Bar Harbor",
+   "state": "ME",
+   "county": null,
+   "kind": "town",
+   "fips": "2302865",
+   "website": "https://barharbormaine.gov/",
+   "website_source": "official .gov address (CISA .gov list), read by the second gap fill gapfill-2",
+   "selection_group": "town",
+   "selection_reason": "Town read cleanly by the second .gov gap fill (gapfill-2)",
+   "platform": "civicplus",
+   "platforms": [
+    "civicplus"
+   ],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "category_id": "13",
+     "url": "https://barharbormaine.gov/AgendaCenter/Planning-Board-13"
+    },
+    {
+     "board": "Town Council",
+     "board_key": "select_board",
+     "category_id": "1",
+     "url": "https://barharbormaine.gov/AgendaCenter/Town-Council-1"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "planning_board",
+    "select_board"
+   ],
+   "boards_missing": [
+    "zoning_board_of_appeals"
+   ],
+   "board_evidence": {
+    "planning_board": {
+     "board": "Planning Board",
+     "source": "civicplus",
+     "url": "https://barharbormaine.gov/AgendaCenter/Planning-Board-13",
+     "n_recent": 9,
+     "latest": "2026-12-17"
+    },
+    "select_board": {
+     "board": "Town Council",
+     "source": "civicplus",
+     "url": "https://barharbormaine.gov/AgendaCenter/Town-Council-1",
+     "n_recent": 13,
+     "latest": "2026-12-16"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
+   ],
+   "discovered_at": "2026-12-13T18:14:54+00:00"
   }
  ]
 }
