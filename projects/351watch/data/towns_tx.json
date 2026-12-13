@@ -26,8 +26,8 @@
   "Hall County": "newest agenda is more than 50 days old on a court that meets at least monthly",
   "Jasper County": "newest agenda is more than 50 days old on a court that meets at least monthly"
  },
- "count": 81,
- "automated": 81,
+ "count": 82,
+ "automated": 82,
  "towns": [
   {
    "town": "Anderson County",
@@ -4891,6 +4891,94 @@
     "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
    ],
    "discovered_at": "2026-12-13T13:45:01+00:00"
+  },
+  {
+   "town": "City of Frisco",
+   "state": "TX",
+   "county": "Collin",
+   "kind": "city",
+   "website": "https://www.friscotexas.gov/",
+   "website_source": "checked by hand (official site; the search had found a Colorado town's site)",
+   "selection_group": "city",
+   "selection_reason": "Top-ranked unread place (siting score); curated by hand on its OnBase portal",
+   "final_url": "https://www.friscotexas.gov/",
+   "platform": "onbase_agenda",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "platform": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "meeting_type": "^City Council$"
+    },
+    {
+     "board": "Planning and Zoning Commission",
+     "board_key": "planning_board",
+     "platform": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "meeting_type": "^Planning and Zoning Commission"
+    },
+    {
+     "board": "Board of Adjustment",
+     "board_key": "zoning_board_of_appeals",
+     "platform": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "meeting_type": "^Board of Adjustment"
+    }
+   ],
+   "boards_tracked": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_found": [
+    "select_board",
+    "planning_board",
+    "zoning_board_of_appeals"
+   ],
+   "boards_missing": [],
+   "board_evidence": {
+    "select_board": {
+     "board": "City Council",
+     "source": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "n_recent": null,
+     "latest": null,
+     "note": "curated listing (checked by hand)"
+    },
+    "planning_board": {
+     "board": "Planning and Zoning Commission",
+     "source": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "n_recent": null,
+     "latest": null,
+     "note": "curated listing (checked by hand)"
+    },
+    "zoning_board_of_appeals": {
+     "board": "Board of Adjustment",
+     "source": "onbase_agenda",
+     "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/",
+     "n_recent": null,
+     "latest": null,
+     "note": "curated listing (checked by hand)"
+    }
+   },
+   "board_stale": {},
+   "vendors": {},
+   "robots_blocked": [],
+   "notes": [
+    "2026-12-13: curated by hand; OnBase portal lists recent agendas (PDF and HTML) for all three boards; no robots.txt."
+   ],
+   "discovered_at": "2026-12-13T16:30:00+00:00",
+   "platforms": [
+    "onbase_agenda"
+   ],
+   "curation_note": "OnBase Agenda Online portal (adapters/onbase.py); one portal holds City Council, P&Z and Board of Adjustment, split by meeting_type",
+   "curated": true
   }
  ]
 }
