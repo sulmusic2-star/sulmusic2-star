@@ -8,6 +8,10 @@ For each place in the towns file from the last full pass (or the last refresh):
                    found, discover the place, and record it as new if it now reads cleanly
   failed to load   places that were unreachable or answered with a server error last time are discovered once more,
                    since those failures are often temporary
+--deep (the second gap fill): read places are left as they are (the first gap fill just checked them); places whose
+site gave no agendas are discovered again with the deeper search (more pages, the site's sitemap, common agenda
+addresses) and then at their official addresses; places with no website are tried only at addresses not tried
+before (seed sites, --seeds), with the deeper search; places that failed to load get a longer timeout.
 Every other place (blocked on purpose, needs a new reader, no recent agendas) is left exactly as it was: nothing here
 gets around a block. No alerts are sent and nothing is crawled for agenda items; this only keeps the towns list
 current. Rows already checked by this refresh (refresh_label) are skipped, so a restart carries on where it stopped.
@@ -60,23 +64,34 @@ def host_of(url: str | None) -> str:
 
 
 def gov_sites(row: dict, sites: dict | None) -> list[str]:
-    """Official .gov addresses for this place (from the public .gov domain list), other than the site already read."""
+    """Official addresses for this place (the public .gov domain list, and seed sites), other than the site already
+    read. An entry is a domain or a full https address."""
     if not sites:
         return []
     cur = host_of(row.get("website"))
-    return [f"https://{d}/" for d in sites.get(f"{row.get('state', '')}|{row.get('town', '')}", [])
-            if d.lower() != cur and not cur.endswith("." + d.lower())]
+    out = []
+    for d in sites.get(f"{row.get('state', '')}|{row.get('town', '')}", []):
+        url = d if d.startswith("https://") else f"https://{d}/"
+        h = host_of(url)
+        if h and h != cur and not cur.endswith("." + h) and url not in out:
+            out.append(url)
+    return out
 
 
-def plan(row: dict, sites: dict | None = None, wider: bool = False) -> str | None:
+def plan(row: dict, sites: dict | None = None, wider: bool = False, deep: bool = False,
+         seeds: dict | None = None) -> str | None:
     """What this refresh does with a row: 'check', 'website', 'retry', 'alt' or None (left as it is)."""
     if row.get("automated"):
-        return "check" if row.get("listings") else None
+        return "check" if row.get("listings") and not deep else None
     code = (row.get("reason_code") or "").lower()
     if code in NO_SITE or (not row.get("website") and not code):
+        if deep:   # the first gap fill already searched for a website: only new seed addresses, or .gov again deeper
+            return "website" if gov_sites(row, seeds) or gov_sites(row, sites) else None
         return "website"
     if code in RETRY:
         return "retry"
+    if deep and code in ALT and row.get("website"):
+        return "alt"
     if wider and code in ALT and gov_sites(row, sites):
         return "alt"
     return None
@@ -127,9 +142,15 @@ def try_gov(row: dict, *, fetcher, state: str, discover, sites: dict | None) -> 
 
 
 def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, discover, resolve, label: str,
-                sites: dict | None = None, wider: bool = False) -> tuple[dict, dict | None]:
+                sites: dict | None = None, wider: bool = False, deep: bool = False,
+                seeds: dict | None = None) -> tuple[dict, dict | None]:
     """(new row, change or None)."""
-    what = plan(row, sites, wider)
+    what = plan(row, sites, wider, deep, seeds)
+    if deep and seeds:   # seed addresses first, then the .gov list
+        merged = dict(sites or {})
+        k = f"{row.get('state', '')}|{row.get('town', '')}"
+        merged[k] = list(seeds.get(k, [])) + list((sites or {}).get(k, []))
+        sites = merged
     base = {"town": row["town"], "state": state}
     if what == "check":
         ok, why = listings_ok(fetcher, row)
@@ -153,6 +174,8 @@ def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, di
         if gov:
             return {**gov, "refresh_label": label}, {**base, "change": "new", "website": gov["website"],
                                                      "was": row.get("reason_code")}
+        if deep:
+            return {**row, "refresh_label": label}, None
         found = resolve(fetcher, {k: v for k, v in row.items() if k != "no_website_note"}, state_name, wd)
         if not found.get("website"):
             return {**row, "refresh_label": label}, None
@@ -172,6 +195,12 @@ def refresh_row(row: dict, *, fetcher, state: str, state_name: str, wd: dict, di
                                                      "was": row.get("reason_code")}
         return {**new, "refresh_label": label}, None
     if what == "alt":
+        if deep:   # the same site again, searched deeper
+            new = discover(fetcher, {**row, "listings": []}, state, TRACKED)
+            new.pop("_posted_rows", None)
+            if new.get("automated"):
+                return {**new, "refresh_label": label}, {**base, "change": "new", "was": row.get("reason_code"),
+                                                         "found_by": "deeper search"}
         gov = try_gov(row, fetcher=fetcher, state=state, discover=discover, sites=sites)
         if gov:
             return {**gov, "refresh_label": label}, {**base, "change": "new", "website": gov["website"],
@@ -195,21 +224,26 @@ def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
     if restore and not load(out):
         rows[:] = restore_read(rows, load(Path(restore) / f"towns_{st.lower()}.json"))
     changes = (load(ch_path) or {}).get("changes", [])
+    deep = bool(getattr(args, "deep", False))
     if fetcher is None:
         from watch351.fetch import PoliteFetcher
-        fetcher = PoliteFetcher()
+        fetcher = PoliteFetcher(timeout=(20, 90)) if deep else PoliteFetcher()
     if discover is None:
         from watch351.discover_sites import discover_place as discover
+        if deep:
+            from functools import partial
+            discover = partial(discover, deep=True)
     import state_wave as sw
     if resolve is None:
         resolve = sw.resolve_row
     state_name = sw.state_names().get(st, st)
     sites = load(Path(args.sites)) if getattr(args, "sites", None) else None
     wider = bool(getattr(args, "wider", False))
-    todo = [i for i, r in enumerate(rows) if r.get("refresh_label") != args.label and plan(r, sites, wider)]
+    seeds = load(Path(args.seeds)) if getattr(args, "seeds", None) else None
+    todo = [i for i, r in enumerate(rows) if r.get("refresh_label") != args.label and plan(r, sites, wider, deep, seeds)]
     if wd is None:
         wd = {}
-        if any(plan(rows[i], sites, wider) == "website" and not gov_sites(rows[i], sites) for i in todo):
+        if not deep and any(plan(rows[i], sites, wider) == "website" and not gov_sites(rows[i], sites) for i in todo):
             wd.update(sw.wikidata_sites(fetcher, "county"))
             wd.update(sw.wikidata_sites(fetcher, "place"))
 
@@ -226,7 +260,8 @@ def run(args, *, fetcher=None, discover=None, resolve=None, wd=None) -> dict:
     def one(i):
         try:
             return i, *refresh_row(rows[i], fetcher=fetcher, state=st, state_name=state_name, wd=wd,
-                                   discover=discover, resolve=resolve, label=args.label, sites=sites, wider=wider)
+                                   discover=discover, resolve=resolve, label=args.label, sites=sites, wider=wider,
+                                   deep=deep, seeds=seeds)
         except Exception as e:  # noqa: BLE001 - one site must not stop the state
             logging.exception("refresh crashed for %s", rows[i].get("town"))
             return i, {**rows[i], "refresh_label": args.label, "refresh_error": f"{type(e).__name__}: {str(e)[:120]}"}, None
@@ -283,6 +318,8 @@ def main(argv=None) -> int:
     r.add_argument("--time-limit", type=int, default=0)
     r.add_argument("--sites", help="JSON {\"ST|town\": [domain, ...]} from the public .gov domain list")
     r.add_argument("--wider", action="store_true", help="gap fill: also try .gov addresses for places with no agendas")
+    r.add_argument("--deep", action="store_true", help="second gap fill: deeper search, seed sites, longer timeout")
+    r.add_argument("--seeds", help="JSON {\"ST|town\": [domain or https address, ...]}: official sites not in the .gov list")
     r.add_argument("--restore-from", dest="restore_from",
                    help="full pass towns dir: restore places an earlier refresh dropped after one failed check")
     q = sub.add_parser("report")

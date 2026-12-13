@@ -135,6 +135,66 @@ class Run(unittest.TestCase):
             self.assertEqual(rep["totals"]["new"], 2)
 
 
+class Deep(unittest.TestCase):
+    """The second gap fill (--deep): read places left alone, no-agenda sites searched again, seeds for no website."""
+    SEEDS = {"OH|Seedtown": ["seedtown.org", "https://www.seedtown.org/"]}
+    SITES = {"OH|Govonly": ["govonly.gov"]}
+
+    def test_plan(self):
+        seed = row("Seedtown", automated=False, reason_code="no_website")
+        gov = row("Govonly", automated=False, reason_code="no_website")
+        self.assertIsNone(L.plan(READ, deep=True))                         # checked by the first gap fill
+        self.assertIsNone(L.plan(NOSITE, deep=True))                       # nothing new to try
+        self.assertEqual(L.plan(seed, deep=True, seeds=self.SEEDS), "website")
+        self.assertEqual(L.plan(gov, self.SITES, deep=True), "website")    # .gov again, deeper
+        self.assertEqual(L.plan(STALE, deep=True), "alt")                  # same site, deeper
+        self.assertEqual(L.plan(FLAKY, deep=True), "retry")
+        self.assertIsNone(L.plan(BLOCKED, deep=True))                      # blocked stays blocked
+
+    def test_seed_and_same_site_deeper(self):
+        seen = []
+
+        def disc(fetcher, r, st, tracked):
+            seen.append(r.get("website"))
+            ok = r.get("website") in ("https://seedtown.org/", "https://s.gov/")
+            return {**r, "automated": ok, "reason_code": None if ok else "no_agendas_found",
+                    "listings": [{"url": r["website"] + "agendas"}] if ok else []}
+
+        seed = row("Seedtown", automated=False, reason_code="no_website")
+        new, ch = L.refresh_row(seed, fetcher=Fetcher(), state="OH", state_name="Ohio", wd={}, discover=disc,
+                                resolve=lambda *a: self.fail("no website search in deep mode"), label="g2",
+                                deep=True, seeds=self.SEEDS)
+        self.assertTrue(new["automated"])
+        self.assertEqual(ch["change"], "new")
+        self.assertEqual(seen, ["https://seedtown.org/"])    # same host given twice is tried once
+        new, ch = L.refresh_row(STALE, fetcher=Fetcher(), state="OH", state_name="Ohio", wd={}, discover=disc,
+                                resolve=None, label="g2", deep=True, wider=True)
+        self.assertTrue(new["automated"])
+        self.assertEqual(ch["found_by"], "deeper search")
+        none = row("Nomatch", automated=False, reason_code="no_website")
+        new, ch = L.refresh_row(none, fetcher=Fetcher(), state="OH", state_name="Ohio", wd={}, discover=disc,
+                                resolve=lambda *a: self.fail("no website search in deep mode"), label="g2",
+                                deep=True, seeds={"OH|Nomatch": ["nomatch.org"]})
+        self.assertFalse(new["automated"])
+        self.assertIsNone(ch)
+
+    def test_run_deep_leaves_read_rows(self):
+        with tempfile.TemporaryDirectory() as d:
+            src, out = Path(d) / "in", Path(d) / "out"
+            src.mkdir()
+            (src / "towns_oh.json").write_text(json.dumps({"state": "OH", "towns": [READ, BLOCKED, STALE]}))
+            seeds = Path(d) / "seeds.json"
+            seeds.write_text("{}")
+            f = Fetcher()
+            a = Namespace(**{"in": str(src)}, out=str(out), state="OH", label="gapfill-2", workers=1, time_limit=0,
+                          deep=True, seeds=str(seeds), wider=True)
+            L.run(a, fetcher=f, discover=discover, resolve=resolve, wd={})
+            self.assertEqual(f.calls, [])                     # no listing checks
+            by = {r["town"]: r for r in json.loads((out / "towns_oh.json").read_text())["towns"]}
+            self.assertEqual(by["Readtown"], READ)
+            self.assertEqual(by["Blockedtown"], BLOCKED)
+
+
 class Restore(unittest.TestCase):
     def test_dropped_rows_come_back(self):
         dropped = {**BROKE, "automated": False, "listings": [], "reason_code": "bot_challenge", "refresh_label": "gapfill-1"}

@@ -49,6 +49,13 @@ EVIDENCE_BACK = 120
 EVIDENCE_AHEAD = 120
 LISTING_AGE = 24 * 3600
 MAX_PAGES = 34
+# The deeper search (discover_place(..., deep=True), used by the second gap fill): a larger page budget and, when the
+# usual search finds no agenda listing, the site's own sitemap and a few common agenda addresses are tried as well.
+DEEP_MAX_PAGES = 70
+DEEP_PATHS = ("/agendas", "/agendas-minutes", "/agendas-and-minutes", "/meetings", "/meeting-agendas",
+              "/government/agendas-minutes", "/government/agendas-and-minutes", "/public-meetings",
+              "/boards-commissions", "/boards-and-commissions")
+DEEP_SITEMAP_RX = re.compile(r"agenda|meeting|minutes|planning|zoning|board|commission|council|assembly", re.I)
 
 VENDOR_RX = [
     ("civicclerk", r"https?://([a-z0-9-]+)\.(?:portal|boardportal|v8)\.civicclerk\.com[^\s\"'<>]*"),
@@ -368,6 +375,7 @@ class SiteState:
     listings: list = field(default_factory=list)
     posted_rows: list = field(default_factory=list)  # CivicPlus "Posted" stamps (lead time)
     home_host: str = ""
+    max_pages: int = MAX_PAGES
 
     @property
     def window(self) -> Window:
@@ -400,7 +408,7 @@ def get_page(st: SiteState, url: str, budget: bool = True) -> Page | None:
     url = url.split("#")[0]
     if url in st.pages:
         return st.pages[url]
-    if budget and st.pages_fetched >= MAX_PAGES:
+    if budget and st.pages_fetched >= st.max_pages:
         return None
     st.pages_fetched += 1
     try:
@@ -973,7 +981,7 @@ def try_board_page(st: SiteState, key: str, link: Link) -> bool:
              and re.search(r"agenda|meeting", l.url + l.text, re.I) and l.url.rstrip("/") != here
              and not SKIP_LINK.search(l.url)]
     for l in list({l.url: l for l in subs}.values())[:3]:
-        if st.pages_fetched >= MAX_PAGES:
+        if st.pages_fetched >= st.max_pages:
             break
         sub = get_page(st, l.url)
         if sub is None:
@@ -985,6 +993,77 @@ def try_board_page(st: SiteState, key: str, link: Link) -> bool:
     st.stale.setdefault(key, {"board": link.text[:80], "source": "agenda_page", "url": page.final_url,
                               "n_recent": 0, "latest": None, "note": "board page found, no dated agendas in window"})
     return False
+
+
+def sitemap_links(st: SiteState, origin: str) -> list[Link]:
+    """Same-site pages from the site's own sitemap whose address suggests agendas, meetings or boards (a sitemap
+    index is followed one level, three child sitemaps at most). Fetched like any page: robots.txt applies."""
+    found, queue, seen = [], [origin + "/sitemap.xml"], set()
+    while queue and len(seen) < 4 and st.pages_fetched < st.max_pages:
+        sm = queue.pop(0)
+        if sm in seen:
+            continue
+        seen.add(sm)
+        st.pages_fetched += 1
+        try:
+            resp = st.fetcher.get(sm, max_age=LISTING_AGE)
+        except RobotsDisallowed:
+            continue
+        except FetchError:
+            continue
+        if not resp.ok:
+            continue
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", resp.text or "")
+        for u in locs:
+            u = u.replace("&amp;", "&")
+            if u.lower().endswith(".xml") or "sitemap" in u.lower():
+                if len(queue) < 3 and same_site(st, u):
+                    queue.append(u)
+            elif same_site(st, u) and not SKIP_LINK.search(u) and DEEP_SITEMAP_RX.search(urlsplit(u).path):
+                found.append(Link(u, urlsplit(u).path.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")[:80], ""))
+
+    def score(l: Link):
+        path = urlsplit(l.url).path.lower()
+        return (-4 * ("agenda" in path) - 2 * ("meeting" in path) - ("minutes" in path), len(path))
+    found.sort(key=score)
+    return list({l.url: l for l in found}.values())[:10]
+
+
+def deep_search(st: SiteState, origin: str, pages: list) -> None:
+    """The deeper search, run only when the usual one found no agenda listing: hub links one level further down,
+    the site's sitemap, and a few common agenda addresses. Each page found is tried as a board page and as a
+    shared agendas page, as above. Nothing here gets around a block: every request goes through the same
+    fetcher, robots.txt and crawl-delay rules."""
+    cands: list[Link] = []
+    for p in pages[1:]:
+        if p is not None:
+            cands += hub_links(st, p)
+    cands += sitemap_links(st, origin)
+    cands += [Link(origin + path, path.strip("/").replace("-", " "), "") for path in DEEP_PATHS]
+    tried = {p.final_url for p in pages if p is not None}
+    for l in list({l.url: l for l in cands}.values()):
+        if st.pages_fetched >= st.max_pages or all(k in st.boards for k in st.tracked):
+            break
+        if l.url in tried:
+            continue
+        page = get_page(st, l.url)
+        if page is None:
+            continue
+        tried.add(page.final_url)
+        note_vendors(st, page)
+        for key in st.tracked:
+            if key in st.boards:
+                continue
+            for b in board_candidates(st, [page], key):
+                if st.pages_fetched >= st.max_pages:
+                    break
+                if try_board_page(st, key, b):
+                    break
+        for key in st.tracked:
+            if key not in st.boards and st.pages_fetched < st.max_pages:
+                try_listing(st, key, page.final_url, l.text, hub=not names_board(st, key, page))
+    if st.boards:
+        st.notes.append("found by the deeper search (hub pages, sitemap, common addresses)")
 
 
 # ------------------------------------------------------------------ driver
@@ -1030,18 +1109,19 @@ def _fetch_home(st: SiteState, website: str) -> tuple[Response | None, tuple | N
 
 
 def discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list[str],
-                   today: date | None = None) -> dict:
+                   today: date | None = None, deep: bool = False) -> dict:
     """Discovery record for one place, in the towns_*.json row shape. Pages are read as
     listing pages (fetch.LISTING_CRAWL_DELAY_CAP); the probe of a listed document uses the
     document rules (fetch.CRAWL_DELAY_CAP, the slow-host budget), as the daily run does."""
     with fetcher.purpose("listing"):
-        return _discover_place(fetcher, row, state, tracked, today)
+        return _discover_place(fetcher, row, state, tracked, today, deep)
 
 
 def _discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list[str],
-                    today: date | None = None) -> dict:
+                    today: date | None = None, deep: bool = False) -> dict:
     today = today or date.today()
-    st = SiteState(row=dict(row), state=state, fetcher=fetcher, today=today, tracked=tracked)
+    st = SiteState(row=dict(row), state=state, fetcher=fetcher, today=today, tracked=tracked,
+                   max_pages=DEEP_MAX_PAGES if deep else MAX_PAGES)
     rec = st.row
 
     def finish(status: str, code: str | None, reason: str | None) -> dict:
@@ -1113,7 +1193,7 @@ def _discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list
         if key in st.boards:
             continue
         for l in board_candidates(st, [home] + [p for _, p in hubs], key):
-            if st.pages_fetched >= MAX_PAGES:
+            if st.pages_fetched >= st.max_pages:
                 break
             if try_board_page(st, key, l):
                 break
@@ -1133,14 +1213,14 @@ def _discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list
     hubs = hubs + [(Link(home.final_url, "Home", ""), home)]
     for l, p in hubs:
         for key in tracked:
-            if key not in st.boards and st.pages_fetched < MAX_PAGES:
+            if key not in st.boards and st.pages_fetched < st.max_pages:
                 try_listing(st, key, p.final_url, l.text, hub=True)
     # A town's / township's shared agendas page whose governing-body documents never name the body
     # ("Regular Meeting Agenda"): the governing body is the default owner of documents that name no
     # other board or body. Flagged on the listing (board_default) so it can be audited.
     if "select_board" in tracked and "select_board" not in st.boards and row.get("kind") != "county":
         for l, p in hubs:
-            if st.pages_fetched < MAX_PAGES:
+            if st.pages_fetched < st.max_pages:
                 # loose names too: "July 2026 Planning Agenda" belongs to the planning commission
                 exclude = "|".join((other_boards(st, "select_board"), DEFAULT_RULE_EXCLUDE))
                 if try_listing(st, "select_board", p.final_url, l.text, hub=False,
@@ -1168,6 +1248,8 @@ def _discover_place(fetcher: PoliteFetcher, row: dict, state: str, tracked: list
         for bkey in tracked:
             if bkey not in st.boards:
                 try_listing(st, bkey, v["urls"][0], key, hub=True, extra={"vendor": key})
+    if deep and not st.boards:
+        deep_search(st, origin, [home] + [p for _, p in hubs])
     if any(b["source"] == "agenda_page" for b in st.boards.values()):
         platforms.append("agenda_page")
     if st.boards:

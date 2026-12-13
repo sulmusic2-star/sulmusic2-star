@@ -8,6 +8,9 @@
 # MODE=gapfill (a one-off gap fill, GAPFILL in wrangler.jsonc) runs the same steps from the full pass with --wider:
 # places with no website, or whose site gave no agendas, are also tried at their official .gov address
 # (experiments/gov_sites.json, from the public .gov domain list). Blocked places are never touched.
+# DEEP=1 (the second gap fill, GAPFILL_DEEP in wrangler.jsonc, starting from the first gap fill's towns files via
+# GAPFILL_BASE): adds --deep (deeper search of sites that gave no agendas, longer timeout, read places left alone)
+# and --seeds experiments/seed_sites.json (official sites missing from the .gov list).
 set -u
 cd /app/projects/351watch/crawler
 cat /etc/ssl/certs/ca-certificates.crt /etc/cloudflare/certs/cloudflare-containers-ca.crt > /tmp/ca.pem 2>/dev/null \
@@ -29,6 +32,7 @@ one() {  # one <batch>:<state>
   if [ -n "${BASE_REFRESH:-}" ]; then src="$BASE_REFRESH/towns_$l.json"; else src="$BASE_RUN/batch$b/towns_$l.json"; fi
   curl -sSf --cacert /tmp/ca.pem "$BASE/$src" -o "$IN/towns_$l.json" 2>/dev/null || { log "$st: no towns file"; return 0; }
   WIDER=""; [ "${MODE:-refresh}" = gapfill ] && WIDER="--wider"
+  [ "${MODE:-refresh}" = gapfill ] && [ "${DEEP:-}" = 1 ] && WIDER="--wider --deep --seeds experiments/seed_sites.json"
   RESTORE=""
   if [ -n "${BASE_REFRESH:-}" ] && [ -n "${BASE_RUN:-}" ]; then   # bring back places a failed check dropped
     mkdir -p "$IN/full"

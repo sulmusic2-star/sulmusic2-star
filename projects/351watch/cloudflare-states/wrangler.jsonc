@@ -30,7 +30,11 @@
     // one-off gap fill (refresh.sh, MODE=gapfill): once the full pass has finished, the next hourly check tries the
     // official .gov address of places it couldn't read (no website, no agendas found, failed to load); blocked
     // places are left alone. Results: R2 states/<GAPFILL>/. The January refresh starts from it.
-    "GAPFILL": "gapfill-1",
+    // gapfill-2 (Dec 13): starts from gapfill-1's towns files (GAPFILL_BASE) and searches deeper (GAPFILL_DEEP):
+    // sites that gave no agendas are read again with the deeper search (sitemap, common agenda addresses, more
+    // pages), places with no website are tried at seed sites (experiments/seed_sites.json) and .gov again, failed
+    // loads get a longer timeout. Read places and blocked places are left alone.
+    "GAPFILL": "gapfill-2", "GAPFILL_BASE": "gapfill-1", "GAPFILL_DEEP": "1",
     // daily-crawl stand-in (daily.sh, MODE=daily) while the usual daily crawl is paused (weekly limit, back Dec 18):
     // the first hourly check at or after DAILY_HOUR UTC on each day from DAILY_FROM through DAILY_UNTIL clones
     // DAILY_BRANCH and runs ops/daily.sh. It pushes only when the owner has added the GITHUB_TOKEN secret; otherwise

@@ -112,7 +112,8 @@ export class StateReader extends DurableObject {
             ...(this.env.SITE_BRANCH ? { SITE_BRANCH: this.env.SITE_BRANCH } : {}),
             ...(job.mode === "daily" && this.env.GITHUB_TOKEN ? { GITHUB_TOKEN: this.env.GITHUB_TOKEN } : {}) }
         : job.mode === "refresh" || job.mode === "gapfill"
-        ? { MODE: job.mode, RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "" }
+        ? { MODE: job.mode, RUN_ID: id, BASE_RUN: this.env.RUN_ID, BASE_REFRESH: job.base || "",
+            ...(job.deep ? { DEEP: "1" } : {}) }
         : { RUN_ID: this.env.RUN_ID, STATES: this.env.STATES, BATCHES: this.env.BATCHES,
              PARALLEL: String(this.env.PARALLEL || "3"),
              ...(this.env.LEGISTAR_TOKEN ? { LEGISTAR_TOKEN: this.env.LEGISTAR_TOKEN } : {}) },
@@ -177,6 +178,11 @@ export function publishId(env, when) {
   return `publish-${day}`;
 }
 
+export function gapfillJob(env, gid) {
+  const base = env.GAPFILL_BASE && GAPFILL_ID.test(env.GAPFILL_BASE) && env.GAPFILL_BASE !== gid ? env.GAPFILL_BASE : "";
+  return { id: gid, mode: "gapfill", base, deep: env.GAPFILL_DEEP === "1" };
+}
+
 export function gapfillId(env) {
   return env.GAPFILL && GAPFILL_ID.test(env.GAPFILL) ? env.GAPFILL : null;
 }
@@ -196,7 +202,8 @@ export default {
       const full = await reader(env).run(trigger);
       if (full.status !== "finished") return;
       const gid = gapfillId(env);
-      if (gid) await reader(env, gid).run(trigger, { id: gid, mode: "gapfill" });
+      // a later gap fill can start from an earlier one's towns files (GAPFILL_BASE) and search deeper (GAPFILL_DEEP)
+      if (gid) await reader(env, gid).run(trigger, gapfillJob(env, gid));
       const id = refreshId(env, controller.scheduledTime);
       if (!id) return;
       await reader(env, id).run(trigger, { id, mode: "refresh", base: await lastRefresh(env, id) });

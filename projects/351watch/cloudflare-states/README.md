@@ -35,6 +35,13 @@ public .gov domain list (`experiments/gov_sites_build.py`); places that failed t
 Blocked places are never touched. Results: R2 `states/gapfill-1/`; `GET /status` shows it under `gapfill`. The first
 monthly refresh starts from its towns files. Alerts stay off.
 
+The second gap fill (`GAPFILL` gapfill-2, `GAPFILL_BASE` gapfill-1, `GAPFILL_DEEP` 1) starts from gapfill-1's towns
+files and adds `--deep --seeds experiments/seed_sites.json`: sites that gave no agendas are read again with the deeper
+search (`discover_place(..., deep=True)`: up to 70 pages, hub pages one level further, the site's own sitemap and a few
+common agenda addresses), places with no website are tried at seed sites (official sites not on the .gov list) and at
+their .gov address again, and failed loads get a longer timeout. Read places and blocked places are left alone; every
+request still goes through robots.txt and the crawl-delay rules. Results: R2 `states/gapfill-2/`.
+
 ## Daily crawl stand-in (Dec 13 to 17, 2026)
 
 While the usual daily crawl is paused (its session's weekly limit, back on Dec 18), the first hourly check at or after
