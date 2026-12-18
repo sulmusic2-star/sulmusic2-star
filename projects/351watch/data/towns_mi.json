@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 318,
- "automated": 120,
+ "automated": 121,
  "towns": [
   {
    "town": "Bedford Township",
@@ -15468,12 +15468,34 @@
    "cms": [
     "wordpress"
    ],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_adapter",
-   "reason": "Planning Commission agendas are posted as text on the township's own calendar event pages (WordPress My Calendar), which no reader handles yet; agenda documents are on documents-on-demand.com, whose robots.txt disallows all crawlers (checked 2026-12-11)",
-   "automated": false,
-   "listings": [],
+   "platform": "my_calendar",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Trustees",
+     "board_key": "select_board",
+     "platform": "my_calendar",
+     "url": "https://lansingtwpmi.gov/my-calendar/",
+     "title_pattern": "^Board of Trustees"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "platform": "my_calendar",
+     "url": "https://lansingtwpmi.gov/planning-commission/",
+     "title_pattern": "^Planning Commission"
+    },
+    {
+     "board": "Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "platform": "my_calendar",
+     "url": "https://lansingtwpmi.gov/my-calendar/",
+     "title_pattern": "^(?:Zoning )?Board of Appeals"
+    }
+   ],
    "boards_tracked": [
     "select_board",
     "planning_board",
@@ -15496,7 +15518,11 @@
    "discovered_at": "2026-11-02T19:18:26+00:00",
    "coverage": "none",
    "coverage_county_body": null,
-   "coverage_note": null
+   "coverage_note": null,
+   "platforms": [
+    "my_calendar"
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   },
   {
    "town": "Lapeer Township",

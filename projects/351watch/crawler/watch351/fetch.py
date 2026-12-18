@@ -396,3 +396,49 @@ class PoliteFetcher:
             self._count("errors")
         log.debug("GET %s -> %s (%d bytes)", url, r.status_code, len(body))
         return resp
+
+    # ------------------------------------------------------------------- post
+    def post_json(self, url: str, payload: dict, max_age: float | None = None) -> Response:
+        """POST a JSON search body to a public listing API (MapSys CRMS, eSCRIBE calendar), with the
+        same politeness as `get`: robots.txt, per-host interval, User-Agent, bounded retries, cache.
+        Only for read-only public search endpoints that a portal's own page calls; never for forms
+        that change anything. The cache key is the URL plus the sorted JSON body."""
+        body_json = json.dumps(payload, sort_keys=True, separators=(",", ":"))
+        key = f"{url}#POST{body_json}"
+        cached = self._read_cache(key, max_age)
+        if cached is not None:
+            self._count("cache")
+            return cached
+        if self.offline:
+            raise FetchError(f"offline mode and not cached: {key}")
+        interval = self._interval_for(url)
+        host = urlsplit(url).netloc
+        last_err: Exception | None = None
+        for attempt in range(3):
+            self._throttle(host, interval)
+            try:
+                r = self.session.post(url, data=body_json, timeout=self.timeout, allow_redirects=False,
+                                      headers={"Content-Type": "application/json",
+                                               "Accept": "application/json, text/plain, */*"})
+                body = r.content[:MAX_BYTES]
+                self._record(url, r.status_code, len(body))
+                break
+            except (requests.ConnectionError, requests.Timeout) as e:
+                last_err = e
+                time.sleep(2 + 3 * attempt)
+            except requests.RequestException as e:
+                last_err = e
+                r = None
+                break
+        else:
+            r = None
+        if r is None:
+            self._count("errors")
+            raise FetchError(f"{url}: {last_err}") from last_err
+        resp = Response(key, url, r.status_code, r.headers.get("Content-Type", ""), body)
+        if r.status_code == 200:
+            self._write_cache(resp)
+        else:
+            self._count("errors")
+        log.debug("POST %s -> %s (%d bytes)", url, r.status_code, len(body))
+        return resp

@@ -30,6 +30,7 @@ Listing keys (towns_*.json), all optional except board / board_key / url:
                                            #   date ("/oct-13-2026-meeting", "/agenda-item/november-5-2026/") is one
                                            #   meeting's page even when its link text has no date
      "doc_href_extra": "archival-document\\?document=",   # VA/MD wave: more link addresses that are documents
+     "row_date_pattern": "Agenda for (\\S+)",  # coverage push 2026-12: regex on the row; group 1 is the meeting date
      "meeting_page_self": true}            # VA/MD wave: read a meeting page's own text as the agenda (keyed
                                            #   #meeting-YYYY-MM-DD) instead of the documents it links (staff
                                            #   reports, attachments), e.g. the Montgomery Planning Board
@@ -487,6 +488,12 @@ class AgendaPageAdapter(Adapter):
             when = date_hint or (listing.get("range_start") and range_start(text)) or (first_date(text) or first_date(fname) or first_date(raw_name)
                                  or first_date(fwords) or compact_date(fname)
                                  or (first_date(row) if len(row) <= 400 else None) or first_date(head))
+            # "row_date_pattern" (coverage push 2026-12): a row that also shows a posted date ("12/16/2026, 7:40 AM
+            # Agenda for 12/17/2026") names the meeting date with this regex; group 1 is the date
+            if listing.get("row_date_pattern") and not date_hint:
+                m_rd = re.search(listing["row_date_pattern"], row, re.I)
+                if m_rd and parse_date(m_rd.group(1)) is not None:
+                    when = parse_date(m_rd.group(1))
             if when is None:
                 hint = None
                 for s in (text, fname, head, abs_url):

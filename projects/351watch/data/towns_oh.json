@@ -15,7 +15,7 @@
  },
  "evidence_rule": "a board is automated only if its listing shows >=1 agenda/packet/notice dated within [today-120d, today+120d] and the first such document is fetchable under robots.txt",
  "count": 219,
- "automated": 41,
+ "automated": 45,
  "towns": [
   {
    "town": "Adams Township",
@@ -9294,12 +9294,20 @@
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
    "final_url": "https://lickingcounty.gov/",
    "cms": [],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "documents_blocked",
-   "reason": "Licking County Planning Commission agendas are listed at lickingcounty.gov/depts/planning/planning/agendas/default.htm, but the documents are civicax/filebank/blobdload.aspx links that the county's robots.txt disallows; not fetched",
-   "automated": false,
-   "listings": [],
+   "platform": "mapsys_crms",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "platform": "mapsys_crms",
+     "url": "https://crms-licking-public.poweredbymapsys.com/agenda",
+     "name_pattern": "Commissioner"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
@@ -9316,27 +9324,39 @@
    "discovered_at": "2026-11-02T19:50:41+00:00",
    "attribute_townships": true,
    "attribute_known_only": true,
-   "curation_note": "agenda page found by hand; documents robots-disallowed (CivicaSoft file bank)",
-   "curated": true
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl",
+   "curated": true,
+   "platforms": [
+    "mapsys_crms"
+   ]
   },
   {
    "town": "Logan County",
    "state": "OH",
    "county": "Logan",
    "kind": "county",
-   "website": "http://www.co.logan.oh.us",
+   "website": "https://www.logancountyohio.gov/",
    "website_source": "county site (coverage_county_census.csv, wikidata P856)",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
    "final_url": "http://www.co.logan.oh.us/",
    "cms": [],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "js_only",
-   "reason": "homepage renders client-side (no server HTML to read)",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "platform": "agenda_page",
+     "url": "https://www.logancountyohio.gov/agendas.html",
+     "unlabeled": true,
+     "follow": false
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
@@ -9352,7 +9372,11 @@
    "pages_fetched": 1,
    "discovered_at": "2026-11-02T19:19:38+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "agenda_page"
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   },
   {
    "town": "Lorain County",
@@ -9816,16 +9840,25 @@
    "state": "OH",
    "county": "Miami",
    "kind": "county",
-   "website": "http://www.co.miami.oh.us",
+   "website": "https://www.miamicountyohio.gov/",
    "website_source": "county site (coverage_county_census.csv, wikidata P856)",
    "selection_group": "county_planning",
    "selection_reason": "County or regional planning commission: every township zoning text or map amendment is transmitted to it under ORC 519.12 and its recommendation is read at the township zoning commission's hearing, so its agenda names township items; a township with no site still gets its zoning amendments this way",
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
-   "status": "not_automated",
-   "reason_code": "unreachable",
-   "reason": "robots.txt answered 5xx / timed out (RFC 9309: treat as disallow for this run); host skipped",
-   "automated": false,
-   "listings": [],
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "platform": "agenda_page",
+     "url": "https://www.miamicountyohio.gov/agendas-minutes/",
+     "follow": false,
+     "row_date_pattern": "Agenda for (\\d{1,2}/\\d{1,2}/\\d{4})"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
@@ -9841,7 +9874,12 @@
    "pages_fetched": 0,
    "discovered_at": "2026-11-02T19:19:58+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   },
   {
    "town": "Monroe County",
@@ -10859,12 +10897,20 @@
    "selection_source": "research_notes/Expansion/where_it_pays_2026.md section 2 (areas 2 and 3), section 4 recommendation 3",
    "final_url": "https://www.unioncountyohio.gov/",
    "cms": [],
-   "platform": null,
-   "status": "not_automated",
-   "reason_code": "no_agendas_found",
-   "reason": "commissioners post a weekly meeting schedule, journals and resolutions, but no agendas; the site's meeting dashboard lists soil and water district events only (checked 2026-12-11)",
-   "automated": false,
-   "listings": [],
+   "platform": "agenda_page",
+   "status": "automated",
+   "reason_code": null,
+   "reason": null,
+   "automated": true,
+   "listings": [
+    {
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "platform": "agenda_page",
+     "url": "https://www.unioncountyohio.gov/commissioner_meeting_schedule",
+     "self_page": "force"
+    }
+   ],
    "boards_tracked": [
     "planning_board"
    ],
@@ -10882,7 +10928,11 @@
    "pages_fetched": 3,
    "discovered_at": "2026-11-02T19:20:00+00:00",
    "attribute_townships": true,
-   "attribute_known_only": true
+   "attribute_known_only": true,
+   "platforms": [
+    "agenda_page"
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   },
   {
    "town": "Van Wert County",

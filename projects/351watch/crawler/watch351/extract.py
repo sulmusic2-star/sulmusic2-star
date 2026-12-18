@@ -132,12 +132,43 @@ def docx_to_text(data: bytes) -> Extracted:
     return Extracted(text, "docx")
 
 
+OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+
+
+def doc_to_text(data: bytes) -> Extracted:
+    """Old Word 97-2003 .doc (an OLE compound file; Logan County, Ohio posts its weekly commissioners'
+    agendas this way). No parser dependency: the document text sits in the WordDocument stream either as
+    8-bit cp1252 or as UTF-16LE, so read both kinds of printable runs and keep the readable ones. Good
+    enough for keyword matching; formatting and field codes are dropped."""
+    if not data.startswith(OLE_MAGIC):
+        return Extracted("", "doc", error="not an OLE .doc file")
+    runs: list[tuple[int, str]] = []
+    for m in re.finditer(rb"(?:[\x20-\x7e\x91-\x97\xa0-\xff][\x00]){4,}", data):
+        runs.append((m.start(), m.group(0).decode("utf-16-le", errors="ignore")))
+    for m in re.finditer(rb"[\x20-\x7e\x91-\x97\t\r]{6,}", data):
+        runs.append((m.start(), m.group(0).decode("cp1252", errors="ignore")))
+    keep = []
+    for _, t in sorted(runs):
+        t = t.replace("\r", "\n").strip()
+        letters = sum(c.isalpha() for c in t)
+        # drop OLE/stream names, font tables and style names: short runs with few spaces
+        if letters >= 4 and (" " in t or len(t) >= 12) and letters / max(len(t), 1) > 0.5 \
+                and not re.fullmatch(r"(?:Root Entry|WordDocument|SummaryInformation|DocumentSummaryInformation|"
+                                     r"[01]Table|CompObj|Data|Microsoft Word[\w .-]*|Normal(?:\.dotm?)?|Times New Roman|"
+                                     r"Calibri|Arial|Default Paragraph Font|Table Normal|No List)", t):
+            keep.append(t)
+    text = "\n".join(dict.fromkeys(keep))
+    return Extracted(text, "doc", error=None if text else "no text found in .doc")
+
+
 def extract(resp: Response) -> Extracted:
     ctype = resp.content_type.lower()
     if resp.is_pdf:
         return pdf_to_text(resp.body)
     if "wordprocessingml" in ctype or resp.final_url.lower().split("?")[0].endswith(".docx"):
         return docx_to_text(resp.body)
+    if resp.body.startswith(OLE_MAGIC) and ("msword" in ctype or resp.final_url.lower().split("?")[0].endswith(".doc")):
+        return doc_to_text(resp.body)
     if "html" in ctype or resp.body.lstrip()[:1] == b"<":
         return html_to_text(resp.text)
     if ctype.startswith("text/"):

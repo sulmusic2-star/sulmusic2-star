@@ -14,8 +14,8 @@
   "Chico": "the reader's listings were the wrong pages (a review board's page and the Zoning Administrator's page for the council), one old agenda each",
   "Tracy": "only two City Council agendas found, the newest from September"
  },
- "count": 48,
- "automated": 48,
+ "count": 49,
+ "automated": 49,
  "towns": [
   {
    "town": "Inyo County",
@@ -3080,6 +3080,43 @@
     "2026-12-13: read cleanly by the second gap fill (gapfill-2, deeper search); added to the daily crawl."
    ],
    "discovered_at": "2026-12-13T14:54:12+00:00"
+  },
+  {
+   "town": "City of Bakersfield",
+   "state": "CA",
+   "kind": "city",
+   "county": "Kern",
+   "website": "https://www.bakersfieldcity.us/",
+   "website_source": "hand check 2026-12-18 (the place's own site)",
+   "platform": "escribe",
+   "platforms": [
+    "escribe"
+   ],
+   "status": "automated",
+   "automated": true,
+   "reason_code": null,
+   "reason": null,
+   "listings": [
+    {
+     "board": "City Council",
+     "board_key": "select_board",
+     "platform": "escribe",
+     "url": "https://pub-bakersfield.escribemeetings.com/",
+     "meeting_type": "^City Council",
+     "calendar": true,
+     "format": "html"
+    },
+    {
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "platform": "escribe",
+     "url": "https://pub-bakersfield.escribemeetings.com/",
+     "meeting_type": "^Planning Commission",
+     "calendar": true,
+     "format": "html"
+    }
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   }
  ]
 }

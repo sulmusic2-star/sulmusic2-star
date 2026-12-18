@@ -7,8 +7,12 @@ aria-label such as
     "Agenda (PDF) for Town Board Regular Meeting 13 October 2026"
     -> /FileStream.ashx?DocumentId=10031          (the agenda PDF, plain GET)
 
-Past meetings are loaded by a POST JSON call, which this adapter does not use:
-it reads what is posted ahead of meetings, which is what alerts need. Per
+Some portals (Bakersfield, CA) show no file links on the home page; their own
+calendar page loads meetings with a read-only POST JSON call,
+POST /MeetingsCalendarView.aspx/GetCalendarMeetings {"calendarStartDate": "YYYY-MM-DD",
+"calendarEndDate": "YYYY-MM-DD"} -> {"d": [{MeetingName, StartDate "YYYY/MM/DD HH:MM:SS",
+HasAgenda, MeetingDocumentLink: [{Format ".pdf"|"HTML", Type "Agenda"|..., Title, Url}]}]}.
+Set "calendar": true on the listing to read that call too (for the crawl window). Per
 listing in the town config:
 
     {"board": "Town Board", "board_key": "select_board",
@@ -27,13 +31,39 @@ on the portal as "Agenda ... (HTML)"); it is served without a challenge.
 
 from __future__ import annotations
 
+import json
 import re
 from datetime import datetime
 
 from ..models import AgendaDoc, Window
-from .base import Adapter
+from .base import LISTING_MAX_AGE, Adapter
 
 _LABEL = re.compile(r"^(Agenda(?: Full Package)?) \((PDF|HTML)\) for (.+?) (\d{1,2} [A-Z][a-z]+ 20\d\d)\s*$")
+
+
+def parse_calendar(payload, portal: str, abs_url) -> list[dict]:
+    """[{type, date, Agenda?, Agenda Full Package?, HTML?}] from a GetCalendarMeetings response."""
+    rows = payload.get("d") if isinstance(payload, dict) else payload
+    out = []
+    for o in rows or []:
+        try:
+            when = datetime.strptime((o.get("StartDate") or "")[:10], "%Y/%m/%d").date()
+        except ValueError:
+            continue
+        rec = {"type": " ".join((o.get("MeetingName") or "").split()), "date": when}
+        for d in o.get("MeetingDocumentLink") or []:
+            url, typ, title = d.get("Url") or "", d.get("Type") or "", d.get("Title") or ""
+            if not url or typ != "Agenda" and "package" not in title.lower():
+                continue
+            if (d.get("Format") or "").upper() == "HTML":
+                rec.setdefault("HTML", abs_url(portal, url))
+            elif "package" in title.lower():
+                rec.setdefault("Agenda Full Package", abs_url(portal, url))
+            else:
+                rec.setdefault("Agenda", abs_url(portal, url))
+        if rec["type"] and len(rec) > 2:
+            out.append(rec)
+    return out
 
 
 class EscribeAdapter(Adapter):
@@ -54,6 +84,15 @@ class EscribeAdapter(Adapter):
             rec.setdefault(kind if fmt == "PDF" else "HTML", self.abs_url(portal, a["href"]))
         return list(found.values())
 
+    def calendar_meetings(self, portal: str, window: Window) -> list[dict]:
+        """Meetings in the window from the portal's calendar JSON call (the call its own calendar page makes)."""
+        api = portal.rstrip("/") + "/MeetingsCalendarView.aspx/GetCalendarMeetings"
+        resp = self.fetcher.post_json(api, {"calendarStartDate": window.start.isoformat(),
+                                            "calendarEndDate": window.end.isoformat()}, max_age=LISTING_MAX_AGE)
+        if not resp.ok:
+            raise RuntimeError(f"eSCRIBE calendar HTTP {resp.status}")
+        return parse_calendar(json.loads(resp.text), portal, self.abs_url)
+
     def discover(self, cfg: dict) -> list[dict]:
         return cfg.get("listings", [])
 
@@ -64,6 +103,12 @@ class EscribeAdapter(Adapter):
             portal = listing["url"]
             if portal not in by_portal:
                 by_portal[portal] = self.meetings(portal)
+            if listing.get("calendar") and (portal, "calendar") not in by_portal:
+                by_portal[(portal, "calendar")] = []
+                have = {(m["type"], m["date"]) for m in by_portal[portal]}
+                for m in self.calendar_meetings(portal, window):
+                    if (m["type"], m["date"]) not in have:
+                        by_portal[portal].append(m)
             rx = re.compile(listing.get("meeting_type") or re.escape(listing["board"]), re.I)
             for mt in by_portal[portal]:
                 if not rx.search(mt["type"]) or mt["date"] not in window:

@@ -21,3 +21,5 @@ from .agenda_page import AgendaPageAdapter; REGISTRY[AgendaPageAdapter.platform]
 from .cmm_compass import CMMCompassAdapter; REGISTRY[CMMCompassAdapter.platform] = CMMCompassAdapter  # Wave 1 NY: Compass Web Development CMM agenda embeds (Clymer, Ellery, Angelica)
 from .onbase import OnBaseAgendaAdapter; REGISTRY[OnBaseAgendaAdapter.platform] = OnBaseAgendaAdapter  # VA/MD wave: Hyland OnBase "Agenda Online" portals (Arlington County)
 from .munibit import MunibitAdapter; REGISTRY[MunibitAdapter.platform] = MunibitAdapter  # NY follow-up 2026-11: Munibit CMS document module (Perth, Spafford, Boston NY); meeting list from its JSON, files not yet served to the reader
+from .mapsys import MapSysCRMSAdapter; REGISTRY[MapSysCRMSAdapter.platform] = MapSysCRMSAdapter  # coverage push 2026-12: MapSys CRMS public agenda portals (Licking County OH)
+from .mycalendar import MyCalendarAdapter; REGISTRY[MyCalendarAdapter.platform] = MyCalendarAdapter  # coverage push 2026-12: WordPress My Calendar event agendas (Lansing Charter Twp MI)
