@@ -46,8 +46,8 @@ TOPIC_KEYS = {"battery_storage", "solar", "data_center", "moratorium", "clean_en
               # projects. In the contract (ARCHITECTURE.md) but used only by gated sources until the site has
               # labels for them.
               "extraction", "large_development"}
-# The contract names pdf|ocr|html; Word and plain-text agendas keep their true kind.
-TEXT_SOURCES = {"pdf", "ocr", "html", "docx", "text"}
+# The contract names pdf|ocr|html; Word (docx, old .doc) and plain-text agendas keep their true kind.
+TEXT_SOURCES = {"pdf", "ocr", "html", "docx", "doc", "text"}
 FIELDS = ["id", "state", "town", "county", "board", "board_key", "meeting_date", "topics", "snippet",
           "source_url", "doc_url", "listing_url", "document_title", "text_source", "first_seen",
           "days_before_meeting", "source"]
