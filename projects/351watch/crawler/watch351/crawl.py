@@ -24,7 +24,7 @@ from urllib.parse import urljoin, urlsplit
 from bs4 import BeautifulSoup
 
 from .adapters import REGISTRY
-from .extract import Extracted, extract
+from .extract import Extracted, extract, html_to_text
 from .fetch import FetchError, PoliteFetcher, Response
 from .keywords import find_hits
 from .models import AgendaDoc, Window
@@ -70,13 +70,20 @@ def scan_document_full(fetcher: PoliteFetcher, doc: AgendaDoc,
     """scan_document plus the URL the hits cite (the resolved PDF for landing pages).
     `state` turns on that state's extra keyword patterns (keywords.STATE_TOPICS); None
     keeps the shared matcher (Massachusetts, NY, RI)."""
-    resp = fetcher.get(doc.url, max_age=DOC_MAX_AGE)  # cached indefinitely, except on the afternoon re-check (daily.py)
-    if not resp.ok:
-        raise FetchError(f"HTTP {resp.status}: {doc.url}")
-    if doc.resolve_pdf:
-        resp = _resolve_pdf(fetcher, resp)
-    source_url = resp.final_url if doc.resolve_pdf else doc.url
-    ex = extract(resp)
+    inline = (doc.extra or {}).get("inline_html")
+    if inline is not None:
+        # the adapter already holds the agenda's text (an event whose description is the agenda):
+        # no second request; the URL is the human page plus a fragment keyed by the text
+        ex = html_to_text(inline)
+        source_url = doc.url
+    else:
+        resp = fetcher.get(doc.url, max_age=DOC_MAX_AGE)  # cached indefinitely, except on the afternoon re-check (daily.py)
+        if not resp.ok:
+            raise FetchError(f"HTTP {resp.status}: {doc.url}")
+        if doc.resolve_pdf:
+            resp = _resolve_pdf(fetcher, resp)
+        source_url = resp.final_url if doc.resolve_pdf else doc.url
+        ex = extract(resp)
     if ex.error and not ex.text:
         raise FetchError(f"extract failed ({ex.error}): {doc.url}")
     hits = []

@@ -15,8 +15,8 @@
   "Conservation Advisory Council / Conservation Board": "conservation_commission"
  },
  "evidence_rule": "discovery: board automated only if its listing shows >=1 agenda dated in [today-120d, today+120d]; curated listings were checked by hand",
- "count": 144,
- "automated": 127,
+ "count": 147,
+ "automated": 130,
  "towns": [
   {
    "town": "Southold",
@@ -13058,6 +13058,88 @@
     "2026-12-13: found by the deeper search (links one level below the agenda pages); recheck after a few daily runs."
    ],
    "discovered_at": "2026-12-13T14:14:03+00:00"
+  },
+  {
+   "town": "Dutchess County",
+   "state": "NY",
+   "kind": "county",
+   "county": "Dutchess",
+   "website": "https://www.dutchessny.gov/",
+   "website_source": "hand check 2026-12-18 (the place's own site)",
+   "platform": "county_calendar",
+   "platforms": [
+    "county_calendar"
+   ],
+   "status": "automated",
+   "automated": true,
+   "reason_code": null,
+   "reason": null,
+   "listings": [
+    {
+     "board": "County Legislature",
+     "board_key": "select_board",
+     "platform": "county_calendar",
+     "url": "https://www.dutchessny.gov/Calendar-Page.htm",
+     "api": "https://apps.dutchessny.gov/CountyCalendarEventAPI",
+     "subject_pattern": "^Legislative (?:Board|Committee)"
+    }
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
+  },
+  {
+   "town": "Putnam County",
+   "state": "NY",
+   "kind": "county",
+   "county": "Putnam",
+   "website": "https://www.putnamcountyny.gov/",
+   "website_source": "hand check 2026-12-18 (the place's own site)",
+   "platform": "agenda_page",
+   "platforms": [
+    "agenda_page"
+   ],
+   "status": "automated",
+   "automated": true,
+   "reason_code": null,
+   "reason": null,
+   "listings": [
+    {
+     "board": "County Legislature",
+     "board_key": "select_board",
+     "platform": "agenda_page",
+     "url": "https://www.putnamcountyny.gov/legislature",
+     "unlabeled": true,
+     "follow": false,
+     "doc_href_only": "/Meetings/\\d{4}/Agendas/"
+    }
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
+  },
+  {
+   "town": "Rensselaer County",
+   "state": "NY",
+   "kind": "county",
+   "county": "Rensselaer",
+   "website": "https://www.rensselaercounty.org/",
+   "website_source": "hand check 2026-12-18 (the place's own site)",
+   "platform": "tribe_events",
+   "platforms": [
+    "tribe_events"
+   ],
+   "status": "automated",
+   "automated": true,
+   "reason_code": null,
+   "reason": null,
+   "listings": [
+    {
+     "board": "County Legislature",
+     "board_key": "select_board",
+     "platform": "tribe_events",
+     "url": "https://www.rensselaercounty.org/events",
+     "title_pattern": "Regular Meeting|Special Meeting",
+     "doc_pattern": "packet|agenda"
+    }
+   ],
+   "curation_note": "coverage push 2026-12-18: listing found by hand on the place's own site; first read is the next daily crawl"
   }
  ],
  "left_out_2026_12": {

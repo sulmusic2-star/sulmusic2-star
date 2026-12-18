@@ -31,6 +31,7 @@ Listing keys (towns_*.json), all optional except board / board_key / url:
                                            #   meeting's page even when its link text has no date
      "doc_href_extra": "archival-document\\?document=",   # VA/MD wave: more link addresses that are documents
      "row_date_pattern": "Agenda for (\\S+)",  # coverage push 2026-12: regex on the row; group 1 is the meeting date
+     "doc_href_only": "/Agendas/",         # coverage push 2026-12: keep only documents whose address matches
      "meeting_page_self": true}            # VA/MD wave: read a meeting page's own text as the agenda (keyed
                                            #   #meeting-YYYY-MM-DD) instead of the documents it links (staff
                                            #   reports, attachments), e.g. the Montgomery Planning Board
@@ -385,6 +386,7 @@ class AgendaPageAdapter(Adapter):
         board_rx = re.compile(listing["board_pattern"], re.I) if listing.get("board_pattern") else None
         board_ex = re.compile(listing["board_exclude"], re.I) if listing.get("board_exclude") else None
         doc_extra = re.compile(listing["doc_href_extra"], re.I) if listing.get("doc_href_extra") else None
+        doc_only = re.compile(listing["doc_href_only"], re.I) if listing.get("doc_href_only") else None
         unlabeled_ok = bool(listing.get("unlabeled")) or page_kind == "agenda" or date_hint is not None
         if date_hint is not None:
             board_rx = board_ex = None   # the link to this meeting page was already matched to the board
@@ -415,6 +417,8 @@ class AgendaPageAdapter(Adapter):
                     abs_url = unquote(inner.group(1))
                     fname = filename_of(abs_url)
                     fwords = fname.replace("-", " ")
+            if is_doc and doc_only and not doc_only.search(abs_url):
+                continue   # a page that mixes agendas with minutes and backup: keep only the agenda folder
             n_doc_links += is_doc
             if not is_doc:
                 # a dated "Agenda"/"Packet" link to an HTML page is the agenda itself (Genoa, Drupal nodes)

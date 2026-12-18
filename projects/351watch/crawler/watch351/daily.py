@@ -195,10 +195,11 @@ class DailyRun:
             elif rec.get("permanent") or attempts >= MAX_ATTEMPTS:
                 out.already_indexed += 1
                 return
-        if not self.can_extract or (self.no_network_docs and not self.fetcher.is_cached(doc.url)):
+        inline = doc.extra.get("inline_html") is not None  # text already in hand (crawl.scan_document_full)
+        if not self.can_extract or (self.no_network_docs and not inline and not self.fetcher.is_cached(doc.url)):
             out.deferred += 1
             return
-        if not self.fetcher.is_cached(doc.url) and self.fetcher.slow_host_budget_left(doc.url) == 0:
+        if not inline and not self.fetcher.is_cached(doc.url) and self.fetcher.slow_host_budget_left(doc.url) == 0:
             # a slow host (Crawl-delay over fetch.SLOW_HOST_DELAY): this run's document budget for it is spent;
             # the document is still on the listing tomorrow and is read then. No error record, no attempt used.
             out.deferred += 1

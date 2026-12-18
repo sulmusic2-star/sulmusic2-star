@@ -23,3 +23,5 @@ from .onbase import OnBaseAgendaAdapter; REGISTRY[OnBaseAgendaAdapter.platform] 
 from .munibit import MunibitAdapter; REGISTRY[MunibitAdapter.platform] = MunibitAdapter  # NY follow-up 2026-11: Munibit CMS document module (Perth, Spafford, Boston NY); meeting list from its JSON, files not yet served to the reader
 from .mapsys import MapSysCRMSAdapter; REGISTRY[MapSysCRMSAdapter.platform] = MapSysCRMSAdapter  # coverage push 2026-12: MapSys CRMS public agenda portals (Licking County OH)
 from .mycalendar import MyCalendarAdapter; REGISTRY[MyCalendarAdapter.platform] = MyCalendarAdapter  # coverage push 2026-12: WordPress My Calendar event agendas (Lansing Charter Twp MI)
+from .county_calendar import CountyCalendarAdapter; REGISTRY[CountyCalendarAdapter.platform] = CountyCalendarAdapter  # coverage push 2026-12: county calendar API whose event text is the agenda (Dutchess County NY)
+from .tribe_events import TribeEventsAdapter; REGISTRY[TribeEventsAdapter.platform] = TribeEventsAdapter  # coverage push 2026-12: WordPress The Events Calendar REST (Rensselaer County NY)
