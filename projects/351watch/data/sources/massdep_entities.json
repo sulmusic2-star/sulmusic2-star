@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:37:12+00:00",
+ "generated": "2026-12-18T11:59:38+00:00",
  "source": "massdep_wetlands",
  "scope": "energy and data-center related wetlands filings (same set as massdep_hits.json); top_third_party_payors_all_filings covers every filing",
  "link_types": {
@@ -17,7 +17,7 @@
   {
    "parent": "National Grid (New England Power / Mass. Electric)",
    "kind": "utility",
-   "filings": 43,
+   "filings": 44,
    "project_applicants": [
     "MASSACHUSETTS ELECTRIC COMPANY",
     "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
@@ -40,6 +40,7 @@
     "Charlton: CARPENTER HILL RD",
     "Chelmsford: K137E L138E 337 TRANSMISSION LINE ROW",
     "Clinton: EXISTING UTILITY RIGHT OF WAY",
+    "Conway: E5 F6 TRANSMISISON LINES RIGHT OF WAY",
     "Deerfield: E5 F6 TRANSMISISON LINES RIGHT OF WAY",
     "Georgetown: 394 AND B154 C155 TAP TRANSMISSION LINE ROW",
     "Groveland: 209 KING ST",
@@ -79,6 +80,7 @@
     "Charlton",
     "Chelmsford",
     "Clinton",
+    "Conway",
     "Deerfield",
     "Georgetown",
     "Groveland",
@@ -106,10 +108,10 @@
     "Winchendon"
    ],
    "categories": {
-    "transmission_substation": 43
+    "transmission_substation": 44
    },
    "links": {
-    "applicant_name": 42,
+    "applicant_name": 43,
     "description_mention": 1
    },
    "consultants": [],
@@ -419,12 +421,20 @@
      "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "244-0145",
      "town": "North Brookfield",
      "applicant": "NEP",
      "received_date": "2026-11-12",
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928",
      "evidence": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
+     "dep_file_number": "138-0140",
+     "town": "Conway",
+     "applicant": "NEW ENGLAND POWER COMPANY",
+     "received_date": "2026-11-24",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214131",
+     "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
     },
     {
      "dep_file_number": "224-0898",
@@ -435,7 +445,7 @@
      "evidence": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "072-1914",
      "town": "Swansea",
      "applicant": "NEW ENGLAND POWER COMPANY",
      "received_date": "2026-12-01",
@@ -460,7 +470,7 @@
     }
    ],
    "distinct_applicants": 8,
-   "distinct_sites": 39,
+   "distinct_sites": 40,
    "in_target_list": true,
    "target_segment": "transmission/utility"
   },
@@ -497,8 +507,8 @@
    ],
    "categories": {
     "solar": 5,
-    "solar_and_storage": 3,
-    "developer_other": 2
+    "solar_and_storage": 4,
+    "developer_other": 1
    },
    "links": {
     "payor": 7,
@@ -571,7 +581,7 @@
      "evidence": "filing fee paid by 'NEW LEAF ENERGY'"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "275-0107",
      "town": "Royalston",
      "applicant": "NEW LEAF ENERGY, INC.",
      "received_date": "2026-11-24",
@@ -1321,7 +1331,7 @@
    "parent_kind": "utility",
    "link": "applicant_name",
    "confidence": "high",
-   "filings": 22,
+   "filings": 23,
    "towns": [
     "Attleboro",
     "Ayer",
@@ -1330,6 +1340,7 @@
     "Buckland",
     "Charlton",
     "Chelmsford",
+    "Conway",
     "Groveland",
     "Littleton",
     "Marlborough",
@@ -1344,7 +1355,7 @@
    "payors": [],
    "consultants": [],
    "categories": {
-    "transmission_substation": 22
+    "transmission_substation": 23
    },
    "evidence": [
     {
@@ -1548,6 +1559,16 @@
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213914"
     },
     {
+     "dep_file_number": "138-0140",
+     "town": "Conway",
+     "received_date": "2026-11-24",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEW ENGLAND POWER COMPANY' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214131"
+    },
+    {
      "dep_file_number": "224-0898",
      "town": "Millbury",
      "received_date": "2026-11-24",
@@ -1558,7 +1579,7 @@
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214155"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "072-1914",
      "town": "Swansea",
      "received_date": "2026-12-01",
      "filing_type": "Notice of Intent (buffer zone only)",
@@ -1891,7 +1912,7 @@
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213464"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "244-0145",
      "town": "North Brookfield",
      "received_date": "2026-11-12",
      "filing_type": "Notice of Intent",
@@ -2162,8 +2183,9 @@
    "payors": [],
    "consultants": [],
    "categories": {
-    "developer_other": 2,
-    "solar": 1
+    "solar": 1,
+    "solar_and_storage": 1,
+    "developer_other": 1
    },
    "evidence": [
     {
@@ -2177,7 +2199,7 @@
      "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/211471"
     },
     {
-     "dep_file_number": null,
+     "dep_file_number": "275-0107",
      "town": "Royalston",
      "received_date": "2026-11-24",
      "filing_type": "Notice of Intent (buffer zone only)",
@@ -3550,15 +3572,15 @@
    "kind": "consultant"
   },
   {
-   "payor": "SULLIVAN ENG",
-   "filings": 37,
-   "towns": 1,
+   "payor": "OAKHILL ENG",
+   "filings": 42,
+   "towns": 6,
    "kind": "consultant"
   },
   {
-   "payor": "OAKHILL ENG",
+   "payor": "SULLIVAN ENG",
    "filings": 37,
-   "towns": 6,
+   "towns": 1,
    "kind": "consultant"
   },
   {
@@ -3587,8 +3609,8 @@
   },
   {
    "payor": "GRADY CONSULTING",
-   "filings": 25,
-   "towns": 15,
+   "filings": 28,
+   "towns": 17,
    "kind": "consultant"
   },
   {
@@ -3742,15 +3764,15 @@
    "kind": "consultant"
   },
   {
-   "payor": "JK HOLMGREN ENG",
-   "filings": 6,
-   "towns": 4,
+   "payor": "NANTUCKET ENG",
+   "filings": 7,
+   "towns": 1,
    "kind": "consultant"
   },
   {
-   "payor": "NANTUCKET ENG",
+   "payor": "JK HOLMGREN ENG",
    "filings": 6,
-   "towns": 1,
+   "towns": 4,
    "kind": "consultant"
   },
   {
@@ -3784,6 +3806,12 @@
    "kind": "consultant"
   },
   {
+   "payor": "LLC",
+   "filings": 5,
+   "towns": 5,
+   "kind": "company"
+  },
+  {
    "payor": "ECOSYSTEM SOLUTIONS",
    "filings": 5,
    "towns": 5,
@@ -3800,12 +3828,6 @@
    "filings": 4,
    "towns": 1,
    "kind": "consultant"
-  },
-  {
-   "payor": "LLC",
-   "filings": 4,
-   "towns": 4,
-   "kind": "company"
   },
   {
    "payor": "MT HOPE ENG",
@@ -3835,6 +3857,12 @@
    "payor": "MORSE ENG CO",
    "filings": 3,
    "towns": 2,
+   "kind": "consultant"
+  },
+  {
+   "payor": "EPSILON ASSOC",
+   "filings": 3,
+   "towns": 3,
    "kind": "consultant"
   },
   {
@@ -3893,12 +3921,6 @@
   },
   {
    "payor": "PARE CORP",
-   "filings": 2,
-   "towns": 2,
-   "kind": "company"
-  },
-  {
-   "payor": "BSC CO",
    "filings": 2,
    "towns": 2,
    "kind": "company"
