@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-stow-town-meeting-2027-01-25@agendaahead
+DTSTAMP:20261218T120000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T210000
+SUMMARY:Stow Town Meeting: Votes on a proposal to prohibit data centers.
+LOCATION:Center School\, Stow\, MA
+DESCRIPTION:• Votes on a proposal to prohibit data centers.\n• Discusse
+ s a proposal to prohibit data centers (no vote listed).\n\nAgenda: https:/
+ /www.stow-ma.gov/DocumentCenter/View/10442/STM-Jan-2027-FINAL-Warrant\nPag
+ e: https://agendaahead.vercel.app/m/stow-town-meeting-2027-01-25\nConfirm 
+ the time and place with the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/stow-town-meeting-2027-01-25
+END:VEVENT
+END:VCALENDAR
