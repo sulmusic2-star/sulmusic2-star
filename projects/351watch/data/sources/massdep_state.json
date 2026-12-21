@@ -11,16 +11,15 @@
  },
  "lookback_days": 45,
  "last_run": {
-  "at": "2026-12-21T11:59:29+00:00",
+  "at": "2026-12-21T19:29:31+00:00",
   "offline": false,
   "blocked": null,
-  "rebuilt_from_cache": 470,
-  "listed": 622,
-  "details_needed": 10,
-  "changed": 8,
-  "details_fetched": 10,
-  "new": 2,
-  "http_requests": 19
+  "rebuilt_from_cache": 473,
+  "listed": 596,
+  "refetch_no_description": 6,
+  "details_needed": 6,
+  "details_fetched": 6,
+  "http_requests": 15
  },
  "summary": {
   "filings_total": 5548,
@@ -177,16 +176,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T12:01:03+00:00",
-   "offline": false,
-   "blocked": null,
-   "listed": 642,
-   "new": 44,
-   "changed": 91,
-   "details_fetched": 282,
-   "hits": 110
-  },
-  {
    "at": "2026-12-11T19:29:48+00:00",
    "offline": false,
    "blocked": null,
@@ -274,6 +263,16 @@
    "new": 2,
    "changed": 8,
    "details_fetched": 10,
+   "hits": 112
+  },
+  {
+   "at": "2026-12-21T19:29:31+00:00",
+   "offline": false,
+   "blocked": null,
+   "listed": 596,
+   "new": 0,
+   "changed": 0,
+   "details_fetched": 6,
    "hits": 112
   }
  ]

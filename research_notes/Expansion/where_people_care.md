@@ -49,4 +49,4 @@ Generated 2026-12-21 by `projects/351watch/tools/where_people_care.py` (rerun it
 Regional news stories naming a siting subject in the state (feeds we read: CT Mirror, NHPR and the Massachusetts, New York and Rhode Island newsrooms that cover their neighbors).
 
 - Connecticut: 11 (battery storage 1, data centers 6, moratoriums 3, wind 1)
-- New Hampshire: 6 (data centers 4, moratoriums 2)
+- New Hampshire: 4 (data centers 3, moratoriums 1)
