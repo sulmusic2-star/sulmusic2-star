@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:29:31+00:00",
+ "generated": "2026-12-21T11:59:29+00:00",
  "source": "massdep_wetlands",
  "scope": "energy and data-center related wetlands filings (same set as massdep_hits.json); top_third_party_payors_all_filings covers every filing",
  "link_types": {
@@ -17,7 +17,7 @@
   {
    "parent": "National Grid (New England Power / Mass. Electric)",
    "kind": "utility",
-   "filings": 44,
+   "filings": 45,
    "project_applicants": [
     "MASSACHUSETTS ELECTRIC COMPANY",
     "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
@@ -47,6 +47,7 @@
     "Hanover: 191 WATER ST",
     "Leicester: 408 STAFFORD ST",
     "Leominster: J136S TAP LINE RIGHT OF WAY",
+    "Leverett: E5 F6 TRANSMISISON LINES RIGHT OF WAY",
     "Littleton: K137E L138E 337 TRANSMISSION LINE ROW",
     "Marlborough: 365 SOUTH ST",
     "Millbury: 33 PROVIDENCE ST",
@@ -87,6 +88,7 @@
     "Hanover",
     "Leicester",
     "Leominster",
+    "Leverett",
     "Littleton",
     "Marlborough",
     "Millbury",
@@ -108,10 +110,10 @@
     "Winchendon"
    ],
    "categories": {
-    "transmission_substation": 44
+    "transmission_substation": 45
    },
    "links": {
-    "applicant_name": 43,
+    "applicant_name": 44,
     "description_mention": 1
    },
    "consultants": [],
@@ -462,6 +464,14 @@
     },
     {
      "dep_file_number": null,
+     "town": "Leverett",
+     "applicant": "NEP",
+     "received_date": "2026-12-08",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214296",
+     "evidence": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)"
+    },
+    {
+     "dep_file_number": null,
      "town": "Sunderland",
      "applicant": "NEP",
      "received_date": "2026-12-08",
@@ -470,7 +480,7 @@
     }
    ],
    "distinct_applicants": 8,
-   "distinct_sites": 40,
+   "distinct_sites": 41,
    "in_target_list": true,
    "target_segment": "transmission/utility"
   },
@@ -1808,6 +1818,78 @@
    "shares_contact_with": []
   },
   {
+   "applicant": "NEP",
+   "parent": "National Grid (New England Power / Mass. Electric)",
+   "parent_kind": "utility",
+   "link": "applicant_name",
+   "confidence": "high",
+   "filings": 5,
+   "towns": [
+    "Deerfield",
+    "Leverett",
+    "North Brookfield",
+    "Shutesbury",
+    "Sunderland"
+   ],
+   "payors": [],
+   "consultants": [],
+   "categories": {
+    "transmission_substation": 5
+   },
+   "evidence": [
+    {
+     "dep_file_number": "286-0314",
+     "town": "Shutesbury",
+     "received_date": "2026-10-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213464"
+    },
+    {
+     "dep_file_number": "244-0145",
+     "town": "North Brookfield",
+     "received_date": "2026-11-12",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Deerfield",
+     "received_date": "2026-12-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Leverett",
+     "received_date": "2026-12-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214296"
+    },
+    {
+     "dep_file_number": null,
+     "town": "Sunderland",
+     "received_date": "2026-12-08",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "applicant_name",
+     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297"
+    }
+   ]
+  },
+  {
    "applicant": "NEXTGRID, INC.",
    "parent": "NextGrid",
    "parent_kind": "developer",
@@ -1881,67 +1963,6 @@
     }
    ],
    "shares_contact_with": []
-  },
-  {
-   "applicant": "NEP",
-   "parent": "National Grid (New England Power / Mass. Electric)",
-   "parent_kind": "utility",
-   "link": "applicant_name",
-   "confidence": "high",
-   "filings": 4,
-   "towns": [
-    "Deerfield",
-    "North Brookfield",
-    "Shutesbury",
-    "Sunderland"
-   ],
-   "payors": [],
-   "consultants": [],
-   "categories": {
-    "transmission_substation": 4
-   },
-   "evidence": [
-    {
-     "dep_file_number": "286-0314",
-     "town": "Shutesbury",
-     "received_date": "2026-10-08",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213464"
-    },
-    {
-     "dep_file_number": "244-0145",
-     "town": "North Brookfield",
-     "received_date": "2026-11-12",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/213928"
-    },
-    {
-     "dep_file_number": null,
-     "town": "Deerfield",
-     "received_date": "2026-12-08",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295"
-    },
-    {
-     "dep_file_number": null,
-     "town": "Sunderland",
-     "received_date": "2026-12-08",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "applicant_name",
-     "how": "applicant name 'NEP' matches National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297"
-    }
-   ]
   },
   {
    "applicant": "NSTAR ELECTRIC COMPANY D/B/A EVERSOURCE ENERGY",

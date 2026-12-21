@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T19:29:31+00:00",
+ "generated": "2026-12-21T11:59:29+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-12-20"
+  "end": "2026-12-21"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5546,
- "hits_count": 111,
+ "filings_total": 5548,
+ "hits_count": 112,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
   {
@@ -102,6 +102,51 @@
      "name:New England Power (transmission owner)"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214297"
+   }
+  },
+  {
+   "id": "fc6d81282519",
+   "state": "MA",
+   "town": "Leverett",
+   "county": "Franklin",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-12-08",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214296",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Leverett",
+   "text_source": "api",
+   "first_seen": "2026-12-11T12:01:03+00:00",
+   "days_before_meeting": -3.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214296",
+    "dep_file_number": null,
+    "filing_type": "Notice of Intent",
+    "project_type": "Utilities",
+    "received_date": "2026-12-08",
+    "issued_date": null,
+    "status": "received",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "NEP",
+    "payor": null,
+    "parent": "National Grid (New England Power / Mass. Electric)",
+    "parent_link": "applicant_name",
+    "parent_confidence": "high",
+    "consultant": null,
+    "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
+    "description": null,
+    "category": "transmission_substation",
+    "confidence": "low",
+    "signals": [
+     "name:New England Power (transmission owner)"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214296"
    }
   },
   {

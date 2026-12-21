@@ -1,36 +1,37 @@
 {
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-20"
+  "to": "2026-12-21"
  },
  "source": "massdep_wetlands",
  "api": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire",
  "cursor": {
-  "max_filing_date": "2026-12-18",
-  "max_noi_id": 214451
+  "max_filing_date": "2026-12-20",
+  "max_noi_id": 214453
  },
  "lookback_days": 45,
  "last_run": {
-  "at": "2026-12-20T19:29:31+00:00",
+  "at": "2026-12-21T11:59:29+00:00",
   "offline": false,
   "blocked": null,
   "rebuilt_from_cache": 470,
-  "listed": 620,
-  "refetch_no_description": 147,
-  "details_needed": 147,
-  "details_fetched": 147,
-  "http_requests": 156
+  "listed": 622,
+  "details_needed": 10,
+  "changed": 8,
+  "details_fetched": 10,
+  "new": 2,
+  "http_requests": 19
  },
  "summary": {
-  "filings_total": 5546,
+  "filings_total": 5548,
   "filings_by_type": {
-   "Notice of Intent": 2961,
-   "Notice of Intent (buffer zone only)": 2340,
+   "Notice of Intent": 2962,
+   "Notice of Intent (buffer zone only)": 2341,
    "ANRAD (resource area delineation)": 245
   },
-  "energy_hits": 111,
+  "energy_hits": 112,
   "energy_by_category": {
-   "transmission_substation": 54,
+   "transmission_substation": 55,
    "solar": 30,
    "developer_other": 10,
    "solar_and_storage": 7,
@@ -43,18 +44,18 @@
    "battery_storage": 12
   },
   "energy_by_filing_type": {
-   "Notice of Intent": 75,
+   "Notice of Intent": 76,
    "Notice of Intent (buffer zone only)": 28,
    "ANRAD (resource area delineation)": 8
   },
   "energy_by_confidence": {
    "high": 50,
    "medium": 44,
-   "low": 17
+   "low": 18
   },
-  "energy_towns": 76,
+  "energy_towns": 77,
   "all_categories_incl_excluded": {
-   "transmission_substation": 54,
+   "transmission_substation": 55,
    "utility_routine": 43,
    "solar": 30,
    "developer_other": 10,
@@ -65,14 +66,14 @@
    "ev_charging": 2,
    "wind_or_marine": 1
   },
-  "energy_with_parent": 87,
+  "energy_with_parent": 88,
   "top_parents": [
    {
     "parent": "National Grid (New England Power / Mass. Electric)",
     "kind": "utility",
-    "filings": 44,
-    "sites": 40,
-    "towns": 35
+    "filings": 45,
+    "sites": 41,
+    "towns": 36
    },
    {
     "parent": "New Leaf Energy",
@@ -176,16 +177,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-08T19:29:47+00:00",
-   "offline": false,
-   "blocked": null,
-   "listed": 598,
-   "new": 0,
-   "changed": 0,
-   "details_fetched": 1,
-   "hits": 106
-  },
-  {
    "at": "2026-12-11T12:01:03+00:00",
    "offline": false,
    "blocked": null,
@@ -274,6 +265,16 @@
    "changed": 0,
    "details_fetched": 147,
    "hits": 111
+  },
+  {
+   "at": "2026-12-21T11:59:29+00:00",
+   "offline": false,
+   "blocked": null,
+   "listed": 622,
+   "new": 2,
+   "changed": 8,
+   "details_fetched": 10,
+   "hits": 112
   }
  ]
 }

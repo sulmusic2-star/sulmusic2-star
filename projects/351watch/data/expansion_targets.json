@@ -1,31 +1,32 @@
 {
- "generated": "2026-12-07T19:35:50",
- "today": "2026-12-07",
+ "generated": "2026-12-21T12:30:11",
+ "today": "2026-12-21",
  "towns": [
-  {
-   "id": "MA:New Bedford",
-   "state": "MA",
-   "town": "New Bedford",
-   "county": "Bristol",
-   "score": 8.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "in the news (2): WBUR, Offshore wind saved a struggling New Bedford union. Now its future is uncertain; New Bedford Light, New Bedford advances measure to ban data centers",
-    "2 neighbors we read have it on agendas (Acushnet, Dartmouth): 40B housing, solar"
-   ]
-  },
   {
    "id": "MA:Hadley",
    "state": "MA",
    "town": "Hadley",
    "county": "Hampshire",
-   "score": 7.0,
+   "score": 10.0,
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
+    "in the news (1): Daily Hampshire Gazette, Battery storage system proposed in South Hadley estimated to save utility nearly $6M over two decades",
     "town action on battery storage",
-    "5 neighbors we read have it on agendas (Amherst, Easthampton, Holyoke, Northampton and more): battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "5 neighbors we read have it on agendas (Amherst, Easthampton, Holyoke, Northampton and more): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
+   ]
+  },
+  {
+   "id": "MA:Worcester",
+   "state": "MA",
+   "town": "Worcester",
+   "county": "Worcester",
+   "score": 9.0,
+   "takes": "unblock request to the agenda host",
+   "reason_code": "vendor_robots_disallow",
+   "why": [
+    "in the news (2): WBUR, Sutton town officials back 18-month pause on data centers; Boston Globe, Seething Sutton residents packed a Select Board meeting about the Kraft Group’s data center proposal. They did not hold back.",
+    "3 neighbors we read have it on agendas (Auburn, Millbury, Shrewsbury): 40B housing, data centers, moratoriums, solar"
    ]
   },
   {
@@ -42,17 +43,30 @@
    ]
   },
   {
+   "id": "MA:Southampton",
+   "state": "MA",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "score": 6.0,
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
+   "why": [
+    "in the news (1): Daily Hampshire Gazette, Southampton solar project over aquifer moves ahead without battery storage",
+    "3 neighbors we read have it on agendas (Easthampton, Holyoke, Westfield): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
+   ]
+  },
+  {
    "id": "MA:Worthington",
    "state": "MA",
    "town": "Worthington",
    "county": "Hampshire",
-   "score": 7.0,
+   "score": 6.0,
    "takes": "find where it posts agendas",
    "reason_code": "no_agenda_listing_found",
    "why": [
     "in the news (1): Daily Hampshire Gazette, Second large-scale solar project in Worthington faces fewer hurdles to approval",
     "town action on battery storage and solar",
-    "2 neighbors we read have it on agendas (Middlefield, Peru): battery storage, solar"
+    "1 neighbors we read have it on agendas (Peru): battery storage"
    ]
   },
   {
@@ -60,25 +74,12 @@
    "state": "MA",
    "town": "Becket",
    "county": "Berkshire",
-   "score": 6.0,
+   "score": 5.0,
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
     "town action on battery storage and solar",
-    "4 neighbors we read have it on agendas (Blandford, Lee, Middlefield, Washington): battery storage, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Worcester",
-   "state": "MA",
-   "town": "Worcester",
-   "county": "Worcester",
-   "score": 6.0,
-   "takes": "unblock request to the agenda host",
-   "reason_code": "vendor_robots_disallow",
-   "why": [
-    "in the news (1): Boston Globe, Seething Sutton residents packed a Select Board meeting about the Kraft Group’s data center proposal. They did not hold back.",
-    "3 neighbors we read have it on agendas (Auburn, Millbury, Shrewsbury): 40B housing, data centers, moratoriums, solar"
+    "3 neighbors we read have it on agendas (Blandford, Lee, Washington): battery storage, solar, cell towers"
    ]
   },
   {
@@ -91,19 +92,20 @@
    "reason_code": "bot_challenge",
    "why": [
     "town action on battery storage",
-    "3 neighbors we read have it on agendas (North Brookfield, Sturbridge, Warren): data centers, moratoriums, solar, cell towers"
+    "3 neighbors we read have it on agendas (North Brookfield, Sturbridge, Warren): 40B housing, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
-   "id": "MA:Hopkinton",
+   "id": "MA:Fairhaven",
    "state": "MA",
-   "town": "Hopkinton",
-   "county": "Middlesex",
+   "town": "Fairhaven",
+   "county": "Bristol",
    "score": 5.0,
-   "takes": "unblock request to the agenda host",
-   "reason_code": "vendor_robots_disallow",
+   "takes": "unblock request",
+   "reason_code": "waf_block",
    "why": [
-    "5 neighbors we read have it on agendas (Ashland, Holliston, Southborough, Upton and more): 40B housing, battery storage, data centers, solar"
+    "in the news (1): Boston Globe, Video shows boat exploding in lithium-ion battery fire after running aground in Fairhaven",
+    "2 neighbors we read have it on agendas (Acushnet, Mattapoisett): solar"
    ]
   },
   {
@@ -119,6 +121,19 @@
    ]
   },
   {
+   "id": "MA:New Bedford",
+   "state": "MA",
+   "town": "New Bedford",
+   "county": "Bristol",
+   "score": 5.0,
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
+   "why": [
+    "in the news (1): WBUR, Offshore wind saved a struggling New Bedford union. Now its future is uncertain",
+    "2 neighbors we read have it on agendas (Acushnet, Dartmouth): 40B housing, solar"
+   ]
+  },
+  {
    "id": "MA:North Andover",
    "state": "MA",
    "town": "North Andover",
@@ -127,7 +142,7 @@
    "takes": "our work: a reader for its agenda system",
    "reason_code": "no_adapter",
    "why": [
-    "6 neighbors we read have it on agendas (Andover, Boxford, Haverhill, Lawrence and more): 40B housing, battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "6 neighbors we read have it on agendas (Andover, Boxford, Haverhill, Lawrence and more): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -164,7 +179,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "6 neighbors we read have it on agendas (Attleboro, Dighton, Norton, Seekonk and more): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
+    "5 neighbors we read have it on agendas (Attleboro, Dighton, Seekonk, Swansea and more): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -205,6 +220,18 @@
    ]
   },
   {
+   "id": "MA:Berlin",
+   "state": "MA",
+   "town": "Berlin",
+   "county": "Worcester",
+   "score": 4.0,
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
+   "why": [
+    "4 neighbors we read have it on agendas (Bolton, Boylston, Clinton, Hudson): 40B housing, battery storage, clean-energy permits, data centers, moratoriums, cell towers"
+   ]
+  },
+  {
    "id": "MA:Bernardston",
    "state": "MA",
    "town": "Bernardston",
@@ -213,7 +240,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "4 neighbors we read have it on agendas (Gill, Greenfield, Leyden, Northfield): 40B housing, battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "4 neighbors we read have it on agendas (Gill, Greenfield, Leyden, Northfield): battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -225,7 +252,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "4 neighbors we read have it on agendas (Hinsdale, Lanesborough, Pittsfield, Washington): battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "4 neighbors we read have it on agendas (Hinsdale, Lanesborough, Pittsfield, Washington): battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -237,44 +264,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "4 neighbors we read have it on agendas (Beverly, Middleton, Salem, Topsfield): 40B housing, battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Duxbury",
-   "state": "MA",
-   "town": "Duxbury",
-   "county": "Plymouth",
-   "score": 4.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "town action on battery storage",
-    "2 neighbors we read have it on agendas (Marshfield, Plymouth): 40B housing, data centers, moratoriums, solar"
-   ]
-  },
-  {
-   "id": "MA:Easton",
-   "state": "MA",
-   "town": "Easton",
-   "county": "Bristol",
-   "score": 4.0,
-   "takes": "unblock request",
-   "reason_code": "robots_disallow_site",
-   "why": [
-    "4 neighbors we read have it on agendas (Mansfield, Norton, Sharon, Taunton): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Framingham",
-   "state": "MA",
-   "town": "Framingham",
-   "county": "Middlesex",
-   "score": 4.0,
-   "takes": "unblock request to the agenda host",
-   "reason_code": "vendor_blocked",
-   "why": [
-    "4 neighbors we read have it on agendas (Ashland, Sherborn, Southborough, Sudbury): 40B housing, battery storage, clean-energy permits, data centers, solar"
+    "4 neighbors we read have it on agendas (Beverly, Middleton, Salem, Topsfield): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -303,6 +293,18 @@
    ]
   },
   {
+   "id": "MA:Hopkinton",
+   "state": "MA",
+   "town": "Hopkinton",
+   "county": "Middlesex",
+   "score": 4.0,
+   "takes": "unblock request to the agenda host",
+   "reason_code": "vendor_robots_disallow",
+   "why": [
+    "4 neighbors we read have it on agendas (Ashland, Holliston, Upton, Westborough): 40B housing, battery storage, solar"
+   ]
+  },
+  {
    "id": "MA:Ludlow",
    "state": "MA",
    "town": "Ludlow",
@@ -312,18 +314,6 @@
    "reason_code": "waf_block",
    "why": [
     "4 neighbors we read have it on agendas (Belchertown, Chicopee, Springfield, Wilbraham): battery storage, data centers, moratoriums, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Northborough",
-   "state": "MA",
-   "town": "Northborough",
-   "county": "Worcester",
-   "score": 4.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "4 neighbors we read have it on agendas (Boylston, Shrewsbury, Southborough, Westborough): 40B housing, battery storage, clean-energy permits, data centers"
    ]
   },
   {
@@ -347,7 +337,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "4 neighbors we read have it on agendas (Conway, Goshen, Northampton, Whately): battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "4 neighbors we read have it on agendas (Conway, Goshen, Northampton, Whately): battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -363,18 +353,6 @@
    ]
   },
   {
-   "id": "NY:New Castle",
-   "state": "NY",
-   "town": "New Castle",
-   "county": "Westchester",
-   "score": 4.0,
-   "takes": "unblock request to the agenda host",
-   "reason_code": "vendor_robots_disallow",
-   "why": [
-    "4 neighbors we read have it on agendas (Bedford, Cortlandt, Mount Kisco, Mount Pleasant): 40B housing, battery storage, moratoriums, solar, cell towers"
-   ]
-  },
-  {
    "id": "MA:Barnstable",
    "state": "MA",
    "town": "Barnstable",
@@ -383,19 +361,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "3 neighbors we read have it on agendas (Mashpee, Sandwich, Yarmouth): 40B housing, moratoriums, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Berlin",
-   "state": "MA",
-   "town": "Berlin",
-   "county": "Worcester",
-   "score": 3.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "3 neighbors we read have it on agendas (Boylston, Clinton, Hudson): 40B housing, battery storage, clean-energy permits, data centers, moratoriums, cell towers"
+    "3 neighbors we read have it on agendas (Mashpee, Sandwich, Yarmouth): 40B housing, battery storage, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -407,7 +373,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "3 neighbors we read have it on agendas (Monson, Sturbridge, Warren): data centers, moratoriums, cell towers"
+    "3 neighbors we read have it on agendas (Monson, Sturbridge, Warren): 40B housing, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -424,15 +390,28 @@
    ]
   },
   {
-   "id": "MA:Douglas",
+   "id": "MA:Duxbury",
    "state": "MA",
-   "town": "Douglas",
-   "county": "Worcester",
+   "town": "Duxbury",
+   "county": "Plymouth",
    "score": 3.0,
-   "takes": "find dated agendas",
-   "reason_code": "agendas_stale_or_undated",
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
    "why": [
-    "3 neighbors we read have it on agendas (Sutton, Uxbridge, Burrillville): 40B housing, data centers, moratoriums"
+    "town action on battery storage",
+    "1 neighbors we read have it on agendas (Plymouth): 40B housing, data centers, solar"
+   ]
+  },
+  {
+   "id": "MA:Easton",
+   "state": "MA",
+   "town": "Easton",
+   "county": "Bristol",
+   "score": 3.0,
+   "takes": "unblock request",
+   "reason_code": "robots_disallow_site",
+   "why": [
+    "3 neighbors we read have it on agendas (Mansfield, Sharon, Taunton): 40B housing, battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -492,7 +471,7 @@
    "takes": "our work: a reader for a browser-only page",
    "reason_code": "js_only",
    "why": [
-    "3 neighbors we read have it on agendas (Bellingham, Franklin, Holliston): 40B housing, battery storage, moratoriums, solar"
+    "3 neighbors we read have it on agendas (Bellingham, Franklin, Holliston): 40B housing, battery storage, moratoriums"
    ]
   },
   {
@@ -517,6 +496,18 @@
    "reason_code": "agendas_stale_or_undated",
    "why": [
     "3 neighbors we read have it on agendas (Holliston, Medfield, Sherborn): 40B housing, battery storage, clean-energy permits, solar"
+   ]
+  },
+  {
+   "id": "MA:Millville",
+   "state": "MA",
+   "town": "Millville",
+   "county": "Worcester",
+   "score": 3.0,
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
+   "why": [
+    "3 neighbors we read have it on agendas (Blackstone, Uxbridge, North Smithfield): 40B housing, battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -552,7 +543,7 @@
    "takes": "unblock request",
    "reason_code": "waf_block",
    "why": [
-    "3 neighbors we read have it on agendas (Boston, Waltham, Wellesley): battery storage, data centers, solar"
+    "3 neighbors we read have it on agendas (Boston, Waltham, Wellesley): battery storage, solar"
    ]
   },
   {
@@ -568,6 +559,18 @@
    ]
   },
   {
+   "id": "MA:Northborough",
+   "state": "MA",
+   "town": "Northborough",
+   "county": "Worcester",
+   "score": 3.0,
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
+   "why": [
+    "3 neighbors we read have it on agendas (Boylston, Shrewsbury, Westborough): 40B housing, battery storage, clean-energy permits, data centers"
+   ]
+  },
+  {
    "id": "MA:Petersham",
    "state": "MA",
    "town": "Petersham",
@@ -577,19 +580,19 @@
    "reason_code": "bot_challenge",
    "why": [
     "town action on battery storage and solar",
-    "1 neighbors we read have it on agendas (Ware): data centers, solar"
+    "1 neighbors we read have it on agendas (Ware): data centers"
    ]
   },
   {
-   "id": "MA:Southampton",
+   "id": "MA:Russell",
    "state": "MA",
-   "town": "Southampton",
-   "county": "Hampshire",
+   "town": "Russell",
+   "county": "Hampden",
    "score": 3.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
+   "takes": "find dated agendas",
+   "reason_code": "agendas_stale_or_undated",
    "why": [
-    "3 neighbors we read have it on agendas (Easthampton, Holyoke, Westfield): battery storage, data centers, moratoriums, solar, cell towers"
+    "3 neighbors we read have it on agendas (Blandford, Granville, Westfield): battery storage, solar, cell towers"
    ]
   },
   {
@@ -641,27 +644,27 @@
    ]
   },
   {
-   "id": "NY:Brookhaven",
+   "id": "NY:Clarkstown",
    "state": "NY",
-   "town": "Brookhaven",
-   "county": "Suffolk",
-   "score": 3.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "3 neighbors we read have it on agendas (Riverhead, Smithtown, Southampton): battery storage, moratoriums, solar, cell towers"
-   ]
-  },
-  {
-   "id": "NY:Colonie",
-   "state": "NY",
-   "town": "Colonie",
+   "town": "Clarkstown",
    "county": null,
    "score": 3.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "3 neighbors we read have it on agendas (Albany, Clifton Park, Troy): data centers, moratoriums, solar, cell towers"
+    "3 neighbors we read have it on agendas (Cortlandt, Mount Pleasant, Orangetown): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
+   ]
+  },
+  {
+   "id": "NY:Greenfield",
+   "state": "NY",
+   "town": "Greenfield",
+   "county": null,
+   "score": 3.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "3 neighbors we read have it on agendas (Corinth, Milton, Saratoga Springs): battery storage, solar, cell towers"
    ]
   },
   {
@@ -677,6 +680,30 @@
    ]
   },
   {
+   "id": "NY:Malta",
+   "state": "NY",
+   "town": "Malta",
+   "county": null,
+   "score": 3.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "3 neighbors we read have it on agendas (Clifton Park, Milton, Saratoga Springs): moratoriums, solar, cell towers"
+   ]
+  },
+  {
+   "id": "NY:New Castle",
+   "state": "NY",
+   "town": "New Castle",
+   "county": "Westchester",
+   "score": 3.0,
+   "takes": "unblock request to the agenda host",
+   "reason_code": "vendor_robots_disallow",
+   "why": [
+    "3 neighbors we read have it on agendas (Cortlandt, Mount Kisco, Mount Pleasant): 40B housing, battery storage, moratoriums, solar, cell towers"
+   ]
+  },
+  {
    "id": "NY:North Greenbush",
    "state": "NY",
    "town": "North Greenbush",
@@ -685,7 +712,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "3 neighbors we read have it on agendas (Albany, East Greenbush, Troy): battery storage, data centers, solar, cell towers"
+    "3 neighbors we read have it on agendas (Albany, East Greenbush, Troy): battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -701,6 +728,18 @@
    ]
   },
   {
+   "id": "NY:Tonawanda (Erie County)",
+   "state": "NY",
+   "town": "Tonawanda (Erie County)",
+   "county": null,
+   "score": 3.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "3 neighbors we read have it on agendas (Amherst, Buffalo, North Tonawanda): battery storage, data centers, moratoriums"
+   ]
+  },
+  {
    "id": "NY:Wheatfield",
    "state": "NY",
    "town": "Wheatfield",
@@ -709,19 +748,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "3 neighbors we read have it on agendas (Amherst, North Tonawanda, Pendleton): battery storage, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Abington",
-   "state": "MA",
-   "town": "Abington",
-   "county": "Plymouth",
-   "score": 2.0,
-   "takes": "find dated agendas",
-   "reason_code": "agendas_stale_or_undated",
-   "why": [
-    "2 neighbors we read have it on agendas (Holbrook, Weymouth): battery storage, data centers, moratoriums"
+    "3 neighbors we read have it on agendas (Amherst, North Tonawanda, Pendleton): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -797,6 +824,18 @@
    ]
   },
   {
+   "id": "MA:Douglas",
+   "state": "MA",
+   "town": "Douglas",
+   "county": "Worcester",
+   "score": 2.0,
+   "takes": "find dated agendas",
+   "reason_code": "agendas_stale_or_undated",
+   "why": [
+    "2 neighbors we read have it on agendas (Sutton, Uxbridge): 40B housing, data centers, moratoriums"
+   ]
+  },
+  {
    "id": "MA:Edgartown",
    "state": "MA",
    "town": "Edgartown",
@@ -809,15 +848,15 @@
    ]
   },
   {
-   "id": "MA:Fairhaven",
+   "id": "MA:Framingham",
    "state": "MA",
-   "town": "Fairhaven",
-   "county": "Bristol",
+   "town": "Framingham",
+   "county": "Middlesex",
    "score": 2.0,
-   "takes": "unblock request",
-   "reason_code": "waf_block",
+   "takes": "unblock request to the agenda host",
+   "reason_code": "vendor_blocked",
    "why": [
-    "2 neighbors we read have it on agendas (Acushnet, Mattapoisett): clean-energy permits, solar"
+    "2 neighbors we read have it on agendas (Ashland, Sherborn): 40B housing, battery storage, clean-energy permits, solar"
    ]
   },
   {
@@ -829,7 +868,7 @@
    "takes": "find where it posts agendas",
    "reason_code": "no_agenda_listing_found",
    "why": [
-    "2 neighbors we read have it on agendas (Lanesborough, Pittsfield): battery storage, clean-energy permits, data centers, moratoriums, solar"
+    "2 neighbors we read have it on agendas (Lanesborough, Pittsfield): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -841,19 +880,7 @@
    "takes": "our work: a reader for a browser-only page",
    "reason_code": "js_only",
    "why": [
-    "2 neighbors we read have it on agendas (Salem, Saugus): 40B housing, battery storage, data centers, solar, cell towers"
-   ]
-  },
-  {
-   "id": "MA:Millville",
-   "state": "MA",
-   "town": "Millville",
-   "county": "Worcester",
-   "score": 2.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "2 neighbors we read have it on agendas (Blackstone, Uxbridge): 40B housing, battery storage, data centers, moratoriums, solar"
+    "2 neighbors we read have it on agendas (Salem, Saugus): 40B housing, battery storage, solar, cell towers"
    ]
   },
   {
@@ -865,7 +892,7 @@
    "takes": "our work: a reader for a browser-only page",
    "reason_code": "js_only",
    "why": [
-    "2 neighbors we read have it on agendas (Andover, Middleton): 40B housing, battery storage, clean-energy permits, cell towers"
+    "2 neighbors we read have it on agendas (Andover, Middleton): 40B housing, battery storage, cell towers"
    ]
   },
   {
@@ -877,7 +904,7 @@
    "takes": "find where it posts agendas",
    "reason_code": "no_agenda_listing_found",
    "why": [
-    "2 neighbors we read have it on agendas (Middleton, Salem): 40B housing, battery storage, clean-energy permits, data centers, solar, cell towers"
+    "2 neighbors we read have it on agendas (Middleton, Salem): 40B housing, battery storage, solar, cell towers"
    ]
   },
   {
@@ -937,19 +964,7 @@
    "takes": "unblock request to the agenda host",
    "reason_code": "vendor_blocked",
    "why": [
-    "2 neighbors we read have it on agendas (Boston, Saugus): 40B housing, battery storage, data centers"
-   ]
-  },
-  {
-   "id": "MA:Russell",
-   "state": "MA",
-   "town": "Russell",
-   "county": "Hampden",
-   "score": 2.0,
-   "takes": "find dated agendas",
-   "reason_code": "agendas_stale_or_undated",
-   "why": [
-    "2 neighbors we read have it on agendas (Blandford, Westfield): battery storage, data centers, solar, cell towers"
+    "2 neighbors we read have it on agendas (Boston, Saugus): 40B housing, battery storage"
    ]
   },
   {
@@ -997,7 +1012,7 @@
    "takes": "ask for a daily visit",
    "reason_code": "crawl_delay_exceeds_cap",
    "why": [
-    "2 neighbors we read have it on agendas (Boston, Waltham): battery storage, data centers, solar"
+    "2 neighbors we read have it on agendas (Boston, Waltham): battery storage, solar"
    ]
   },
   {
@@ -1021,7 +1036,7 @@
    "takes": "unblock request",
    "reason_code": "robots_disallow_site",
    "why": [
-    "2 neighbors we read have it on agendas (Easthampton, Northampton): battery storage, clean-energy permits, data centers, moratoriums, solar, cell towers"
+    "2 neighbors we read have it on agendas (Easthampton, Northampton): 40B housing, battery storage, data centers, moratoriums, solar, cell towers"
    ]
   },
   {
@@ -1045,7 +1060,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Albany, East Greenbush): battery storage, data centers, solar"
+    "2 neighbors we read have it on agendas (Albany, East Greenbush): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -1085,51 +1100,63 @@
    ]
   },
   {
-   "id": "NY:Clarkstown",
+   "id": "NY:Cheektowaga",
    "state": "NY",
-   "town": "Clarkstown",
+   "town": "Cheektowaga",
    "county": null,
    "score": 2.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Cortlandt, Mount Pleasant): 40B housing, battery storage, moratoriums, solar, cell towers"
+    "2 neighbors we read have it on agendas (Amherst, Buffalo): battery storage, data centers, moratoriums"
    ]
   },
   {
-   "id": "NY:Ellicott",
+   "id": "NY:Cicero",
    "state": "NY",
-   "town": "Ellicott",
-   "county": null,
+   "town": "Cicero",
+   "county": "Onondaga",
    "score": 2.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
+   "takes": "look into it",
+   "reason_code": "documents_blocked",
    "why": [
-    "2 neighbors we read have it on agendas (Ellery, Poland): solar"
+    "2 neighbors we read have it on agendas (Clay, Manlius): battery storage"
    ]
   },
   {
-   "id": "NY:Erwin",
+   "id": "NY:Elbridge",
    "state": "NY",
-   "town": "Erwin",
+   "town": "Elbridge",
    "county": null,
    "score": 2.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Campbell, Corning): battery storage, moratoriums, cell towers"
+    "2 neighbors we read have it on agendas (Camillus, Lysander): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
-   "id": "NY:Greenfield",
+   "id": "NY:Geddes",
    "state": "NY",
-   "town": "Greenfield",
+   "town": "Geddes",
    "county": null,
    "score": 2.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Corinth, Milton): battery storage, solar"
+    "2 neighbors we read have it on agendas (Camillus, Lysander): battery storage, data centers, moratoriums, solar"
+   ]
+  },
+  {
+   "id": "NY:Greenburgh",
+   "state": "NY",
+   "town": "Greenburgh",
+   "county": null,
+   "score": 2.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "2 neighbors we read have it on agendas (Mount Pleasant, Orangetown): data centers, solar, cell towers"
    ]
   },
   {
@@ -1141,19 +1168,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (North Elba, St. Armand): battery storage, data centers, moratoriums, solar"
-   ]
-  },
-  {
-   "id": "NY:Haverstraw",
-   "state": "NY",
-   "town": "Haverstraw",
-   "county": null,
-   "score": 2.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "2 neighbors we read have it on agendas (Cortlandt, Stony Point): 40B housing, battery storage, moratoriums, solar, cell towers"
+    "2 neighbors we read have it on agendas (North Elba, St. Armand): battery storage, data centers"
    ]
   },
   {
@@ -1169,27 +1184,27 @@
    ]
   },
   {
-   "id": "NY:Hornby",
+   "id": "NY:Huntington",
    "state": "NY",
-   "town": "Hornby",
-   "county": null,
+   "town": "Huntington",
+   "county": "Suffolk",
    "score": 2.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
+   "takes": "unblock request to the agenda host",
+   "reason_code": "vendor_blocked",
    "why": [
-    "2 neighbors we read have it on agendas (Campbell, Corning): battery storage, moratoriums, cell towers"
+    "2 neighbors we read have it on agendas (Babylon, Smithtown): battery storage, moratoriums, solar"
    ]
   },
   {
-   "id": "NY:Malta",
+   "id": "NY:Islip",
    "state": "NY",
-   "town": "Malta",
-   "county": null,
+   "town": "Islip",
+   "county": "Suffolk",
    "score": 2.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
+   "takes": "unblock request",
+   "reason_code": "bot_challenge",
    "why": [
-    "2 neighbors we read have it on agendas (Clifton Park, Milton): moratoriums, solar, cell towers"
+    "2 neighbors we read have it on agendas (Babylon, Smithtown): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -1205,15 +1220,15 @@
    ]
   },
   {
-   "id": "NY:North Castle",
+   "id": "NY:Onondaga",
    "state": "NY",
-   "town": "North Castle",
+   "town": "Onondaga",
    "county": null,
    "score": 2.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Bedford, Mount Pleasant): solar, cell towers"
+    "2 neighbors we read have it on agendas (Camillus, Marcellus): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -1261,7 +1276,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Albany, East Greenbush): battery storage, data centers, solar"
+    "2 neighbors we read have it on agendas (Albany, East Greenbush): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -1273,7 +1288,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Clay, Lysander): battery storage, data centers, moratoriums, cell towers"
+    "2 neighbors we read have it on agendas (Clay, Lysander): battery storage, data centers, moratoriums"
    ]
   },
   {
@@ -1285,7 +1300,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Clay, Lysander): battery storage, data centers, moratoriums, cell towers"
+    "2 neighbors we read have it on agendas (Clay, Lysander): battery storage, data centers, moratoriums"
    ]
   },
   {
@@ -1301,15 +1316,27 @@
    ]
   },
   {
-   "id": "NY:Tonawanda (Erie County)",
+   "id": "NY:Skaneateles",
    "state": "NY",
-   "town": "Tonawanda (Erie County)",
+   "town": "Skaneateles",
    "county": null,
    "score": 2.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (Amherst, North Tonawanda): battery storage, cell towers"
+    "2 neighbors we read have it on agendas (Camillus, Marcellus): battery storage, moratoriums, solar"
+   ]
+  },
+  {
+   "id": "NY:Van Buren",
+   "state": "NY",
+   "town": "Van Buren",
+   "county": null,
+   "score": 2.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "2 neighbors we read have it on agendas (Camillus, Lysander): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -1321,7 +1348,19 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "2 neighbors we read have it on agendas (North Elba, St. Armand): battery storage, data centers, moratoriums, solar"
+    "2 neighbors we read have it on agendas (North Elba, St. Armand): battery storage, data centers"
+   ]
+  },
+  {
+   "id": "MA:Abington",
+   "state": "MA",
+   "town": "Abington",
+   "county": "Plymouth",
+   "score": 1.0,
+   "takes": "find dated agendas",
+   "reason_code": "agendas_stale_or_undated",
+   "why": [
+    "1 neighbors we read have it on agendas (Weymouth): data centers, moratoriums"
    ]
   },
   {
@@ -1345,7 +1384,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "1 neighbors we read have it on agendas (Boston): battery storage, data centers"
+    "1 neighbors we read have it on agendas (Boston): battery storage"
    ]
   },
   {
@@ -1357,7 +1396,7 @@
    "takes": "unblock request to the agenda host",
    "reason_code": "vendor_blocked",
    "why": [
-    "1 neighbors we read have it on agendas (Boston): battery storage, data centers"
+    "1 neighbors we read have it on agendas (Boston): battery storage"
    ]
   },
   {
@@ -1381,7 +1420,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "1 neighbors we read have it on agendas (Boston): battery storage, data centers"
+    "1 neighbors we read have it on agendas (Boston): battery storage"
    ]
   },
   {
@@ -1393,7 +1432,7 @@
    "takes": "our work: a reader for a browser-only page",
    "reason_code": "js_only",
    "why": [
-    "1 neighbors we read have it on agendas (Lanesborough): battery storage, clean-energy permits, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Lanesborough): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -1429,7 +1468,7 @@
    "takes": "unblock request",
    "reason_code": "waf_block",
    "why": [
-    "1 neighbors we read have it on agendas (Boston): battery storage, data centers"
+    "1 neighbors we read have it on agendas (Boston): battery storage"
    ]
   },
   {
@@ -1441,7 +1480,7 @@
    "takes": "our work: a reader for its agenda system",
    "reason_code": "no_adapter",
    "why": [
-    "1 neighbors we read have it on agendas (Boston): battery storage, data centers"
+    "1 neighbors we read have it on agendas (Boston): battery storage"
    ]
   },
   {
@@ -1465,7 +1504,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "1 neighbors we read have it on agendas (Norwell): cell towers"
+    "1 neighbors we read have it on agendas (Norwell): data centers, moratoriums, cell towers"
    ]
   },
   {
@@ -1477,7 +1516,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "1 neighbors we read have it on agendas (Ware): data centers, solar"
+    "1 neighbors we read have it on agendas (Ware): data centers"
    ]
   },
   {
@@ -1501,7 +1540,7 @@
    "takes": "unblock request",
    "reason_code": "bot_challenge",
    "why": [
-    "1 neighbors we read have it on agendas (Sturbridge): data centers, moratoriums"
+    "1 neighbors we read have it on agendas (Sturbridge): 40B housing, data centers, moratoriums"
    ]
   },
   {
@@ -1525,7 +1564,7 @@
    "takes": "unblock request",
    "reason_code": "waf_block",
    "why": [
-    "1 neighbors we read have it on agendas (Salem): 40B housing, battery storage, data centers, solar, cell towers"
+    "1 neighbors we read have it on agendas (Salem): 40B housing, battery storage, solar, cell towers"
    ]
   },
   {
@@ -1561,7 +1600,7 @@
    "takes": "find dated agendas",
    "reason_code": "agendas_stale_or_undated",
    "why": [
-    "1 neighbors we read have it on agendas (Westfield): battery storage, data centers, cell towers"
+    "1 neighbors we read have it on agendas (Westfield): battery storage, cell towers"
    ]
   },
   {
@@ -1585,7 +1624,7 @@
    "takes": "our work: a reader for its agenda system",
    "reason_code": "no_adapter",
    "why": [
-    "1 neighbors we read have it on agendas (Lanesborough): battery storage, clean-energy permits, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Lanesborough): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -1625,18 +1664,6 @@
    ]
   },
   {
-   "id": "NY:Addison",
-   "state": "NY",
-   "town": "Addison",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Campbell): battery storage, moratoriums"
-   ]
-  },
-  {
    "id": "NY:Allen",
    "state": "NY",
    "town": "Allen",
@@ -1645,7 +1672,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Angelica): battery storage, solar"
+    "1 neighbors we read have it on agendas (Angelica): solar"
    ]
   },
   {
@@ -1669,7 +1696,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Angelica): battery storage, solar"
+    "1 neighbors we read have it on agendas (Angelica): solar"
    ]
   },
   {
@@ -1697,18 +1724,6 @@
    ]
   },
   {
-   "id": "NY:Bath",
-   "state": "NY",
-   "town": "Bath",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Campbell): battery storage, moratoriums"
-   ]
-  },
-  {
    "id": "NY:Belfast",
    "state": "NY",
    "town": "Belfast",
@@ -1717,19 +1732,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Angelica): battery storage, solar"
-   ]
-  },
-  {
-   "id": "NY:Benton",
-   "state": "NY",
-   "town": "Benton",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
+    "1 neighbors we read have it on agendas (Angelica): solar"
    ]
   },
   {
@@ -1769,18 +1772,6 @@
    ]
   },
   {
-   "id": "NY:Bradford",
-   "state": "NY",
-   "town": "Bradford",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Campbell): battery storage, moratoriums"
-   ]
-  },
-  {
    "id": "NY:Brighton (Monroe County)",
    "state": "NY",
    "town": "Brighton (Monroe County)",
@@ -1802,18 +1793,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Troy): cell towers"
-   ]
-  },
-  {
-   "id": "NY:Buffalo",
-   "state": "NY",
-   "town": "Buffalo",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Amherst): battery storage"
    ]
   },
   {
@@ -1841,18 +1820,6 @@
    ]
   },
   {
-   "id": "NY:Camillus",
-   "state": "NY",
-   "town": "Camillus",
-   "county": "Onondaga",
-   "score": 1.0,
-   "takes": "look into it",
-   "reason_code": "no_agendas_online",
-   "why": [
-    "1 neighbors we read have it on agendas (Marcellus): battery storage, data centers, moratoriums, solar"
-   ]
-  },
-  {
    "id": "NY:Carmel",
    "state": "NY",
    "town": "Carmel",
@@ -1861,19 +1828,7 @@
    "takes": "look into it",
    "reason_code": "tls_error",
    "why": [
-    "1 neighbors we read have it on agendas (Kent): cell towers"
-   ]
-  },
-  {
-   "id": "NY:Carroll",
-   "state": "NY",
-   "town": "Carroll",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Poland): solar"
+    "1 neighbors we read have it on agendas (Kent): solar, cell towers"
    ]
   },
   {
@@ -1901,6 +1856,18 @@
    ]
   },
   {
+   "id": "NY:Cazenovia",
+   "state": "NY",
+   "town": "Cazenovia",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Manlius): battery storage"
+   ]
+  },
+  {
    "id": "NY:Champion",
    "state": "NY",
    "town": "Champion",
@@ -1913,18 +1880,6 @@
    ]
   },
   {
-   "id": "NY:Cheektowaga",
-   "state": "NY",
-   "town": "Cheektowaga",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Amherst): battery storage"
-   ]
-  },
-  {
    "id": "NY:Chester (Orange County)",
    "state": "NY",
    "town": "Chester (Orange County)",
@@ -1934,18 +1889,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Goshen): solar, cell towers"
-   ]
-  },
-  {
-   "id": "NY:Cicero",
-   "state": "NY",
-   "town": "Cicero",
-   "county": "Onondaga",
-   "score": 1.0,
-   "takes": "look into it",
-   "reason_code": "documents_blocked",
-   "why": [
-    "1 neighbors we read have it on agendas (Clay): battery storage, cell towers"
    ]
   },
   {
@@ -2045,6 +1988,18 @@
    ]
   },
   {
+   "id": "NY:De Witt",
+   "state": "NY",
+   "town": "De Witt",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Manlius): battery storage"
+   ]
+  },
+  {
    "id": "NY:Dryden",
    "state": "NY",
    "town": "Dryden",
@@ -2054,18 +2009,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Lansing): battery storage, data centers, solar"
-   ]
-  },
-  {
-   "id": "NY:Dunkirk (city)",
-   "state": "NY",
-   "town": "Dunkirk (city)",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Dunkirk): battery storage, moratoriums"
    ]
   },
   {
@@ -2093,27 +2036,15 @@
    ]
   },
   {
-   "id": "NY:Elbridge",
+   "id": "NY:Ellicott",
    "state": "NY",
-   "town": "Elbridge",
+   "town": "Ellicott",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Lysander): battery storage, data centers, moratoriums"
-   ]
-  },
-  {
-   "id": "NY:Ellington",
-   "state": "NY",
-   "town": "Ellington",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Poland): solar"
+    "1 neighbors we read have it on agendas (Ellery): solar"
    ]
   },
   {
@@ -2141,6 +2072,18 @@
    ]
   },
   {
+   "id": "NY:Erwin",
+   "state": "NY",
+   "town": "Erwin",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Corning): cell towers"
+   ]
+  },
+  {
    "id": "NY:Evans",
    "state": "NY",
    "town": "Evans",
@@ -2153,15 +2096,15 @@
    ]
   },
   {
-   "id": "NY:Fayette",
+   "id": "NY:Fishkill",
    "state": "NY",
-   "town": "Fayette",
+   "town": "Fishkill",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
+    "1 neighbors we read have it on agendas (Wappinger): solar, cell towers"
    ]
   },
   {
@@ -2210,30 +2153,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Milton): solar"
-   ]
-  },
-  {
-   "id": "NY:Geddes",
-   "state": "NY",
-   "town": "Geddes",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Lysander): battery storage, data centers, moratoriums"
-   ]
-  },
-  {
-   "id": "NY:Geneva (city)",
-   "state": "NY",
-   "town": "Geneva (city)",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
    ]
   },
   {
@@ -2305,7 +2224,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (North Tonawanda): cell towers"
+    "1 neighbors we read have it on agendas (North Tonawanda): data centers, moratoriums"
    ]
   },
   {
@@ -2318,18 +2237,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Troy): cell towers"
-   ]
-  },
-  {
-   "id": "NY:Greenburgh",
-   "state": "NY",
-   "town": "Greenburgh",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Mount Pleasant): solar, cell towers"
    ]
   },
   {
@@ -2366,18 +2273,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Lansing): battery storage, data centers, solar"
-   ]
-  },
-  {
-   "id": "NY:Guilderland",
-   "state": "NY",
-   "town": "Guilderland",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Albany): data centers"
    ]
   },
   {
@@ -2461,7 +2356,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Clay): battery storage, cell towers"
+    "1 neighbors we read have it on agendas (Clay): battery storage"
    ]
   },
   {
@@ -2489,15 +2384,15 @@
    ]
   },
   {
-   "id": "NY:Huntington",
+   "id": "NY:Hornby",
    "state": "NY",
-   "town": "Huntington",
-   "county": "Suffolk",
+   "town": "Hornby",
+   "county": null,
    "score": 1.0,
-   "takes": "unblock request to the agenda host",
-   "reason_code": "vendor_blocked",
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Smithtown): battery storage, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Corning): cell towers"
    ]
   },
   {
@@ -2510,30 +2405,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Lysander): battery storage, data centers, moratoriums"
-   ]
-  },
-  {
-   "id": "NY:Irondequoit",
-   "state": "NY",
-   "town": "Irondequoit",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Penfield): solar, cell towers"
-   ]
-  },
-  {
-   "id": "NY:Islip",
-   "state": "NY",
-   "town": "Islip",
-   "county": "Suffolk",
-   "score": 1.0,
-   "takes": "unblock request",
-   "reason_code": "bot_challenge",
-   "why": [
-    "1 neighbors we read have it on agendas (Smithtown): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -2569,7 +2440,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (North Elba): battery storage, data centers, moratoriums, solar"
+    "1 neighbors we read have it on agendas (North Elba): data centers"
    ]
   },
   {
@@ -2582,6 +2453,42 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Moreau): solar"
+   ]
+  },
+  {
+   "id": "NY:Kingston (Ulster County)",
+   "state": "NY",
+   "town": "Kingston (Ulster County)",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
+   ]
+  },
+  {
+   "id": "NY:LaGrange",
+   "state": "NY",
+   "town": "LaGrange",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Wappinger): solar, cell towers"
+   ]
+  },
+  {
+   "id": "NY:Lackawanna",
+   "state": "NY",
+   "town": "Lackawanna",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Buffalo): data centers, moratoriums"
    ]
   },
   {
@@ -2606,30 +2513,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Bergen): battery storage, data centers"
-   ]
-  },
-  {
-   "id": "NY:Lewisboro",
-   "state": "NY",
-   "town": "Lewisboro",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Bedford): cell towers"
-   ]
-  },
-  {
-   "id": "NY:Livingston",
-   "state": "NY",
-   "town": "Livingston",
-   "county": "Columbia",
-   "score": 1.0,
-   "takes": "look into it",
-   "reason_code": "undecodable_response",
-   "why": [
-    "1 neighbors we read have it on agendas (Claverack): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -2693,6 +2576,18 @@
    ]
   },
   {
+   "id": "NY:Marbletown",
+   "state": "NY",
+   "town": "Marbletown",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
+   ]
+  },
+  {
    "id": "NY:Martinsburg",
    "state": "NY",
    "town": "Martinsburg",
@@ -2717,6 +2612,18 @@
    ]
   },
   {
+   "id": "NY:Newburgh (Orange County)",
+   "state": "NY",
+   "town": "Newburgh (Orange County)",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Wappinger): solar, cell towers"
+   ]
+  },
+  {
    "id": "NY:Newcomb",
    "state": "NY",
    "town": "Newcomb",
@@ -2725,7 +2632,19 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (North Elba): battery storage, data centers, moratoriums, solar"
+    "1 neighbors we read have it on agendas (North Elba): data centers"
+   ]
+  },
+  {
+   "id": "NY:North Castle",
+   "state": "NY",
+   "town": "North Castle",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Mount Pleasant): solar, cell towers"
    ]
   },
   {
@@ -2765,39 +2684,27 @@
    ]
   },
   {
-   "id": "NY:Onondaga",
+   "id": "NY:Olive",
    "state": "NY",
-   "town": "Onondaga",
+   "town": "Olive",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Marcellus): battery storage, data centers, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
    ]
   },
   {
-   "id": "NY:Orange",
+   "id": "NY:Ontario",
    "state": "NY",
-   "town": "Orange",
+   "town": "Ontario",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Campbell): battery storage, moratoriums"
-   ]
-  },
-  {
-   "id": "NY:Orangetown",
-   "state": "NY",
-   "town": "Orangetown",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Mount Pleasant): solar, cell towers"
+    "1 neighbors we read have it on agendas (Webster): moratoriums, solar, cell towers"
    ]
   },
   {
@@ -2809,7 +2716,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Marcellus): battery storage, data centers, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Marcellus): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -2821,7 +2728,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Kent): cell towers"
+    "1 neighbors we read have it on agendas (Kent): solar, cell towers"
    ]
   },
   {
@@ -2834,18 +2741,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Penfield): solar, cell towers"
-   ]
-  },
-  {
-   "id": "NY:Phelps",
-   "state": "NY",
-   "town": "Phelps",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
    ]
   },
   {
@@ -2873,15 +2768,27 @@
    ]
   },
   {
-   "id": "NY:Pomfret",
+   "id": "NY:Pompey",
    "state": "NY",
-   "town": "Pomfret",
+   "town": "Pompey",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Dunkirk): battery storage, moratoriums"
+    "1 neighbors we read have it on agendas (Manlius): battery storage"
+   ]
+  },
+  {
+   "id": "NY:Poughkeepsie (Dutchess County)",
+   "state": "NY",
+   "town": "Poughkeepsie (Dutchess County)",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Wappinger): solar, cell towers"
    ]
   },
   {
@@ -2897,18 +2804,6 @@
    ]
   },
   {
-   "id": "NY:Randolph",
-   "state": "NY",
-   "town": "Randolph",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Poland): solar"
-   ]
-  },
-  {
    "id": "NY:Riga",
    "state": "NY",
    "town": "Riga",
@@ -2918,6 +2813,18 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Bergen): battery storage, data centers"
+   ]
+  },
+  {
+   "id": "NY:Rosendale",
+   "state": "NY",
+   "town": "Rosendale",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
    ]
   },
   {
@@ -2941,19 +2848,19 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (East Greenbush): battery storage, solar"
+    "1 neighbors we read have it on agendas (East Greenbush): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
-   "id": "NY:Saratoga Springs",
+   "id": "NY:Saratoga",
    "state": "NY",
-   "town": "Saratoga Springs",
+   "town": "Saratoga",
    "county": null,
    "score": 1.0,
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Milton): solar"
+    "1 neighbors we read have it on agendas (Saratoga Springs): cell towers"
    ]
   },
   {
@@ -2969,18 +2876,6 @@
    ]
   },
   {
-   "id": "NY:Schenectady",
-   "state": "NY",
-   "town": "Schenectady",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Glenville): solar"
-   ]
-  },
-  {
    "id": "NY:Schodack",
    "state": "NY",
    "town": "Schodack",
@@ -2989,31 +2884,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (East Greenbush): battery storage, solar"
-   ]
-  },
-  {
-   "id": "NY:Seneca",
-   "state": "NY",
-   "town": "Seneca",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
-   ]
-  },
-  {
-   "id": "NY:Sheridan",
-   "state": "NY",
-   "town": "Sheridan",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Dunkirk): battery storage, moratoriums"
+    "1 neighbors we read have it on agendas (East Greenbush): battery storage, data centers, moratoriums, solar"
    ]
   },
   {
@@ -3029,30 +2900,6 @@
    ]
   },
   {
-   "id": "NY:Skaneateles",
-   "state": "NY",
-   "town": "Skaneateles",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Marcellus): battery storage, data centers, moratoriums, solar"
-   ]
-  },
-  {
-   "id": "NY:Somers",
-   "state": "NY",
-   "town": "Somers",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Bedford): cell towers"
-   ]
-  },
-  {
    "id": "NY:Spafford",
    "state": "NY",
    "town": "Spafford",
@@ -3061,7 +2908,7 @@
    "takes": "unblock request to the agenda host",
    "reason_code": "vendor_blocked",
    "why": [
-    "1 neighbors we read have it on agendas (Marcellus): battery storage, data centers, moratoriums, solar"
+    "1 neighbors we read have it on agendas (Marcellus): battery storage, moratoriums, solar"
    ]
   },
   {
@@ -3089,6 +2936,18 @@
    ]
   },
   {
+   "id": "NY:Sullivan",
+   "state": "NY",
+   "town": "Sullivan",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Manlius): battery storage"
+   ]
+  },
+  {
    "id": "NY:Sweden",
    "state": "NY",
    "town": "Sweden",
@@ -3113,18 +2972,6 @@
    ]
   },
   {
-   "id": "NY:Thurston",
-   "state": "NY",
-   "town": "Thurston",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Campbell): battery storage, moratoriums"
-   ]
-  },
-  {
    "id": "NY:Tonawanda (city)",
    "state": "NY",
    "town": "Tonawanda (city)",
@@ -3133,7 +2980,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (North Tonawanda): cell towers"
+    "1 neighbors we read have it on agendas (North Tonawanda): data centers, moratoriums"
    ]
   },
   {
@@ -3161,6 +3008,18 @@
    ]
   },
   {
+   "id": "NY:Ulster",
+   "state": "NY",
+   "town": "Ulster",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
+   ]
+  },
+  {
    "id": "NY:Ulysses",
    "state": "NY",
    "town": "Ulysses",
@@ -3182,30 +3041,6 @@
    "reason_code": "not_listed",
    "why": [
     "1 neighbors we read have it on agendas (Dover): battery storage, data centers, moratoriums, solar"
-   ]
-  },
-  {
-   "id": "NY:Van Buren",
-   "state": "NY",
-   "town": "Van Buren",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Lysander): battery storage, data centers, moratoriums"
-   ]
-  },
-  {
-   "id": "NY:Varick",
-   "state": "NY",
-   "town": "Varick",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
    ]
   },
   {
@@ -3257,18 +3092,6 @@
    ]
   },
   {
-   "id": "NY:Waterloo",
-   "state": "NY",
-   "town": "Waterloo",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Geneva): battery storage, solar"
-   ]
-  },
-  {
    "id": "NY:Watervliet",
    "state": "NY",
    "town": "Watervliet",
@@ -3317,18 +3140,6 @@
    ]
   },
   {
-   "id": "NY:Webster",
-   "state": "NY",
-   "town": "Webster",
-   "county": null,
-   "score": 1.0,
-   "takes": "add to the New York list",
-   "reason_code": "not_listed",
-   "why": [
-    "1 neighbors we read have it on agendas (Penfield): solar, cell towers"
-   ]
-  },
-  {
    "id": "NY:West Almond",
    "state": "NY",
    "town": "West Almond",
@@ -3337,7 +3148,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Angelica): battery storage, solar"
+    "1 neighbors we read have it on agendas (Angelica): solar"
    ]
   },
   {
@@ -3365,6 +3176,18 @@
    ]
   },
   {
+   "id": "NY:Woodstock",
+   "state": "NY",
+   "town": "Woodstock",
+   "county": null,
+   "score": 1.0,
+   "takes": "add to the New York list",
+   "reason_code": "not_listed",
+   "why": [
+    "1 neighbors we read have it on agendas (Hurley): moratoriums, solar"
+   ]
+  },
+  {
    "id": "NY:Yorktown",
    "state": "NY",
    "town": "Yorktown",
@@ -3373,7 +3196,7 @@
    "takes": "add to the New York list",
    "reason_code": "not_listed",
    "why": [
-    "1 neighbors we read have it on agendas (Cortlandt): 40B housing, battery storage, moratoriums, solar, cell towers"
+    "1 neighbors we read have it on agendas (Cortlandt): 40B housing, battery storage, moratoriums, solar"
    ]
   }
  ],
@@ -3382,18 +3205,18 @@
    "state": "CT",
    "stories": 11,
    "topics": {
+    "battery_storage": 1,
     "data_center": 6,
     "moratorium": 3,
-    "solar": 1,
     "wind": 1
    }
   },
   {
    "state": "NH",
-   "stories": 7,
+   "stories": 6,
    "topics": {
     "data_center": 4,
-    "moratorium": 3
+    "moratorium": 2
    }
   }
  ],
