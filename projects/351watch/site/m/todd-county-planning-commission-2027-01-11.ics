@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-todd-county-planning-commission-2027-01-11@agendaahead
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T200000
+SUMMARY:Todd County Planning Commission: Discusses an item on data-center r
+ ules (no vote listed).
+LOCATION:Todd County\, MN
+DESCRIPTION:• Discusses an item on data-center rules (no vote listed).\n\
+ nAgenda: https://toddcountymn.gov/Documents/Government/Departments/Plannin
+ g and Zoning/Planning Commission/2027/20270111PCA.pdf\nPage: https://agend
+ aahead.vercel.app/m/todd-county-planning-commission-2027-01-11\nConfirm th
+ e time and place with the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/todd-county-planning-commission-2027-0
+ 1-11
+END:VEVENT
+END:VCALENDAR
