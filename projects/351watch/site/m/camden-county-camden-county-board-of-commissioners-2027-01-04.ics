@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-camden-county-camden-county-board-of-commissioners-2027-01-04@agendaa
+ head
+DTSTAMP:20261223T120000Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T200000
+SUMMARY:Camden County Camden County Board of Commissioners: Holds a hearing
+  on a temporary ban on new data centers (a moratorium).
+LOCATION:Camden Public Library\, Camden County\, NC
+DESCRIPTION:• Holds a hearing on a temporary ban on new data centers (a m
+ oratorium).\n\nAgenda: https://camdenconc.api.civicclerk.com/v1/Meetings/G
+ etMeetingFileStream(fileId=1119\,plainText=false)\nPage: https://agendaahe
+ ad.vercel.app/m/camden-county-camden-county-board-of-commissioners-2027-01
+ -04\nConfirm the time and place with the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/camden-county-camden-county-board-of-c
+ ommissioners-2027-01-04
+END:VEVENT
+END:VCALENDAR
