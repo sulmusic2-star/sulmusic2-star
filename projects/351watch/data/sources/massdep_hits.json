@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-23T19:29:31+00:00",
+ "generated": "2026-12-24T11:59:44+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-12-23"
+  "end": "2026-12-24"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5588,
- "hits_count": 112,
+ "filings_total": 5607,
+ "hits_count": 113,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
   {
@@ -237,6 +237,51 @@
      "desc:SUBSTATION"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214226"
+   }
+  },
+  {
+   "id": "2671362055ab",
+   "state": "MA",
+   "town": "West Brookfield",
+   "county": "Worcester",
+   "board": "Conservation Commission (wetlands filing)",
+   "board_key": "conservation_commission",
+   "meeting_date": "2026-11-24",
+   "topics": [
+    "wetlands_filing"
+   ],
+   "snippet": "NOI, private applicant: Maintenance/improvement of electrical utility ROW including structure removals/replacements, work pad construction, access road improvement/creation and vegetation manag… E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214132",
+   "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
+   "document_title": "MassDEP wetlands filing 329-0262 — Notice of Intent, West Brookfield",
+   "text_source": "api",
+   "first_seen": "2026-11-25T12:00:59+00:00",
+   "days_before_meeting": -1.5,
+   "source": "massdep_wetlands",
+   "details": {
+    "noi_id": "214132",
+    "dep_file_number": "329-0262",
+    "filing_type": "Notice of Intent",
+    "project_type": "Utilities",
+    "received_date": "2026-11-24",
+    "issued_date": null,
+    "status": "file_number_issued",
+    "soc_requested": false,
+    "meeting_date_basis": "filing_date",
+    "applicant": "[individual]",
+    "payor": null,
+    "parent": null,
+    "parent_link": null,
+    "parent_confidence": null,
+    "consultant": null,
+    "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
+    "description": "MAINTENANCE/IMPROVEMENT OF ELECTRICAL UTILITY ROW INCLUDING STRUCTURE REMOVALS/REPLACEMENTS, WORK PAD CONSTRUCTION, ACCESS ROAD IMPROVEMENT/CREATION AND VEGETATION MANAGEMENT RESULTING IN RESOURCE AREA CONVERSION.",
+    "category": "transmission_substation",
+    "confidence": "medium",
+    "signals": [
+     "desc:ELECTRICAL UTILITY ROW"
+    ],
+    "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214132"
    }
   },
   {

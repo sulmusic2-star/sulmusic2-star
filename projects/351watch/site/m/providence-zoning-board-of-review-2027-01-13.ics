@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-providence-zoning-board-of-review-2027-01-13@agendaahead
+DTSTAMP:20261224T120000Z
+DTSTART;TZID=America/New_York:20270113T173000
+DTEND;TZID=America/New_York:20270113T193000
+SUMMARY:Providence Zoning Board of Review
+LOCATION:Online meeting\, Providence\, RI
+DESCRIPTION:\nAgenda: https://opengov.sos.ri.gov/Common/DownloadMeetingFile
+ s?FilePath=%5CNotices%5C4766%5C2026%5C574827.pdf\nPage: https://agendaahea
+ d.vercel.app/m/providence-zoning-board-of-review-2027-01-13\nConfirm the t
+ ime and place with the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/providence-zoning-board-of-review-2027
+ -01-13
+END:VEVENT
+END:VCALENDAR

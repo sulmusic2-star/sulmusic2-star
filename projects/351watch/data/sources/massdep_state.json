@@ -1,36 +1,37 @@
 {
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-23"
+  "to": "2026-12-24"
  },
  "source": "massdep_wetlands",
  "api": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire",
  "cursor": {
-  "max_filing_date": "2026-12-22",
-  "max_noi_id": 214493
+  "max_filing_date": "2026-12-23",
+  "max_noi_id": 214512
  },
  "lookback_days": 45,
  "last_run": {
-  "at": "2026-12-23T19:29:31+00:00",
+  "at": "2026-12-24T11:59:44+00:00",
   "offline": false,
   "blocked": null,
   "rebuilt_from_cache": 523,
-  "listed": 600,
-  "refetch_no_description": 6,
-  "details_needed": 6,
-  "details_fetched": 6,
-  "http_requests": 15
+  "listed": 618,
+  "details_needed": 32,
+  "changed": 13,
+  "details_fetched": 32,
+  "new": 19,
+  "http_requests": 41
  },
  "summary": {
-  "filings_total": 5588,
+  "filings_total": 5607,
   "filings_by_type": {
-   "Notice of Intent": 2988,
-   "Notice of Intent (buffer zone only)": 2353,
+   "Notice of Intent": 2998,
+   "Notice of Intent (buffer zone only)": 2362,
    "ANRAD (resource area delineation)": 247
   },
-  "energy_hits": 112,
+  "energy_hits": 113,
   "energy_by_category": {
-   "transmission_substation": 55,
+   "transmission_substation": 56,
    "solar": 30,
    "developer_other": 10,
    "solar_and_storage": 7,
@@ -43,26 +44,26 @@
    "battery_storage": 12
   },
   "energy_by_filing_type": {
-   "Notice of Intent": 76,
+   "Notice of Intent": 77,
    "Notice of Intent (buffer zone only)": 28,
    "ANRAD (resource area delineation)": 8
   },
   "energy_by_confidence": {
    "high": 50,
-   "medium": 44,
+   "medium": 45,
    "low": 18
   },
   "energy_towns": 77,
   "all_categories_incl_excluded": {
-   "transmission_substation": 55,
-   "utility_routine": 43,
+   "transmission_substation": 56,
+   "utility_routine": 44,
    "solar": 30,
    "developer_other": 10,
    "solar_and_storage": 7,
    "energy_name_only": 6,
    "solar_residential": 4,
+   "ev_charging": 3,
    "battery_storage": 3,
-   "ev_charging": 2,
    "wind_or_marine": 1
   },
   "energy_with_parent": 88,
@@ -176,16 +177,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T11:59:33+00:00",
-   "offline": false,
-   "blocked": null,
-   "listed": 643,
-   "new": 14,
-   "changed": 31,
-   "details_fetched": 45,
-   "hits": 111
-  },
-  {
    "at": "2026-12-19T19:29:33+00:00",
    "offline": false,
    "blocked": null,
@@ -274,6 +265,16 @@
    "changed": 0,
    "details_fetched": 6,
    "hits": 112
+  },
+  {
+   "at": "2026-12-24T11:59:44+00:00",
+   "offline": false,
+   "blocked": null,
+   "listed": 618,
+   "new": 19,
+   "changed": 13,
+   "details_fetched": 32,
+   "hits": 113
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:29:31+00:00",
+ "generated": "2026-12-24T11:59:44+00:00",
  "source": "massdep_wetlands",
  "scope": "energy and data-center related wetlands filings (same set as massdep_hits.json); top_third_party_payors_all_filings covers every filing",
  "link_types": {
@@ -2246,6 +2246,56 @@
    ]
   },
   {
+   "applicant": "[individual]",
+   "parent": "National Grid (New England Power / Mass. Electric)",
+   "parent_kind": "utility",
+   "link": "description_mention",
+   "confidence": "medium",
+   "filings": 3,
+   "towns": [
+    "East Brookfield",
+    "Wendell",
+    "West Brookfield"
+   ],
+   "payors": [],
+   "consultants": [],
+   "categories": {
+    "transmission_substation": 3
+   },
+   "evidence": [
+    {
+     "dep_file_number": "325-0061",
+     "town": "Wendell",
+     "received_date": "2026-07-28",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": "description_mention",
+     "how": "project description names National Grid (New England Power / Mass. Electric)",
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/212421"
+    },
+    {
+     "dep_file_number": "149-0195",
+     "town": "East Brookfield",
+     "received_date": "2026-08-25",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": null,
+     "how": null,
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/212844"
+    },
+    {
+     "dep_file_number": "329-0262",
+     "town": "West Brookfield",
+     "received_date": "2026-11-24",
+     "filing_type": "Notice of Intent",
+     "payor": null,
+     "link": null,
+     "how": null,
+     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214132"
+    }
+   ]
+  },
+  {
    "applicant": "HIGH STREET SOLAR 1, LLC & HIGH STREET SOLAR 2, LLC",
    "parent": "New Leaf Energy",
    "parent_kind": "developer",
@@ -2328,45 +2378,6 @@
    "shares_contact_with": [
     "MASSACHUSETTS ELECTRIC COMPANY (MECO)",
     "NEW ENGLAND POWER COMPANY"
-   ]
-  },
-  {
-   "applicant": "[individual]",
-   "parent": "National Grid (New England Power / Mass. Electric)",
-   "parent_kind": "utility",
-   "link": "description_mention",
-   "confidence": "medium",
-   "filings": 2,
-   "towns": [
-    "East Brookfield",
-    "Wendell"
-   ],
-   "payors": [],
-   "consultants": [],
-   "categories": {
-    "transmission_substation": 2
-   },
-   "evidence": [
-    {
-     "dep_file_number": "325-0061",
-     "town": "Wendell",
-     "received_date": "2026-07-28",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": "description_mention",
-     "how": "project description names National Grid (New England Power / Mass. Electric)",
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/212421"
-    },
-    {
-     "dep_file_number": "149-0195",
-     "town": "East Brookfield",
-     "received_date": "2026-08-25",
-     "filing_type": "Notice of Intent",
-     "payor": null,
-     "link": null,
-     "how": null,
-     "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/212844"
-    }
    ]
   },
   {
@@ -3701,15 +3712,15 @@
    "kind": "consultant"
   },
   {
-   "payor": "JC ELLIS DESIGN",
+   "payor": "RIM ENG",
    "filings": 14,
-   "towns": 4,
+   "towns": 6,
    "kind": "consultant"
   },
   {
-   "payor": "RIM ENG",
-   "filings": 13,
-   "towns": 6,
+   "payor": "JC ELLIS DESIGN",
+   "filings": 14,
+   "towns": 4,
    "kind": "consultant"
   },
   {
@@ -3725,6 +3736,12 @@
    "kind": "company"
   },
   {
+   "payor": "BLUEFLAX DESIGN",
+   "filings": 12,
+   "towns": 6,
+   "kind": "consultant"
+  },
+  {
    "payor": "BRACKEN ENG",
    "filings": 11,
    "towns": 1,
@@ -3734,12 +3751,6 @@
    "payor": "SOUTHCOAST ENG",
    "filings": 10,
    "towns": 1,
-   "kind": "consultant"
-  },
-  {
-   "payor": "BLUEFLAX DESIGN",
-   "filings": 10,
-   "towns": 6,
    "kind": "consultant"
   },
   {
@@ -3863,6 +3874,12 @@
    "kind": "consultant"
   },
   {
+   "payor": "GAF ENG",
+   "filings": 4,
+   "towns": 2,
+   "kind": "consultant"
+  },
+  {
    "payor": "BAYCOAST BANK",
    "filings": 4,
    "towns": 1,
@@ -3908,12 +3925,6 @@
    "payor": "KELLY ENG",
    "filings": 3,
    "towns": 3,
-   "kind": "consultant"
-  },
-  {
-   "payor": "GAF ENG",
-   "filings": 3,
-   "towns": 2,
    "kind": "consultant"
   },
   {
