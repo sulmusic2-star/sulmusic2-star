@@ -1,30 +1,31 @@
 {
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-27"
+  "to": "2026-12-28"
  },
  "source": "massdep_wetlands",
  "api": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire",
  "cursor": {
-  "max_filing_date": "2026-12-24",
-  "max_noi_id": 214515
+  "max_filing_date": "2026-12-27",
+  "max_noi_id": 214517
  },
  "lookback_days": 45,
  "last_run": {
-  "at": "2026-12-27T19:29:33+00:00",
+  "at": "2026-12-28T11:59:35+00:00",
   "offline": false,
   "blocked": null,
   "rebuilt_from_cache": 553,
-  "listed": 618,
-  "refetch_no_description": 10,
-  "details_needed": 10,
-  "details_fetched": 10,
-  "http_requests": 19
+  "listed": 620,
+  "refetch_no_description": 94,
+  "details_needed": 96,
+  "details_fetched": 96,
+  "new": 2,
+  "http_requests": 106
  },
  "summary": {
-  "filings_total": 5610,
+  "filings_total": 5612,
   "filings_by_type": {
-   "Notice of Intent": 3000,
+   "Notice of Intent": 3002,
    "Notice of Intent (buffer zone only)": 2363,
    "ANRAD (resource area delineation)": 247
   },
@@ -176,16 +177,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-22T19:29:41+00:00",
-   "offline": false,
-   "blocked": null,
-   "listed": 590,
-   "new": 0,
-   "changed": 0,
-   "details_fetched": 4,
-   "hits": 112
-  },
-  {
    "at": "2026-12-23T11:59:51+00:00",
    "offline": false,
    "blocked": null,
@@ -273,6 +264,16 @@
    "new": 0,
    "changed": 0,
    "details_fetched": 10,
+   "hits": 113
+  },
+  {
+   "at": "2026-12-28T11:59:35+00:00",
+   "offline": false,
+   "blocked": null,
+   "listed": 620,
+   "new": 2,
+   "changed": 0,
+   "details_fetched": 96,
    "hits": 113
   }
  ]
