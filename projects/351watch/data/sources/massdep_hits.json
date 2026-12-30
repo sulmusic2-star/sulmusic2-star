@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T19:29:44+00:00",
+ "generated": "2026-12-30T11:59:38+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2026-12-29"
+  "end": "2026-12-30"
  },
  "states": [
   "MA"
  ],
- "filings_total": 5623,
+ "filings_total": 5636,
  "hits_count": 113,
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
@@ -60,7 +60,7 @@
    }
   },
   {
-   "id": "c57da9cef8f6",
+   "id": "290ca9d43807",
    "state": "MA",
    "town": "Sunderland",
    "county": "Franklin",
@@ -70,22 +70,22 @@
    "topics": [
     "wetlands_filing"
    ],
-   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "snippet": "NOI, Nep: Nep is proposing to conduct general maintenance and improvements along the E5/F6TRANSMISSION lines ROW. work will include: structure maintenance, removals andinstallation; access impr… E5/f6 Transmisison Lines Right-of-way (ROW).",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214297",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
-   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Sunderland",
+   "document_title": "MassDEP wetlands filing 302-0085 — Notice of Intent, Sunderland",
    "text_source": "api",
    "first_seen": "2026-12-11T12:01:03+00:00",
    "days_before_meeting": -3.5,
    "source": "massdep_wetlands",
    "details": {
     "noi_id": "214297",
-    "dep_file_number": null,
+    "dep_file_number": "302-0085",
     "filing_type": "Notice of Intent",
-    "project_type": "Utilities",
+    "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-12-08",
     "issued_date": null,
-    "status": "received",
+    "status": "file_number_issued",
     "soc_requested": false,
     "meeting_date_basis": "filing_date",
     "applicant": "NEP",
@@ -95,17 +95,17 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
-    "description": null,
+    "description": "NEP IS PROPOSING TO CONDUCT GENERAL MAINTENANCE AND IMPROVEMENTS ALONG THE E5/F6TRANSMISSION LINES ROW. WORK WILL INCLUDE: STRUCTURE MAINTENANCE, REMOVALS ANDINSTALLATION; ACCESS IMPROVEMENTS AND CONSTRUCTION; WORK PAD CONSTRUCTION; ANDVEGETATIVE CONVERSION (DUE TO TREE CANOPY REMOVAL). REFER TO THE ATTACHED PROJECTNARRATIVE FOR FULL DETAILS.",
     "category": "transmission_substation",
-    "confidence": "low",
+    "confidence": "medium",
     "signals": [
-     "name:New England Power (transmission owner)"
+     "desc:ROW"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214297"
    }
   },
   {
-   "id": "fc6d81282519",
+   "id": "8ff3df326679",
    "state": "MA",
    "town": "Leverett",
    "county": "Franklin",
@@ -115,22 +115,22 @@
    "topics": [
     "wetlands_filing"
    ],
-   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "snippet": "NOI, Nep: Nep is proposing to conduct general maintenance and improvements along the E5/F6TRANSMISSION lines ROW. work will include: structure maintenance, removals andinstallation; access impr… E5/f6 Transmisison Lines Right-of-way (ROW).",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214296",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
-   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Leverett",
+   "document_title": "MassDEP wetlands filing 200-0211 — Notice of Intent, Leverett",
    "text_source": "api",
    "first_seen": "2026-12-11T12:01:03+00:00",
    "days_before_meeting": -3.5,
    "source": "massdep_wetlands",
    "details": {
     "noi_id": "214296",
-    "dep_file_number": null,
+    "dep_file_number": "200-0211",
     "filing_type": "Notice of Intent",
-    "project_type": "Utilities",
+    "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-12-08",
     "issued_date": null,
-    "status": "received",
+    "status": "file_number_issued",
     "soc_requested": false,
     "meeting_date_basis": "filing_date",
     "applicant": "NEP",
@@ -140,17 +140,17 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
-    "description": null,
+    "description": "NEP IS PROPOSING TO CONDUCT GENERAL MAINTENANCE AND IMPROVEMENTS ALONG THE E5/F6TRANSMISSION LINES ROW. WORK WILL INCLUDE: STRUCTURE MAINTENANCE, REMOVALS ANDINSTALLATION; ACCESS IMPROVEMENTS AND CONSTRUCTION; WORK PAD CONSTRUCTION; ANDVEGETATIVE CONVERSION (DUE TO TREE CANOPY REMOVAL). REFER TO THE ATTACHED PROJECTNARRATIVE FOR FULL DETAILS.",
     "category": "transmission_substation",
-    "confidence": "low",
+    "confidence": "medium",
     "signals": [
-     "name:New England Power (transmission owner)"
+     "desc:ROW"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214296"
    }
   },
   {
-   "id": "8188bd69f642",
+   "id": "549119ccc251",
    "state": "MA",
    "town": "Deerfield",
    "county": "Franklin",
@@ -160,22 +160,22 @@
    "topics": [
     "wetlands_filing"
    ],
-   "snippet": "NOI, Nep: no description. E5/f6 Transmisison Lines Right-of-way (ROW).",
+   "snippet": "NOI, Nep: Nep is proposing to conduct general maintenance and improvements along the E5/F6TRANSMISSION lines ROW. work will include: structure maintenance, removals andinstallation; access impr… E5/f6 Transmisison Lines Right-of-way (ROW).",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214295",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
-   "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Deerfield",
+   "document_title": "MassDEP wetlands filing 142-0259 — Notice of Intent, Deerfield",
    "text_source": "api",
    "first_seen": "2026-12-11T12:01:03+00:00",
    "days_before_meeting": -3.5,
    "source": "massdep_wetlands",
    "details": {
     "noi_id": "214295",
-    "dep_file_number": null,
+    "dep_file_number": "142-0259",
     "filing_type": "Notice of Intent",
-    "project_type": "Utilities",
+    "project_type": "Utilities, I-LP: Public utilities",
     "received_date": "2026-12-08",
     "issued_date": null,
-    "status": "received",
+    "status": "file_number_issued",
     "soc_requested": false,
     "meeting_date_basis": "filing_date",
     "applicant": "NEP",
@@ -185,11 +185,11 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "E5/F6 TRANSMISISON LINES RIGHT-OF-WAY (ROW)",
-    "description": null,
+    "description": "NEP IS PROPOSING TO CONDUCT GENERAL MAINTENANCE AND IMPROVEMENTS ALONG THE E5/F6TRANSMISSION LINES ROW. WORK WILL INCLUDE: STRUCTURE MAINTENANCE, REMOVALS ANDINSTALLATION; ACCESS IMPROVEMENTS AND CONSTRUCTION; WORK ENVELOPE CONSTRUCTION; ANDVEGETATIVE CONVERSION (DUE TO TREE CANOPY REMOVAL). REFER TO THE ATTACHED PROJECTNARRATIVE FOR FULL DETAILS.",
     "category": "transmission_substation",
-    "confidence": "low",
+    "confidence": "medium",
     "signals": [
-     "name:New England Power (transmission owner)"
+     "desc:ROW"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214295"
    }
