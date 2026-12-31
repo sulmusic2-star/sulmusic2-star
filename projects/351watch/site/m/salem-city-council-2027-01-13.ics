@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-salem-city-council-2027-01-13@agendaahead
+DTSTAMP:20261231T120000Z
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T200000
+SUMMARY:Salem City Council: Holds a hearing on a solar and battery storage 
+ ordinance.
+LOCATION:City Council Chambers\, or join online\, Salem\, MA
+DESCRIPTION:• Holds a hearing on a solar and battery storage ordinance.\n
+ • Holds a hearing on a battery storage ordinance.\n• Holds a hearing o
+ n a zoning change.\n• Discusses the state’s new permit process for sma
+ ll clean-energy projects (no vote listed).\n\nAgenda: https://www.salemma.
+ gov/AgendaCenter/ViewFile/Agenda/_01132027-8586\nPage: https://agendaahead
+ .vercel.app/m/salem-city-council-2027-01-13\nConfirm the time and place wi
+ th the town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/salem-city-council-2027-01-13
+END:VEVENT
+END:VCALENDAR

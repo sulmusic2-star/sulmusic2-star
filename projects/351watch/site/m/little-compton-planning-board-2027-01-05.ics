@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-little-compton-planning-board-2027-01-05@agendaahead
+DTSTAMP:20261231T120000Z
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T210000
+SUMMARY:Little Compton Planning Board: Holds a hearing on an affordable hou
+ sing permit (40B) for a housing project by Little Compton Housing at 151 O
+ ld Harbor Road.
+LOCATION:Town Hall\, Little Compton\, RI
+DESCRIPTION:• Holds a hearing on an affordable housing permit (40B) for a
+  housing project by Little Compton Housing at 151 Old Harbor Road.\n\nAgen
+ da: https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNot
+ ices%5C4320%5C2026%5C575137.pdf\nPage: https://agendaahead.vercel.app/m/li
+ ttle-compton-planning-board-2027-01-05\nConfirm the time and place with th
+ e town\; agendas can change.
+URL:https://agendaahead.vercel.app/m/little-compton-planning-board-2027-01-
+ 05
+END:VEVENT
+END:VCALENDAR

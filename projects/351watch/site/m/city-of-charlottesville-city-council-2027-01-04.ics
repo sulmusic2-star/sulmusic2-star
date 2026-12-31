@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Ahead//Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-city-of-charlottesville-city-council-2027-01-04@agendaahead
+DTSTAMP:20261231T120000Z
+DTSTART;TZID=America/New_York:20270104T160000
+DTEND;TZID=America/New_York:20270104T180000
+SUMMARY:City of Charlottesville City Council: Holds a hearing on a zoning c
+ hange.
+LOCATION:City Hall\, City of Charlottesville\, VA
+DESCRIPTION:• Holds a hearing on a zoning change.\n\nAgenda: https://char
+ lottesvilleva.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6
+ 845\,plainText=false)\nPage: https://agendaahead.vercel.app/m/city-of-char
+ lottesville-city-council-2027-01-04\nConfirm the time and place with the t
+ own\; agendas can change.
+URL:https://agendaahead.vercel.app/m/city-of-charlottesville-city-council-2
+ 027-01-04
+END:VEVENT
+END:VCALENDAR
