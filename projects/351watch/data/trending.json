@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T19:31:26+00:00",
+ "generated": "2027-01-01T12:26:49+00:00",
  "window": {
-  "start": "2026-12-31",
-  "end": "2027-04-30"
+  "start": "2027-01-01",
+  "end": "2027-05-01"
  },
  "personalize": {
   "in_my_towns": 2.0,
@@ -44,7 +44,7 @@
    "board_key": "town_meeting",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-11-13T12:13:07+00:00",
    "is_new": false,
    "source_url": "https://www.suttonma.gov/DocumentCenter/View/7799/Special-Town-Warrant-2027_01_04",
@@ -106,7 +106,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-11-02T13:42:56+00:00",
    "is_new": false,
    "source_url": "https://www.weymouth.ma.us/AgendaCenter/ViewFile/Agenda/_01042027-606",
@@ -176,7 +176,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-31T12:09:33+00:00",
    "is_new": true,
    "source_url": "https://lansingmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16370,plainText=false)",
@@ -225,7 +225,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-18T12:07:32+00:00",
    "is_new": false,
    "source_url": "https://cromwellct.gov/AgendaCenter/ViewFile/Agenda/_01052027-541",
@@ -292,7 +292,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-23T12:07:05+00:00",
    "is_new": false,
    "source_url": "https://www.conwayma.gov/files/Planning_Board_01-07-2027_Agenda.pdf",
@@ -347,7 +347,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-13T12:12:41+00:00",
    "is_new": false,
    "source_url": "https://www.southwickma.gov/AgendaCenter/ViewFile/Agenda/_01052027-702",
@@ -368,6 +368,61 @@
     "572ac887d650",
     "5ab9200c40b6",
     "5ae0ecb034dc"
+   ]
+  },
+  {
+   "id": "ac0d90cd8cd6",
+   "score": 26.33,
+   "headline": "Fitchburg City Council holds hearing on a data-center moratorium",
+   "dek": "The City Council meets Tuesday, Jan 5. The agenda lists a public hearing on a temporary moratorium on data centers.",
+   "quote": "Temporary Moratorium on Large Scale Data Centers §181-XX-A and §181-XX-B-2 Temporary Moratorium on Large Scale Data Centers Reference petition 160-26 214-26.",
+   "reasons": [
+    "Moratorium hearing",
+    "2 city boards",
+    "Hearing Jan 5"
+   ],
+   "why": [],
+   "stakes": 17.0,
+   "buzz": 2.5,
+   "topics": [
+    "data_center",
+    "moratorium",
+    "zoning_amendment"
+   ],
+   "state": "MA",
+   "town": "Fitchburg",
+   "county": "Worcester",
+   "towns": [
+    "MA:Fitchburg"
+   ],
+   "board": "City Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-11-21T12:01:23+00:00",
+   "is_new": false,
+   "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_01052027-5552",
+   "town_path": "/ma/fitchburg",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "Fitchburg",
+     "board": "City Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    },
+    {
+     "town": "Fitchburg",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-11-24"
+    }
+   ],
+   "hit_ids": [
+    "a8868e22b40a",
+    "dcc059991f05",
+    "ef435e71b852"
    ]
   },
   {
@@ -408,7 +463,7 @@
    "board_key": "town_meeting",
    "meeting_date": "2027-01-25",
    "meeting_date_source": "agenda",
-   "days_until": 25,
+   "days_until": 24,
    "first_seen": "2026-11-06T12:13:08+00:00",
    "is_new": false,
    "source_url": "https://www.stow-ma.gov/DocumentCenter/View/10442/STM-Jan-2027-FINAL-Warrant",
@@ -451,6 +506,55 @@
    ]
   },
   {
+   "id": "41530db585a1",
+   "score": 24.98,
+   "headline": "Westfield zoning board hears Servistar Realties permit request",
+   "dek": "The Zoning Board of Appeals meets Wednesday, Jan 6. The agenda lists a public hearing on a special permit for Servistar Realties.",
+   "quote": "Servistar Realties LLC appealing an administrative decision of the Planning Board per 1-50.3 determining no good cause to support extending a special permit (granted 10/19/21) to allow for data…",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 6",
+    "In the news (3 stories)",
+    "Also next door in Holyoke and Southwick"
+   ],
+   "why": [
+    "In the news (3 stories)",
+    "Also next door in Holyoke and Southwick"
+   ],
+   "stakes": 13.0,
+   "buzz": 5.5,
+   "topics": [
+    "data_center"
+   ],
+   "state": "MA",
+   "town": "Westfield",
+   "county": "Hampden",
+   "towns": [
+    "MA:Westfield"
+   ],
+   "board": "Zoning Board of Appeals",
+   "board_key": "zoning_board_of_appeals",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2026-12-22T12:07:33+00:00",
+   "is_new": false,
+   "source_url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Agenda/_01062027-8816",
+   "town_path": "/ma/westfield",
+   "action": "project_hearing",
+   "boards": [
+    {
+     "town": "Westfield",
+     "board": "Zoning Board of Appeals",
+     "board_key": "zoning_board_of_appeals",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "c2bb006fd234"
+   ]
+  },
+  {
    "id": "bd1b170734a8",
    "score": 24.3,
    "headline": "Camden County weighs a data-center moratorium",
@@ -478,7 +582,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-12T13:48:16+00:00",
    "is_new": false,
    "source_url": "https://camdenconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1119,plainText=false)",
@@ -498,52 +602,163 @@
    ]
   },
   {
-   "id": "41530db585a1",
-   "score": 23.62,
-   "headline": "Westfield zoning board hears Servistar Realties permit request",
-   "dek": "The Zoning Board of Appeals meets Wednesday, Jan 6. The agenda lists a public hearing on a special permit for Servistar Realties.",
-   "quote": "Servistar Realties LLC appealing an administrative decision of the Planning Board per 1-50.3 determining no good cause to support extending a special permit (granted 10/19/21) to allow for data…",
+   "id": "9c14f7005a63",
+   "score": 22.95,
+   "headline": "Anderson County weighs a data-center moratorium",
+   "dek": "The County Council meets Tuesday, Jan 5. The agenda lists a moratorium on data centers.",
+   "quote": "An Ordinance to implement a Large-Scale Residential Development moratorium subject to conditions, on developments encompassing more than 25 residential dwelling units",
    "reasons": [
-    "Public hearing",
-    "Hearing Jan 6",
-    "In the news (2 stories)",
-    "Also next door in Holyoke and Southwick"
+    "Proposed moratorium",
+    "Meeting Jan 5"
    ],
-   "why": [
-    "In the news (2 stories)",
-    "Also next door in Holyoke and Southwick"
-   ],
-   "stakes": 13.0,
-   "buzz": 4.5,
+   "why": [],
+   "stakes": 17.0,
+   "buzz": 0.0,
    "topics": [
-    "data_center"
+    "data_center",
+    "moratorium"
    ],
-   "state": "MA",
-   "town": "Westfield",
-   "county": "Hampden",
+   "state": "SC",
+   "town": "Anderson County",
+   "county": "Anderson",
    "towns": [
-    "MA:Westfield"
+    "SC:Anderson County"
    ],
-   "board": "Zoning Board of Appeals",
-   "board_key": "zoning_board_of_appeals",
-   "meeting_date": "2027-01-06",
+   "board": "County Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 6,
-   "first_seen": "2026-12-22T12:07:33+00:00",
-   "is_new": false,
-   "source_url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Agenda/_01062027-8816",
-   "town_path": "/ma/westfield",
-   "action": "project_hearing",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:21:53+00:00",
+   "is_new": true,
+   "source_url": "https://www.andersoncountysc.org/wp-content/uploads/2026/12/1.05.2027-CCM-Agenda-Packet-4.pdf",
+   "town_path": "/sc/anderson-county",
+   "action": "moratorium",
    "boards": [
     {
-     "town": "Westfield",
-     "board": "Zoning Board of Appeals",
-     "board_key": "zoning_board_of_appeals",
-     "meeting_date": "2027-01-06"
+     "town": "Anderson County",
+     "board": "County Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
     }
    ],
    "hit_ids": [
-    "c2bb006fd234"
+    "2edb1c38edaf",
+    "72ffec5ebdf5",
+    "862dcbf7c230",
+    "8dc48ec0fa4c"
+   ]
+  },
+  {
+   "id": "3cdbc56709a1",
+   "score": 22.95,
+   "headline": "City of Memphis weighs a data-center moratorium",
+   "dek": "The City Council meets Tuesday, Jan 5. The agenda lists a moratorium on data centers.",
+   "quote": "To Replace A Blanket Data-Center Moratorium With Source-Neutral, Tiered, And Timed Review",
+   "reasons": [
+    "Proposed moratorium",
+    "Also on the Nov 24 agenda",
+    "Meeting Jan 5"
+   ],
+   "why": [],
+   "stakes": 16.0,
+   "buzz": 1.0,
+   "topics": [
+    "data_center",
+    "moratorium",
+    "zoning_amendment"
+   ],
+   "state": "TN",
+   "town": "City of Memphis",
+   "county": null,
+   "towns": [
+    "TN:City of Memphis"
+   ],
+   "board": "City Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-12-19T12:17:22+00:00",
+   "is_new": false,
+   "source_url": "https://memphistn.gov/wp-content/uploads/2026/12/Revised-Regular-Agenda-1.5.27.pdf",
+   "town_path": "/tn/city-of-memphis",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "City of Memphis",
+     "board": "City Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "18b7ef040cd1",
+    "2119058b8808",
+    "27d14e21c733",
+    "3656d717f11c",
+    "422c7113474e",
+    "658d78de9727",
+    "6b8c799b0611",
+    "7a1bfabd6caf",
+    "7e1c1587b611",
+    "80b7e62ec74a",
+    "9cf1a446b776",
+    "a0107f2c834c",
+    "af5c402259c2",
+    "c0297e30320c",
+    "c4632529af71",
+    "c918fe98c9ba",
+    "e0a7049ca811",
+    "e6f5e8ec68dd",
+    "f6e290ab8a30"
+   ]
+  },
+  {
+   "id": "a285c705cf21",
+   "score": 22.95,
+   "headline": "Faribault County weighs a data-center moratorium",
+   "dek": "The Board of Commissioners meets Tuesday, Jan 5. The agenda lists a moratorium on data centers.",
+   "quote": "Consider a Resolution Enacting an Interim Ordinance Establishing a Moratorium to Prohibit the Permitting and Establishment of Data Centers Within Unincorporated Faribault County.",
+   "reasons": [
+    "Proposed moratorium",
+    "Also on the Dec 15 agenda",
+    "Meeting Jan 5"
+   ],
+   "why": [],
+   "stakes": 16.0,
+   "buzz": 1.0,
+   "topics": [
+    "data_center",
+    "moratorium"
+   ],
+   "state": "MN",
+   "town": "Faribault County",
+   "county": "Faribault",
+   "towns": [
+    "MN:Faribault County"
+   ],
+   "board": "Board of Commissioners",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-12-12T13:48:03+00:00",
+   "is_new": false,
+   "source_url": "https://www.faribaultcountymn.gov/AgendaCenter/ViewFile/Agenda/_01052027-183",
+   "town_path": "/mn/faribault-county",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "Faribault County",
+     "board": "Board of Commissioners",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "0314f3131c2d",
+    "657d35483896"
    ]
   },
   {
@@ -576,7 +791,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-20T12:11:29+00:00",
    "is_new": false,
    "source_url": "https://www.southwickma.gov/AgendaCenter/ViewFile/Agenda/_01052027-702",
@@ -626,7 +841,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-31T12:28:14+00:00",
    "is_new": true,
    "source_url": "https://scottcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=674,plainText=false)",
@@ -642,6 +857,51 @@
    ],
    "hit_ids": [
     "9e97846caad3"
+   ]
+  },
+  {
+   "id": "51bceccb00b7",
+   "score": 22.95,
+   "headline": "North Branford weighs a data-center moratorium",
+   "dek": "The Planning & Zoning Commission meets Thursday, Jan 7. The agenda lists a moratorium on data centers.",
+   "quote": "OTHER BUSINESS A. Discussion regarding potential text amendment for moratorium of data centers.",
+   "reasons": [
+    "Proposed moratorium",
+    "Meeting Jan 7"
+   ],
+   "why": [],
+   "stakes": 17.0,
+   "buzz": 0.0,
+   "topics": [
+    "data_center",
+    "moratorium"
+   ],
+   "state": "CT",
+   "town": "North Branford",
+   "county": "New Haven",
+   "towns": [
+    "CT:North Branford"
+   ],
+   "board": "Planning & Zoning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-07",
+   "meeting_date_source": "agenda",
+   "days_until": 6,
+   "first_seen": "2027-01-01T12:00:55+00:00",
+   "is_new": true,
+   "source_url": "https://northbranfordct.gov/AgendaCenter/ViewFile/Agenda/_01072027-1164",
+   "town_path": "/ct/north-branford",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "North Branford",
+     "board": "Planning & Zoning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-07"
+    }
+   ],
+   "hit_ids": [
+    "f0dba6f88bf4"
    ]
   },
   {
@@ -678,7 +938,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-10-16T11:02:23+00:00",
    "is_new": false,
    "source_url": "https://www.town.plympton.ma.us/AgendaCenter/ViewFile/Agenda/_01052027-681",
@@ -756,7 +1016,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-25T12:29:58+00:00",
    "is_new": false,
    "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4120%5C2026%5C575051.pdf",
@@ -775,6 +1035,62 @@
     "7784cd943b23",
     "a060347b161b",
     "cc05e49ef889"
+   ]
+  },
+  {
+   "id": "2b231202b8ca",
+   "score": 21.74,
+   "headline": "Fitchburg City Council holds hearing on a battery storage moratorium",
+   "dek": "The City Council meets Tuesday, Jan 5. The agenda lists a public hearing on a temporary moratorium on battery storage.",
+   "quote": "Temporary Moratorium on Battery Energy Storage Systems §181-XX-A-1 And §181-XX-B-2 Temporary Moratorium on Battery Energy Storage Systems Reference petition 159-26 213-26.",
+   "reasons": [
+    "Moratorium hearing",
+    "2 city boards",
+    "Hearing Jan 5"
+   ],
+   "why": [],
+   "stakes": 13.6,
+   "buzz": 2.5,
+   "topics": [
+    "battery_storage",
+    "moratorium",
+    "zoning_amendment"
+   ],
+   "state": "MA",
+   "town": "Fitchburg",
+   "county": "Worcester",
+   "towns": [
+    "MA:Fitchburg"
+   ],
+   "board": "City Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-11-21T12:01:23+00:00",
+   "is_new": false,
+   "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_01052027-5552",
+   "town_path": "/ma/fitchburg",
+   "action": "moratorium",
+   "boards": [
+    {
+     "town": "Fitchburg",
+     "board": "City Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    },
+    {
+     "town": "Fitchburg",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-11-24"
+    }
+   ],
+   "hit_ids": [
+    "29dda97f935c",
+    "5f5234bfcc8a",
+    "764b4a1490c0",
+    "8dda4b28110a"
    ]
   },
   {
@@ -806,7 +1122,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-12",
    "meeting_date_source": "agenda",
-   "days_until": 12,
+   "days_until": 11,
    "first_seen": "2026-11-06T12:12:03+00:00",
    "is_new": false,
    "source_url": "https://www.pittsfieldma.gov/AgendaCenter/ViewFile/Agenda/_01122027-1169",
@@ -828,6 +1144,80 @@
     "c4eac9751c5b",
     "c8a44aa198e8",
     "e58cee7721b1"
+   ]
+  },
+  {
+   "id": "8323b4905f2b",
+   "score": 19.58,
+   "headline": "City of Petersburg City Council reviews permit request for a data center",
+   "dek": "The City Council meets Tuesday, Jan 5. The agenda lists an application for a data center at 2557 North Stedman Drive.",
+   "quote": "First Read and Schedule a Public Hearing for Consideration of an Ordinance Approving a Request by Jared Anderson, on Behalf of PB Petersburg Owner LLC, to Rezone Property at 2557 North Stedman Drive…",
+   "reasons": [
+    "Permit application",
+    "2 city boards",
+    "Meeting Jan 5",
+    "Also next door in Chesterfield County and City of Colonial Heights"
+   ],
+   "why": [
+    "Also next door in Chesterfield County and City of Colonial Heights"
+   ],
+   "stakes": 10.0,
+   "buzz": 4.5,
+   "topics": [
+    "battery_storage",
+    "clean_energy_siting",
+    "data_center",
+    "zoning_amendment"
+   ],
+   "state": "VA",
+   "town": "City of Petersburg",
+   "county": null,
+   "towns": [
+    "VA:City of Petersburg"
+   ],
+   "board": "City Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-11-02T19:35:25+00:00",
+   "is_new": false,
+   "source_url": "https://petersburgva.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2147,plainText=false)",
+   "town_path": "/va/city-of-petersburg",
+   "action": "project",
+   "boards": [
+    {
+     "town": "City of Petersburg",
+     "board": "City Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    },
+    {
+     "town": "City of Petersburg",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-03"
+    }
+   ],
+   "hit_ids": [
+    "2f8f2971ec18",
+    "4333f458bbc0",
+    "600cd9fc962f",
+    "65bc8a10f4b0",
+    "6d48f910119d",
+    "6d907c1a3583",
+    "7e2073c25af6",
+    "864234607cfb",
+    "88c721b07707",
+    "a458bec4d156",
+    "b5288214008c",
+    "c37182cf11b2",
+    "ca289e6f0305",
+    "ca8224798e72",
+    "d4dcdf4e430d",
+    "d7aa657aa912",
+    "e726f75e9bdf",
+    "ea12d93a6ffa"
    ]
   },
   {
@@ -858,7 +1248,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-18T12:21:51+00:00",
    "is_new": false,
    "source_url": "https://toddcountymn.gov/Documents/Government/Departments/Planning and Zoning/Planning Commission/2027/20270107PCP.pdf",
@@ -927,7 +1317,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-12",
    "meeting_date_source": "agenda",
-   "days_until": 12,
+   "days_until": 11,
    "first_seen": "2026-11-20T12:06:14+00:00",
    "is_new": false,
    "source_url": "https://www.spencerma.gov/AgendaCenter/ViewFile/Agenda/_01122027-503",
@@ -994,7 +1384,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-11-13T12:06:11+00:00",
    "is_new": false,
    "source_url": "https://www.cityofattleboro.us/AgendaCenter/ViewFile/Agenda/_01042027-3400",
@@ -1012,6 +1402,56 @@
     "9a32012ee61f",
     "bfcb25635abc",
     "e4e464983247"
+   ]
+  },
+  {
+   "id": "da2241837223",
+   "score": 18.9,
+   "headline": "Canton Select Board discusses solar and battery storage rules",
+   "dek": "The Select Board meets Tuesday, Jan 5. The agenda lists an item on solar and battery storage rules.",
+   "quote": "…Energy Storage Systems Amend Section 11 for their respective definitions Amend Section 5.6 to legislative changes as it relates to Non-Conforming Uses Amend Section 10.5 for the correct reference",
+   "reasons": [
+    "Draft rules",
+    "First time this has come up in Canton",
+    "Meeting Jan 5",
+    "Also next door in Milton, Norwood and Sharon"
+   ],
+   "why": [
+    "Also next door in Milton, Norwood and Sharon",
+    "First time this has come up in Canton"
+   ],
+   "stakes": 11.0,
+   "buzz": 3.0,
+   "topics": [
+    "battery_storage",
+    "solar"
+   ],
+   "state": "MA",
+   "town": "Canton",
+   "county": "Norfolk",
+   "towns": [
+    "MA:Canton"
+   ],
+   "board": "Select Board",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:02:22+00:00",
+   "is_new": true,
+   "source_url": "https://www.town.canton.ma.us/AgendaCenter/ViewFile/Agenda/_01052027-6009",
+   "town_path": "/ma/canton",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Canton",
+     "board": "Select Board",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "26e5b9e70e92"
    ]
   },
   {
@@ -1042,7 +1482,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-30T12:29:05+00:00",
    "is_new": true,
    "source_url": "https://kitsap.gov/dcd/PCDocs/2027.01.05%20-%20PC%20Mtg%20-%20Battery%20Energy%20Storage%20System%20and%20Zoning%20Considerations_Executive%20Summary.pdf",
@@ -1114,7 +1554,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-03T15:50:29+00:00",
    "is_new": false,
    "source_url": "https://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_01052027-790",
@@ -1155,6 +1595,246 @@
    ]
   },
   {
+   "id": "6f13df5fd9b6",
+   "score": 17.96,
+   "headline": "Solar and battery storage item on Rochester Conservation Commission agenda",
+   "dek": "The Conservation Commission meets Tuesday, Jan 5. The agenda lists an application for a solar and battery project.",
+   "quote": "The proposed development includes a ground mounted solar array system with associated battery energy storage system.",
+   "reasons": [
+    "Permit application",
+    "2 town boards",
+    "Meeting Jan 5",
+    "Put off from an earlier meeting",
+    "Also next door in Acushnet, Lakeville and Mattapoisett"
+   ],
+   "why": [
+    "Put off from an earlier meeting",
+    "Also next door in Acushnet, Lakeville and Mattapoisett"
+   ],
+   "stakes": 6.8,
+   "buzz": 6.5,
+   "topics": [
+    "40b_comprehensive_permit",
+    "battery_storage",
+    "solar"
+   ],
+   "state": "MA",
+   "town": "Rochester",
+   "county": "Plymouth",
+   "towns": [
+    "MA:Rochester"
+   ],
+   "board": "Conservation Commission",
+   "board_key": "conservation_commission",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-10-30T11:12:18+00:00",
+   "is_new": false,
+   "source_url": "https://www.townofrochestermass.com/AgendaCenter/ViewFile/Agenda/_01052027-654",
+   "town_path": "/ma/rochester",
+   "action": "project",
+   "boards": [
+    {
+     "town": "Rochester",
+     "board": "Conservation Commission",
+     "board_key": "conservation_commission",
+     "meeting_date": "2027-01-05"
+    },
+    {
+     "town": "Rochester",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-08"
+    }
+   ],
+   "hit_ids": [
+    "0b94cae0e448",
+    "142b4914b37a",
+    "2ab78a817137",
+    "386422b87e2b",
+    "431ad11c6fc3",
+    "4f9d616b30ff",
+    "67799163f567",
+    "979c048193a1",
+    "9a20409c9dcd",
+    "b9764a8d87c2",
+    "d6968db005f6",
+    "da4e18eaac87",
+    "e88496ca5d16"
+   ]
+  },
+  {
+   "id": "f5128c254d1a",
+   "score": 16.88,
+   "headline": "Bedford Select Board discusses data-center rules",
+   "dek": "The Select Board meets Monday, Jan 4. The agenda lists an item on data-center rules. It was on the Planning Board agenda Dec 8.",
+   "quote": "Article 23 Zoning Bylaw Amendment- Data Center ...21",
+   "reasons": [
+    "Draft rules",
+    "2 town boards",
+    "Meeting Jan 4"
+   ],
+   "why": [],
+   "stakes": 10.0,
+   "buzz": 2.5,
+   "topics": [
+    "data_center",
+    "zoning_amendment"
+   ],
+   "state": "MA",
+   "town": "Bedford",
+   "county": "Middlesex",
+   "towns": [
+    "MA:Bedford"
+   ],
+   "board": "Select Board",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2026-12-08T12:01:06+00:00",
+   "is_new": false,
+   "source_url": "https://www.bedfordma.gov/AgendaCenter/ViewFile/Agenda/_01042027-2864",
+   "town_path": "/ma/bedford",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Bedford",
+     "board": "Select Board",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-04"
+    },
+    {
+     "town": "Bedford",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-08"
+    }
+   ],
+   "hit_ids": [
+    "100dfeb2ea77",
+    "54499da5cf98"
+   ]
+  },
+  {
+   "id": "a2afb668b11a",
+   "score": 16.88,
+   "headline": "Winona County Winona County Board discusses data-center rules",
+   "dek": "The Winona County Board meets Tuesday, Jan 5. The agenda lists an item on data-center rules. It was on the Planning Commission agenda Nov 19.",
+   "quote": "(e) The Winona County Zoning Ordinance does not define Data Centers and contains no siting, performance, water-use, noise, decommissioning or other standards specific to them.",
+   "reasons": [
+    "Draft rules",
+    "2 town boards",
+    "Meeting Jan 5"
+   ],
+   "why": [],
+   "stakes": 10.0,
+   "buzz": 2.5,
+   "topics": [
+    "data_center",
+    "moratorium",
+    "wireless_telecom"
+   ],
+   "state": "MN",
+   "town": "Winona County",
+   "county": "Winona",
+   "towns": [
+    "MN:Winona County"
+   ],
+   "board": "Winona County Board",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2026-12-18T12:22:33+00:00",
+   "is_new": false,
+   "source_url": "https://www.winonacounty.gov/AgendaCenter/ViewFile/Agenda/_01052027-1498",
+   "town_path": "/mn/winona-county",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Winona County",
+     "board": "Winona County Board",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    },
+    {
+     "town": "Winona County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2026-11-19"
+    }
+   ],
+   "hit_ids": [
+    "3a3cf2670674",
+    "591989e1fd79",
+    "628f47a449e6",
+    "778b819b53ff",
+    "84f0d584d131",
+    "850207dd351b",
+    "875ca58d8c6c",
+    "8c9a18a1e37b",
+    "b735842ac910",
+    "bc60f07a095f",
+    "be38cf8438ad",
+    "c680e326f11d",
+    "c6fe0baf5241",
+    "c9bca373f07b",
+    "ccd0c7884ce8",
+    "f5fe9088f503",
+    "fb67bce8307e"
+   ]
+  },
+  {
+   "id": "754df59bc9f8",
+   "score": 16.47,
+   "headline": "Bucks County planners consider prohibiting solar",
+   "dek": "The Planning Commission meets Wednesday, Jan 6. The agenda lists a proposal to prohibit solar.",
+   "quote": "…from requiring 90 percent of the lots be designed to meet solar orientation requirements Sections 9.7 and 9.7.A.6. from prohibiting cul-de-sac streets and to permit a single point of access to the…",
+   "reasons": [
+    "Proposed ban",
+    "Meeting Jan 6"
+   ],
+   "why": [],
+   "stakes": 12.2,
+   "buzz": 0.0,
+   "topics": [
+    "battery_storage",
+    "solar"
+   ],
+   "state": "PA",
+   "town": "Bucks County",
+   "county": "Bucks",
+   "towns": [
+    "PA:Bucks County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:09:52+00:00",
+   "is_new": true,
+   "source_url": "https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2207,plainText=false)",
+   "town_path": "/pa/bucks-county",
+   "action": "ban",
+   "boards": [
+    {
+     "town": "Bucks County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "839a2e7b716b",
+    "c1d6a78b8b6f",
+    "ca76a4f639c0",
+    "d4d1ac687b61"
+   ]
+  },
+  {
    "id": "ce5c707e01e4",
    "score": 16.2,
    "headline": "Augusta Charter Township planners hold hearing on a data-center ordinance",
@@ -1186,7 +1866,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-20",
    "meeting_date_source": "agenda",
-   "days_until": 20,
+   "days_until": 19,
    "first_seen": "2026-11-02T19:37:30+00:00",
    "is_new": false,
    "source_url": "https://augustatownship.org/wp-content/uploads/2026/12/January-PC-Meeting-HRDF-DC-Ordinance-PHN.pdf",
@@ -1222,6 +1902,61 @@
    ]
   },
   {
+   "id": "fe5a922fe871",
+   "score": 15.93,
+   "headline": "Orange County planners hear Grassland Solar permit request",
+   "dek": "The Planning Commission meets Thursday, Jan 7. The agenda lists a public hearing on an application for Grassland Solar.",
+   "quote": "Joe Ryan, Planner The Planning Commission will consider an application from Grassland Solar LLC, on behalf of Jamie's Farm LLC, for a Special Use Permit to construct and operate a utility-scale solar…",
+   "reasons": [
+    "Public hearing",
+    "6 MW",
+    "Also on the Dec 3 agenda",
+    "Hearing Jan 7"
+   ],
+   "why": [
+    "6 MW"
+   ],
+   "stakes": 9.8,
+   "buzz": 2.0,
+   "topics": [
+    "clean_energy_siting",
+    "solar",
+    "zoning_amendment"
+   ],
+   "state": "VA",
+   "town": "Orange County",
+   "county": "Orange",
+   "towns": [
+    "VA:Orange County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-07",
+   "meeting_date_source": "agenda",
+   "days_until": 6,
+   "first_seen": "2026-11-02T19:33:07+00:00",
+   "is_new": false,
+   "source_url": "https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1215,plainText=false)",
+   "town_path": "/va/orange-county",
+   "action": "project_hearing",
+   "boards": [
+    {
+     "town": "Orange County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-07"
+    }
+   ],
+   "hit_ids": [
+    "38ccc96dd976",
+    "3d24f784149e",
+    "40fe116d1c17",
+    "5358e9a54a4c",
+    "afd725c0e239",
+    "f2b9244291d5"
+   ]
+  },
+  {
    "id": "16d1dd28fa78",
    "score": 15.84,
    "headline": "Salem City Council holds hearing on a solar and battery storage ordinance",
@@ -1251,7 +1986,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-13",
    "meeting_date_source": "agenda",
-   "days_until": 13,
+   "days_until": 12,
    "first_seen": "2026-11-13T12:11:54+00:00",
    "is_new": false,
    "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_01132027-8586",
@@ -1317,7 +2052,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-31T12:08:49+00:00",
    "is_new": true,
    "source_url": "https://www.pgplanningboard.org/wp-content/uploads/2026/12/01072027.pdf",
@@ -1335,6 +2070,159 @@
     "0316eb957a2a",
     "3805dc9b1fe4",
     "a1798092c9d0"
+   ]
+  },
+  {
+   "id": "990a206c164f",
+   "score": 14.85,
+   "headline": "City of St. Joseph City Council discusses data-center rules",
+   "dek": "The City Council meets Monday, Jan 4. The agenda lists an item on data-center rules. It was on the Planning Commission agenda Dec 17.",
+   "quote": "BILL # 367-26 A RESOLUTION ACCEPTING THE DEFINITION OF \"DATA CENTER\" AS FORMULATED AND APPROVED BY THE PLANNING COMMISSION. * * * * * * * * * * * * End of Consent Agenda * * * * * * * * * * * * *…",
+   "reasons": [
+    "Draft rules",
+    "2 city boards",
+    "Meeting Jan 4"
+   ],
+   "why": [],
+   "stakes": 10.0,
+   "buzz": 2.5,
+   "topics": [
+    "data_center"
+   ],
+   "state": "MO",
+   "town": "City of St. Joseph",
+   "county": null,
+   "towns": [
+    "MO:City of St. Joseph"
+   ],
+   "board": "City Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2026-12-18T12:24:06+00:00",
+   "is_new": false,
+   "source_url": "https://stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_01042027-3448",
+   "town_path": "/mo/city-of-st.-joseph",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "City of St. Joseph",
+     "board": "City Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-04"
+    },
+    {
+     "town": "City of St. Joseph",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2026-12-17"
+    }
+   ],
+   "hit_ids": [
+    "401547717216",
+    "614106df21d9",
+    "633547a43e9c",
+    "6e74b39fb6da",
+    "dacc6bc94ec1"
+   ]
+  },
+  {
+   "id": "590899414d5c",
+   "score": 14.85,
+   "headline": "Fayette County planners discuss data-center rules",
+   "dek": "The Planning Commission meets Monday, Jan 4. The agenda lists an item on data-center rules.",
+   "quote": "Response to Regional Planning Commission Comments Following the December 7, 2026, Regional Planning Commission meeting, the proposed data center regulations were revised to address citizen comments…",
+   "reasons": [
+    "Draft rules",
+    "Also on the Dec 7 agenda",
+    "Meeting Jan 4"
+   ],
+   "why": [],
+   "stakes": 10.0,
+   "buzz": 1.0,
+   "topics": [
+    "data_center",
+    "solar"
+   ],
+   "state": "TN",
+   "town": "Fayette County",
+   "county": "Fayette",
+   "towns": [
+    "TN:Fayette County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2026-12-18T12:44:21+00:00",
+   "is_new": false,
+   "source_url": "https://fayettecotn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11304,plainText=false)",
+   "town_path": "/tn/fayette-county",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Fayette County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-04"
+    }
+   ],
+   "hit_ids": [
+    "01ecf22cf2ac",
+    "1c4102013f0e",
+    "1dc998951e14",
+    "1f8011ea9150",
+    "57e754858f4e",
+    "68189859e600",
+    "cb5cc28666b8",
+    "d6dd25a73b1f"
+   ]
+  },
+  {
+   "id": "95f305b6560e",
+   "score": 14.85,
+   "headline": "Aitkin County County Board of Commissioners discusses data-center rules",
+   "dek": "The County Board of Commissioners meets Tuesday, Jan 5. The agenda lists an item on data-center rules.",
+   "quote": "Rather than jumping to the ordinance committee to consider ordinance provisions, I have asked Andrew ifhe could review the current ordinances and prepare a report that would address l) Key background…",
+   "reasons": [
+    "Draft rules",
+    "Meeting Jan 5"
+   ],
+   "why": [],
+   "stakes": 11.0,
+   "buzz": 0.0,
+   "topics": [
+    "data_center"
+   ],
+   "state": "MN",
+   "town": "Aitkin County",
+   "county": "Aitkin",
+   "towns": [
+    "MN:Aitkin County"
+   ],
+   "board": "County Board of Commissioners",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:06:11+00:00",
+   "is_new": true,
+   "source_url": "https://www.aitkincountymn.gov/board/2027/01-05-2027/pdf/7E - Adopt Resolution - 2027 Committee Appointments.pdf",
+   "town_path": "/mn/aitkin-county",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Aitkin County",
+     "board": "County Board of Commissioners",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "3577a070cbe3",
+    "d393be49f625"
    ]
   },
   {
@@ -1364,7 +2252,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-12T13:42:28+00:00",
    "is_new": false,
    "source_url": "https://www.falmouthma.gov/AgendaCenter/ViewFile/Agenda/_01052027-17208",
@@ -1410,7 +2298,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-30T12:18:44+00:00",
    "is_new": true,
    "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4787%5C2026%5C575026.pdf",
@@ -1454,7 +2342,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-30T12:12:31+00:00",
    "is_new": true,
    "source_url": "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01052027-1425",
@@ -1474,6 +2362,55 @@
     "4fe2fcfad53c",
     "b6cf02a13670",
     "d676e7347bbb"
+   ]
+  },
+  {
+   "id": "c0aa2dca7c0b",
+   "score": 14.85,
+   "headline": "Bucks County planners discuss data-center rules",
+   "dek": "The Planning Commission meets Wednesday, Jan 6. The agenda lists an item on data-center rules.",
+   "quote": "Amend the zoning ordinance to incorporate Article XI, titled Data Centers, to provide the Legislative Intent (Section 209-92), Definitions (Section 209-93), and Performance and Development Standards…",
+   "reasons": [
+    "Draft rules",
+    "Meeting Jan 6"
+   ],
+   "why": [],
+   "stakes": 11.0,
+   "buzz": 0.0,
+   "topics": [
+    "data_center",
+    "zoning_amendment"
+   ],
+   "state": "PA",
+   "town": "Bucks County",
+   "county": "Bucks",
+   "towns": [
+    "PA:Bucks County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:09:52+00:00",
+   "is_new": true,
+   "source_url": "https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2207,plainText=false)",
+   "town_path": "/pa/bucks-county",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Bucks County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "00d620f0b26e",
+    "0b505ccc0486",
+    "1df509b98844",
+    "28d3cfec4af7",
+    "b6a897f436cd"
    ]
   },
   {
@@ -1503,7 +2440,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-12T13:49:53+00:00",
    "is_new": false,
    "source_url": "https://mineralcountynv.us/MCRPC agenda 01.05.27.pdf",
@@ -1521,6 +2458,56 @@
     "09d04712fc2c",
     "80aee6ff1d0c",
     "9363e4812d25"
+   ]
+  },
+  {
+   "id": "8d5664bb07ea",
+   "score": 13.68,
+   "headline": "North Adams planners hear Power BESSCo permit request",
+   "dek": "The Planning Board meets Monday, Jan 11. The agenda lists a special permit and site plan review for Power BESSCo.",
+   "quote": "Special Permit is requested for the construction an Accessory Battery Energy Storage System (BESS) in an R5 Zone.",
+   "reasons": [
+    "Public hearing",
+    "Also on the Dec 14 agenda",
+    "Hearing Jan 11"
+   ],
+   "why": [],
+   "stakes": 10.4,
+   "buzz": 1.0,
+   "topics": [
+    "battery_storage"
+   ],
+   "state": "MA",
+   "town": "North Adams",
+   "county": "Berkshire",
+   "towns": [
+    "MA:North Adams"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-11",
+   "meeting_date_source": "agenda",
+   "days_until": 10,
+   "first_seen": "2026-11-20T12:09:47+00:00",
+   "is_new": false,
+   "source_url": "https://www.northadams-ma.gov/clerk/2027.01.11 Planning Board Meeting Notice & Agenda.pdf",
+   "town_path": "/ma/north-adams",
+   "action": "project_hearing",
+   "boards": [
+    {
+     "town": "North Adams",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-11"
+    }
+   ],
+   "hit_ids": [
+    "0ec9dcc35d52",
+    "14a9ad164310",
+    "402684317c91",
+    "c3166ab8d4a5",
+    "ca9120e6fa0e",
+    "d490e078de0f"
    ]
   },
   {
@@ -1552,7 +2539,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-11",
    "meeting_date_source": "agenda",
-   "days_until": 11,
+   "days_until": 10,
    "first_seen": "2026-12-04T12:30:47+00:00",
    "is_new": false,
    "source_url": "https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_01112027-793",
@@ -1570,6 +2557,57 @@
     "73432bd3c9a0",
     "93f013a48408",
     "9e0285c1adba"
+   ]
+  },
+  {
+   "id": "4ed1ea8ccbd0",
+   "score": 13.2,
+   "headline": "Franklin County planners review Edwards Solar Farm permit request",
+   "dek": "The Planning Commission meets Tuesday, Jan 12. The agenda lists an application for Edwards Solar Farm.",
+   "quote": "Application of Edwards Solar Farm, LLC., Applicant",
+   "reasons": [
+    "Permit application",
+    "108.87 acres",
+    "Meeting Jan 12",
+    "Also next door in Henry County and Pittsylvania County"
+   ],
+   "why": [
+    "Also next door in Henry County and Pittsylvania County",
+    "108.87 acres"
+   ],
+   "stakes": 9.0,
+   "buzz": 2.0,
+   "topics": [
+    "clean_energy_siting",
+    "solar"
+   ],
+   "state": "VA",
+   "town": "Franklin County",
+   "county": "Franklin",
+   "towns": [
+    "VA:Franklin County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-12",
+   "meeting_date_source": "agenda",
+   "days_until": 11,
+   "first_seen": "2027-01-01T12:23:56+00:00",
+   "is_new": true,
+   "source_url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_01122027-841",
+   "town_path": "/va/franklin-county",
+   "action": "project",
+   "boards": [
+    {
+     "town": "Franklin County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-12"
+    }
+   ],
+   "hit_ids": [
+    "2ad5c1c21225",
+    "55c1993cf4b2"
    ]
   },
   {
@@ -1602,7 +2640,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-11",
    "meeting_date_source": "agenda",
-   "days_until": 11,
+   "days_until": 10,
    "first_seen": "2026-11-06T12:29:58+00:00",
    "is_new": false,
    "source_url": "https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_01112027-793",
@@ -1664,6 +2702,148 @@
    ]
   },
   {
+   "id": "d017ed068398",
+   "score": 12.15,
+   "headline": "Fayette County planners discuss battery storage rules",
+   "dek": "The Planning Commission meets Monday, Jan 4. The agenda lists an item on battery storage rules.",
+   "quote": "…SA-DC District was established; any such addition requires an amendment of the zoning map under Article IV and Tennessee Code Annotated Section 13-7-105, and new location approval.",
+   "reasons": [
+    "Draft rules",
+    "Meeting Jan 4"
+   ],
+   "why": [],
+   "stakes": 9.0,
+   "buzz": 0.0,
+   "topics": [
+    "battery_storage",
+    "solar"
+   ],
+   "state": "TN",
+   "town": "Fayette County",
+   "county": "Fayette",
+   "towns": [
+    "TN:Fayette County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2027-01-01T12:22:41+00:00",
+   "is_new": true,
+   "source_url": "https://fayettecotn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11304,plainText=false)",
+   "town_path": "/tn/fayette-county",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Fayette County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-04"
+    }
+   ],
+   "hit_ids": [
+    "61ab88905f4d",
+    "6b790bf90526",
+    "a1045cf83b99",
+    "b2e68a3383d6"
+   ]
+  },
+  {
+   "id": "5355cbb6c247",
+   "score": 12.15,
+   "headline": "Wyoming County planners review Sawhall Energy Storage permit request",
+   "dek": "The Wyoming County Planning Board meets Monday, Jan 4. The agenda lists a site plan review and variance for Sawhall Energy Storage.",
+   "quote": "Sawhall Energy Storage LLC Project, to be located near 4500 Liberty St, Warsaw, NY, SBL # 84.-1-30.111 & 84.-1-29.111, Town of Orangeville Ongoing item tabled since 10/05/26 WCPB meeting due to the…",
+   "reasons": [
+    "Permit application",
+    "Also on the Dec 7 agenda",
+    "Meeting Jan 4"
+   ],
+   "why": [],
+   "stakes": 8.0,
+   "buzz": 1.0,
+   "topics": [
+    "battery_storage"
+   ],
+   "state": "NY",
+   "town": "Wyoming County",
+   "county": "Wyoming",
+   "towns": [
+    "NY:Wyoming County"
+   ],
+   "board": "Wyoming County Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2026-12-18T12:29:06+00:00",
+   "is_new": false,
+   "source_url": "https://wyomingcountyny.gov/AgendaCenter/ViewFile/Agenda/_01042027-1550",
+   "town_path": "/ny/wyoming-county",
+   "action": "project",
+   "boards": [
+    {
+     "town": "Wyoming County",
+     "board": "Wyoming County Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-04"
+    }
+   ],
+   "hit_ids": [
+    "0ca3eeddd60f",
+    "593c69c8d96b",
+    "694b358734d2",
+    "7da6c6def0f8",
+    "a09cb41d5aff"
+   ]
+  },
+  {
+   "id": "8da325203344",
+   "score": 12.15,
+   "headline": "Town of Stephens City Town Council discusses battery storage rules",
+   "dek": "The Town Council meets Tuesday, Jan 5. The agenda lists an item on battery storage rules.",
+   "quote": "…that they have or will have the required apparatus for fire suppression for the type of battery storage that is proposed.",
+   "reasons": [
+    "Draft rules",
+    "Meeting Jan 5"
+   ],
+   "why": [],
+   "stakes": 9.0,
+   "buzz": 0.0,
+   "topics": [
+    "battery_storage"
+   ],
+   "state": "VA",
+   "town": "Town of Stephens City",
+   "county": "Frederick",
+   "towns": [
+    "VA:Town of Stephens City"
+   ],
+   "board": "Town Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:24:15+00:00",
+   "is_new": true,
+   "source_url": "https://www.stephenscity.org/s/20270105-AGENDA-PACKET.pdf",
+   "town_path": "/va/town-of-stephens-city",
+   "action": "bylaw_draft",
+   "boards": [
+    {
+     "town": "Town of Stephens City",
+     "board": "Town Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "bce4b81c5ea1",
+    "ecfeaf0f302d"
+   ]
+  },
+  {
    "id": "901d23ceff32",
    "score": 12.15,
    "headline": "Topsfield planners discuss battery storage rules",
@@ -1690,7 +2870,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-10-30T11:13:36+00:00",
    "is_new": false,
    "source_url": "https://www.topsfield-ma.gov/AgendaCenter/ViewFile/Agenda/_01062027-725",
@@ -1741,7 +2921,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-11-02T13:38:38+00:00",
    "is_new": false,
    "source_url": "https://www.chelmsfordma.gov/AgendaCenter/ViewFile/Agenda/_01072027-8280",
@@ -1805,7 +2985,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-24T12:19:56+00:00",
    "is_new": false,
    "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4233%5C2026%5C574822.pdf",
@@ -1853,7 +3033,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-14",
    "meeting_date_source": "agenda",
-   "days_until": 14,
+   "days_until": 13,
    "first_seen": "2026-12-23T12:07:00+00:00",
    "is_new": false,
    "source_url": "https://www.conwayma.gov/files/Planning_Board_01-14-2027_Agenda.pdf",
@@ -1898,7 +3078,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-20",
    "meeting_date_source": "agenda",
-   "days_until": 20,
+   "days_until": 19,
    "first_seen": "2026-12-18T12:13:41+00:00",
    "is_new": false,
    "source_url": "http://www.hendersoncountyky.gov/AgendaCenter/ViewFile/Agenda/_01202027-527",
@@ -1948,7 +3128,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-11-20T12:27:42+00:00",
    "is_new": false,
    "source_url": "https://augustacova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4176,plainText=false)",
@@ -2002,7 +3182,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-11-02T19:32:05+00:00",
    "is_new": false,
    "source_url": "https://pub-gloucesterva.escribemeetings.com/Meeting.aspx?Id=da335f6c-6229-4dc3-8147-f4f86e136954&Agenda=Agenda&lang=English",
@@ -2055,7 +3235,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-12",
    "meeting_date_source": "agenda",
-   "days_until": 12,
+   "days_until": 11,
    "first_seen": "2026-12-18T12:15:47+00:00",
    "is_new": false,
    "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_01122027-5537",
@@ -2103,7 +3283,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-11",
    "meeting_date_source": "agenda",
-   "days_until": 11,
+   "days_until": 10,
    "first_seen": "2026-11-06T12:10:22+00:00",
    "is_new": false,
    "source_url": "https://www.leominster-ma.gov/AgendaCenter/ViewFile/Agenda/_01112027-2194",
@@ -2166,7 +3346,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-11-03T12:10:18+00:00",
    "is_new": false,
    "source_url": "https://www.shirley-ma.gov/AgendaCenter/ViewFile/Agenda/_01042027-1335",
@@ -2228,7 +3408,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-10-23T11:15:24+00:00",
    "is_new": false,
    "source_url": "https://www.claverackny.gov/AgendaCenter/ViewFile/Agenda/_01042027-144",
@@ -2274,7 +3454,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-23T12:12:40+00:00",
    "is_new": false,
    "source_url": "https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-d3a2abb92a2f4e7d980dc8d113c9c097.pdf",
@@ -2327,7 +3507,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-19",
    "meeting_date_source": "agenda",
-   "days_until": 19,
+   "days_until": 18,
    "first_seen": "2026-11-06T12:12:47+00:00",
    "is_new": false,
    "source_url": "https://www.sherbornma.org/AgendaCenter/ViewFile/Agenda/_01192027-2154",
@@ -2350,6 +3530,55 @@
     "b7f399aca71b",
     "c2c5ea8ac657",
     "ec0a53ad2fc8"
+   ]
+  },
+  {
+   "id": "4a3b941106a1",
+   "score": 10.53,
+   "headline": "Bucks County planners take up rezoning request for 2023 Easton Rd",
+   "dek": "The Planning Commission meets Wednesday, Jan 6. The agenda lists a rezoning request for 2023 Easton Rd.",
+   "quote": "WGNAS Focus Area - 2025 Zoning map amendment, Official Map - 2025 August 119 acres agreement of sale from US Navy to HLRA - 2027 January 107 to be transferred acres to HLRA",
+   "reasons": [
+    "Rezoning request",
+    "119 acres",
+    "Meeting Jan 6"
+   ],
+   "why": [
+    "119 acres"
+   ],
+   "stakes": 7.8,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "PA",
+   "town": "Bucks County",
+   "county": "Bucks",
+   "towns": [
+    "PA:Bucks County"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:09:52+00:00",
+   "is_new": true,
+   "source_url": "https://buckscopa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2207,plainText=false)",
+   "town_path": "/pa/bucks-county",
+   "action": "rezoning",
+   "boards": [
+    {
+     "town": "Bucks County",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "4d39a1d51573",
+    "d13f3e0cc41a",
+    "fe893b8115c6"
    ]
   },
   {
@@ -2381,7 +3610,7 @@
    "board_key": "town_meeting",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-11T12:11:35+00:00",
    "is_new": false,
    "source_url": "https://www.suttonma.gov/DocumentCenter/View/7799/Special-Town-Warrant-2027_01_04",
@@ -2397,6 +3626,55 @@
    ],
    "hit_ids": [
     "5a5e1b742000"
+   ]
+  },
+  {
+   "id": "1b0114e5f824",
+   "score": 10.26,
+   "headline": "Yarmouth planners hold hearing on zoning changes",
+   "dek": "The Planning Board meets Wednesday, Jan 6. The agenda lists a public hearing on zoning changes.",
+   "quote": "Public Hearing on Zoning Amendments",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 6",
+    "Put off from an earlier meeting"
+   ],
+   "why": [
+    "Put off from an earlier meeting"
+   ],
+   "stakes": 6.6,
+   "buzz": 1.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "MA",
+   "town": "Yarmouth",
+   "county": "Barnstable",
+   "towns": [
+    "MA:Yarmouth"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:04:21+00:00",
+   "is_new": true,
+   "source_url": "https://www.yarmouth.ma.us/AgendaCenter/ViewFile/Agenda/_01062027-5170",
+   "town_path": "/ma/yarmouth",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Yarmouth",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "5a66e5894ee8",
+    "b403758bef00",
+    "f0663a5d5168"
    ]
   },
   {
@@ -2429,7 +3707,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-06T12:31:06+00:00",
    "is_new": false,
    "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4665%5C2026%5C575011.pdf",
@@ -2494,7 +3772,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-31T12:05:46+00:00",
    "is_new": true,
    "source_url": "https://www.hinsdalemass.com/AgendaCenter/ViewFile/Agenda/_01052027-469",
@@ -2541,7 +3819,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-20",
    "meeting_date_source": "agenda",
-   "days_until": 20,
+   "days_until": 19,
    "first_seen": "2026-12-31T12:12:12+00:00",
    "is_new": true,
    "source_url": "https://cityofschenectady.gov/AgendaCenter/ViewFile/Agenda/_01202027-1487",
@@ -2586,7 +3864,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-11-21T12:15:35+00:00",
    "is_new": false,
    "source_url": "https://www.co.campbell.va.us/AgendaCenter/ViewFile/Agenda/_01052027-741",
@@ -2640,7 +3918,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-04T12:12:54+00:00",
    "is_new": false,
    "source_url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Agenda/_01052027-8815",
@@ -2665,6 +3943,53 @@
     "8d3deea2bb80",
     "b0b04a1eaad9",
     "dca7f38617c7"
+   ]
+  },
+  {
+   "id": "9d1a8c0f6a1a",
+   "score": 9.86,
+   "headline": "Wood County planners take up a rezoning request",
+   "dek": "The Wood County Planning Commission meets Tuesday, Jan 5. The agenda lists a rezoning request.",
+   "quote": "The purpose of the request is to rezone the parcel to allow for a new residential subdivision to be built on the parcel.",
+   "reasons": [
+    "Rezoning request",
+    "43 acres",
+    "Meeting Jan 5"
+   ],
+   "why": [
+    "43 acres"
+   ],
+   "stakes": 7.3,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "OH",
+   "town": "Wood County",
+   "county": "Wood",
+   "towns": [
+    "OH:Wood County"
+   ],
+   "board": "Wood County Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:09:54+00:00",
+   "is_new": true,
+   "source_url": "https://woodcountyohio.gov/AgendaCenter/ViewFile/Agenda/_01052027-733",
+   "town_path": "/oh/wood-county",
+   "action": "rezoning",
+   "boards": [
+    {
+     "town": "Wood County",
+     "board": "Wood County Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "b5b81b64f750"
    ]
   },
   {
@@ -2696,7 +4021,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-13",
    "meeting_date_source": "agenda",
-   "days_until": 13,
+   "days_until": 12,
    "first_seen": "2026-12-31T12:28:07+00:00",
    "is_new": true,
    "source_url": "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=ce06c031-0d30-4902-8423-ce4bc89785be&Agenda=Agenda&lang=English",
@@ -2746,7 +4071,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-04T12:11:24+00:00",
    "is_new": false,
    "source_url": "https://www.seekonk-ma.gov/AgendaCenter/ViewFile/Agenda/_01042027-1101",
@@ -2794,7 +4119,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-31T12:09:23+00:00",
    "is_new": true,
    "source_url": "https://www.deltami.gov/Document_Center/Township Board Agendas and Minutes/2027/January 4, 2027 Agenda Packet.pdf",
@@ -2842,7 +4167,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-31T12:03:24+00:00",
    "is_new": true,
    "source_url": "https://waterlooia.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3889,plainText=false)",
@@ -2859,63 +4184,6 @@
    "hit_ids": [
     "44f7788defa5",
     "53461f0f084b"
-   ]
-  },
-  {
-   "id": "8dc29dafb997",
-   "score": 9.0,
-   "headline": "Winchester planners review request for wireless facility change at 10 Converse Place",
-   "dek": "The Planning Board meets Tuesday, Jan 12. The agenda lists a special permit and modification for a wireless facility.",
-   "quote": "4 Z-27-2, 10 Converse Place Special Permit modification for a temporary wireless monopole during construction, with the antennas moving back onto the new building.",
-   "reasons": [
-    "Permit application",
-    "First time this has come up in Winchester",
-    "2 town boards",
-    "Meeting Jan 12"
-   ],
-   "why": [
-    "First time this has come up in Winchester"
-   ],
-   "stakes": 5.0,
-   "buzz": 2.5,
-   "topics": [
-    "wireless_telecom"
-   ],
-   "state": "MA",
-   "town": "Winchester",
-   "county": "Middlesex",
-   "towns": [
-    "MA:Winchester"
-   ],
-   "board": "PLANNING BOARD - TOWN CLERK'S OFFICE",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-12",
-   "meeting_date_source": "agenda",
-   "days_until": 12,
-   "first_seen": "2026-12-29T12:04:44+00:00",
-   "is_new": true,
-   "source_url": "https://www.winchester.us/AgendaCenter/ViewFile/Agenda/_01122027-7578",
-   "town_path": "/ma/winchester",
-   "action": "project",
-   "boards": [
-    {
-     "town": "Winchester",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-12"
-    },
-    {
-     "town": "Winchester",
-     "board": "Board Of Appeals",
-     "board_key": "zoning_board_of_appeals",
-     "meeting_date": "2027-01-28"
-    }
-   ],
-   "hit_ids": [
-    "1af8c2a8aca0",
-    "6fa10c40052c",
-    "e2108f911481",
-    "e362b40e57ac"
    ]
   },
   {
@@ -2944,7 +4212,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-31T12:28:26+00:00",
    "is_new": true,
    "source_url": "https://charlottesvilleva.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6845,plainText=false)",
@@ -2960,6 +4228,142 @@
    ],
    "hit_ids": [
     "7d059e5d05e2"
+   ]
+  },
+  {
+   "id": "f8695eeca805",
+   "score": 8.91,
+   "headline": "Hampstead planners hold hearing on zoning changes",
+   "dek": "The Planning Board meets Monday, Jan 4. The agenda lists a public hearing on zoning changes.",
+   "quote": "2027 Zoning Amendment Article #1 Are you in favor of the adoption of Article #1, as proposed by the Planning Board, for the Town of Hampstead Zoning Ordinance as follows: delete the following section…",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 4"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "NH",
+   "town": "Hampstead",
+   "county": null,
+   "towns": [
+    "NH:Hampstead"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2027-01-01T12:07:34+00:00",
+   "is_new": true,
+   "source_url": "https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_01042027-556",
+   "town_path": "/nh/hampstead",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Hampstead",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-04"
+    }
+   ],
+   "hit_ids": [
+    "d0c106ebb7b2"
+   ]
+  },
+  {
+   "id": "9e690c2e46c6",
+   "score": 8.91,
+   "headline": "Westford planners hold hearing on zoning changes",
+   "dek": "The Planning Commission meets Monday, Jan 4. The agenda lists a public hearing on zoning changes.",
+   "quote": "Public Hearing notice on proposed zoning bylaw amendments Importance:",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 4"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "VT",
+   "town": "Westford",
+   "county": "Chittenden",
+   "towns": [
+    "VT:Westford"
+   ],
+   "board": "Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-04",
+   "meeting_date_source": "agenda",
+   "days_until": 3,
+   "first_seen": "2027-01-01T12:24:49+00:00",
+   "is_new": true,
+   "source_url": "https://westfordvt.us/wp-content/uploads/2026/12/1.4.27-public-packet.pdf",
+   "town_path": "/vt/westford",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Westford",
+     "board": "Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-04"
+    }
+   ],
+   "hit_ids": [
+    "8d863bb60e6f"
+   ]
+  },
+  {
+   "id": "cf40f2db9ee2",
+   "score": 8.91,
+   "headline": "Bar Harbor Town Council holds hearing on zoning changes",
+   "dek": "The Town Council meets Tuesday, Jan 5. The agenda lists a public hearing on zoning changes.",
+   "quote": "request to the Planning Board to consider at a public hearing this request for Land Use Ordinance Amendment Articles entitled Remove Housing Barriers and Childcare and Parking, as presented to the…",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 5"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "ME",
+   "town": "Bar Harbor",
+   "county": null,
+   "towns": [
+    "ME:Bar Harbor"
+   ],
+   "board": "Town Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:04:32+00:00",
+   "is_new": true,
+   "source_url": "https://barharbormaine.gov/AgendaCenter/ViewFile/Agenda/_01052027-3870",
+   "town_path": "/me/bar-harbor",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Bar Harbor",
+     "board": "Town Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "5d80eae5fc27",
+    "66f438fb9a07",
+    "68b65a5895f2",
+    "cb18d896d792",
+    "cb9ed88223e5"
    ]
   },
   {
@@ -2988,7 +4392,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-30T12:27:31+00:00",
    "is_new": true,
    "source_url": "https://pub-gloucesterva.escribemeetings.com/Meeting.aspx?Id=fd24bb13-024e-440b-8cc2-4d7fe22a3515&Agenda=Agenda&lang=English",
@@ -3004,6 +4408,50 @@
    ],
    "hit_ids": [
     "3489ba678174"
+   ]
+  },
+  {
+   "id": "9a17e41d2ec2",
+   "score": 8.91,
+   "headline": "Moore County Moore County Board of Commissioners holds hearing on zoning changes",
+   "dek": "The Moore County Board of Commissioners meets Tuesday, Jan 5. The agenda lists a public hearing on zoning changes.",
+   "quote": "Call to Public Hearing to consider Unified Development Ordinance Amendments to Chapter 4 (Zoning Permits, Site Plans, and Determinations), Chapter 6 (Table of Uses), Chapter 7 (General Development…",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 5"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "NC",
+   "town": "Moore County",
+   "county": "Moore",
+   "towns": [
+    "NC:Moore County"
+   ],
+   "board": "Moore County Board of Commissioners",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:06:47+00:00",
+   "is_new": true,
+   "source_url": "https://mooreconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3123,plainText=false)",
+   "town_path": "/nc/moore-county",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Moore County",
+     "board": "Moore County Board of Commissioners",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "641fb2393931"
    ]
   },
   {
@@ -3032,7 +4480,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-30T12:26:43+00:00",
    "is_new": true,
    "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C6007%5C2026%5C575030.pdf",
@@ -3076,7 +4524,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-30T12:27:59+00:00",
    "is_new": true,
    "source_url": "https://www.madisonco.virginia.gov/AgendaCenter/ViewFile/Agenda/_01062027-509",
@@ -3124,7 +4572,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-31T12:28:26+00:00",
    "is_new": true,
    "source_url": "https://www.madisonco.virginia.gov/AgendaCenter/ViewFile/Agenda/_01062027-511",
@@ -3144,6 +4592,50 @@
     "a7fb3a9c815b",
     "d0ab22e4bdaf",
     "f5aee979bfb1"
+   ]
+  },
+  {
+   "id": "3f1dbc3f0126",
+   "score": 8.91,
+   "headline": "Oneida County planners hold hearing on zoning changes",
+   "dek": "The Planning & Development Committee meets Wednesday, Jan 6. The agenda lists a public hearing on zoning changes.",
+   "quote": "Discussion/decision concerning Ordinance Amendment #07-2026 to amend Chapter 9, Appendix A of the Oneida County Zoning and Shoreland Protection Ordinance.",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 6"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "WI",
+   "town": "Oneida County",
+   "county": "Oneida",
+   "towns": [
+    "WI:Oneida County"
+   ],
+   "board": "Planning & Development Committee",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:25:14+00:00",
+   "is_new": true,
+   "source_url": "https://www.oneidacountywi.gov/wp-content/uploads/meetings/1.6.27.pdf",
+   "town_path": "/wi/oneida-county",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Oneida County",
+     "board": "Planning & Development Committee",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "782fcf974cc2"
    ]
   },
   {
@@ -3173,7 +4665,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-18T12:24:46+00:00",
    "is_new": false,
    "source_url": "https://www.strathamnh.gov/Documents/Boards and Committees/Planning Board/Public Hearing Notices/2027.01.06  Planning Board Zoning Amendments_PH_Packet.pdf",
@@ -3192,10 +4684,108 @@
     "1eb525d35ad8",
     "2a5c50391948",
     "40234f605bc0",
+    "417d69f11e16",
     "54e7881f9bdc",
     "928b5edeb04b",
     "bef26761a621",
+    "d1b42b604816",
     "e7efa0d714d1"
+   ]
+  },
+  {
+   "id": "3d570f573aff",
+   "score": 8.91,
+   "headline": "Town of Colonial Beach Town Council holds hearing on zoning changes",
+   "dek": "The Town Council meets Wednesday, Jan 6. The agenda lists a public hearing on zoning changes.",
+   "quote": "ZTA 26-08 Town of Colonial Beach Zoning Ordinance Section 18-7 Telecommunications Towers and Related Facilities Permitting and Regulations",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 6"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "wireless_telecom",
+    "zoning_amendment"
+   ],
+   "state": "VA",
+   "town": "Town of Colonial Beach",
+   "county": null,
+   "towns": [
+    "VA:Town of Colonial Beach"
+   ],
+   "board": "Town Council",
+   "board_key": "select_board",
+   "meeting_date": "2027-01-06",
+   "meeting_date_source": "agenda",
+   "days_until": 5,
+   "first_seen": "2027-01-01T12:24:33+00:00",
+   "is_new": true,
+   "source_url": "https://colonialbeachva.gov/AgendaCenter/ViewFile/Agenda/_01062027-267",
+   "town_path": "/va/town-of-colonial-beach",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Town of Colonial Beach",
+     "board": "Town Council",
+     "board_key": "select_board",
+     "meeting_date": "2027-01-06"
+    }
+   ],
+   "hit_ids": [
+    "25a29e81aa9d",
+    "336a03dcd432",
+    "593e1eb94be8",
+    "6a292093b02d",
+    "7a581e08bc07",
+    "8dbee12cadd4",
+    "dca9348e1c3d",
+    "e49023d718c3"
+   ]
+  },
+  {
+   "id": "01aedc918e2f",
+   "score": 8.91,
+   "headline": "Moore County planners hold hearing on zoning changes",
+   "dek": "The Moore County Planning Commission meets Thursday, Jan 7. The agenda lists a public hearing on zoning changes.",
+   "quote": "Unified Development Ordinance Amendments to Chapter 2 (Review Bodies and Administrator), Chapter 8 (Specific Use Standards), and Chapter 19 (Subdivisions), due to previously approved Text Amendments…",
+   "reasons": [
+    "Public hearing",
+    "Hearing Jan 7"
+   ],
+   "why": [],
+   "stakes": 6.6,
+   "buzz": 0.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "NC",
+   "town": "Moore County",
+   "county": "Moore",
+   "towns": [
+    "NC:Moore County"
+   ],
+   "board": "Moore County Planning Commission",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-07",
+   "meeting_date_source": "agenda",
+   "days_until": 6,
+   "first_seen": "2027-01-01T12:06:48+00:00",
+   "is_new": true,
+   "source_url": "https://mooreconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3119,plainText=false)",
+   "town_path": "/nc/moore-county",
+   "action": "bylaw_hearing",
+   "boards": [
+    {
+     "town": "Moore County",
+     "board": "Moore County Planning Commission",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-07"
+    }
+   ],
+   "hit_ids": [
+    "3eec03beaa06"
    ]
   },
   {
@@ -3224,7 +4814,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-31T12:29:00+00:00",
    "is_new": true,
    "source_url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_01072027-541",
@@ -3275,7 +4865,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-07",
    "meeting_date_source": "agenda",
-   "days_until": 7,
+   "days_until": 6,
    "first_seen": "2026-12-23T12:12:37+00:00",
    "is_new": false,
    "source_url": "https://mccmeetings.blob.core.usgovcloudapi.net/whitelakmi-pubu/MEET-Packet-d3a2abb92a2f4e7d980dc8d113c9c097.pdf",
@@ -3327,7 +4917,7 @@
    "board_key": "zoning_board_of_appeals",
    "meeting_date": "2027-01-13",
    "meeting_date_source": "agenda",
-   "days_until": 13,
+   "days_until": 12,
    "first_seen": "2026-11-25T12:08:02+00:00",
    "is_new": false,
    "source_url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Agenda/_01132027-8821",
@@ -3382,7 +4972,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-04",
    "meeting_date_source": "agenda",
-   "days_until": 4,
+   "days_until": 3,
    "first_seen": "2026-12-23T12:06:56+00:00",
    "is_new": false,
    "source_url": "https://www.deerfieldma.us/AgendaCenter/ViewFile/Agenda/_01042027-3024",
@@ -3426,7 +5016,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-05",
    "meeting_date_source": "agenda",
-   "days_until": 5,
+   "days_until": 4,
    "first_seen": "2026-12-31T12:28:13+00:00",
    "is_new": true,
    "source_url": "https://pittsylvaniacova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1774,plainText=false)",
@@ -3469,7 +5059,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-31T12:29:48+00:00",
    "is_new": true,
    "source_url": "https://islandcountywa.gov/AgendaCenter/ViewFile/Agenda/_01062027-1308",
@@ -3517,7 +5107,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-30T12:07:11+00:00",
    "is_new": true,
    "source_url": "https://www.shirley-ma.gov/AgendaCenter/ViewFile/Agenda/_01062027-1336",
@@ -3533,6 +5123,53 @@
    ],
    "hit_ids": [
     "d15e7758b6f3"
+   ]
+  },
+  {
+   "id": "892ec6abfca7",
+   "score": 8.1,
+   "headline": "Milford planners review a zoning request",
+   "dek": "The Planning Board meets Tuesday, Jan 5. The agenda lists a site plan review for a property.",
+   "quote": "…Updates Fence bylaw - discussion Member Updates CB District re-zone — discussion Site Plan Review bylaw amendments - discussion",
+   "reasons": [
+    "Permit application",
+    "Meeting Jan 5",
+    "Put off from an earlier meeting"
+   ],
+   "why": [
+    "Put off from an earlier meeting"
+   ],
+   "stakes": 5.0,
+   "buzz": 1.0,
+   "topics": [
+    "zoning_amendment"
+   ],
+   "state": "MA",
+   "town": "Milford",
+   "county": "Worcester",
+   "towns": [
+    "MA:Milford"
+   ],
+   "board": "Planning Board",
+   "board_key": "planning_board",
+   "meeting_date": "2027-01-05",
+   "meeting_date_source": "agenda",
+   "days_until": 4,
+   "first_seen": "2027-01-01T12:03:13+00:00",
+   "is_new": true,
+   "source_url": "https://www.milfordma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4040",
+   "town_path": "/ma/milford",
+   "action": "project",
+   "boards": [
+    {
+     "town": "Milford",
+     "board": "Planning Board",
+     "board_key": "planning_board",
+     "meeting_date": "2027-01-05"
+    }
+   ],
+   "hit_ids": [
+    "311521420e8f"
    ]
   },
   {
@@ -3561,7 +5198,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-06",
    "meeting_date_source": "agenda",
-   "days_until": 6,
+   "days_until": 5,
    "first_seen": "2026-12-31T12:29:54+00:00",
    "is_new": true,
    "source_url": "https://bothellwa.gov/AgendaCenter/ViewFile/Agenda/_01062027-1371",
@@ -3608,7 +5245,7 @@
    "board_key": "select_board",
    "meeting_date": "2027-01-19",
    "meeting_date_source": "agenda",
-   "days_until": 19,
+   "days_until": 18,
    "first_seen": "2026-12-30T12:11:01+00:00",
    "is_new": true,
    "source_url": "https://www.cherokeecounty-nc.gov/AgendaCenter/ViewFile/Agenda/_01192027-802",
@@ -3657,7 +5294,7 @@
    "board_key": "planning_board",
    "meeting_date": "2027-01-11",
    "meeting_date_source": "agenda",
-   "days_until": 11,
+   "days_until": 10,
    "first_seen": "2026-12-31T12:05:28+00:00",
    "is_new": true,
    "source_url": "https://www.franklinma.gov/AgendaCenter/ViewFile/Agenda/_01112027-2680",
@@ -3673,1441 +5310,6 @@
    ],
    "hit_ids": [
     "292711bc4256"
-   ]
-  },
-  {
-   "id": "6b4c8929f976",
-   "score": 7.92,
-   "headline": "Oceola Township planners hold hearing on zoning changes",
-   "dek": "The Planning Board meets Tuesday, Jan 12. The agenda lists a public hearing on zoning changes.",
-   "quote": "Proposed amendment to the Oceola Township Zoning Ordinance -Article 19 Definitions, \"Lot Area\"",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 12"
-   ],
-   "why": [],
-   "stakes": 6.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MI",
-   "town": "Oceola Township",
-   "county": "Livingston",
-   "towns": [
-    "MI:Oceola Township"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-12",
-   "meeting_date_source": "agenda",
-   "days_until": 12,
-   "first_seen": "2026-12-30T12:08:42+00:00",
-   "is_new": true,
-   "source_url": "https://www.oceolatwp.org/s/1-12-27-PC-agenda.pdf",
-   "town_path": "/mi/oceola-township",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Oceola Township",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-12"
-    }
-   ],
-   "hit_ids": [
-    "1a83520e4363",
-    "65de87136333"
-   ]
-  },
-  {
-   "id": "08a6bc55abab",
-   "score": 7.92,
-   "headline": "Salem City Council holds hearing on zoning changes",
-   "dek": "The City Council meets Wednesday, Jan 13. The agenda lists a public hearing on zoning changes.",
-   "quote": "The public hearing is to provide interested parties with an opportunity to comment on these Zoning Amendments.",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 13"
-   ],
-   "why": [],
-   "stakes": 6.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Salem",
-   "county": "Essex",
-   "towns": [
-    "MA:Salem"
-   ],
-   "board": "City Council",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-13",
-   "meeting_date_source": "agenda",
-   "days_until": 13,
-   "first_seen": "2026-12-31T12:07:25+00:00",
-   "is_new": true,
-   "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_01132027-8586",
-   "town_path": "/ma/salem",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Salem",
-     "board": "City Council",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-13"
-    }
-   ],
-   "hit_ids": [
-    "2b4f98e6066b"
-   ]
-  },
-  {
-   "id": "d31f1334da15",
-   "score": 7.92,
-   "headline": "Westfield zoning board holds hearing on zoning changes",
-   "dek": "The Zoning Board of Appeals meets Wednesday, Jan 13. The agenda lists a public hearing on zoning changes.",
-   "quote": "Amendments to the Zoning Ordinance, including those warranted to comport with recent changes to MGL Ch. 40A",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 13"
-   ],
-   "why": [],
-   "stakes": 6.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Westfield",
-   "county": "Hampden",
-   "towns": [
-    "MA:Westfield"
-   ],
-   "board": "Zoning Board of Appeals",
-   "board_key": "zoning_board_of_appeals",
-   "meeting_date": "2027-01-13",
-   "meeting_date_source": "agenda",
-   "days_until": 13,
-   "first_seen": "2026-12-29T12:04:38+00:00",
-   "is_new": true,
-   "source_url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Agenda/_01132027-8821",
-   "town_path": "/ma/westfield",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Westfield",
-     "board": "Zoning Board of Appeals",
-     "board_key": "zoning_board_of_appeals",
-     "meeting_date": "2027-01-13"
-    }
-   ],
-   "hit_ids": [
-    "871e649f12f1"
-   ]
-  },
-  {
-   "id": "7a4c7ecdfa57",
-   "score": 7.83,
-   "headline": "Bulloch County Bulloch County Board of Commissioners hears a rezoning request",
-   "dek": "The Bulloch County Board of Commissioners meets Tuesday, Jan 5. The agenda lists a public hearing on a rezoning request.",
-   "quote": "…design standards, land uses, and definitions, and the proposed zoning map amendment along Old GA Highway 46 and Interstate 16 from GA-67 to U.S. Highway 80 from the current zoning designation to…",
-   "reasons": [
-    "Rezoning request",
-    "Hearing Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.8,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "GA",
-   "town": "Bulloch County",
-   "county": "Bulloch",
-   "towns": [
-    "GA:Bulloch County"
-   ],
-   "board": "Bulloch County Board of Commissioners",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:02:58+00:00",
-   "is_new": true,
-   "source_url": "https://bullochcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1107,plainText=false)",
-   "town_path": "/ga/bulloch-county",
-   "action": "rezoning",
-   "boards": [
-    {
-     "town": "Bulloch County",
-     "board": "Bulloch County Board of Commissioners",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "9f0fb81d63fa"
-   ]
-  },
-  {
-   "id": "6fdb2fc3edae",
-   "score": 7.59,
-   "headline": "Data-center item on Wood County County Board of Supervisors agenda",
-   "dek": "The County Board of Supervisors meets Monday, Jan 4. The agenda lists an item on data centers.",
-   "quote": "State equipment is currently utilizing County Data Center infrastructure.",
-   "reasons": [
-    "Also on the Dec 15 agenda",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 1.0,
-   "topics": [
-    "data_center"
-   ],
-   "state": "WI",
-   "town": "Wood County",
-   "county": "Wood",
-   "towns": [
-    "WI:Wood County"
-   ],
-   "board": "County Board of Supervisors",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-12T14:06:45+00:00",
-   "is_new": false,
-   "source_url": "https://www.woodcountywi.gov/FileService/GetFile.aspx?FileID=d7374981-c806-45bf-855e-65f69f000bf3",
-   "town_path": "/wi/wood-county",
-   "action": "mention",
-   "boards": [
-    {
-     "town": "Wood County",
-     "board": "County Board of Supervisors",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "b406d0d21ccf",
-    "b8646135bec0"
-   ]
-  },
-  {
-   "id": "8bbfc293463d",
-   "score": 7.59,
-   "headline": "Data-center item on Cumberland County Regional Planning Commission agenda",
-   "dek": "The Regional Planning Commission meets Tuesday, Jan 5. The agenda lists an item on data centers.",
-   "quote": "Model Data Center Regulations",
-   "reasons": [
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 6.0,
-   "buzz": 0.0,
-   "topics": [
-    "data_center"
-   ],
-   "state": "TN",
-   "town": "Cumberland County",
-   "county": "Cumberland",
-   "towns": [
-    "TN:Cumberland County"
-   ],
-   "board": "Regional Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-29T12:20:07+00:00",
-   "is_new": true,
-   "source_url": "https://cumberlandcountytn.gov/wp-content/uploads/2026/12/01-05-2027-Planning-Subcommittee-Meeting-Agenda.pdf",
-   "town_path": "/tn/cumberland-county",
-   "action": "mention",
-   "boards": [
-    {
-     "town": "Cumberland County",
-     "board": "Regional Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "a4c64d842f33"
-   ]
-  },
-  {
-   "id": "dd5864fe75d7",
-   "score": 7.56,
-   "headline": "City of Alexandria planners hold hearing on zoning changes",
-   "dek": "The Planning Commission meets Tuesday, Jan 5. The agenda lists a public hearing on zoning changes.",
-   "quote": "Austin Flajser Not available Not available ZTA26-08 1 Land Use and Development (Planning Commission Items) Zoning Text Amendment #2026-00008 Cannabis Regulations A) Initiation of a Zoning Text…",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "VA",
-   "town": "City of Alexandria",
-   "county": null,
-   "towns": [
-    "VA:City of Alexandria"
-   ],
-   "board": "Planning Commission Public Hearing",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-11-24T12:19:47+00:00",
-   "is_new": false,
-   "source_url": "https://alexandria.legistar.com/MeetingDetail.aspx?LEGID=2745&GID=239&G=188E7221-51C6-4DB4-965D-DA161BCFB1F6",
-   "town_path": "/va/city-of-alexandria",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "City of Alexandria",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "4ddbad2f0170"
-   ]
-  },
-  {
-   "id": "0afe592f995f",
-   "score": 7.56,
-   "headline": "Macomb Township planners hold hearing on zoning changes",
-   "dek": "The Planning Commission meets Tuesday, Jan 5. The agenda lists a public hearing on zoning changes.",
-   "quote": "Proposed Zoning Ordinance Amendment",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MI",
-   "town": "Macomb Township",
-   "county": "Macomb",
-   "towns": [
-    "MI:Macomb Township"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-18T12:21:21+00:00",
-   "is_new": false,
-   "source_url": "https://macombtwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2323,plainText=false)",
-   "town_path": "/mi/macomb-township",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Macomb Township",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "be8a588e2a87"
-   ]
-  },
-  {
-   "id": "3d8f70a4649d",
-   "score": 7.56,
-   "headline": "Orange Township Select Board holds hearing on zoning changes",
-   "dek": "The Select Board meets Tuesday, Jan 5. The agenda lists a public hearing on zoning changes.",
-   "quote": "Zoning Amendment Application #ZON-26-11, Azar Village, Requesting to amend the currently effective SFPRD #ZON-22-07 Azar Village to eliminate the bike rack requirement and internal trail",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "OH",
-   "town": "Orange Township",
-   "county": "Delaware",
-   "towns": [
-    "OH:Orange Township"
-   ],
-   "board": "Select Board / Council",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-19T12:07:22+00:00",
-   "is_new": false,
-   "source_url": "https://www.orangetwp.org/wp-content/uploads/2026/12/ZON-26-11-BOT-Legal-Notice.pdf",
-   "town_path": "/oh/orange-township",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Orange Township",
-     "board": "Select Board",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "697b8ac7d861"
-   ]
-  },
-  {
-   "id": "a228d27bf8cc",
-   "score": 7.56,
-   "headline": "Amherst planners hold hearing on zoning changes",
-   "dek": "The Planning Board meets Wednesday, Jan 6. The agenda lists a public hearing on zoning changes.",
-   "quote": "Public Hearing on Proposed Zoning Ordinance Amendments.",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 6"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "NH",
-   "town": "Amherst",
-   "county": null,
-   "towns": [
-    "NH:Amherst"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-06",
-   "meeting_date_source": "agenda",
-   "days_until": 6,
-   "first_seen": "2026-12-19T12:06:29+00:00",
-   "is_new": false,
-   "source_url": "https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-504",
-   "town_path": "/nh/amherst",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Amherst",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-06"
-    }
-   ],
-   "hit_ids": [
-    "ad5b122bbfd2"
-   ]
-  },
-  {
-   "id": "b22a4d4bfe5d",
-   "score": 7.56,
-   "headline": "Barnstead planners hold hearing on zoning changes",
-   "dek": "The Planning Board meets Thursday, Jan 7. The agenda lists a public hearing on zoning changes.",
-   "quote": "NEW BUSINESS Second Public hearing to review proposed amendments to the Zoning Ordinance",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 7"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "NH",
-   "town": "Barnstead",
-   "county": null,
-   "towns": [
-    "NH:Barnstead"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-07",
-   "meeting_date_source": "agenda",
-   "days_until": 7,
-   "first_seen": "2026-12-19T12:06:23+00:00",
-   "is_new": false,
-   "source_url": "https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_01072027-300",
-   "town_path": "/nh/barnstead",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Barnstead",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-07"
-    }
-   ],
-   "hit_ids": [
-    "a20c809e8c30"
-   ]
-  },
-  {
-   "id": "72f37f754170",
-   "score": 7.56,
-   "headline": "Greenfield planners hold hearing on zoning changes",
-   "dek": "The Planning Board meets Thursday, Jan 7. The agenda lists a public hearing on zoning changes.",
-   "quote": "Vote to rescind the December 3, 2026 recommendation for the proposed zoning amendment to allow multifamily buildings to consist of more than one building per lot in Section 200-7.2:",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 7"
-   ],
-   "why": [],
-   "stakes": 5.6,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Greenfield",
-   "county": "Franklin",
-   "towns": [
-    "MA:Greenfield"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-07",
-   "meeting_date_source": "agenda",
-   "days_until": 7,
-   "first_seen": "2026-12-19T12:02:35+00:00",
-   "is_new": false,
-   "source_url": "https://www.greenfield-ma.gov/01.07.2027 Planning Board Agenda.pdf",
-   "town_path": "/ma/greenfield",
-   "action": "bylaw_hearing",
-   "boards": [
-    {
-     "town": "Greenfield",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-07"
-    }
-   ],
-   "hit_ids": [
-    "1562a5c704ac",
-    "bb4a48134db9",
-    "f0f1368cc3a7",
-    "f4bf5f1dcec7",
-    "f52a9b002a15"
-   ]
-  },
-  {
-   "id": "a2df5175c5fb",
-   "score": 7.49,
-   "headline": "Little Compton planners hear Little Compton Housing 40B request",
-   "dek": "The Planning Board meets Tuesday, Jan 5. The agenda lists a comprehensive permit for 40B housing by Little Compton Housing.",
-   "quote": "PUBLIC HEARING The petition of the Little Compton Housing Trust INC, owners of the subject property located at 151 Old Harbor Road, Little Compton, RI, Tax Assessors Plat 45, Lot 1-4, requesting a…",
-   "reasons": [
-    "Public hearing",
-    "Hearing Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.55,
-   "buzz": 0.0,
-   "topics": [
-    "40b_comprehensive_permit"
-   ],
-   "state": "RI",
-   "town": "Little Compton",
-   "county": "Newport",
-   "towns": [
-    "RI:Little Compton"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:24:24+00:00",
-   "is_new": true,
-   "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4320%5C2026%5C575137.pdf",
-   "town_path": "/ri/little-compton",
-   "action": "project_hearing",
-   "boards": [
-    {
-     "town": "Little Compton",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "2fcaec239a16",
-    "88d02bff0b39"
-   ]
-  },
-  {
-   "id": "92992f28d38b",
-   "score": 7.43,
-   "headline": "Rockport planners discuss solar rules",
-   "dek": "The Planning Board meets Thursday, Jan 7. The agenda lists an item on solar rules.",
-   "quote": "Discussion of amendments to the ground-mounted solar and residential solar bylaw.",
-   "reasons": [
-    "Draft rules",
-    "Also on the Dec 17 agenda",
-    "Meeting Jan 7"
-   ],
-   "why": [],
-   "stakes": 3.5,
-   "buzz": 2.0,
-   "topics": [
-    "solar"
-   ],
-   "state": "MA",
-   "town": "Rockport",
-   "county": "Essex",
-   "towns": [
-    "MA:Rockport"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-07",
-   "meeting_date_source": "agenda",
-   "days_until": 7,
-   "first_seen": "2026-10-30T11:12:41+00:00",
-   "is_new": false,
-   "source_url": "https://www.rockportma.gov/DocumentCenter/View/6600/Planning-Board-Agenda-1-7-2027-630pm-PDF",
-   "town_path": "/ma/rockport",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Rockport",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-07"
-    }
-   ],
-   "hit_ids": [
-    "41233653ec31",
-    "77754f1f074c",
-    "d9962d0e5130"
-   ]
-  },
-  {
-   "id": "7e641922ac6f",
-   "score": 7.29,
-   "headline": "Truro planners review Town Meeting article on zoning changes",
-   "dek": "The Planning Board meets Wednesday, Jan 6. The agenda lists an article on zoning changes.",
-   "quote": "January 6, 2027 Page 1 of 2 Board Discussion/Action/Review Warrant Articles for Bylaw Amendment, may include: Tiny Houses Growth Management Deletion of Special Permits for 1,000 additional sq ft…",
-   "reasons": [
-    "Town Meeting article",
-    "Meeting Jan 6"
-   ],
-   "why": [],
-   "stakes": 5.4,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Truro",
-   "county": "Barnstable",
-   "towns": [
-    "MA:Truro"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-06",
-   "meeting_date_source": "agenda",
-   "days_until": 6,
-   "first_seen": "2026-12-30T12:07:13+00:00",
-   "is_new": true,
-   "source_url": "https://truroma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10934,plainText=false)",
-   "town_path": "/ma/truro",
-   "action": "warrant_review",
-   "boards": [
-    {
-     "town": "Truro",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-06"
-    }
-   ],
-   "hit_ids": [
-    "3f05b8df34b2"
-   ]
-  },
-  {
-   "id": "65a4e9c33c06",
-   "score": 7.09,
-   "headline": "Tyrone Township Township Board takes up state clean energy permit process",
-   "dek": "The Township Board meets Tuesday, Jan 5. The agenda lists an item on the state's consolidated permit process.",
-   "quote": "& Real Estate Development Governmental Relations Property Tax Real Estate Development Renewable Energy Zoning & Land Use - Special assessments and property tax exemptions Education - Contract…",
-   "reasons": [
-    "First time this has come up in Tyrone Township",
-    "Meeting Jan 5"
-   ],
-   "why": [
-    "First time this has come up in Tyrone Township"
-   ],
-   "stakes": 5.5,
-   "buzz": 0.0,
-   "topics": [
-    "clean_energy_siting"
-   ],
-   "state": "MI",
-   "town": "Tyrone Township",
-   "county": "Livingston",
-   "towns": [
-    "MI:Tyrone Township"
-   ],
-   "board": "Township Board",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-29T12:05:22+00:00",
-   "is_new": true,
-   "source_url": "https://www.tyronetownship.us/wp-content/uploads/2026/12/Board-Packet-010527.pdf",
-   "town_path": "/mi/tyrone-township",
-   "action": "process",
-   "boards": [
-    {
-     "town": "Tyrone Township",
-     "board": "Township Board",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "a927cf067d7c"
-   ]
-  },
-  {
-   "id": "d5f77d997305",
-   "score": 7.08,
-   "headline": "Webster zoning board hears request for cell tower",
-   "dek": "The Zoning Board Agendas & Minutes meets Tuesday, Jan 12. The agenda lists a variance for a wireless facility.",
-   "quote": "Call to Order: 7:00 p.m. Pledge of Allegiance / Roll Call TABLED MATTERS: 1. VERIZON CELL TOWER \"LAKE ROAD\": APPLICATION TABLED TO THE FEBRUARY 9th ZONING BOARD MEETING PER APPLICANT'S REQUEST.…",
-   "reasons": [
-    "Public hearing",
-    "7.8 acres",
-    "Hearing Jan 12"
-   ],
-   "why": [
-    "7.8 acres"
-   ],
-   "stakes": 5.9,
-   "buzz": 0.0,
-   "topics": [
-    "wireless_telecom"
-   ],
-   "state": "NY",
-   "town": "Webster",
-   "county": null,
-   "towns": [
-    "NY:Webster"
-   ],
-   "board": "Zoning Board Agendas & Minutes",
-   "board_key": "zoning_board_of_appeals",
-   "meeting_date": "2027-01-12",
-   "meeting_date_source": "agenda",
-   "days_until": 12,
-   "first_seen": "2026-12-31T12:12:31+00:00",
-   "is_new": true,
-   "source_url": "https://websterny.gov/AgendaCenter/ViewFile/Agenda/_01122027-392",
-   "town_path": "/ny/webster",
-   "action": "project_hearing",
-   "boards": [
-    {
-     "town": "Webster",
-     "board": "Zoning Board Agendas & Minutes",
-     "board_key": "zoning_board_of_appeals",
-     "meeting_date": "2027-01-12"
-    }
-   ],
-   "hit_ids": [
-    "2ccf3842099d"
-   ]
-  },
-  {
-   "id": "b7871d083c92",
-   "score": 7.02,
-   "headline": "Oldham County planners hear a rezoning request",
-   "dek": "The Planning Commission meets Tuesday, Jan 26. The agenda lists a public hearing on a rezoning request.",
-   "quote": "An application has been filed by Clayton Properties Group, Inc., for a Zoning Map Amendment and Preliminary Subdivision Plan with 145 lots on property located at the 1300 block of Cedar Point Rd., La…",
-   "reasons": [
-    "Rezoning request",
-    "67.9 acres",
-    "Hearing Jan 26"
-   ],
-   "why": [
-    "67.9 acres"
-   ],
-   "stakes": 7.8,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "KY",
-   "town": "Oldham County",
-   "county": "Oldham",
-   "towns": [
-    "KY:Oldham County"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-26",
-   "meeting_date_source": "agenda",
-   "days_until": 26,
-   "first_seen": "2026-12-31T12:03:58+00:00",
-   "is_new": true,
-   "source_url": "https://irp.cdn-website.com/fd0fc3bd/files/uploaded/January+26-+2027+PC+Agenda.pdf",
-   "town_path": "/ky/oldham-county",
-   "action": "rezoning",
-   "boards": [
-    {
-     "town": "Oldham County",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-26"
-    }
-   ],
-   "hit_ids": [
-    "0bf89ac7b967"
-   ]
-  },
-  {
-   "id": "3be9372b1865",
-   "score": 6.96,
-   "headline": "City of Columbia planners take up rezoning request for 854 Galway Lane",
-   "dek": "The Planning Commission meets Thursday, Jan 14. The agenda lists a rezoning request for 854 Galway Lane.",
-   "quote": "Zoning Map Amendment",
-   "reasons": [
-    "Rezoning request",
-    "Meeting Jan 14"
-   ],
-   "why": [],
-   "stakes": 5.8,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "SC",
-   "town": "City of Columbia",
-   "county": null,
-   "towns": [
-    "SC:City of Columbia"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-14",
-   "meeting_date_source": "agenda",
-   "days_until": 14,
-   "first_seen": "2026-12-31T12:25:23+00:00",
-   "is_new": true,
-   "source_url": "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/12/PC_01-14-27_Agenda_DRAFT.pdf",
-   "town_path": "/sc/city-of-columbia",
-   "action": "rezoning",
-   "boards": [
-    {
-     "town": "City of Columbia",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-14"
-    }
-   ],
-   "hit_ids": [
-    "0909ffe6aa65",
-    "16e26f6b1bb8"
-   ]
-  },
-  {
-   "id": "dc08562fbb92",
-   "score": 6.75,
-   "headline": "Amelia County planners discuss zoning changes",
-   "dek": "The Planning Commission meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "…options, ultimately voting to refer the proposed draft amendments to the Zoning Ordinance to you for review and to schedule a likely joint public hearing in late January.",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "VA",
-   "town": "Amelia County",
-   "county": "Amelia",
-   "towns": [
-    "VA:Amelia County"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-30T12:27:22+00:00",
-   "is_new": true,
-   "source_url": "https://www.ameliacova.com/Planning Commission/January 4th 2027 PC Packet V2.pdf",
-   "town_path": "/va/amelia-county",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Amelia County",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "d9d39f471443",
-    "eaf7b1e0420d",
-    "f99779fb812b"
-   ]
-  },
-  {
-   "id": "c964464f5ac4",
-   "score": 6.75,
-   "headline": "Attleboro planners discuss zoning changes",
-   "dek": "The Planning Board meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "Certificate of Vote dated December 11, 2026 to the Municipal Council relative to the proposed amendments to the ZONING ORDINANCE for OPEN SPACE RESIDENTIAL DEVELOPMENT",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Attleboro",
-   "county": "Bristol",
-   "towns": [
-    "MA:Attleboro"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-30T12:04:18+00:00",
-   "is_new": true,
-   "source_url": "https://www.cityofattleboro.us/AgendaCenter/ViewFile/Agenda/_01042027-3400",
-   "town_path": "/ma/attleboro",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Attleboro",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "8d117510027e",
-    "99c8f0f8330c",
-    "eb1df75181e1"
-   ]
-  },
-  {
-   "id": "90dda4622889",
-   "score": 6.75,
-   "headline": "Narragansett Town Council discusses zoning changes",
-   "dek": "The Town Council meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "D.2 A MOTION TO REFER the following proposed ordinance amendments of Section 7.3(6) 'Accessory Dwelling Units' of Appendix A entitled \"Zoning\" to the Town Clerk, the Planning Division, and the…",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "RI",
-   "town": "Narragansett",
-   "county": "Washington",
-   "towns": [
-    "RI:Narragansett"
-   ],
-   "board": "Town Council",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-31T12:26:57+00:00",
-   "is_new": true,
-   "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4815%5C2026%5C575131.pdf",
-   "town_path": "/ri/narragansett",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Narragansett",
-     "board": "Town Council",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "e28ddbf959e9"
-   ]
-  },
-  {
-   "id": "1a0475031ab8",
-   "score": 6.75,
-   "headline": "Natchitoches Parish planners discuss zoning changes",
-   "dek": "The Planning and Zoning Commission meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "Current zoning for Lot 105 is RMH-1 and the adjacent tract is zone I-A. LAND DISTRICT ZONING AMENDMENTS AND VARIANCES PRELIMINARY HEARING",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "LA",
-   "town": "Natchitoches Parish",
-   "county": "Natchitoches",
-   "towns": [
-    "LA:Natchitoches Parish"
-   ],
-   "board": "Planning and Zoning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-31T12:04:04+00:00",
-   "is_new": true,
-   "source_url": "https://www.npgov.org/media/plwlk3n5/2026-12-30-planning-comm-agenda-jan27.pdf",
-   "town_path": "/la/natchitoches-parish",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Natchitoches Parish",
-     "board": "Planning and Zoning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "8d6a12f82aea"
-   ]
-  },
-  {
-   "id": "e574f51784b1",
-   "score": 6.75,
-   "headline": "Newport planners discuss zoning changes",
-   "dek": "The Planning Board meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "Proposed Amendments to the Newport Zoning Ordinance",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "RI",
-   "town": "Newport",
-   "county": "Newport",
-   "towns": [
-    "RI:Newport"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-31T12:24:06+00:00",
-   "is_new": true,
-   "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4856%5C2026%5C575091.pdf",
-   "town_path": "/ri/newport",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Newport",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "c86e816274ba",
-    "ddcfe7d2f36e"
-   ]
-  },
-  {
-   "id": "1dcdec0cc55e",
-   "score": 6.75,
-   "headline": "Tyngsborough Select Board discusses zoning changes",
-   "dek": "The Select Board meets Monday, Jan 4. The agenda lists an item on zoning changes.",
-   "quote": "Utility Zoning Amendments B. Discuss Next Steps",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 4"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Tyngsborough",
-   "county": "Middlesex",
-   "towns": [
-    "MA:Tyngsborough"
-   ],
-   "board": "Select Board",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-04",
-   "meeting_date_source": "agenda",
-   "days_until": 4,
-   "first_seen": "2026-12-30T12:07:23+00:00",
-   "is_new": true,
-   "source_url": "https://www.tyngsboroughma.gov/AgendaCenter/ViewFile/Agenda/_01042027-1393",
-   "town_path": "/ma/tyngsborough",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Tyngsborough",
-     "board": "Select Board",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-04"
-    }
-   ],
-   "hit_ids": [
-    "3008b74a5607"
-   ]
-  },
-  {
-   "id": "032eab0c2f80",
-   "score": 6.75,
-   "headline": "Belmont planners discuss zoning changes",
-   "dek": "The Planning Board meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "Review Schedule for Zoning Bylaw Amendments for 2027 Annual Town Meeting",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Belmont",
-   "county": "Middlesex",
-   "towns": [
-    "MA:Belmont"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:04:40+00:00",
-   "is_new": true,
-   "source_url": "https://www.belmont-ma.gov/AgendaCenter/ViewFile/Agenda/_01052027-11207",
-   "town_path": "/ma/belmont",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Belmont",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "0c36ec630a21"
-   ]
-  },
-  {
-   "id": "c0d96825ff5e",
-   "score": 6.75,
-   "headline": "City of Colonial Heights planners discuss zoning changes",
-   "dek": "The Planning Commission meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "(d) develop administrative recommendations for zoning text amendments and plan development to the Commission",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "VA",
-   "town": "City of Colonial Heights",
-   "county": null,
-   "towns": [
-    "VA:City of Colonial Heights"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:28:42+00:00",
-   "is_new": true,
-   "source_url": "https://www.colonialheightsva.gov/AgendaCenter/ViewFile/Agenda/_01052027-823",
-   "town_path": "/va/city-of-colonial-heights",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "City of Colonial Heights",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "04d67b2dbf5b"
-   ]
-  },
-  {
-   "id": "4b9137bd7672",
-   "score": 6.75,
-   "headline": "Cell tower item on Douglas County Douglas County Planning & Zoning / Board of Commissioners agenda",
-   "dek": "The Douglas County Planning & Zoning / Board of Commissioners meets Tuesday, Jan 5. The agenda lists an application for a wireless facility.",
-   "quote": "S2026-85 RBW Services Group, LLC – a request for a Special Use Permit to allow a telecommunications tower located on Hwy.",
-   "reasons": [
-    "Permit application",
-    "5.3 acres",
-    "Meeting Jan 5"
-   ],
-   "why": [
-    "5.3 acres"
-   ],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "wireless_telecom"
-   ],
-   "state": "GA",
-   "town": "Douglas County",
-   "county": "Douglas",
-   "towns": [
-    "GA:Douglas County"
-   ],
-   "board": "Douglas County Planning & Zoning / Board of Commissioners",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-30T12:02:28+00:00",
-   "is_new": true,
-   "source_url": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7771,plainText=false)",
-   "town_path": "/ga/douglas-county",
-   "action": "project",
-   "boards": [
-    {
-     "town": "Douglas County",
-     "board": "Douglas County Planning & Zoning / Board of Commissioners",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "4064c6cf7b53",
-    "944d250230ab"
-   ]
-  },
-  {
-   "id": "856c0ebb6bdf",
-   "score": 6.75,
-   "headline": "Hamilton planners discuss zoning changes",
-   "dek": "The Planning Board meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "Discussion of potential 2027 Annual Town Meeting zoning amendments, including:",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Hamilton",
-   "county": "Essex",
-   "towns": [
-    "MA:Hamilton"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-29T12:03:28+00:00",
-   "is_new": true,
-   "source_url": "https://www.hamiltonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-464",
-   "town_path": "/ma/hamilton",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Hamilton",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "80b4532fe144"
-   ]
-  },
-  {
-   "id": "f9d49b248998",
-   "score": 6.75,
-   "headline": "Maynard Select Board discusses zoning changes",
-   "dek": "The Select Board meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "Planning Board Draft Zoning By-Law Amendments C. FY28 General Fund Development Senior Center A. 11.",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Maynard",
-   "county": "Middlesex",
-   "towns": [
-    "MA:Maynard"
-   ],
-   "board": "Select Board",
-   "board_key": "select_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:06:40+00:00",
-   "is_new": true,
-   "source_url": "https://www.townofmaynard-ma.gov/AgendaCenter/ViewFile/Agenda/_01052027-2398",
-   "town_path": "/ma/maynard",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Maynard",
-     "board": "Select Board",
-     "board_key": "select_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "6efa29abde8b"
-   ]
-  },
-  {
-   "id": "63f4a0adbd5d",
-   "score": 6.75,
-   "headline": "North Kingstown planners discuss zoning changes",
-   "dek": "The Planning Commission meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "Application of Atlantic Control Systems, Inc for an amendment to North Kingstown Zoning Ordinance to change to the zoning designation of Assessor's Plat Assessor Plat 79 Lot 10, 485 Exeter Road, from…",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "RI",
-   "town": "North Kingstown",
-   "county": "Washington",
-   "towns": [
-    "RI:North Kingstown"
-   ],
-   "board": "Planning Commission",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:25:29+00:00",
-   "is_new": true,
-   "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4120%5C2026%5C575051.pdf",
-   "town_path": "/ri/north-kingstown",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "North Kingstown",
-     "board": "Planning Commission",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "158fa5d615d4"
-   ]
-  },
-  {
-   "id": "7d3c73a78c6f",
-   "score": 6.75,
-   "headline": "Sandwich planners discuss zoning changes",
-   "dek": "The Planning Board meets Tuesday, Jan 5. The agenda lists an item on zoning changes.",
-   "quote": "Petition for a Zoning Amendment",
-   "reasons": [
-    "Draft rules",
-    "Meeting Jan 5"
-   ],
-   "why": [],
-   "stakes": 5.0,
-   "buzz": 0.0,
-   "topics": [
-    "zoning_amendment"
-   ],
-   "state": "MA",
-   "town": "Sandwich",
-   "county": "Barnstable",
-   "towns": [
-    "MA:Sandwich"
-   ],
-   "board": "Planning Board",
-   "board_key": "planning_board",
-   "meeting_date": "2027-01-05",
-   "meeting_date_source": "agenda",
-   "days_until": 5,
-   "first_seen": "2026-12-31T12:07:26+00:00",
-   "is_new": true,
-   "source_url": "https://www.sandwichmass.org/AgendaCenter/ViewFile/Agenda/_01052027-4522",
-   "town_path": "/ma/sandwich",
-   "action": "bylaw_draft",
-   "boards": [
-    {
-     "town": "Sandwich",
-     "board": "Planning Board",
-     "board_key": "planning_board",
-     "meeting_date": "2027-01-05"
-    }
-   ],
-   "hit_ids": [
-    "821d5e393513"
    ]
   }
  ]
