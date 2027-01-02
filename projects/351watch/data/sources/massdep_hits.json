@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T19:29:33+00:00",
+ "generated": "2027-01-02T11:59:43+00:00",
  "source": "massdep_wetlands",
  "source_name": "MassDEP Wetlands Protection Act filings (EEA Data Portal, WIRe)",
  "window": {
   "start": "2025-10-10",
-  "end": "2027-01-01"
+  "end": "2027-01-02"
  },
  "states": [
   "MA"
@@ -14,7 +14,7 @@
  "notes": "meeting_date is the DEP filing date (the API has no hearing date); the Conservation Commission must open its hearing within 21 days of filing (310 CMR 10.05(5)(b)). Extra per-hit fields are under 'details'.",
  "hits": [
   {
-   "id": "435d441165fc",
+   "id": "6f66f7713656",
    "state": "MA",
    "town": "Royalston",
    "county": "Worcester",
@@ -23,9 +23,10 @@
    "meeting_date": "2026-12-10",
    "topics": [
     "wetlands_filing",
+    "battery_storage",
     "solar"
    ],
-   "snippet": "NOI, New Leaf Energy, Inc.: no description. 0 Jolly Rd.",
+   "snippet": "NOI, New Leaf Energy, Inc.: Construction of a 2.988 mc (AC) solar and battery energy storage system with a gravelaccess road. the site is located on the south side of 0 jolly road in royalston, MA, east of sroyalston road. the… 0 Jolly Rd.",
    "source_url": "https://eeaonline.eea.state.ma.us/portal#!/wire/214330",
    "listing_url": "https://eeaonline.eea.state.ma.us/portal#!/search/wire",
    "document_title": "MassDEP wetlands filing (file number pending) — Notice of Intent, Royalston",
@@ -50,10 +51,13 @@
     "parent_confidence": "high",
     "consultant": null,
     "project_address": "0 JOLLY RD",
-    "description": null,
-    "category": "developer_other",
-    "confidence": "medium",
+    "description": "CONSTRUCTION OF A 2.988 MC (AC) SOLAR AND BATTERY ENERGY STORAGE SYSTEM WITH A GRAVELACCESS ROAD. THE SITE IS LOCATED ON THE SOUTH SIDE OF 0 JOLLY ROAD IN ROYALSTON, MA, EAST OF SROYALSTON ROAD. THE PROPOSED PROJECT CONSISTS OF PV FIXED TILT MODULES AND BATTERYENCLOSURES MOUNTED ON CONCRETE PADS.",
+    "category": "solar_and_storage",
+    "confidence": "high",
     "signals": [
+     "desc:BATTERY ENERGY STORAGE",
+     "desc:SOLAR",
+     "scale:commercial",
      "name:New Leaf Energy"
     ],
     "api_url": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire/214330"

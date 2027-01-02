@@ -3,17 +3,34 @@ VERSION:2.0
 PRODID:-//Agenda Ahead//Meeting//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:m-perkins-county-board-of-commissioners-2027-01-04@agendaahead
-DTSTAMP:20270101T120000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTAMP:20270102T120000Z
+DTSTART;TZID=America/New_York:20270104T083000
+DTEND;TZID=America/New_York:20270104T103000
 SUMMARY:Perkins County Board of Commissioners
 LOCATION:Perkins County\, NE
 DESCRIPTION:\nAgenda: https://perkinscounty.ne.gov/wp-content/uploads/sites
- /74/2026/12/2027.01.04-PCBOC-Public-Packet.pdf\nPage: https://agendaahead.
- vercel.app/m/perkins-county-board-of-commissioners-2027-01-04\nConfirm the
-  time and place with the town\; agendas can change.
+ /74/2026/12/2027.01.04-Regular-Agenda.pdf\nPage: https://agendaahead.verce
+ l.app/m/perkins-county-board-of-commissioners-2027-01-04\nConfirm the time
+  and place with the town\; agendas can change.
 URL:https://agendaahead.vercel.app/m/perkins-county-board-of-commissioners-
  2027-01-04
 END:VEVENT

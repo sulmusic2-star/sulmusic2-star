@@ -1,7 +1,7 @@
 {
  "coverage": {
   "from": "2025-10-10",
-  "to": "2027-01-01"
+  "to": "2027-01-02"
  },
  "source": "massdep_wetlands",
  "api": "https://eeaonline.eea.state.ma.us/EEA/DataLake/V1.0/DataLakeAPI/wire",
@@ -11,15 +11,15 @@
  },
  "lookback_days": 45,
  "last_run": {
-  "at": "2027-01-01T19:29:33+00:00",
+  "at": "2027-01-02T11:59:43+00:00",
   "offline": false,
   "blocked": null,
   "rebuilt_from_cache": 608,
   "listed": 580,
-  "refetch_no_description": 9,
-  "details_needed": 9,
-  "details_fetched": 9,
-  "http_requests": 18
+  "refetch_no_description": 61,
+  "details_needed": 61,
+  "details_fetched": 61,
+  "http_requests": 70
  },
  "summary": {
   "filings_total": 5658,
@@ -32,15 +32,15 @@
   "energy_by_category": {
    "transmission_substation": 56,
    "solar": 30,
-   "developer_other": 10,
-   "solar_and_storage": 7,
+   "developer_other": 9,
+   "solar_and_storage": 8,
    "energy_name_only": 6,
    "battery_storage": 3,
    "wind_or_marine": 1
   },
   "energy_by_topic": {
    "solar": 50,
-   "battery_storage": 12
+   "battery_storage": 13
   },
   "energy_by_filing_type": {
    "Notice of Intent": 77,
@@ -48,8 +48,8 @@
    "ANRAD (resource area delineation)": 8
   },
   "energy_by_confidence": {
-   "high": 50,
-   "medium": 48,
+   "high": 51,
+   "medium": 47,
    "low": 15
   },
   "energy_towns": 77,
@@ -57,8 +57,8 @@
    "transmission_substation": 56,
    "utility_routine": 44,
    "solar": 30,
-   "developer_other": 10,
-   "solar_and_storage": 7,
+   "developer_other": 9,
+   "solar_and_storage": 8,
    "energy_name_only": 6,
    "solar_residential": 4,
    "ev_charging": 3,
@@ -176,16 +176,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-28T11:59:35+00:00",
-   "offline": false,
-   "blocked": null,
-   "listed": 620,
-   "new": 2,
-   "changed": 0,
-   "details_fetched": 96,
-   "hits": 113
-  },
-  {
    "at": "2026-12-28T19:29:36+00:00",
    "offline": false,
    "blocked": null,
@@ -273,6 +263,16 @@
    "new": 0,
    "changed": 0,
    "details_fetched": 9,
+   "hits": 113
+  },
+  {
+   "at": "2027-01-02T11:59:43+00:00",
+   "offline": false,
+   "blocked": null,
+   "listed": 580,
+   "new": 0,
+   "changed": 0,
+   "details_fetched": 61,
    "hits": 113
   }
  ]
